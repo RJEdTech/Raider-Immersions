@@ -243,3 +243,14 @@ button.ask{font:inherit;font-size:17px;font-weight:700;text-align:left;padding:1
 ul.voices{list-style:none;padding:0;margin:8px 0;display:grid;gap:8px}
 ul.voices li{border-left:4px solid var(--rj);background:var(--card);padding:8px 12px;border-radius:0 10px 10px 0;line-height:1.45}
 ul.voices li a{font-weight:600}ul.voices li .muted{display:block;font-size:13px;margin-top:2px}
+/* Read the street (added 30 Nov 2026) */
+.pk-g{margin:14px 0 0}
+.pk-sq i.pkc{background:var(--good)}
+.rcols{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:10px 0}
+@media (max-width:760px){.rcols{grid-template-columns:1fr}}
+.rcard{border:1px solid var(--line);border-left:5px solid var(--rj);border-radius:0 10px 10px 0;background:var(--card);padding:10px 12px;margin:8px 0}
+.rcard.rho{border-left-color:var(--good)}
+.rcard p{margin:.4em 0;line-height:1.45}
+.rcard .rfact{font-size:15px;color:var(--fg)}
+.rcard .rfact small{display:block;margin-top:3px;color:var(--muted)}
+.rcard .rbar{margin:.3em 0 0;font-weight:700}
