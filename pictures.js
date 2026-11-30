@@ -400,4 +400,26 @@ add('tijuana-doc',11,{b:'What a loan costs',k:'dots',t:'Adults with a bank accou
 add('jfarm',10,{b:'What a loan costs',k:'bar',t:'Households with no bank account',u:'%',s:['n5','m:D-BANK'],
    rows:[['Kansas City metro, 2021',6.4],['United States, 2023',4.2,'u'],['Kansas City metro, 2023',0.8,'x']],
    say:'A fast drop in two years. The survey is small, so read it with care.'});
+/* ---- added 30 Nov 2026: the three Memphis barriers in trips/memphis_more.js ---- */
+add('memphis',11,{b:'Stopped and watched',k:'bar',t:'Traffic stops in under six years, beside everyone who lives in the city',u:'',s:['n0'],
+   rows:[['Traffic stops Memphis police reported, Jan 2018 to Aug 2023',866164,'x'],['People who live in Memphis (about)',630000]],
+   say:'More stops than residents. Of the stops that ended in a ticket or an arrest, most were for minor infractions.'});
+add('memphis',11,{b:'Stopped and watched',k:'bar',t:'Stops for the targeted minor violations, for every 100 before the city\u2019s limit',u:'',s:['n3'],
+   rows:[['Before the limit (set to 100: our arithmetic)',100],['First eight months with the limit (54% fewer: our arithmetic)',46,'x']],
+   say:'Then the state voided the limit, in March 2024.'});
+add('memphis',12,{b:'Living with illness',k:'bar',t:'New HIV diagnoses for every 100,000 people in a year',u:'',s:['n2','n3','n4'],
+   rows:[['Memphis (2021)',39,'x'],['United States (2023)',13.7,'u'],['Colorado (2022)',7.5,'h']],
+   say:'The years differ, but the gap does not close: Memphis is close to three times the national rate (our arithmetic).'});
+add('memphis',12,{b:'Living with illness',k:'bar',t:'Years a baby born here can expect to live, by neighborhood',u:' years',s:['n9'],
+   rows:[['A census tract near Presidents Island',65.3,'x'],['One pocket of Binghampton, near Midtown (about)',66],['A census tract in Collierville',84.6]],
+   say:'Same county, more than 19 years apart (our arithmetic).'});
+add('memphis',13,{b:'Getting there',k:'bar',t:'Buses in service on Memphis routes',u:'',s:['n0'],
+   rows:[['2000',155],['2025',54,'x']],
+   say:'About two of every three buses are gone (our arithmetic). Fewer buses means longer waits for the people with no other way to get there.'});
+add('memphis',13,{b:'Getting there',k:'dots',t:'Households with no vehicle (2016)',u:'%',s:['n4'],
+   rows:[['Memphis',12.5,'x'],['Denver',9.4,'h']],
+   say:'Each dot is one household out of 100. In a city built for cars, these are the families the bus has to carry.'});
+add('memphis',13,{b:'Getting there',k:'bar',t:'Large snowplows the city runs',u:'',s:['n7','n10'],
+   rows:[['Memphis, for 6,800 lane miles of streets',15,'x'],['Denver, for about 2,050 lane miles of main streets alone',70,'h']],
+   say:'Denver plans for snow every winter. Memphis gets it rarely, so a few inches of ice can close the city for days.'});
 })();

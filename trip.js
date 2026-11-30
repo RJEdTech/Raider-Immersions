@@ -20,7 +20,7 @@ function wireCopy(root,title){root.querySelectorAll('[data-copy]').forEach(funct
 /* find a link for a source line, so every number has a "Check it yourself" */
 function srcUrl(t,src){if(!src)return '';var words=src.replace(/[*,().]/g,' ').split(/\s+/).filter(function(w){return w.length>3}).slice(0,3);
   var best='';(t.sources||[]).forEach(function(g){g.items.forEach(function(it){if(!it.url||best)return;var hit=words.filter(function(w){return it.t.indexOf(w)>=0}).length;if(hit>=Math.min(2,words.length))best=it.url})});return best}
-function numberCard(t,n){var u=srcUrl(t,n.src);
+function numberCard(t,n){var u=n.url||srcUrl(t,n.src);
   return '<li class="num"><div>'+md(n.text)+'</div><div class="src">'+(n.src?'Source: '+md(n.src)+' ':'')+
    (n.mark==='ok'?'<span class="pill ok">checked</span>':n.mark==='care'?'<span class="pill care">read with care</span>':'')+
    (n.note?' <span class="note">'+md(n.note)+'</span>':'')+(u?' · <a href="'+esc(u)+'" target="_blank" rel="noopener">Check it yourself</a>':'')+'</div></li>'}
@@ -53,10 +53,24 @@ function barriers(t,p,sub){
    '<div class="areas">'+t.barriers.map(function(b,k){return '<a class="area-btn" href="#'+t.id+'/bar/'+(k+1)+'" aria-current="'+(k===i)+'"><span class="n">'+(k+1)+'</span><b>'+md(b.title)+'</b></a>'}).join('')+'</div><div id="bar"></div>';
   if(i!=null&&t.barriers[i])barrier(t,i,$('#bar',p))}
 
+/* Look closer: see -> hear -> behind it -> feel it, opened one step at a time (data: b.layers in the trip file or an add-on) */
+var LSTEPS=[['see','See','What you might see',
+   '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 24s7-12 20-12 20 12 20 12-7 12-20 12S4 24 4 24z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><circle cx="24" cy="24" r="6" fill="none" stroke="currentColor" stroke-width="3"/></svg>'],
+  ['hear','Hear','What someone might mention, without being asked',
+   '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M16 20a10 10 0 0120 0c0 7-6 8-6 14a6 6 0 01-12 0" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M22 20a4 4 0 018 0" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>'],
+  ['behind','Behind it','The structure under what you saw and heard',
+   '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6l18 9-18 9-18-9z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M6 24l18 9 18-9M6 33l18 9 18-9" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg>'],
+  ['feel','Feel it','What it can weigh on a person',
+   '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 40S6 29 6 17a9 9 0 0118-3 9 9 0 0118 3c0 12-18 23-18 23z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg>']];
+function layersHTML(t,i,b){var L=b.layers;if(!L)return '';var raw=+store('lay:'+t.id+':'+i)||1,n=Math.max(1,Math.min(4,raw));
+  return '<div class="lay sec"><p class="kick">Look closer</p><p class="muted" style="margin-top:0">You will only have a short time with people here. Start with what you will see, then go underneath it.</p><div class="lsteps">'+
+   LSTEPS.map(function(s,k){var open=k<n;return '<div class="lstep l-'+s[0]+(open?' open':'')+(open&&k===n-1&&raw>1?' new':'')+'">'+s[3]+'<b>'+s[1]+'</b><span class="lsub">'+s[2]+'</span>'+
+     (open?'<p>'+md(L[s[0]]||'')+'</p>'+(s[0]==='feel'?answerBox(t.id+':feel:'+i,'Sit with it, then write:'):'')
+       :(k===n?'<button class="btn" data-lay="'+(k+1)+'">Open</button>':''))+'</div>'}).join('')+'</div></div>'}
 function barrier(t,i,box,keep){
   var b=t.barriers[i],k=t.id+':sort:'+i,mine=store(k);
   var keys=(b.denverKeys||[]).filter(function(x){return M[x]}),nums=b.numbers.filter(function(n){return n.src||!/:\s*$/.test(n.text)}),pics=picsHTML(t,i,true);
-  box.innerHTML='<div class="area" id="bar-top"><p class="kick">Barrier '+(i+1)+' of '+t.barriers.length+'</p><h3 style="margin-top:0">'+md(b.title)+'</h3>'+
+  box.innerHTML='<div class="area" id="bar-top"><p class="kick">Barrier '+(i+1)+' of '+t.barriers.length+'</p><h3 style="margin-top:0">'+md(b.title)+'</h3>'+layersHTML(t,i,b)+
    (b.plain?'<p class="lede">'+md(b.plain)+'</p>':'')+
    (b.oneDay?'<div class="oneday"><b>One day:</b> '+md(cap(b.oneDay))+'</div>':'')+
    (pics?'<div class="sec"><p class="kick">See it</p>'+pics+'</div>':'')+
@@ -76,6 +90,7 @@ function barrier(t,i,box,keep){
    '<p style="margin-top:16px">'+(i>0?'<a class="btn ghost" href="#'+t.id+'/bar/'+i+'">← Barrier '+i+'</a> ':'')+(i<t.barriers.length-1?'<a class="btn" style="text-decoration:none" href="#'+t.id+'/bar/'+(i+2)+'">Barrier '+(i+2)+' →</a>':'')+'</p></div>';
   function again(){barrier(t,i,box,true);wireAnswers(box);wireCopy(box,t.name+' · Barrier '+(i+1))}
   box.querySelectorAll('[data-s]').forEach(function(x){x.onclick=function(){store(k,x.dataset.s);again()}});
+  box.querySelectorAll('[data-lay]').forEach(function(x){x.onclick=function(){store('lay:'+t.id+':'+i,x.dataset.lay);again();var nb=box.querySelector('.lay .lstep.new');if(nb&&nb.scrollIntoView)nb.scrollIntoView({block:'nearest'})}});
   wirePics(box,t,true);
   wireHours(box,t,function(key,dir,kk){again();var nb=box.querySelector('[data-hrs] [data-'+dir+'="'+kk+'"]');if(nb&&!nb.disabled)nb.focus()});
   var top=$('#bar-top');if(!keep&&top&&top.scrollIntoView)top.scrollIntoView({block:'start'})}
@@ -111,6 +126,7 @@ function labs(t,p,sub){var L=labList(t);
   else if(cfg&&cfg.kind==='HoursOfWork')hoursOfWork(t,cfg,box);
   else if(cfg&&cfg.kind==='NoFloor')noFloor(t,cfg,box);
   else if(cfg&&cfg.kind==='SimpleWeek'&&window.SIMPLE_WEEK)window.SIMPLE_WEEK(t,cfg,box);
+  else if(cfg&&window.LAB_KINDS&&window.LAB_KINDS[cfg.kind])window.LAB_KINDS[cfg.kind](t,cfg,box);
   else box.innerHTML=(l.changes?'<div class="sec"><p class="kick">What you change</p><p>'+md(l.changes)+'</p></div>':'')+(l.data?'<div class="sec"><p class="kick">The real numbers</p><p>'+md(l.data)+'</p></div>':'')}
 
 function oneBadWeek(t,c,box){
@@ -298,7 +314,7 @@ function picSrc(t,b,p,inBar){var out=[];p.s.forEach(function(s){var x;
     if(s==='d')x='Denver and Colorado figures: '+(inBar?'see “The same structure in Denver” on this page.':'see the Denver note on the barrier page.');
     else if(typeof s==='object')x=esc(s.t)+' '+(s.mark==='care'?'<span class="pill care" title="Not double-checked against the original source">read with care</span>':'<span class="pill ok">checked</span>')+(s.u?' · <a href="'+esc(s.u)+'" target="_blank" rel="noopener">Check it yourself</a>':'');
     else if(s.indexOf('m:')===0){var mk=M[s.slice(2)];if(!mk)return;x='Denver and U.S. figures: <a href="#denver-mirror/'+esc(s.slice(2))+'">'+esc(mk.title)+'</a>'}
-    else{var n=b.numbers[+s.slice(1)];if(!n)return;var u=srcUrl(t,n.src);
+    else{var n=b.numbers[+s.slice(1)];if(!n)return;var u=n.url||srcUrl(t,n.src);
       x=(n.src?md(n.src):'This barrier’s number list')+' '+(n.mark==='care'?'<span class="pill care" title="Not double-checked against the original source">read with care</span>':'<span class="pill ok">checked</span>')+(u?' · <a href="'+esc(u)+'" target="_blank" rel="noopener">Check it yourself</a>':'')}
     if(out.indexOf(x)<0)out.push(x)});
   var named=out.filter(function(x){return x.indexOf('This barrier’s number list')!==0});if(named.length)out=named;

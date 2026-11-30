@@ -1,0 +1,246 @@
+/* Memphis additions, 30 Nov 2026 (hand-written, NOT generated: tools/packet2js.py never touches this file).
+   Loaded right after trips/memphis.js. Adds, for every Memphis barrier, a "Look closer" sequence
+   (See -> Hear -> Behind it -> Feel it) so students can hear behind what they see and feel beyond what they hear;
+   adds three barriers (race and policing; HIV, chronic illness and prevention money; getting around and the cold);
+   and adds the reflection "Trash pickup day" (lab key PICKUP).
+   Rules kept: every number has a source, a mark and a link; no quotations from anyone; no named private people;
+   "Hear" lines describe what someone might mention without being asked, never words put in a real person's mouth.
+   If these barriers are later written into the research packet, the guard below skips any that already exist. */
+(function(){'use strict';
+var T=window.TRIPS&&window.TRIPS.memphis;if(!T)return;
+function N(text,src,url,mark,note){return {text:text,src:src,url:url,mark:mark||'ok',note:note||''}}
+
+/* ---------- Look closer: for the ten existing barriers (facts drawn only from each barrier's own number cards) ---------- */
+var LAYERS={
+ 'The eviction docket':{
+  see:'Rows of large apartment complexes along the main roads. Many are owned by companies far from Memphis.',
+  hear:'Someone may mention moving again, staying with a cousin for a while, or a landlord who took them to court. Most people will not use the word eviction.',
+  behind:'In 2025, 27,658 eviction cases were filed in Shelby County. The 100 complexes that filed the most account for about a third, and none of them is owned by a single person. A filing stays on a record whether or not the family is actually evicted.',
+  feel:'If your family’s name went on a court list because rent was a week late, how would you feel the next time you applied for an apartment, or the next time rent was due?'},
+ 'No bed tonight':{
+  see:'Guests at Manna House, Room in the Inn and along the bicycle food route. People resting in parks or under overpasses downtown.',
+  hear:'A guest may mention where they slept, being told to move along, or the work they did before. Never ask how someone became homeless; listen to what they choose to tell you.',
+  behind:'Since 2022, camping on public land in Tennessee can be a Class E felony, with up to six years in prison and a $3,000 fine. A felony record then follows a person to every job application. Most of the help that exists is run by churches and nonprofits.',
+  feel:'Where would you sleep tonight if every bench, park and underpass could give you a record? How would you stay rested enough to look for work in the morning?'},
+ 'The district line':{
+  see:'The school buildings you pass: how old they are, their windows, their roofs, and how many are closed.',
+  hear:'A teacher, a parent or a child at BizTown may mention a school that closed or merged, or a long ride to the school that is left.',
+  behind:'In 2013 the city and county schools merged. Within a year six suburbs left, as Tennessee law allows without the approval of the district they leave. Memphis–Shelby County Schools lost about 9% of its students in a decade and faces more than $1 billion in building repairs.',
+  feel:'What would it say to you if your neighborhood school closed, and you learned that families with more money had drawn their own district line years before?'},
+ 'Water underneath, air above':{
+  see:'The tap water at the bunkhouse, which comes from deep under the city. If you go to South Memphis: smokestacks, power lines and industrial sites close to homes and schools.',
+  hear:'Someone may mention asthma, a bad-air day or the new data center. In Boxtown, people may talk with pride about the neighbors who stopped a pipeline.',
+  behind:'Most of Memphis’s water is more than 2,000 years old, protected by a clay layer with 36 suspected and 6 known breaches. A crude-oil pipeline was routed through Boxtown and over a breached well field until neighbors stopped it in 2021. The Colossus AI center can use up to 1 million gallons of city water a day.',
+  feel:'If your little sister’s school sat downwind of a plant nobody on your street voted for, what would you want the people who approved it to know?'},
+ 'The map drawn earlier':{
+  see:'In Orange Mound and Binghampton: shotgun houses, churches, vacant lots, and a high school building that stood empty for decades.',
+  hear:'Someone may talk with pride about a neighborhood Black families built and owned, and about the stores and neighbors that used to be there.',
+  behind:'Orange Mound, platted in 1890, was one of the first communities in the U.S. built by and for African Americans. Binghampton was redlined in the 1930s. In 2025 a city survey counted 173 vacant lots in a 106-acre part of Orange Mound.',
+  feel:'What would it feel like to grow up on a street your great-grandparents built, and hear visitors call it a bad neighborhood?'},
+ 'A wage with no floor':{
+  see:'Warehouses, fast-food counters, hospitals and hotels downtown: the jobs that keep a city running.',
+  hear:'A worker may mention a second job, a shift they could not miss, or a sick child left with a neighbor.',
+  behind:'Tennessee has no state minimum wage, so $7.25 an hour applies, and Memphis is not allowed to set a higher one. The state did not expand Medicaid, and there is no state paid sick leave.',
+  feel:'If staying home with a feverish child meant losing a day of pay you needed for rent, what would you choose, and how would you feel about it either way?'},
+ 'Food':{
+  see:'Corner stores and dollar stores on the main roads, the food-bank shelves you help sort, and how far it is to a full grocery store.',
+  hear:'Someone may mention taking two buses for groceries, or the last days of the month when the money runs out.',
+  behind:'In parts of Memphis the nearest full grocery store is a bus ride away, so families buy from corner and dollar stores or rely on pantries. The most SNAP pays a family of four is $1,023 a month from October 2026, the same in Tennessee and Colorado.',
+  feel:'Plan your family’s food for a week if the only store you could walk to sold chips, soda and canned goods. What would you miss first?'},
+ 'Starting over':{
+  see:'The apartment you help set up: secondhand furniture, a kitchen stocked with basics, a lease written in a language the family is still learning.',
+  hear:'Family members may mention the work they did before, or a relative still waiting abroad. Let them tell what they choose; never ask what they survived.',
+  behind:'Refugees arrive after years of screening, with a few months of help. In January 2025 refugee travel was frozen, and the ceiling for fiscal 2026 was set at 7,500 people for the whole country.',
+  feel:'If you had been a nurse or an engineer at home, and the first job you could take was a night warehouse shift, what would you want your new neighbors to see in you?'},
+ 'Papers':{
+  see:'The forms: a job application, a lease application, a clinic intake. Each one asks about records or documents.',
+  hear:'Someone may mention a job they did not get after a background check, or a clinic at a church that helped clear an old record.',
+  behind:'A criminal record or an eviction filing is public in Tennessee and appears on job and apartment applications. The county clerk runs free expungement clinics in churches.',
+  feel:'How would you live with one mistake from ten years ago showing up every time you asked for a chance?'},
+ 'What a loan costs':{
+  see:'Title-loan and check-cashing storefronts along the main roads.',
+  hear:'Someone may mention a car that broke down, a loan against their car title, or a payment they keep renewing.',
+  behind:'Tennessee allows car-title loans at up to 2% interest a month plus a fee of up to 20% of the loan, every 30 days. Borrow $500 to fix a car and each renewal can cost $110 while the $500 is still owed (our arithmetic).',
+  feel:'If the car were your only way to get to work and the only thing you could borrow against, how would it feel to pay to renew every month and still owe the whole amount?'}
+};
+function bare(s){return String(s||'').replace(/\*/g,'')}
+T.barriers.forEach(function(b){var k=Object.keys(LAYERS).filter(function(x){return bare(b.title).indexOf(x)===0})[0];if(k&&!b.layers)b.layers=LAYERS[k]});
+
+/* ---------- three new barriers ---------- */
+var DOJ='https://www.justice.gov/crt/media/1379106/dl';
+var NEW=[
+{title:'Stopped and watched — race, police, cameras and the vote',
+ layers:{
+  see:'On the bike route downtown and near the Civil Rights Museum: police cars, National Guard members on Beale Street, and cameras on poles at intersections.',
+  hear:'A guest may mention, without being asked, being pulled over again, or a son or brother who was. Someone may say they no longer call the police. Listen; do not ask for the story.',
+  behind:'Between January 2018 and August 2023, Memphis police reported 866,164 traffic stops in a city of about 630,000 people. The Justice Department found that unlawful stops and force fell most on Black Memphians, then withdrew those findings in 2025. When the city limited stops for minor violations, the state voided the limit. In 2026 the state split the city’s congressional district in three.',
+  feel:'What would it do to you to be stopped every few months on the way to work, never knowing which stop would go wrong? What would you teach your younger brother before he started driving?'},
+ plain:'Memphis is a majority-Black city. For years its police relied on flooding neighborhoods with traffic stops, and a federal investigation found that Black Memphians bore the most unlawful stops, searches and force. When the city tried to limit stops for minor violations, the state overrode it. Now thousands of cameras and a federal task force watch the city, and in 2026 the state divided its congressional district in three. Many decisions about how Memphis is policed and represented are made outside Memphis.',
+ oneDay:'a young man driving to his warehouse shift is pulled over for a dim tag light for the third time this year; he is late again, and he has learned to keep both hands on the wheel.',
+ chain:['a policing strategy that floods neighborhoods with traffic stops to fight violent crime',
+  'stops for minor violations (a tag light, a tinted window) leave officers wide discretion',
+  'Black drivers are stopped, searched and handled more harshly than white drivers doing the same things (Justice Department, December 2024)',
+  'in January 2023 officers in a specialized unit beat Tyre Nichols after a traffic stop, and he died',
+  'the city limits minor-violation stops in 2023; the state voids the limit in 2024; the federal findings are withdrawn in 2025',
+  'cameras, a federal task force and new district lines arrive, decided mostly in Nashville and Washington'],
+ who:'**Who decided:** the Memphis Police Department chose its stop strategy; the Tennessee General Assembly and the governor voided the city’s limit on minor stops (2024) and redrew the congressional map (2026); the U.S. Justice Department investigated, issued findings and then withdrew them; the President created the Memphis Safe Task Force (2025). **Who gains:** supporters say residents gain safety from violent crime, and point to falling crime numbers. **Who pays:** Black drivers stopped for minor violations; voters whose district was split; immigrant families caught in the task force’s arrests.',
+ contested:'Whether the 2025–26 drop in crime came from the federal task force: the White House credits it, while Memphis police had already reported a 25-year low in killings about three weeks before the task force began. Whether cameras reduce crime: a 2021 newspaper analysis found crime rose through a decade of camera growth; police point to falling crime downtown since 2025. Whether the new congressional map is legal: lawsuits were filed in 2026. Weigh the claims yourself.',
+ nlb:'Nature: nothing. Luck: which officer, which night. **Built:** the stop strategy, the state override, the camera network, the district lines.',
+ doing:'Tyre Nichols’s family, civil rights groups and local organizers pushed the city’s Driving Equality Act in 2023; in its first eight months, stops for the targeted minor violations fell by about half, until the state voided it. The NAACP and other groups challenge the new congressional map in court. MLK50 and the Daily Memphian investigate police and camera spending. At the National Civil Rights Museum, where students stand at the Lorraine Motel, the long history stays in view.',
+ denver:'Denver sends a mental-health clinician and a paramedic, not police, to some 911 calls (the STAR program); a Stanford study of its 2020 pilot found reports of the targeted low-level crimes fell 34%, with no rise in serious crime. In May 2025 the Denver City Council voted unanimously against extending its license-plate camera contract over fears about who could see the data; the city later moved to a new vendor and proposed cutting its cameras from 111 to 50. Colorado’s congressional districts are drawn by an independent commission rather than by the legislature.',
+ denverKeys:[],
+ mirrorQ:'Who decides how your neighborhood in Denver is policed and watched, and how your vote is counted? Could your state override your city the way Tennessee overrode Memphis?',
+ numbers:[
+  N('Memphis police reported **866,164 traffic stops** between January 2018 and August 2023, in a city of about 630,000 people. Drivers were cited or arrested in at least 296,685 of them, mostly for minor infractions.','U.S. Department of Justice, *Investigation of the Memphis Police Department*, executive summary (4 Dec 2024)',DOJ),
+  N('The Justice Department found that MPD uses excessive force, conducts unlawful stops, searches and arrests, and **unlawfully discriminates against Black people**: Memphis is majority-Black, but Black people disproportionately experience these violations.','U.S. Department of Justice (4 Dec 2024)',DOJ),
+  N('**21 May 2025:** the Justice Department closed the investigation and retracted its findings.','Tennessee Lookout (21 May 2025)','https://tennesseelookout.com/2025/05/21/department-of-justice-scraps-memphis-police-investigation/'),
+  N('**April 2023:** the Memphis City Council unanimously passed the Driving Equality Act, ending stops for minor violations such as a broken brake light. A study found stops for the targeted violations fell **54%** in its first eight months.','Chattanooga Times Free Press editorial (22 Mar 2024), citing the study','https://www.pressreader.com/usa/chattanooga-times-free-press/20240322/281809993889654','care','The editorial reports the study; the study itself is not linked.'),
+  N('**28 March 2024:** the governor signed a state law that blocks local limits on traffic stops; Memphis’s ordinance became null and void.','AP via PBS NewsHour (28 Mar 2024)','https://www.pbs.org/newshour/politics/tennessee-gov-lee-signs-bill-to-undo-memphis-traffic-stop-reforms-after-tyre-nichols-death'),
+  N('SkyCop: about **2,100** police cameras, costing more than $10 million since 2010. An analysis found crime rose **57%** over that decade and cameras played a role in very few investigations.','Daily Memphian (18 Nov 2021)','https://dailymemphian.com/article/25348/memphis-skycops-investigation-crime-up-over-decade'),
+  N('Connect Memphis: police grew a network of about **10,000** cameras, including private cameras that businesses and residents link in.','Daily Memphian (Dec 2023)','https://dailymemphian.com/subscriber/article/40584/connect-memphis-police-department-cameras-surveillance','care','Headline figure; the article is for subscribers.'),
+  N('**April 2025:** a Downtown Command Center opened that watches more than 300 cameras in real time, including AI-powered cameras. Police reported downtown crime fell more than 55% in its first year.','Memphis Flyer, citing MPD (2026); Daily Memphian (24 Apr 2025)','https://www.memphisflyer.com/what-the-flock/','care','The crime figure is the police department’s own.'),
+  N('**15 Sept 2025:** a presidential memorandum created the Memphis Safe Task Force, with federal agents and the Tennessee National Guard. By 15 Sept 2026 it reported **12,747 arrests**.','The White House (Sept 2026)','https://www.whitehouse.gov/releases/2026/09/president-trump-promised-to-make-memphis-safe-again-one-year-later-the-numbers-prove-it/','ok','The task force’s own count.'),
+  N('The task force’s first months brought hundreds of immigration arrests, a sixfold increase.','NPR (27 Jul 2026)','https://npr.org/2026/07/27/nx-s1-5896284/national-guard-memphis-immigration-task-force','care'),
+  N('Memphis police reported a 25-year low in killings in early September 2025, about three weeks before the task force began.','Washington Times (22 Mar 2026)','https://m.washingtontimes.com/news/2026/mar/22/trump-visit-memphis-amid-federal-mission-cut-crime/','care'),
+  N('**7 May 2026:** the legislature enacted a new congressional map that splits Memphis, and Tennessee’s only majority-Black district, into **three** districts. The new 9th District runs about 200 miles east from Memphis before turning north toward the Nashville suburbs.','AP via WTOP (May and Aug 2026)','https://wtop.com/national/2026/08/a-new-tennessee-congressional-map-that-splits-memphis-is-making-its-debut-in-the-states-primary/'),
+  N('Denver STAR pilot (June–Dec 2020): reports of the targeted low-level crimes fell **34%**, about 1,400 fewer, with no detectable effect on serious crime.','Dee and Pyne, *Science Advances* (2022)','https://pmc.ncbi.nlm.nih.gov/articles/PMC9176742'),
+  N('Denver’s license-plate cameras would drop from **111 to 50** under the replacement contract.','Axios Denver (11 Mar 2026)','https://www.axios.com/local/denver/2026/03/11/new-axon-contract-details')]},
+
+{title:'Living with illness — HIV, chronic disease and who pays for prevention',
+ layers:{
+  see:'Hope House is in Midtown, the same part of the city as the bunkhouse. You may pass clinics, pharmacies and church health fairs. Most illness you will never see.',
+  hear:'At a meal, someone may mention a clinic appointment, a prescription that ran out, or a bus they missed to get there. Most people will not name an illness, and you should never ask.',
+  behind:'In 2023, 352 people in Shelby County were newly diagnosed with HIV, and from 2018 to 2023 new cases among 15- to 19-year-olds rose 40%. Tennessee turned down federal HIV prevention money in 2023, and federal cuts in 2025 took a $4 million grant. Across Shelby County, expected life spans run from 65.3 to 84.6 years depending on the neighborhood.',
+  feel:'What would it take for you to take one pill every day for the rest of your life, if the pharmacy were two buses away and you could not tell your boss why you needed the afternoon off?'},
+ plain:'Memphis has one of the highest rates of new HIV diagnoses of any large U.S. metro area, and the rate among teenagers has been rising. With daily medicine, HIV is now a manageable illness, but staying on that medicine takes a doctor, a pharmacy, a ride and a way to pay: the same things that decide how people live with diabetes and high blood pressure. Who pays for testing and prevention has swung between Nashville and Washington. In one county, where you live can mean nearly 20 fewer years of life.',
+ oneDay:'a young mother newly diagnosed with HIV has a clinic appointment across town; the bus comes once an hour, and there is no one to watch her toddler.',
+ chain:['HIV spreads fastest where testing, prevention medicine (PrEP) and treatment are hardest to reach',
+  'many working adults in Tennessee have no insurance because the state did not expand Medicaid (Barrier 6)',
+  'prevention money depends on who controls it: the state turned down CDC funds in 2023, the CDC rerouted some, then federal cuts in 2025 removed more',
+  'clinics and nonprofits scramble to keep testing going',
+  'a diagnosis comes late, and getting to care depends on a bus that comes once an hour (Barrier 13)',
+  'the same gaps shape diabetes, asthma and high blood pressure, and how long people live, neighborhood by neighborhood'],
+ who:'**Who decided:** the governor and the state Department of Health turned down CDC HIV prevention funds in 2023 and replaced part of them with state money, gaining control over which groups receive it; the CDC and Congress decide federal grants, which were cut in 2025; the General Assembly decided not to expand Medicaid. **Who gains:** taxpayers in the short run, and state officials, in control over which organizations are funded. **Who pays:** young Black Memphians and gay men, who carry the highest new-infection rates; clinics and nonprofits that lose staff; families who find out late.',
+ contested:'State officials said state money would keep prevention at the same level, and pointed to fewer new cases in 2023 by the state’s own count (329, down from 358); federal data counted 352 in 2023, and advocates point to the rise among teens. Shelby County also left more than $3 million of federal HIV money unspent over five years: the state blamed county understaffing, and the county blamed slow state contracts. Counts differ by source and year, so check which one you are reading.',
+ nlb:'Nature: a virus, and the body’s response to it. Luck: who you meet, when you get tested. **Built:** who pays for testing and medicine, who gets insurance, how far the clinic is by bus.',
+ doing:'**Hope House** began in 1995 with child care so mothers living with HIV could go to the doctor, and now offers child care, counseling, housing help, a pantry and free HIV testing. **Friends For Life** and the health department’s **End HIV 901** campaign push testing. A success story with the science behind it: medicine that keeps HIV from passing from a mother to her baby has made it rare for babies to be born with HIV, so Hope House now serves mostly adults.',
+ denver:'Colorado expanded Medicaid, so a working adult can be covered up to 133% of the poverty line (Barrier 6). Colorado reported 7.5 new HIV diagnoses per 100,000 people in 2022. Within Colorado, Denver has by far the highest rate of new HIV cases, so the same pattern of cities, young people and harder access to care shows up at home.',
+ denverKeys:['D-HEALTH'],
+ mirrorQ:'Who in Denver decides how far a person has to travel for an HIV test or a refill? Which Denver neighborhoods are farthest from care by bus?',
+ numbers:[
+  N('Memphis has the **second-highest** rate of newly diagnosed HIV cases among large U.S. metro areas, after Miami.','Daily Memphian (2023)','https://dailymemphian.com/article/36940/shelby-county-health-department-free-hiv-testing-2023'),
+  N('**352** people in Shelby County were newly diagnosed with HIV in 2023 (338 in 2022; 258 in 2017).','MLK50, from federal data (2025)','https://mlk50.com/?p=32013'),
+  N('New HIV diagnoses in Memphis: **39** per 100,000 people (2021).','AIDSVu, Memphis city profile','https://aidsvu.org/local-data/united-states/south/tennessee/shelby-county/','care','AIDSVu has moved its city pages; the link opens its Shelby County profile.'),
+  N('United States: **13.7** new HIV diagnoses per 100,000 people aged 13 and older (2023).','CDC, HIV Surveillance Report (2023 data)','https://stacks.cdc.gov/view/cdc/177771/cdc_177771_DS1.pdf'),
+  N('Colorado: **7.5** new HIV diagnoses per 100,000 (2022).','Colorado Department of Public Health and Environment, *HIV in Colorado* (2022)','https://spl.cde.state.co.us/artemis/heserials/he1946015internet/he19460152022internet.pdf'),
+  N('From 2018 to 2023, HIV rates in Shelby County rose **36%** overall and **40%** among 15- to 19-year-olds.','Tennessee Department of Health and Shelby County Health Department, via Memphis Flyer (2024)','https://www.memphisflyer.com/?p=25141013'),
+  N('**Jan 2023:** Tennessee said it would turn down nearly **$9 million** a year in CDC funds for HIV prevention and monitoring from 31 May 2023, including a grant of about $2.1 million a year for Shelby County. The CDC later routed some of the money directly to local groups.','Health Affairs (May 2023); Commercial Appeal (2023)','https://www.healthaffairs.org/do/10.1377/forefront.20230504.898436/'),
+  N('**2025:** Tennessee lost a **$4 million** federal HIV prevention grant, about half of all federal dollars for HIV prevention and treatment in the state, in CDC cuts.','Institute for Public Service Reporting Memphis, via Tennessee Lookout (16 Jul 2025)','https://tennesseelookout.com/2025/07/16/loss-of-4m-grant-threatens-hiv-prevention-efforts-in-tennessee/'),
+  N('Shelby County left more than **$3 million** of **$8.6 million** in CDC HIV prevention funds unspent over five years (2019–2023).','Tennessee Lookout (12 Sep 2024)','https://tennesseelookout.com/2024/09/12/shelby-county-a-hotspot-for-hiv-forfeited-3m-in-federal-hiv-funding/'),
+  N('Life expectancy across Shelby County’s census tracts runs from **65.3** years near Presidents Island to **84.6** years in Collierville. In one pocket of Binghampton it is about **66**.','Daily Memphian, from CDC small-area estimates for 2010–2015 (2023)','https://dailymemphian.com/article/34997/shelby-county-life-expectancy-impacted-safety-housing-income-environment'),
+  N('Hope House began in 1995 with short-term child care so mothers living with HIV could go to the doctor, and grew into a social-services agency for men, women and children.','High Ground News, via Tri-State Defender','https://tri-statedefender.com/?p=172819'),
+  N('Hope House offers day care, preschool and play therapy for children, and support groups, counseling, housing help and a food pantry for adults.','Cause IQ (2023 filings)','https://causeiq.com/organizations/hope-house-day-care-center,621579024','care'),
+  N('With treatment that prevents passing the virus from mother to baby, very few children are now born with HIV; Hope House serves more than 430 adults with HIV.','Hope House, in Focus Mid-South','https://focuslgbt.com/?p=11647','care')]},
+
+{title:'Getting there — buses, ice and a city built for cars',
+ layers:{
+  see:'The bus stops near the bunkhouse and along Crosstown. Is there a shelter, a bench, a posted schedule? Count how many buses you see in an hour. On a cold or rainy day, notice who is still standing at the stop.',
+  hear:'Listen for time: how long it took someone to get to the meal, how many buses, who drove them, the bus that never came.',
+  behind:'Memphis went from 155 buses in service in 2000 to 54 in 2025, and from 10.4 million rides in 2013 to 2.9 million in 2024. Most routes now come once an hour on weekdays and every two hours on Sundays. In the January 2026 storm the city had 15 plows for 6,800 lane miles, most side streets are never treated, and the city’s schools stayed closed until 9 February.',
+  feel:'Count your own week in bus time. If every errand meant an hour of waiting each way, which would you drop first: the doctor, the grocery store, church, or a visit to your grandmother?'},
+ plain:'Memphis is spread out and built for cars, and about one household in eight has none. The bus system has shrunk for two decades: fewer buses, fewer routes, most of them once an hour. Ice and snow are rare, but the city has few plows, does not treat most side streets, and its water pipes are not built for deep freezes. In January 2024 so many pipes broke that the whole city had to boil its water for five days. For a family without a car, a bus that does not come or a week of ice can mean a missed shift, a missed appointment, an empty refrigerator.',
+ oneDay:'a home health aide waits in 25-degree wind for a bus that never comes; when she arrives late a third time, the agency cuts her hours.',
+ chain:['the city and its suburbs grew outward, around cars',
+  'transit funding fell for two decades, and buses broke down without replacements',
+  'service shrank and became unreliable, so ridership fell, and so did the case for funding it',
+  'the people still riding are mostly the people with no other way',
+  'rare but harsher winter storms hit a city with few plows, pipes not built for deep cold, and side streets that are never treated',
+  'a missed bus or an iced-in week becomes a missed shift, a missed dose, a late rent payment (Barrier 1)'],
+ who:'**Who decided:** the City of Memphis and the MATA board set the transit budget and the routes, and the city decides how many plows to own and which streets to treat; MLGW, the city’s utility, maintains the water system. **Who gains:** taxpayers, who spend less on buses, and on plows that sit idle most winters. **Who pays:** households without a car; home health aides and early-shift hospital and warehouse workers; older residents; people with disabilities.',
+ contested:'How much to spend on equipment for storms that may come once a year: after the January 2026 storm the city said it was looking into buying more plows. Whether MATA can rebuild: a 2025 plan puts repaired buses back on the busiest routes, but the city appointed a trustee to run the agency, and riders dispute proposed 2026 changes.',
+ nlb:'Nature: ice and cold. Luck: which shift, which bus, which street. **Built:** how many buses run, how many plows exist, which streets get salted, how the pipes were laid.',
+ doing:'The **Memphis Bus Riders Union** and **Citizens for Better Service** organize riders and speak at MATA board meetings. In 2024, MLGW crews repaired about 70 broken water mains and restored full pressure within 72 hours. In 2025 MATA began putting repaired buses back on its ten priority routes. During storms the Hospitality Hub runs warming centers, and MATA arranges rides to them.',
+ denver:'In 2016, 9.4% of Denver households had no vehicle, against 12.5% in Memphis. Denver keeps 70 large plows for about 2,050 lane miles of main streets, and in big storms sends pickup-truck plows down about 1,260 center lane miles of residential streets. Denver expects snow every winter, and its streets, schools and budget are planned around it.',
+ denverKeys:['D-SCHOOL'],
+ mirrorQ:'Who at your school gets there without a car? Which Denver neighbors would lose the most if RTD cut the route near them?',
+ numbers:[
+  N('Fixed-route buses in service: **155** in 2000, **54** in 2025. Rides: more than **10.4 million** in 2013, **2.9 million** in 2024.','Think Tennessee, *Transit at a Crossroads* (Aug 2025)','https://www.thinktennessee.org/wp-content/uploads/2025/08/thinktn-aug-2025_transit-at-a-crossroads-memphis-transit-research-report.pdf'),
+  N('From 2005 to 2023, Memphis transit service was cut **39%** and ridership fell **80%**.','Think Tennessee (Aug 2025), from the National Transit Database','https://www.thinktennessee.org/wp-content/uploads/2025/08/thinktn-aug-2025_transit-at-a-crossroads-memphis-transit-research-report.pdf'),
+  N('**Nov 2024:** MATA cut its bus routes from **23 to 18**.','MATA, 2024 fall service change','https://matatransit.com/assets/2/15/2024_Fall_Service_Change_Press_Release_1.pdf'),
+  N('In the restructured system, most routes run every **60 minutes** on weekdays and Saturdays and every **120 minutes** on Sundays; the top five routes, including the 42 Crosstown, run every 30 minutes on weekdays.','MLK50 (Oct 2024)','https://mlk50.com/?p=29923','care','The plan as approved; check MATA for the current schedule.'),
+  N('Households with no vehicle: Memphis **12.5%**, Denver **9.4%** (2016).','Governing, from Census Bureau estimates','https://www.governing.com/gov-data/car-ownership-numbers-of-vehicles-by-city-map.html','ok','An older figure; check the newest Census numbers yourself.'),
+  N('About 90% of Memphis bus riders are Black, and 60% have incomes of $18,000 or less.','Memphis Bus Riders Union, via Smart City Memphis (2016)','https://www.smartcitymemphis.com/2016/12/creating-a-transit-plan-that-reduces-poverty/','care','Old, and from an advocacy group.'),
+  N('**Jan 2024:** in a deep freeze, pipes and about 70 water mains broke; MLGW told all its customers, more than 600,000 people, to boil their water, and the advisory lasted **five days**. It was the fourth winter storm to hit Memphis since 2021.','AP (Jan 2024); ABC News (24 Jan 2024)','https://wtop.com/national/2024/01/memphis-utility-lifts-boil-water-advisory-after-5-days'),
+  N('Memphis has **15** plows for **6,800** lane miles of streets, 330 of them on priority snow routes.','Daily Memphian (Jan 2026)','https://dailymemphian.com/article/59382/city-of-memphis-may-buy-more-plows'),
+  N('Because of limited resources, residential streets are not treated during most winter weather events.','City of Memphis, winter weather page','https://memphistn.gov/snow-ice/'),
+  N('**Jan 2026:** up to 6 inches of snow and sleet with extreme cold; city crews used 2,562 tons of salt on 1,816 lane miles. Memphis–Shelby County Schools reopened on **9 February**.','City of Memphis, winter weather update (Feb 2026); Daily Memphian (Feb 2026)','https://memphistn.gov/wp-content/uploads/2026/02/Winter-Weather-update.pdf'),
+  N('Denver: **70** large plows for about **2,050** lane miles of main streets; a residential program covers about 1,260 center lane miles with pickup-truck plows.','Denver DOTI, Snow Removal','https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Department-of-Transportation-and-Infrastructure/Programs-Services/Snow')]}
+];
+NEW.forEach(function(b){var head=bare(b.title).split(' — ')[0];if(!T.barriers.some(function(x){return bare(x.title).indexOf(head)===0}))T.barriers.push(b)});
+
+/* sources tab */
+T.sources.push({h:'Police, health and getting around (added 30 Nov 2026)',items:NEW.reduce(function(a,b){b.numbers.forEach(function(n){if(n.url&&!a.some(function(x){return x.url===n.url}))a.push({t:bare(n.src),url:n.url})});return a},[])});
+
+/* ---------- Trash pickup day (lab key PICKUP) ---------- */
+var FOUND=[['bottle','Bottles and cans'],['food','Fast-food cups and wrappers'],['bag','Plastic bags'],['clothes','Clothes or shoes'],['toy','A toy'],['paper','Mail, papers or receipts'],['tire','A tire'],['big','Furniture or a mattress'],['other','Something else']];
+var EXPECT=['People who don’t care','Wind, rain and storm drains','Drivers passing through','People with nowhere to take it','A business or a landlord','I don’t know yet'];
+var STORY=[['made','Where was it made, and how far did it travel to get here?'],['who','Who bought or used it, and what was it for in their day?'],['why','Why did it end up here instead of in a can? List every reason you can think of, not just the first.'],['next','Who would have picked it up if you hadn’t? Who is paid to, and how often do they come?']];
+var BEHIND=[
+ N('Memphis Public Works has identified more than **250 illegal dumping sites** in the city; cleaning them up costs Memphians more than **$2 million a year**.','Local Memphis (ABC24)','https://www.localmemphis.com/article/news/local/search-on-for-illegal-dumping-suspects/522-5efe51bb-f2c0-4914-9ebc-c73da6dbb5c8','care'),
+ N('The city picks up furniture and other bulk waste **twice a month**, on a household’s regular collection day. A family moving out without a truck, or a tenant whose lease ends between pickups, has to hold a couch somewhere, or leave it.','Local Memphis guide to waste disposal','https://localmemphis.com/article/news/local/solution-seekers/how-properly-dispose-waste-memphis-easy-follow-guide/522-e6183649-0761-4b0c-839b-343b7199b74c','care','The second sentence is a question to think about, not a finding.'),
+ N('Memphis opened its first trash drop-off convenience center at Collins Yard in **Binghampton**; city officials said convenience centers are new for Memphis, though common elsewhere.','Local Memphis (ABC24)','https://www.localmemphis.com/article/news/community/city-of-memphis-opens-new-convenience-center-for-trash-drop-off-to-curve-illegal-dumping/522-95b87ccc-5a9b-4db0-89e4-78d18035d8be'),
+ N('**1968:** Black sanitation workers in Memphis went on strike after two co-workers were crushed in a garbage truck. Their signs read I AM A MAN. Dr. King came to support them and was killed at the Lorraine Motel.','This trip’s history page','#memphis/over'),
+ N('**Denver** charges $9 to $21 a month for trash, by cart size, with recycling and compost included, and an instant rebate of up to 100% for low-income households.','9News Denver','https://www.9news.com/article/money/denver-trash-pickup/73-36f5480b-66db-44f1-82ea-163afe7457ef')];
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function md(s){return esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'<i>$1</i>')}
+function store(k,v){try{if(v===undefined)return localStorage.getItem('imm:'+k)||'';localStorage.setItem('imm:'+k,v)}catch(e){return ''}}
+function box(k,label){return '<label class="ans"><span>'+esc(label)+'</span><textarea data-k="'+esc(k)+'" rows="3">'+esc(store(k))+'</textarea></label>'}
+var PK={step:0,exp:null,found:{},pick:null};
+window.LAB_KINDS=window.LAB_KINDS||{};
+window.LAB_KINDS.Pickup=function(t,c,root){
+ function draw(){var s=PK.step,h='',tot=0;FOUND.forEach(function(f){tot+=PK.found[f[0]]||0});
+  var prog='<div class="steps wsteps" aria-hidden="true">'+[0,1,2,3,4].map(function(k){return '<a class="'+(k===s?'on':k<s?'done':'')+'"></a>'}).join('')+'</div>';
+  if(s===0)h='<p class="kick">Before you start</p><h3 style="margin-top:0">Who do you think left it?</h3><p>Pick the answer that is honestly closest to your first thought. Nobody sees this but you.</p><div class="wchoices">'+EXPECT.map(function(e,i){return '<button data-exp="'+i+'" class="'+(PK.exp===i?'on':'')+'">'+esc(e)+'</button>'}).join('')+'</div>'+
+    (PK.exp!=null?'<p class="muted" data-copyline>My first thought about who left the trash: '+esc(EXPECT[PK.exp])+'.</p><p><button class="btn" data-go="1">Start picking up →</button></p>':'');
+  else if(s===1)h='<p class="kick">While you pick up</p><h3 style="margin-top:0">Tap what you find</h3><p class="muted">Gloves on. If you see a needle, broken glass or anything medical, <b>do not touch it</b>: tell an adult. Every square below is one thing you picked up.</p>'+
+    '<div class="pk-grid">'+FOUND.map(function(f){var n=PK.found[f[0]]||0,sq='';for(var i=0;i<n;i++)sq+='<i class="pk-'+f[0]+'"></i>';
+      return '<div class="pk-row"><div class="pk-l"><b>'+esc(f[1])+'</b> <span class="muted">'+n+'</span></div><div class="pk-sq">'+sq+'</div><div class="pm"><button data-m="'+f[0]+'" aria-label="One less: '+esc(f[1])+'"'+(n?'':' disabled')+'>−</button><button data-p="'+f[0]+'" aria-label="One more: '+esc(f[1])+'">+</button></div></div>'}).join('')+'</div>'+
+    '<p class="muted" data-copyline>'+(tot?'What I picked up: '+FOUND.filter(function(f){return PK.found[f[0]]}).map(function(f){return f[1].toLowerCase()+' '+PK.found[f[0]]}).join(', ')+'.':'')+'</p>'+
+    (tot?'<p><button class="btn" data-go="2">Pick one thing to follow →</button></p>':'');
+  else if(s===2){var have=FOUND.filter(function(f){return PK.found[f[0]]});
+    h='<p class="kick">Every discarded thing has a story</p><h3 style="margin-top:0">Pick one thing you held</h3><div class="wchoices">'+have.map(function(f){return '<button data-pick="'+f[0]+'" class="'+(PK.pick===f[0]?'on':'')+'">'+esc(f[1])+'</button>'}).join('')+'</div>'+
+     (PK.pick?'<p class="muted" data-copyline>The thing I followed: '+esc((FOUND.filter(function(f){return f[0]===PK.pick})[0]||[])[1]||'')+'.</p>'+STORY.map(function(q){return box(t.id+':pickup:'+q[0],q[1])}).join('')+'<p><button class="btn" data-go="3">What is behind it →</button></p>':'')}
+  else if(s===3)h='<p class="kick">Behind what you saw</p><h3 style="margin-top:0">Trash piles up where the system leaves it</h3><p>Look back at your answer to <i>why did it end up here?</i> Now read these.</p><ul class="nums">'+BEHIND.map(function(n){return '<li class="num"><div>'+md(n.text)+'</div><div class="src">Source: '+esc(n.src)+' '+(n.mark==='care'?'<span class="pill care">read with care</span>':'<span class="pill ok">checked</span>')+(n.note?' <span class="note">'+esc(n.note)+'</span>':'')+' · <a href="'+esc(n.url)+'"'+(n.url.charAt(0)==='#'?'':' target="_blank" rel="noopener"')+'>'+(n.url.charAt(0)==='#'?'Read it':'Check it yourself')+'</a></div></li>'}).join('')+'</ul>'+
+    (PK.exp!=null?'<div class="claim">Your first thought was: <b>'+esc(EXPECT[PK.exp])+'</b>. Which of these facts, if any, changes that?</div>':'')+
+    box(t.id+':pickup:changed','Which fact here changes how you see the street you cleaned?')+'<p><button class="btn" data-go="4">Feel it →</button></p>';
+  else {var pick=(FOUND.filter(function(f){return f[0]===PK.pick})[0]||[])[1],rec=STORY.concat([['changed','Which fact changes how you see the street?']]).map(function(q){var a=store(t.id+':pickup:'+q[0]);return a?'<p data-copyline>'+esc(q[1])+'\n'+esc(a)+'</p>':''}).join('');
+   h='<p class="kick">Feel beyond what you saw</p><h3 style="margin-top:0">Who cleans this street when you are gone?</h3>'+
+    '<details class="pk-rec"><summary><b>Your morning so far</b> (it is included when you copy)</summary>'+
+     (PK.exp!=null?'<p data-copyline>My first thought about who left the trash: '+esc(EXPECT[PK.exp])+'.</p>':'')+
+     (tot?'<p data-copyline>What I picked up: '+FOUND.filter(function(f){return PK.found[f[0]]}).map(function(f){return f[1].toLowerCase()+' '+PK.found[f[0]]}).join(', ')+'.</p>':'')+
+     (pick?'<p data-copyline>The thing I followed: '+esc(pick)+'.</p>':'')+rec+'</details>'+
+    '<p>Picture the people who live on the street you cleaned. They walk past it every day. Some of them have called the city about it. Some of them have picked it up themselves, again and again. In 1968 the men who hauled this city’s trash had to carry signs to say they were men.</p>'+
+    box(t.id+':pickup:first','What did you feel when you first saw the trash? What do you feel now? If something changed, what changed it?')+
+    box(t.id+':pickup:people','What would you want the people who live on that street to know about how you spent your morning?')+
+    '<p class="seenav"><button class="btn ghost" data-again>Start over</button> <a class="btn" href="#memphis/bar/13">Getting there: the barrier behind the bus stop →</a></p>';}
+  root.innerHTML='<div id="pk-top"></div>'+prog+'<div class="frame">'+h+'</div>';
+  root.querySelectorAll('[data-exp]').forEach(function(b){b.onclick=function(){PK.exp=+b.dataset.exp;draw()}});
+  root.querySelectorAll('[data-go]').forEach(function(b){b.onclick=function(){PK.step=+b.dataset.go;draw();var x=root.querySelector('#pk-top');if(x&&x.scrollIntoView)x.scrollIntoView({block:'start'})}});
+  root.querySelectorAll('[data-p]').forEach(function(b){b.onclick=function(){PK.found[b.dataset.p]=(PK.found[b.dataset.p]||0)+1;draw();var x=root.querySelector('[data-p="'+b.dataset.p+'"]');x&&x.focus()}});
+  root.querySelectorAll('[data-m]').forEach(function(b){b.onclick=function(){PK.found[b.dataset.m]=Math.max(0,(PK.found[b.dataset.m]||0)-1);if(!PK.found[b.dataset.m]&&PK.pick===b.dataset.m)PK.pick=null;draw();var x=root.querySelector('[data-m="'+b.dataset.m+'"]');x&&!x.disabled&&x.focus()}});
+  root.querySelectorAll('[data-pick]').forEach(function(b){b.onclick=function(){PK.pick=b.dataset.pick;draw()}});
+  var ag=root.querySelector('[data-again]');if(ag)ag.onclick=function(){PK.step=0;PK.exp=null;PK.found={};PK.pick=null;draw()};
+  root.querySelectorAll('textarea[data-k]').forEach(function(x){x.oninput=function(){store(x.dataset.k,x.value)}})}
+ draw()};
+T.interactive=T.interactive||{};
+T.interactive.PICKUP={kind:'Pickup',title:'Trash pickup day: every discarded thing has a story',
+ question:'If your group spends a morning picking up trash, what you find can show you a neighborhood’s structures, not only its people. Use this before, during and after.',
+ notice:'Litter is not a measure of how much people care. Where trash piles up usually follows how often it is collected, whether a couch or a mattress has anywhere to go, who owns the vacant lot, and how far the nearest drop-off is. Notice whether your first reaction was a judgment or a question, and whether it changed by the end of the morning.',
+ yourCall:'In two or three sentences: what story did one thing you picked up tell you, and what did it show you about the structures of the street?'};
+
+/* a pointer to it from Before you go */
+var prevBefore=T.beforeExtra;
+T.beforeExtra=function(p){if(prevBefore)prevBefore(p);var d=document.createElement('div');
+ d.innerHTML='<a class="card seefirst" href="#memphis/labs/PICKUP" style="display:block;margin:16px 0"><span class="badge ready">If your group does a trash pickup</span><h3>Every discarded thing has a story</h3><div class="meta">Guess who left it, tap what you find, follow one thing back, then see what is behind it.</div></a>';
+ p.insertBefore(d.firstChild,p.firstChild)};
+})();

@@ -214,3 +214,28 @@ button.ask{font:inherit;font-size:17px;font-weight:700;text-align:left;padding:1
 .ask .pm{display:inline-flex;gap:6px;margin-left:8px;vertical-align:middle}.ask .pm button{width:34px;height:34px;font-size:18px}
 .fam.walked{border:2px solid var(--rj)}
 .wsteps a{width:44px}
+/* Look closer: see -> hear -> behind it -> feel it (added 30 Nov 2026) */
+.lay .lsteps{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:8px}
+@media (max-width:760px){.lay .lsteps{grid-template-columns:1fr}}
+.lstep{position:relative;border:2px dashed var(--line);border-radius:12px;padding:12px 12px 14px;background:var(--card);color:var(--muted);min-height:120px;display:flex;flex-direction:column;gap:4px}
+.lstep svg{width:32px;height:32px;color:var(--muted)}
+.lstep b{font-size:18px;color:inherit}
+.lstep .lsub{font-size:13px;line-height:1.3}
+.lstep p{margin:.4em 0 0;color:var(--fg);font-size:16px;line-height:1.5}
+.lstep .btn{align-self:flex-start;margin-top:auto}
+.lstep.open{border-style:solid;border-color:var(--rj);color:var(--rj-ink)}
+.lstep.open svg{color:var(--rj)}
+.lstep.l-feel.open{background:var(--card2)}
+.lstep .ans textarea{min-height:70px}
+.lstep.new{animation:lnew .6s ease-out}
+@keyframes lnew{from{transform:translateY(6px);opacity:.3}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){.lstep.new{animation:none}}
+/* Trash pickup day tally */
+.pk-grid{display:grid;gap:8px;margin:10px 0}
+.pk-row{display:grid;grid-template-columns:minmax(150px,240px) 1fr auto;gap:10px;align-items:center;border-bottom:1px solid var(--line);padding:6px 0}
+@media (max-width:560px){.pk-row{grid-template-columns:1fr auto}.pk-sq{grid-column:1/-1}}
+.pk-sq{display:flex;flex-wrap:wrap;gap:3px;min-height:16px}
+.pk-sq i{display:block;width:14px;height:14px;border-radius:3px;background:#8a8a90}
+.pk-sq i.pk-bottle{background:#2e7d32}.pk-sq i.pk-food{background:#d08a2c}.pk-sq i.pk-bag{background:#1565c0}.pk-sq i.pk-clothes{background:#6a1b9a}
+.pk-sq i.pk-toy{background:#e05a8a}.pk-sq i.pk-paper{background:#9e9e9e}.pk-sq i.pk-tire{background:#222}.pk-sq i.pk-big{background:var(--rj)}
+.pk-rec{margin:8px 0 12px}.pk-rec p{white-space:pre-line;margin:.4em 0;font-size:15px}
