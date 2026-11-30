@@ -2,7 +2,8 @@
    Loaded right after trips/memphis.js. Adds, for every Memphis barrier, a "Look closer" sequence
    (See -> Hear -> Behind it -> Feel it) so students can hear behind what they see and feel beyond what they hear;
    adds three barriers (race and policing; HIV, chronic illness and prevention money; getting around and the cold);
-   and adds the reflection "Trash pickup day" (lab key PICKUP).
+   adds "In their own words" links to local investigative reporting (b.reporting) on barriers 1, 2, 11, 12 and 13;
+   and adds the reflection "Thrown away" (lab key PICKUP).
    Rules kept: every number has a source, a mark and a link; no quotations from anyone; no named private people;
    "Hear" lines describe what someone might mention without being asked, never words put in a real person's mouth.
    If these barriers are later written into the research packet, the guard below skips any that already exist. */
@@ -181,48 +182,92 @@ NEW.forEach(function(b){var head=bare(b.title).split(' — ')[0];if(!T.barriers.
 /* sources tab */
 T.sources.push({h:'Police, health and getting around (added 30 Nov 2026)',items:NEW.reduce(function(a,b){b.numbers.forEach(function(n){if(n.url&&!a.some(function(x){return x.url===n.url}))a.push({t:bare(n.src),url:n.url})});return a},[])});
 
-/* ---------- Trash pickup day (lab key PICKUP) ---------- */
+/* ---------- In their own words: local investigative reporting, linked (never quoted) ---------- */
+function R(text,src,url){return {text:text,src:src,url:url}}
+var REPORTING={
+ 'The eviction docket':[
+  R('A Memphis tenant came home to find her dressers, bed and television already on the lawn, and could not afford a lawyer to ask whether the eviction was legal.','MLK50','https://mlk50.com/?p=24192'),
+  R('Which 100 apartment complexes filed the most evictions in 2025, who owns them, and who was put out.','MLK50 (2026)','https://mlk50.com/?p=33939')],
+ 'No bed tonight':[
+  R('After a friend was killed, people living in an encampment near Fletcher Creek watched their tents and belongings hauled to the landfill with the trash in a city sweep.','MLK50 (24 Oct 2025)','https://mlk50.com/2025/10/24/their-friend-was-killed-then-their-home-was-demolished-inside-a-memphis-homeless-encampment-sweep/')],
+ 'Stopped and watched':[
+  R('An investigation of aggressive policing across the 1,900-officer department, including how often Black Memphians are arrested on charges that start with a traffic stop.','The Marshall Project and the Institute for Public Service Reporting (Mar 2023)','https://www.themarshallproject.org/2023/03/14/memphis-police-beatings-tennessee'),
+  R('Five federal judges found that Memphis officers violated residents’ rights during traffic and pedestrian stops, many of them in unmarked cars in mostly minority neighborhoods.','The Marshall Project and the Institute for Public Service Reporting (Sep 2023)','https://www.themarshallproject.org/2023/09/12/police-memphis-federal-judges'),
+  R('Stops for a missing taillight or tinted windows, clustered in Orange Mound, Frayser, Hickory Hill and South and North Memphis, that led to felony charges later thrown out.','Institute for Public Service Reporting, via Tennessee Lookout (Apr 2025)','https://tennesseelookout.com/2025/04/15/are-memphis-police-over-charging-motorists-caught-with-marijuana/'),
+  R('Black residents describe being stopped and searched by the federal task force; the task force says it does not count its stops.','MLK50 and ProPublica (Nov 2025)','https://propublica.org/article/memphis-safe-task-force-police-harassment'),
+  R('75 vehicle chases in the task force’s first five weeks, some starting from stops for problems as small as a missing license-plate light.','Institute for Public Service Reporting and Lighthouse Reports, via Tennessee Lookout (Mar 2026)','https://tennesseelookout.com/2026/03/02/risky-high-speed-chases-explode-under-memphis-safe-task-force/')],
+ 'Living with illness':[
+  R('Memphis clinics scramble to keep HIV testing going after a $4 million federal grant ends.','Institute for Public Service Reporting, via Tennessee Lookout (Jul 2025)','https://tennesseelookout.com/2025/07/16/loss-of-4m-grant-threatens-hiv-prevention-efforts-in-tennessee/'),
+  R('New HIV infections in Shelby County rose during the five-year End HIV 901 campaign, and by about half among people aged 15 to 24, by early county figures.','MLK50 (2025)','https://mlk50.com/?p=32013')],
+ 'Getting there':[
+  R('A rider leaves home about five hours before her shift because she cannot count on the bus to come on time.','MLK50 (Oct 2024)','https://mlk50.com/2024/10/22/for-transit-success-narrative-around-mata-must-change/'),
+  R('For nearly a year, about a fifth of scheduled bus service never ran, while the published schedules still listed it.','Tri-State Defender (Mar 2025)','https://tri-statedefender.com/?p=349991'),
+  R('MATA said it needed $50 million; the city budget gave it $30 million.','MLK50 (May 2025)','https://mlk50.com/2025/05/07/mata-needs-50-million-mayor-budgeted-30-million/'),
+  R('Why a three-mile trip to the grocery store took one woman six hours by bus.','WREG News Channel 3','https://wreg.com/news/fewer-buses-more-poverty-and-more-crime-expert-says/amp/')]
+};
+T.barriers.forEach(function(b){var k=Object.keys(REPORTING).filter(function(x){return bare(b.title).indexOf(x)===0})[0];if(k&&!b.reporting)b.reporting=REPORTING[k]});
+
+/* ---------- Thrown away (lab key PICKUP): what the street is left with, and who picks it up ---------- */
 var FOUND=[['bottle','Bottles and cans'],['food','Fast-food cups and wrappers'],['bag','Plastic bags'],['clothes','Clothes or shoes'],['toy','A toy'],['paper','Mail, papers or receipts'],['tire','A tire'],['big','Furniture or a mattress'],['other','Something else']];
 var EXPECT=['People who don’t care','Wind, rain and storm drains','Drivers passing through','People with nowhere to take it','A business or a landlord','I don’t know yet'];
-var STORY=[['made','Where was it made, and how far did it travel to get here?'],['who','Who bought or used it, and what was it for in their day?'],['why','Why did it end up here instead of in a can? List every reason you can think of, not just the first.'],['next','Who would have picked it up if you hadn’t? Who is paid to, and how often do they come?']];
+var TRACE=[['made','Where was it made, and how far did it travel to get here? Look for a label.'],
+ ['cost','What would it cost, in money or in time, to get rid of it the right way? Where is the nearest place that takes it?'],
+ ['pickup','Who is paid to pick things up on this street, and how often do they come? How would you find out?'],
+ ['why','Why might it have ended up here and not in a can? List every reason you can think of. Which reasons are about one person, and which are about how the street is served?']];
 var BEHIND=[
+ N('After an eviction, a landlord who sets a tenant’s belongings on a city curb must bag or box them and remove them within **72 hours**, or the city’s Solid Waste Division hauls them away. A mattress on a curb can be someone’s home.','City of Memphis code, sec. 9-56-31 to 9-56-33 (2023 council packet)','https://memphistn.gov/download/60/2023-meeting-agendas-and-documents/803227/committee-documents-92623-compressed-public','care','Ordinance text inside a council committee packet.'),
  N('Memphis Public Works has identified more than **250 illegal dumping sites** in the city; cleaning them up costs Memphians more than **$2 million a year**.','Local Memphis (ABC24)','https://www.localmemphis.com/article/news/local/search-on-for-illegal-dumping-suspects/522-5efe51bb-f2c0-4914-9ebc-c73da6dbb5c8','care'),
- N('The city picks up furniture and other bulk waste **twice a month**, on a household’s regular collection day. A family moving out without a truck, or a tenant whose lease ends between pickups, has to hold a couch somewhere, or leave it.','Local Memphis guide to waste disposal','https://localmemphis.com/article/news/local/solution-seekers/how-properly-dispose-waste-memphis-easy-follow-guide/522-e6183649-0761-4b0c-839b-343b7199b74c','care','The second sentence is a question to think about, not a finding.'),
- N('Memphis opened its first trash drop-off convenience center at Collins Yard in **Binghampton**; city officials said convenience centers are new for Memphis, though common elsewhere.','Local Memphis (ABC24)','https://www.localmemphis.com/article/news/community/city-of-memphis-opens-new-convenience-center-for-trash-drop-off-to-curve-illegal-dumping/522-95b87ccc-5a9b-4db0-89e4-78d18035d8be'),
- N('**1968:** Black sanitation workers in Memphis went on strike after two co-workers were crushed in a garbage truck. Their signs read I AM A MAN. Dr. King came to support them and was killed at the Lorraine Motel.','This trip’s history page','#memphis/over'),
+ N('The city picks up furniture and other bulk waste **twice a month**, on a household’s regular collection day. A family without a truck, or a tenant whose lease ends between pickups, has to keep a couch somewhere, or leave it.','Local Memphis guide to waste disposal','https://localmemphis.com/article/news/local/solution-seekers/how-properly-dispose-waste-memphis-easy-follow-guide/522-e6183649-0761-4b0c-839b-343b7199b74c','care','The second sentence is a question to think about, not a finding.'),
+ N('**1968:** about 1,300 Black sanitation workers earned about **$1.60 an hour**, often working 60 hours for 40 hours of pay. On rainy days Black workers were sent home without pay while white workers were paid. After two co-workers were crushed in a garbage truck, they struck, carrying signs that read I AM A MAN.','Michael K. Honey; Wayne State University Libraries, I AM A MAN exhibit','https://projects.lib.wayne.edu/iamaman/memphis'),
+ N('The strikers asked for **$2.35 an hour** for laborers. In 2018 the average Memphis solid waste worker earned about **$17 an hour**, about $2.35 in 1968 dollars: fifty years to reach the raise they asked for.','Memphis Public Library (1968 demands); MPR News (2018)','https://www.mprnews.org/story/2018/04/04/1000-words-the-sanitation-workers','care','Inflation arithmetic by MPR News.'),
+ N('The surviving 1968 strikers were never put on the city pension. In 2017 the city gave each of the 14 still living a **$70,000** retirement grant.','NPR (2017)','https://www.npr.org/transcripts/540300118'),
  N('**Denver** charges $9 to $21 a month for trash, by cart size, with recycling and compost included, and an instant rebate of up to 100% for low-income households.','9News Denver','https://www.9news.com/article/money/denver-trash-pickup/73-36f5480b-66db-44f1-82ea-163afe7457ef')];
+var VOICES=[
+ R('Neighbors near blighted houses describe reporting illegal dumping and litter left from evictions, and the city’s slow response; some worry a new blight law could be used against Memphians who simply cannot afford repairs.','MLK50 (22 Sep 2025)','https://mlk50.com/2025/09/22/a-new-city-ordinance-would-allow-memphis-to-tear-down-blighted-buildings-how-will-it-choose-which-to-tackle/'),
+ R('A Westwood neighbor called the city for months about dumping near his home, then says he was cited for cleaning it up himself.','Local Memphis (ABC24)','https://www.localmemphis.com/article/news/community/memphis-citation-dumping-faces-citations-for-cleaning-up-his-neighborhood-illegal-trash-litter-fixing-too-much-problem/522-716ca9c4-c76c-4bcc-9e8c-78de9172a522'),
+ R('An apartment complex with no dumpsters for its residents became a dumping ground, until the city took the property to court.','WREG, via Yahoo News (2026)','https://www.yahoo.com/news/us/articles/memphis-complex-gets-trash-relief-205804897.html'),
+ R('Frayser parents and neighbors organized to stop a demolition landfill planned next to an elementary school.','MLK50 (Aug 2017)','https://mlk50.com/2017/08/28/dontdumponfrayser-group-fights-plan-to-build-a-demolition-dump-next-to-school/'),
+ R('In an encampment sweep, people’s tents and belongings were treated the same as the trash around them, and taken to the landfill.','MLK50 (24 Oct 2025)','https://mlk50.com/2025/10/24/their-friend-was-killed-then-their-home-was-demolished-inside-a-memphis-homeless-encampment-sweep/'),
+ R('Fifty years on, the city paid the 14 surviving strikers what its pension never had.','NPR (2017)','https://www.npr.org/transcripts/540300118')];
+var LS='https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html',EG='https://www.vatican.va/content/francesco/en/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html';
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function md(s){return esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'<i>$1</i>')}
 function store(k,v){try{if(v===undefined)return localStorage.getItem('imm:'+k)||'';localStorage.setItem('imm:'+k,v)}catch(e){return ''}}
 function box(k,label){return '<label class="ans"><span>'+esc(label)+'</span><textarea data-k="'+esc(k)+'" rows="3">'+esc(store(k))+'</textarea></label>'}
+function link(u,label){var ext=u.charAt(0)!=='#';return '<a href="'+esc(u)+'"'+(ext?' target="_blank" rel="noopener"':'')+'>'+esc(label)+'</a>'}
+function voicesHTML(list){return '<ul class="voices">'+list.map(function(v){return '<li>'+link(v.url,v.text)+' <span class="muted">'+esc(v.src)+'</span></li>'}).join('')+'</ul>'}
+window.IMM_VOICES=voicesHTML;
 var PK={step:0,exp:null,found:{},pick:null};
 window.LAB_KINDS=window.LAB_KINDS||{};
 window.LAB_KINDS.Pickup=function(t,c,root){
  function draw(){var s=PK.step,h='',tot=0;FOUND.forEach(function(f){tot+=PK.found[f[0]]||0});
   var prog='<div class="steps wsteps" aria-hidden="true">'+[0,1,2,3,4].map(function(k){return '<a class="'+(k===s?'on':k<s?'done':'')+'"></a>'}).join('')+'</div>';
-  if(s===0)h='<p class="kick">Before you start</p><h3 style="margin-top:0">Who do you think left it?</h3><p>Pick the answer that is honestly closest to your first thought. Nobody sees this but you.</p><div class="wchoices">'+EXPECT.map(function(e,i){return '<button data-exp="'+i+'" class="'+(PK.exp===i?'on':'')+'">'+esc(e)+'</button>'}).join('')+'</div>'+
+  if(s===0)h='<div class="claim"><b>This trash cannot tell you who lives here. The people who live here can.</b> What it can show you is how a street is treated: how often it is picked up, where a couch can go, who is paid to come, and who comes anyway.</div>'+
+    '<p class="kick">Before you start</p><h3 style="margin-top:0">Who do you think left it?</h3><p>Pick the answer closest to your honest first thought. Nobody sees this but you.</p><div class="wchoices">'+EXPECT.map(function(e,i){return '<button data-exp="'+i+'" class="'+(PK.exp===i?'on':'')+'">'+esc(e)+'</button>'}).join('')+'</div>'+
     (PK.exp!=null?'<p class="muted" data-copyline>My first thought about who left the trash: '+esc(EXPECT[PK.exp])+'.</p><p><button class="btn" data-go="1">Start picking up →</button></p>':'');
-  else if(s===1)h='<p class="kick">While you pick up</p><h3 style="margin-top:0">Tap what you find</h3><p class="muted">Gloves on. If you see a needle, broken glass or anything medical, <b>do not touch it</b>: tell an adult. Every square below is one thing you picked up.</p>'+
+  else if(s===1)h='<p class="kick">While you pick up</p><h3 style="margin-top:0">Tap what you find</h3><p class="muted">Gloves on. If you see a needle, broken glass or anything medical, <b>do not touch it</b>: tell an adult. If something looks like a person’s belongings, not trash (a bag of clothes, papers, a blanket by a tent), leave it and tell an adult. Every square below is one thing you picked up.</p>'+
     '<div class="pk-grid">'+FOUND.map(function(f){var n=PK.found[f[0]]||0,sq='';for(var i=0;i<n;i++)sq+='<i class="pk-'+f[0]+'"></i>';
       return '<div class="pk-row"><div class="pk-l"><b>'+esc(f[1])+'</b> <span class="muted">'+n+'</span></div><div class="pk-sq">'+sq+'</div><div class="pm"><button data-m="'+f[0]+'" aria-label="One less: '+esc(f[1])+'"'+(n?'':' disabled')+'>−</button><button data-p="'+f[0]+'" aria-label="One more: '+esc(f[1])+'">+</button></div></div>'}).join('')+'</div>'+
     '<p class="muted" data-copyline>'+(tot?'What I picked up: '+FOUND.filter(function(f){return PK.found[f[0]]}).map(function(f){return f[1].toLowerCase()+' '+PK.found[f[0]]}).join(', ')+'.':'')+'</p>'+
-    (tot?'<p><button class="btn" data-go="2">Pick one thing to follow →</button></p>':'');
+    (tot?'<p><button class="btn" data-go="2">Trace one thing →</button></p>':'');
   else if(s===2){var have=FOUND.filter(function(f){return PK.found[f[0]]});
-    h='<p class="kick">Every discarded thing has a story</p><h3 style="margin-top:0">Pick one thing you held</h3><div class="wchoices">'+have.map(function(f){return '<button data-pick="'+f[0]+'" class="'+(PK.pick===f[0]?'on':'')+'">'+esc(f[1])+'</button>'}).join('')+'</div>'+
-     (PK.pick?'<p class="muted" data-copyline>The thing I followed: '+esc((FOUND.filter(function(f){return f[0]===PK.pick})[0]||[])[1]||'')+'.</p>'+STORY.map(function(q){return box(t.id+':pickup:'+q[0],q[1])}).join('')+'<p><button class="btn" data-go="3">What is behind it →</button></p>':'')}
-  else if(s===3)h='<p class="kick">Behind what you saw</p><h3 style="margin-top:0">Trash piles up where the system leaves it</h3><p>Look back at your answer to <i>why did it end up here?</i> Now read these.</p><ul class="nums">'+BEHIND.map(function(n){return '<li class="num"><div>'+md(n.text)+'</div><div class="src">Source: '+esc(n.src)+' '+(n.mark==='care'?'<span class="pill care">read with care</span>':'<span class="pill ok">checked</span>')+(n.note?' <span class="note">'+esc(n.note)+'</span>':'')+' · <a href="'+esc(n.url)+'"'+(n.url.charAt(0)==='#'?'':' target="_blank" rel="noopener"')+'>'+(n.url.charAt(0)==='#'?'Read it':'Check it yourself')+'</a></div></li>'}).join('')+'</ul>'+
-    (PK.exp!=null?'<div class="claim">Your first thought was: <b>'+esc(EXPECT[PK.exp])+'</b>. Which of these facts, if any, changes that?</div>':'')+
-    box(t.id+':pickup:changed','Which fact here changes how you see the street you cleaned?')+'<p><button class="btn" data-go="4">Feel it →</button></p>';
-  else {var pick=(FOUND.filter(function(f){return f[0]===PK.pick})[0]||[])[1],rec=STORY.concat([['changed','Which fact changes how you see the street?']]).map(function(q){var a=store(t.id+':pickup:'+q[0]);return a?'<p data-copyline>'+esc(q[1])+'\n'+esc(a)+'</p>':''}).join('');
-   h='<p class="kick">Feel beyond what you saw</p><h3 style="margin-top:0">Who cleans this street when you are gone?</h3>'+
+    h='<p class="kick">Trace it, don’t imagine it</p><h3 style="margin-top:0">Pick one thing you held</h3><p>Don’t make up a story about who dropped it. Answer only what you can find out or reason through.</p><div class="wchoices">'+have.map(function(f){return '<button data-pick="'+f[0]+'" class="'+(PK.pick===f[0]?'on':'')+'">'+esc(f[1])+'</button>'}).join('')+'</div>'+
+     (PK.pick?'<p class="muted" data-copyline>The thing I traced: '+esc((FOUND.filter(function(f){return f[0]===PK.pick})[0]||[])[1]||'')+'.</p>'+TRACE.map(function(q){return box(t.id+':pickup:'+q[0],q[1])}).join('')+'<p><button class="btn" data-go="3">What is behind it →</button></p>':'')}
+  else if(s===3)h='<p class="kick">Behind what you saw</p><h3 style="margin-top:0">Trash piles up where the system leaves it</h3><p>Look back at your answer to <i>why did it end up here?</i> Now read these.</p><ul class="nums">'+BEHIND.map(function(n){return '<li class="num"><div>'+md(n.text)+'</div><div class="src">Source: '+esc(n.src)+' '+(n.mark==='care'?'<span class="pill care">read with care</span>':'<span class="pill ok">checked</span>')+(n.note?' <span class="note">'+esc(n.note)+'</span>':'')+' · '+link(n.url,'Check it yourself')+'</div></li>'}).join('')+'</ul>'+
+    '<div class="sec mirror"><p class="kick">In their own words</p><p>Memphis reporters let neighbors tell this themselves. Pick one and read it.</p>'+voicesHTML(VOICES)+'</div>'+
+    (PK.exp!=null?'<div class="claim">Your first thought was: <b>'+esc(EXPECT[PK.exp])+'</b>. Which of these, if any, changes that?</div>':'')+
+    box(t.id+':pickup:changed','Which fact or story here changes how you see the street you cleaned?')+'<p><button class="btn" data-go="4">Feel it →</button></p>';
+  else {var pick=(FOUND.filter(function(f){return f[0]===PK.pick})[0]||[])[1],rec=TRACE.concat([['changed','Which fact or story changes how you see the street?']]).map(function(q){var a=store(t.id+':pickup:'+q[0]);return a?'<p data-copyline>'+esc(q[1])+'\n'+esc(a)+'</p>':''}).join('');
+   h='<p class="kick">Feel beyond what you saw</p><h3 style="margin-top:0">Things thrown away, and people thrown away</h3>'+
+    '<p>Pope Francis ties the two together. A throwaway culture that turns things into rubbish quickly is the same culture that pushes people to the edge (<a href="'+LS+'" target="_blank" rel="noopener">Laudato Si’</a>, 22). He goes further: the people left out are treated not only as used, but as leftovers, as if they were the discards themselves (<a href="'+EG+'" target="_blank" rel="noopener">Evangelii Gaudium</a>, 53).</p>'+
+    '<p>In 1968 the men who hauled this city’s trash carried signs to say they were men. Today the people on the street you cleaned walk past it every day. Some have called the city about it for years. Some pick it up themselves.</p>'+
     '<details class="pk-rec"><summary><b>Your morning so far</b> (it is included when you copy)</summary>'+
      (PK.exp!=null?'<p data-copyline>My first thought about who left the trash: '+esc(EXPECT[PK.exp])+'.</p>':'')+
      (tot?'<p data-copyline>What I picked up: '+FOUND.filter(function(f){return PK.found[f[0]]}).map(function(f){return f[1].toLowerCase()+' '+PK.found[f[0]]}).join(', ')+'.</p>':'')+
-     (pick?'<p data-copyline>The thing I followed: '+esc(pick)+'.</p>':'')+rec+'</details>'+
-    '<p>Picture the people who live on the street you cleaned. They walk past it every day. Some of them have called the city about it. Some of them have picked it up themselves, again and again. In 1968 the men who hauled this city’s trash had to carry signs to say they were men.</p>'+
+     (pick?'<p data-copyline>The thing I traced: '+esc(pick)+'.</p>':'')+rec+'</details>'+
     box(t.id+':pickup:first','What did you feel when you first saw the trash? What do you feel now? If something changed, what changed it?')+
-    box(t.id+':pickup:people','What would you want the people who live on that street to know about how you spent your morning?')+
-    '<p class="seenav"><button class="btn ghost" data-again>Start over</button> <a class="btn" href="#memphis/bar/13">Getting there: the barrier behind the bus stop →</a></p>';}
+    box(t.id+':pickup:listen','If a neighbor talked with you, what did they tell you about this street? What did they care about that you had not noticed? (If no one did, who would you want to hear from, and why?)')+
+    '<p class="seenav"><button class="btn ghost" data-again>Start over</button> <a class="btn" href="#memphis/bar/1">The eviction docket: who ends up on the curb →</a></p>'}
   root.innerHTML='<div id="pk-top"></div>'+prog+'<div class="frame">'+h+'</div>';
   root.querySelectorAll('[data-exp]').forEach(function(b){b.onclick=function(){PK.exp=+b.dataset.exp;draw()}});
   root.querySelectorAll('[data-go]').forEach(function(b){b.onclick=function(){PK.step=+b.dataset.go;draw();var x=root.querySelector('#pk-top');if(x&&x.scrollIntoView)x.scrollIntoView({block:'start'})}});
@@ -233,14 +278,14 @@ window.LAB_KINDS.Pickup=function(t,c,root){
   root.querySelectorAll('textarea[data-k]').forEach(function(x){x.oninput=function(){store(x.dataset.k,x.value)}})}
  draw()};
 T.interactive=T.interactive||{};
-T.interactive.PICKUP={kind:'Pickup',title:'Trash pickup day: every discarded thing has a story',
- question:'If your group spends a morning picking up trash, what you find can show you a neighborhood’s structures, not only its people. Use this before, during and after.',
- notice:'Litter is not a measure of how much people care. Where trash piles up usually follows how often it is collected, whether a couch or a mattress has anywhere to go, who owns the vacant lot, and how far the nearest drop-off is. Notice whether your first reaction was a judgment or a question, and whether it changed by the end of the morning.',
- yourCall:'In two or three sentences: what story did one thing you picked up tell you, and what did it show you about the structures of the street?'};
+T.interactive.PICKUP={kind:'Pickup',title:'Thrown away: what the street is left with, and who picks it up',
+ question:'If your group spends a morning picking up trash, it cannot tell you who lives on that street. It can show you how the street is treated, and send you to the people who can tell you the rest. Use this before, during and after.',
+ notice:'Litter is not a measure of how much people care. Where trash piles up usually follows how often it is collected, whether a couch or a mattress has anywhere to go, who owns the vacant lot, whether the apartment complex has a dumpster, and how far the nearest drop-off is. Some of what looks like trash is someone’s eviction or someone’s tent. Notice whether your first reaction was a judgment or a question, and what changed it.',
+ yourCall:'In two or three sentences: what did tracing one thing show you about how this street is treated, and what do you still need to hear from the people who live there?'};
 
 /* a pointer to it from Before you go */
 var prevBefore=T.beforeExtra;
 T.beforeExtra=function(p){if(prevBefore)prevBefore(p);var d=document.createElement('div');
- d.innerHTML='<a class="card seefirst" href="#memphis/labs/PICKUP" style="display:block;margin:16px 0"><span class="badge ready">If your group does a trash pickup</span><h3>Every discarded thing has a story</h3><div class="meta">Guess who left it, tap what you find, follow one thing back, then see what is behind it.</div></a>';
+ d.innerHTML='<a class="card seefirst" href="#memphis/labs/PICKUP" style="display:block;margin:16px 0"><span class="badge ready">If your group does a trash pickup</span><h3>Thrown away: what the street is left with, and who picks it up</h3><div class="meta">Guess who left it, tap what you find, trace one thing, then read what neighbors and reporters say is behind it.</div></a>';
  p.insertBefore(d.firstChild,p.firstChild)};
 })();

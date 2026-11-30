@@ -80,6 +80,7 @@ function barrier(t,i,box,keep){
      (b.who?'<p class="kick" style="margin-top:14px">Who decided, who gains, who pays</p><div class="gains">'+md(b.who)+'</div>':'')+
      (b.contested?'<p class="kick" style="margin-top:14px">What nobody knows yet</p><p>'+md(b.contested)+'</p>':''):'')+'</div>'+
    (b.doing?'<div class="sec doing"><p class="kick">What people here already do</p><p>'+md(b.doing)+'</p></div>':'')+
+   (b.reporting&&b.reporting.length?'<div class="sec voicesec"><p class="kick">In their own words</p><p class="muted" style="margin-top:0">Local reporters let the people who live with this tell it themselves. Pick one and read it.</p><ul class="voices">'+b.reporting.map(function(v){return '<li><a href="'+esc(v.url)+'" target="_blank" rel="noopener">'+esc(v.text)+'</a> <span class="muted">'+esc(v.src)+'</span></li>'}).join('')+'</ul></div>':'')+
    ((b.denver||b.mirrorQ)?'<div class="sec mirror"><p class="kick">The same structure in Denver</p>'+(b.denver?'<p>'+md(b.denver)+'</p>':'')+
      (keys.length?'<p class="muted">More on Denver: '+keys.map(function(x){return '<a href="#denver-mirror/'+x+'">'+esc(M[x].title)+'</a>'}).join(' · ')+'</p>':'')+
      (b.mirrorQ?answerBox(t.id+':mirror:'+i,b.mirrorQ):'')+'</div>':'')+
