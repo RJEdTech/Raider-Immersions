@@ -254,3 +254,42 @@ ul.voices li a{font-weight:600}ul.voices li .muted{display:block;font-size:13px;
 .rcard .rfact{font-size:15px;color:var(--fg)}
 .rcard .rfact small{display:block;margin-top:3px;color:var(--muted)}
 .rcard .rbar{margin:.3em 0 0;font-weight:700}
+/* Walk one block (added 30 Nov 2026) */
+.bk-wrap{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#eaf0f2;margin:10px 0}
+svg.block{display:block;width:100%;height:auto}
+svg.block .hs{cursor:pointer;outline:none}
+svg.block .hs .hit{fill:transparent;stroke:transparent;stroke-width:2.5}
+svg.block .hs:hover .hit,svg.block .hs:focus .hit{stroke:#fff;stroke-dasharray:6 4;fill:rgba(255,255,255,.12)}
+svg.block .hs .tick{display:none}
+svg.block .hs .tick circle{stroke:#fff;stroke-width:2}
+svg.block .hs .tick path{fill:none;stroke:#fff;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+svg.block .hs.done .tick{display:block}
+svg.block .hs.k-t.done .tick circle{fill:#5d6670}
+svg.block .hs.k-t.done>:not(.hit):not(.tick){opacity:.22}
+svg.block .hs.k-x.done .tick circle{fill:var(--bad)}
+svg.block .hs.k-x.done .hit{stroke:var(--bad);stroke-width:3}
+svg.block .hs.k-c.done .tick circle{fill:var(--good)}
+svg.block .hs.k-c.done .hit{stroke:var(--good);stroke-width:3}
+svg.block .hs.k-s.done .tick circle{fill:#1f5fa8}
+svg.block .hs.k-s.done .hit{stroke:#1f5fa8;stroke-width:3}
+.bk-count{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:15px;margin:6px 0 10px}
+.bk-count span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 10px}
+.bk-count span.g{border-color:var(--good)}
+.bk-list button{font-size:14px}
+@media (prefers-reduced-motion:no-preference){svg.block .hs:not(.done) .hit{animation:bkpulse 2.4s ease-in-out 2}}
+@keyframes bkpulse{0%,100%{fill:transparent}50%{fill:rgba(255,255,255,.18)}}
+/* Pocket card: two half-sheets per printed page */
+.pc-sheet{display:grid;gap:16px}
+.pcard{display:grid;grid-template-columns:1fr 1fr;gap:16px;border:2px dashed var(--line);border-radius:10px;padding:14px;background:#fff;color:#111;font-size:13px;line-height:1.35}
+@media (max-width:760px){.pcard{grid-template-columns:1fr}}
+.pcard ul,.pcard ol{margin:.2em 0 .4em 1.1em;padding:0}.pcard li{margin:.15em 0}
+.pcard .pc-h{font-weight:800;font-size:16px;margin:0 0 4px;color:#a8102a}
+.pcard .pc-k{font-weight:800;margin:8px 0 2px;text-transform:uppercase;font-size:11px;letter-spacing:.04em;color:#a8102a}
+.pcard .pc-c{list-style:none;margin-left:0;columns:2;column-gap:12px}
+.pcard .pc-f{font-size:10px;color:#555;margin-top:8px}
+@media print{
+ body.print-pcard *{visibility:hidden}
+ body.print-pcard .pc-sheet,body.print-pcard .pc-sheet *{visibility:visible}
+ body.print-pcard .pc-sheet{position:absolute;left:0;top:0;width:100%;gap:0}
+ body.print-pcard .pcard{height:48vh;break-inside:avoid;border:1px dashed #999;border-radius:0;margin:0 0 2vh;font-size:10.5pt}
+}

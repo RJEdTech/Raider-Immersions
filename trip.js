@@ -474,7 +474,7 @@ function before(t,p){
   function mine(){var L=[];p.querySelectorAll('[data-fence]').forEach(function(c){if(c.checked)L.push(c.dataset.h)});var o=$('#fmine',p);if(o)o.textContent=L.length?'Fences I marked as mine: '+L.join('; ')+'.':''}
   p.querySelectorAll('[data-fence]').forEach(function(c){c.onchange=function(){store(c.dataset.fence,c.checked?'1':'0');c.closest('.fence').classList.toggle('mine',c.checked);mine()}});mine();
   if(t.beforeExtra)t.beforeExtra(p)}
-function after(t,p){p.innerHTML='<p class="lede">Do these in the first week home. Your answers stay on this device.</p>'+(window.AFTER||[]).map(function(q,i){return answerBox(t.id+':after:'+i,(i+1)+'. '+q)}).join('')+copyBtn('after')}
+function after(t,p){p.innerHTML='<p class="lede">Do these in the first week home. Your answers stay on this device.</p>'+(window.AFTER||[]).map(function(q,i){return answerBox(t.id+':after:'+i,(i+1)+'. '+q)}).join('')+copyBtn('after');if(t.afterExtra)t.afterExtra(p)}
 function sources(t,p){p.innerHTML='<p class="lede">Every number on these pages comes from one of these. Check them yourself: newer data may exist.</p>'+
   (t.sources||[]).map(function(g){return '<h3>'+md(g.h)+'</h3><ul class="src">'+g.items.map(function(i){return '<li>'+(i.url?'<a href="'+esc(i.url)+'" target="_blank" rel="noopener">'+md(i.t)+'</a>':md(i.t))+'</li>'}).join('')+'</ul>'}).join('')+
   ((t.voices||[]).length?'<h2>Voices from the place</h2>'+t.voices.map(function(v){return '<h3>'+md(v.h)+'</h3><ul>'+v.items.map(function(i){return '<li>'+md(i)+'</li>'}).join('')+'</ul>'}).join(''):'')}

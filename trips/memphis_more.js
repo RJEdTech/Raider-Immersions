@@ -287,6 +287,11 @@ function tallyRows(list,key,color){return list.map(function(f){var n=PK[key][f.i
   return '<div class="pk-row"><div class="pk-l"><b>'+esc(f.label)+'</b>'+(f.r.safe?' <span class="pill no">do not touch</span>':'')+' <span class="muted">'+n+'</span></div><div class="pk-sq">'+sq+'</div><div class="pm"><button data-m="'+key+':'+f.id+'" aria-label="One less: '+esc(f.label)+'"'+(n?'':' disabled')+'>−</button><button data-p="'+key+':'+f.id+'" aria-label="One more: '+esc(f.label)+'">+</button></div></div>'}).join('')}
 function found(list,key){return list.filter(function(f){return PK[key][f.id]}).map(function(f){return {id:f.id,label:f.label,r:f.r,n:PK[key][f.id]}})}
 function sumLine(list,key,lead){var L=found(list,key);return L.length?lead+L.map(function(f){return f.label.toLowerCase()+' '+f.n}).join(', ')+'.':''}
+function beforeRecap(t){var be=store('block:exp'),f=store(t.id+':block:feel'),l=store(t.id+':block:look'),h=homeSum().line;
+  if(be===''&&!f&&!l&&!h)return '<p class="muted">If you did <a href="#memphis/labs/BLOCK">Walk one block</a> before the trip on this device, your predictions will appear here.</p>';
+  return '<div class="sec mirror"><p class="kick">Before the trip, you said</p>'+(be!==''?'<p data-copyline>Before the trip, my guess about who leaves the trash: '+esc(EXPECT[+be])+'.</p>':'')+
+   (f?'<p data-copyline>What I expected to feel: '+esc(f)+'</p>':'')+(l?'<p data-copyline>What I planned to look for: '+esc(l)+'</p>':'')+(h?'<p data-copyline>'+esc(h)+'</p>':'')+
+   '<p>Hold on to these. You will come back to them.</p></div>'}
 var PK={step:0,exp:null,found:{},care:{},pick:null};
 var NSTEP=7;
 window.LAB_KINDS=window.LAB_KINDS||{};
@@ -294,14 +299,14 @@ window.LAB_KINDS.Pickup=function(t,c,root){
  function draw(){var s=PK.step,h='',tot=found(TRASH,'found').length,ctot=found(CAREL,'care').length;
   var prog='<div class="steps wsteps" aria-hidden="true">'+Array.apply(null,{length:NSTEP}).map(function(_,k){return '<a class="'+(k===s?'on':k<s?'done':'')+'"></a>'}).join('')+'</div>';
   if(s===0)h='<div class="claim"><b>This trash cannot tell you who lives here. The people who live here can.</b> What it can show you is what is sold, marketed and dumped here, and how the street is served. And if you look up from the ground, you will also see who is taking care of it.</div>'+
-    '<p class="kick">Before you start</p><h3 style="margin-top:0">Who do you think left it?</h3><p>Pick the answer closest to your honest first thought. Nobody sees this but you.</p><div class="wchoices">'+EXPECT.map(function(e,i){return '<button data-exp="'+i+'" class="'+(PK.exp===i?'on':'')+'">'+esc(e)+'</button>'}).join('')+'</div>'+
-    (PK.exp!=null?'<p class="muted" data-copyline>My first thought about who left the trash: '+esc(EXPECT[PK.exp])+'.</p><p><button class="btn" data-go="1">Start picking up →</button></p>':'');
-  else if(s===1)h='<p class="kick">While you pick up</p><h3 style="margin-top:0">Tap what you find</h3>'+
-    '<p class="muted">Gloves on. <b>Do not touch</b> a needle, a shell casing, broken glass or anything medical: tell an adult. If something looks like a person’s belongings rather than trash (a bag of clothes, papers, a blanket by a tent), leave it and tell an adult. A memorial is never trash. Every square is one thing.</p>'+
+    beforeRecap(t)+'<p class="kick">Now that you have been there</p><h3 style="margin-top:0">Who do you think left most of it?</h3><p>Pick the answer closest to what you honestly think now. Nobody sees this but you.</p><div class="wchoices">'+EXPECT.map(function(e,i){return '<button data-exp="'+i+'" class="'+(PK.exp===i?'on':'')+'">'+esc(e)+'</button>'}).join('')+'</div>'+
+    (PK.exp!=null?'<p class="muted" data-copyline>After the trip, my answer about who left the trash: '+esc(EXPECT[PK.exp])+'.</p><p><button class="btn" data-go="1">Start remembering →</button></p>':'');
+  else if(s===1)h='<p class="kick">From memory</p><h3 style="margin-top:0">What do you remember picking up?</h3>'+
+    '<p class="muted">Use your pocket card if you marked it. Rough counts are fine: one square for each thing you remember. For do-not-touch items, count what you saw and reported.</p>'+
     TRASHG.map(function(g){return '<p class="kick pk-g">'+esc(g[0])+'</p><div class="pk-grid">'+tallyRows(TRASH.filter(function(x){return x.g===g[0]}),'found','pk')+'</div>'}).join('')+
     '<p class="muted" data-copyline>'+sumLine(TRASH,'found','What I picked up: ')+'</p>'+
     (tot?'<p><button class="btn" data-go="2">Now look up →</button></p>':'');
-  else if(s===2)h='<p class="kick">Look up from the ground</p><h3 style="margin-top:0">Signs of care you saw</h3><p>Trash is what a street is left with. Care is what people keep up anyway. Walk the same block and tap what you see. Don’t pick any of these up.</p>'+
+  else if(s===2)h='<p class="kick">From memory</p><h3 style="margin-top:0">What signs of care do you remember?</h3><p>Trash is what a street is left with. Care is what people keep up anyway. Tap what you remember seeing on that street, and the people you remember.</p>'+
     '<div class="pk-grid">'+tallyRows(CAREL,'care','pkc')+'</div>'+
     '<p class="muted" data-copyline>'+sumLine(CAREL,'care','Signs of care I saw: ')+'</p>'+
     '<p><button class="btn" data-go="3">'+(ctot?'Read the street →':'I saw none of these. Read the street →')+'</button></p>';
@@ -311,21 +316,22 @@ window.LAB_KINDS.Pickup=function(t,c,root){
      '<div class="rcols"><div><p class="kick">Challenges your trash points to</p>'+(F.length?F.map(function(n){return card(n,'rch')}).join(''):'<p class="muted">You did not count any trash.</p>')+'</div>'+
      '<div><p class="kick">Hope the care points to</p>'+(C.length?C.map(function(n){return card(n,'rho')}).join(''):'<p class="muted">You did not count any signs of care. Walk the block once more before you decide there were none.</p>')+
      '<div class="rcard rho"><b>Why look for both</b><p class="rfact">'+md(ABCD.text)+' <small>Source: '+esc(ABCD.src)+' <span class="pill ok">checked</span> · '+link(ABCD.url,'Check it yourself')+'</small></p></div></div></div>'+
+     (homeSum().line?'<div class="sec mirror"><p class="kick">Your own block in Denver</p><p data-copyline>'+esc(homeSum().line)+'</p><p>What is the same on both streets? What is different, and is the difference about the people or about how the street is served?</p></div>':'')+
      '<div class="claim">What your piles can’t tell you: who the neighbors are, what they hope for, or how they would tell the story of this street.</div>'+
-     READQ.map(function(q){return box(t.id+':pickup:'+q[0],q[1])}).join('')+'<p><button class="btn" data-go="4">Trace one thing →</button></p>'}
+     READQ.map(function(q){return box(t.id+':pickup:'+q[0],q[1])}).join('')+(homeSum().line?box(t.id+':pickup:cmp','What is the same, and what is different, between your street and the Memphis street?'):'')+'<p><button class="btn" data-go="4">Trace one thing →</button></p>'}
   else if(s===4){var have=found(TRASH,'found').filter(function(f){return !f.r.safe});
     h='<p class="kick">Trace it, don’t imagine it</p><h3 style="margin-top:0">Pick one thing you held</h3><p>Don’t make up a story about who dropped it. Answer only what you can find out or reason through.</p><div class="wchoices">'+have.map(function(f){return '<button data-pick="'+f.id+'" class="'+(PK.pick===f.id?'on':'')+'">'+esc(f.label)+'</button>'}).join('')+'</div>'+
      (PK.pick?'<p class="muted" data-copyline>The thing I traced: '+esc((TRASH.filter(function(f){return f.id===PK.pick})[0]||{}).label||'')+'.</p>'+TRACE.map(function(q){return box(t.id+':pickup:'+q[0],q[1])}).join('')+'<p><button class="btn" data-go="5">What is behind it →</button></p>':'')}
   else if(s===5)h='<p class="kick">Behind what you saw</p><h3 style="margin-top:0">Trash piles up where the system leaves it</h3><p>Look back at your answer to <i>why did it end up here?</i> Now read these.</p><ul class="nums">'+BEHIND.map(function(n){return '<li class="num"><div>'+md(n.text)+'</div><div class="src">Source: '+esc(n.src)+' '+(n.mark==='care'?'<span class="pill care">read with care</span>':'<span class="pill ok">checked</span>')+(n.note?' <span class="note">'+esc(n.note)+'</span>':'')+' · '+link(n.url,'Check it yourself')+'</div></li>'}).join('')+'</ul>'+
     '<div class="sec mirror"><p class="kick">In their own words</p><p>Memphis reporters let neighbors tell this themselves. Pick one and read it.</p>'+voicesHTML(VOICES)+'</div>'+
-    (PK.exp!=null?'<div class="claim">Your first thought was: <b>'+esc(EXPECT[PK.exp])+'</b>. Which of these, if any, changes that?</div>':'')+
+    (PK.exp!=null?'<div class="claim">You said: <b>'+esc(EXPECT[PK.exp])+'</b>. Which of these, if any, changes that?</div>':'')+
     box(t.id+':pickup:changed','Which fact or story here changes how you see the street you cleaned?')+'<p><button class="btn" data-go="6">Feel it →</button></p>';
-  else {var pick=(TRASH.filter(function(f){return f.id===PK.pick})[0]||{}).label,rec=READQ.concat(TRACE,[['changed','Which fact or story changes how you see the street?']]).map(function(q){var a=store(t.id+':pickup:'+q[0]);return a?'<p data-copyline>'+esc(q[1])+'\n'+esc(a)+'</p>':''}).join('');
+  else {var pick=(TRASH.filter(function(f){return f.id===PK.pick})[0]||{}).label,rec=READQ.concat([['cmp','What is the same, and what is different, between your street and the Memphis street?']],TRACE,[['changed','Which fact or story changes how you see the street?']]).map(function(q){var a=store(t.id+':pickup:'+q[0]);return a?'<p data-copyline>'+esc(q[1])+'\n'+esc(a)+'</p>':''}).join('');
    h='<p class="kick">Feel beyond what you saw</p><h3 style="margin-top:0">Things thrown away, and people thrown away</h3>'+
     '<p>Pope Francis ties the two together. A throwaway culture that turns things into rubbish quickly is the same culture that pushes people to the edge (<a href="'+LS+'" target="_blank" rel="noopener">Laudato Si’</a>, 22). He goes further: the people left out are treated not only as used, but as leftovers, as if they were the discards themselves (<a href="'+EG+'" target="_blank" rel="noopener">Evangelii Gaudium</a>, 53).</p>'+
     '<p>In 1968 the men who hauled this city’s trash carried signs to say they were men. Today the people on the street you cleaned walk past it every day. Some have called the city about it for years. Some pick it up themselves. Some planted the garden next to it.</p>'+
-    '<details class="pk-rec"><summary><b>Your morning so far</b> (it is included when you copy)</summary>'+
-     (PK.exp!=null?'<p data-copyline>My first thought about who left the trash: '+esc(EXPECT[PK.exp])+'.</p>':'')+
+    '<details class="pk-rec"><summary><b>Before and after</b> (it is included when you copy)</summary>'+beforeRecap(t).replace(/<p>Hold on to these\. You will come back to them\.<\/p>/,'').replace(/<p class="muted">If you did .*?<\/p>/,'')+
+     (PK.exp!=null?'<p data-copyline>After the trip, my answer about who left the trash: '+esc(EXPECT[PK.exp])+'.</p>':'')+
      (tot?'<p data-copyline>'+sumLine(TRASH,'found','What I picked up: ')+'</p>':'')+
      (ctot?'<p data-copyline>'+sumLine(CAREL,'care','Signs of care I saw: ')+'</p>':'')+
      (pick?'<p data-copyline>The thing I traced: '+esc(pick)+'.</p>':'')+rec+'</details>'+
@@ -347,9 +353,202 @@ T.interactive.PICKUP={kind:'Pickup',title:'Thrown away: what the street is left 
  notice:'Litter is not a measure of how much people care. Where trash piles up usually follows how often it is collected, whether a couch has anywhere to go, who owns the vacant lot, what the corner store sells and who advertises to the neighborhood. Some of what looks like trash is someone’s eviction or someone’s tent. And on the same block there is almost always someone keeping a porch swept or a garden growing. Notice which pile you counted first, and which one you will remember.',
  yourCall:'In two or three sentences: what did your two piles show you about how this street is treated and who takes care of it, and what do you still need to hear from the people who live there?'};
 
-/* a pointer to it from Before you go */
+/* ================= Trash pickup, in four parts =================
+   1 Before: Walk one block (BLOCK)   2 Before: Your own block first (HOME)
+   3 During: the pocket card (CARD)   4 After: Read the street (PICKUP, above)
+   Students have no devices during the trip, so 1 to 3 set the tone and 4 makes sense of it afterward. */
+function byData(id){return TRASH.filter(function(x){return x.id===id})[0]||CAREL.filter(function(x){return x.id===id})[0]}
+function sget(k,d){try{var v=store(k);return v?JSON.parse(v):d}catch(e){return d}}
+function sset(k,v){store(k,JSON.stringify(v))}
+
+/* ---------- 1. Walk one block: a composite street, drawn to look real ---------- */
+var BUSF=N('Most Memphis bus routes now come once an hour on weekdays and every two hours on Sundays.','MLK50 (Oct 2024)','https://mlk50.com/?p=29923','care','The plan as approved; check MATA for the current schedule.');
+var SETOUT=N('After an eviction, belongings set on a city curb must be bagged and removed within **72 hours**, or the city hauls them away. Bulk pickup otherwise comes **twice a month**.','City of Memphis code, sec. 9-56-31 to 9-56-33; Local Memphis','https://memphistn.gov/download/60/2023-meeting-agendas-and-documents/803227/committee-documents-92623-compressed-public','care');
+var ITEMS=[
+ {id:'soda',d:'soda',k:'t',label:'Soda cans at the bus stop'},
+ {id:'smoke',d:'smoke',k:'t',label:'Cigarette butts at the bus stop'},
+ {id:'snack',d:'snack',k:'t',label:'Chip bags and candy wrappers'},
+ {id:'water',d:'water',k:'t',label:'A water bottle in the gutter'},
+ {id:'fastfood',d:'fastfood',k:'t',label:'A fast-food cup and bag'},
+ {id:'lotto',d:'lotto',k:'t',label:'Scratched lottery tickets by the store door'},
+ {id:'flyer',d:'flyer',k:'t',label:'A We buy houses sign on the pole'},
+ {id:'mattress',d:'big',k:'t',label:'A mattress on the curb',ov:{q:'Who leaves a mattress on a curb: someone who doesn’t care, someone with no truck, or someone who was put out?',f:SETOUT,bar:1}},
+ {id:'tire',d:'tire',k:'t',label:'Old tires in the vacant lot'},
+ {id:'build',d:'build',k:'t',label:'Construction scraps in the lot'},
+ {id:'clothes',d:'clothes',k:'x',label:'Bags with clothes in them, by the curb',ov:{q:'Is this trash, or someone’s things? On the real street, leave it and tell an adult.',f:SETOUT,bar:1}},
+ {id:'sharps',d:'sharps',k:'x',label:'A syringe in the grass'},
+ {id:'porch',d:'yard',k:'c',label:'A swept porch with flower pots'},
+ {id:'neighbor',d:'neighbor',k:'c',label:'A neighbor on the porch, waving'},
+ {id:'church',d:'church',k:'c',label:'A church with a sign board'},
+ {id:'pantry',d:'pantry',k:'c',label:'A little free pantry on a post'},
+ {id:'flyer2',d:'flyer2',k:'c',label:'A flyer for youth football sign-ups'},
+ {id:'kids',d:'kids',k:'c',label:'Chalk drawings and a ball in a yard'},
+ {id:'sign',d:'sign',k:'c',label:'A hand-painted No dumping sign'},
+ {id:'memorial',d:'memorial',k:'c',label:'Flowers and balloons tied to the fence'},
+ {id:'garden',d:'mural',k:'c',label:'Garden beds at the back of the lot'},
+ {id:'shop',d:'shop',k:'c',label:'The corner store is open'},
+ {id:'mural',d:'mural',k:'c',label:'A mural on the store wall'},
+ {id:'bus',k:'s',label:'A bus stop with no bench and no trash can',ov:{q:'Where would you put your empty can while you wait an hour for the bus?',f:BUSF,bar:13}}];
+var KIND={t:['Picked up','trash'],x:['Flagged: do not touch','flag'],c:['Noticed: someone takes care of this','care'],s:['How the street is served','served']};
+function itemCard(it){var base=it.d?byData(it.d):null,r={q:(it.ov&&it.ov.q)||(base&&base.r.q)||'',f:(it.ov&&it.ov.f)||(base&&base.r.f),bar:(it.ov&&it.ov.bar)||(base&&base.r.bar),safe:it.k==='x'};
+  return '<div class="rcard '+(it.k==='c'?'rho':'rch')+'"><p class="kick" style="margin:0">'+esc(KIND[it.k][0])+'</p><b>'+esc(it.label)+'</b>'+(r.safe?' <span class="pill no">do not touch</span>':'')+'<p>'+esc(r.q)+'</p>'+
+   (r.f?'<p class="rfact">'+md(r.f.text)+' <small>Source: '+esc(r.f.src)+' '+(r.f.mark==='care'?'<span class="pill care">read with care</span>':'<span class="pill ok">checked</span>')+(r.f.note?' <i>'+esc(r.f.note)+'</i>':'')+' · '+link(r.f.url,'Check it yourself')+'</small></p>':'')+
+   (r.bar?'<p class="rbar"><a href="'+MEM+r.bar+'">Barrier '+r.bar+' →</a></p>':'')+'</div>'}
+/* the drawing: viewBox 1200 x 560. Each item is a <g class="hs"> with an invisible hit area. */
+function hs(id,x,y,w,h,inner){var it=ITEMS.filter(function(i){return i.id===id})[0];return '<g class="hs k-'+it.k+'" data-it="'+id+'" tabindex="0" role="button" aria-label="'+esc(it.label)+'">'+inner+'<rect class="hit" x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="8"/><g class="tick" transform="translate('+(x+w-12)+','+(y+12)+')"><circle r="11"/><path d="M-5 0l3.5 4 6.5-8"/></g></g>'}
+function scene(){var s='<svg class="block" viewBox="0 0 1200 560" role="group" aria-label="A composite Memphis block: a church, two houses, a vacant lot and a corner store with a bus stop">'+
+ '<defs><linearGradient id="bk-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bcd5e6"/><stop offset="1" stop-color="#eaf0f2"/></linearGradient>'+
+ '<pattern id="bk-mesh" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 0L10 10M10 0L0 10" stroke="#8d9296" stroke-width=".8"/></pattern>'+
+ '<pattern id="bk-brick" width="24" height="12" patternUnits="userSpaceOnUse"><rect width="24" height="12" fill="#8c4535"/><path d="M0 0H24M0 6H24M6 0V6M18 6V12" stroke="#74382b" stroke-width="1"/></pattern></defs>'+
+ '<rect width="1200" height="560" fill="url(#bk-sky)"/>'+
+ /* distant trees and wires */
+ '<g fill="#6f8a5c" opacity=".55"><ellipse cx="80" cy="235" rx="90" ry="60"/><ellipse cx="560" cy="225" rx="120" ry="70"/><ellipse cx="830" cy="250" rx="140" ry="80"/><ellipse cx="1110" cy="190" rx="70" ry="50"/></g>'+
+ '<path d="M0 132 Q345 150 688 126 T1200 136" stroke="#2f2f33" stroke-width="1.4" fill="none"/><path d="M0 146 Q345 166 688 140 T1200 150" stroke="#2f2f33" stroke-width="1.2" fill="none"/>'+
+ /* ground */
+ '<rect y="392" width="1200" height="14" fill="#87a564"/><rect y="404" width="1200" height="42" fill="#d6d2c9"/>'+
+ Array.apply(null,{length:21}).map(function(_,i){return '<path d="M'+(i*60)+' 404V446" stroke="#c2bdb2"/>'}).join('')+
+ '<rect y="446" width="1200" height="7" fill="#b9b3a7"/><rect y="453" width="1200" height="107" fill="#56585d"/><path d="M0 512H1200" stroke="#d9c76a" stroke-width="3" stroke-dasharray="40 30"/>'+
+ /* church */
+ '<rect x="30" y="196" width="200" height="196" fill="url(#bk-brick)"/><path d="M20 198L130 126L240 198Z" fill="#3f3633"/>'+
+ '<rect x="110" y="68" width="40" height="78" fill="#8c4535"/><path d="M102 70L130 14L158 70Z" fill="#3f3633"/><path d="M130 0V22M122 9H138" stroke="#d7c48a" stroke-width="3"/>'+
+ '<path d="M50 300V246a16 16 0 0132 0V300Z M178 300V246a16 16 0 0132 0V300Z" fill="#e6d7a2" stroke="#5a3022" stroke-width="3"/><path d="M103 392V326a27 27 0 0154 0V392Z" fill="#5a3022"/><rect x="98" y="384" width="64" height="8" fill="#a39b8d"/>'+
+ /* house 1 */
+ '<rect x="290" y="232" width="160" height="160" fill="#b7c9d5"/><path d="M280 234L370 172L460 234Z" fill="#5b5e65"/><path d="M300 248H440" stroke="#9fb3c0" stroke-width="2"/>'+
+ '<rect x="280" y="300" width="180" height="8" fill="#e8e3d8"/><rect x="286" y="308" width="6" height="52" fill="#e8e3d8"/><rect x="448" y="308" width="6" height="52" fill="#e8e3d8"/>'+
+ '<rect x="302" y="316" width="34" height="34" fill="#dbe7ee" stroke="#f3f0ea" stroke-width="4"/><rect x="352" y="306" width="34" height="54" fill="#6d4c3a"/><rect x="278" y="358" width="184" height="9" fill="#9b8f7e"/>'+
+ '<rect x="352" y="367" width="36" height="8" fill="#a79c8b"/><rect x="352" y="375" width="36" height="8" fill="#b2a796"/><rect x="352" y="383" width="36" height="9" fill="#bdb3a3"/>'+
+ /* house 2 */
+ '<rect x="500" y="244" width="160" height="148" fill="#e1d4b6"/><path d="M490 246L580 186L670 246Z" fill="#6c6961"/><path d="M512 262h40M600 280h30M520 350h24" stroke="#cbbd9c" stroke-width="5"/>'+
+ '<rect x="512" y="300" width="36" height="38" fill="#a8865e"/><path d="M512 309h36M512 320h36M512 331h36" stroke="#8a6c48" stroke-width="2"/><rect x="566" y="300" width="34" height="62" fill="#4f4a44"/>'+
+ '<rect x="614" y="304" width="34" height="34" fill="#cfd8dc" stroke="#efe9dd" stroke-width="4"/><rect x="496" y="362" width="168" height="8" fill="#9b8f7e"/>'+
+ /* utility pole */
+ '<rect x="684" y="118" width="9" height="290" fill="#6b5a48"/><rect x="664" y="128" width="50" height="6" fill="#6b5a48"/>'+
+ /* vacant lot */
+ '<rect x="700" y="318" width="232" height="86" fill="#97ad6a"/>'+Array.apply(null,{length:40}).map(function(_,i){var x=704+i*5.7;return '<path d="M'+x+' 404l'+(i%3-1)*3+' -'+(10+(i*7)%14)+'" stroke="#6f8a4a" stroke-width="1.5"/>'}).join('')+
+ '<rect x="700" y="330" width="232" height="70" fill="url(#bk-mesh)"/><path d="M700 330H932" stroke="#7d8286" stroke-width="3"/>'+Array.apply(null,{length:6}).map(function(_,i){return '<rect x="'+(700+i*46)+'" y="326" width="4" height="78" fill="#7d8286"/>'}).join('')+
+ /* corner store */
+ '<rect x="950" y="198" width="232" height="194" fill="#c9b48d"/><rect x="944" y="190" width="244" height="12" fill="#a8946d"/><rect x="964" y="210" width="150" height="26" fill="#2f3b4a"/><text x="1039" y="228" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#f3e6c4">CORNER MARKET</text>'+
+ Array.apply(null,{length:9}).map(function(_,i){return '<rect x="'+(954+i*19)+'" y="252" width="19" height="22" fill="'+(i%2?'#f4efe6':'#b5322e')+'"/>'}).join('')+
+ '<rect x="962" y="282" width="100" height="72" fill="#9fb6c3" stroke="#6f6553" stroke-width="4"/><rect x="1072" y="288" width="40" height="104" fill="#5f6b73" stroke="#6f6553" stroke-width="4"/><rect x="972" y="322" width="26" height="22" fill="#e7d27a"/><rect x="1004" y="318" width="22" height="28" fill="#f0f0ea"/>'+
+ /* --- hot spots --- */
+ hs('church',24,8,222,384,'')+
+ hs('pantry',236,340,46,64,'<rect x="252" y="374" width="5" height="30" fill="#5b4a3a"/><rect x="240" y="350" width="30" height="26" fill="#5f8a55"/><path d="M237 351l18-12 18 12Z" fill="#3f5f39"/><rect x="246" y="356" width="18" height="14" fill="#e7efe1"/><rect x="249" y="360" width="5" height="9" fill="#d9a441"/><rect x="256" y="362" width="5" height="7" fill="#b5322e"/>')+
+ hs('porch',288,322,62,44,'<path d="M298 356l4-14h14l4 14Z M324 356l4-14h14l4 14Z" fill="#b86b3c"/><circle cx="309" cy="338" r="9" fill="#5b8f45"/><circle cx="304" cy="334" r="3" fill="#e05a8a"/><circle cx="335" cy="338" r="9" fill="#5b8f45"/><circle cx="340" cy="334" r="3" fill="#f2c94c"/><path d="M296 364h48" stroke="#c9c1b2" stroke-width="2"/>')+
+ hs('neighbor',394,300,62,64,'<rect x="402" y="330" width="34" height="5" fill="#7a5c43"/><rect x="404" y="335" width="4" height="22" fill="#7a5c43"/><rect x="430" y="335" width="4" height="22" fill="#7a5c43"/><path d="M410 330v-18a9 9 0 0118 0v18Z" fill="#3e5f86"/><circle cx="419" cy="304" r="8" fill="#6b4a37"/><path d="M427 316l12-14" stroke="#6b4a37" stroke-width="5" stroke-linecap="round"/>')+
+ hs('kids',292,396,170,48,'<g fill="none" stroke-width="3" stroke-linecap="round"><path d="M304 432h18v-18h-18zM322 432h18v-18h-18zM340 423h18" stroke="#f2a7c3"/><circle cx="388" cy="424" r="9" stroke="#f2d16b"/><path d="M388 410v-5M388 438v5M374 424h-5M402 424h5" stroke="#f2d16b"/><path d="M414 434c6-12 18-12 24 0" stroke="#8fd0e8"/></g><circle cx="452" cy="396" r="7" fill="#d9534f"/><path d="M445 396h14" stroke="#fff" stroke-width="1.5"/>')+
+ hs('mattress',524,406,96,40,'<rect x="530" y="414" width="84" height="26" rx="5" fill="#ece6d7" stroke="#b6ad9b" stroke-width="2"/><path d="M544 414v26M558 414v26M572 414v26M586 414v26M600 414v26" stroke="#d5ccb9" stroke-width="1.5"/><path d="M536 424c8 6 14-4 22 2" stroke="#c9a67a" stroke-width="2" fill="none"/>')+
+ hs('clothes',622,400,60,46,'<path d="M628 442c-6-18 6-30 20-30 10 0 18 8 16 30Z" fill="#26292d"/><path d="M652 444c-4-14 4-24 14-24 8 0 14 8 12 24Z" fill="#33373b"/><path d="M640 414c6-6 14-2 18 4l-6 6c-4-4-8-4-12 0Z" fill="#4f7cb8"/><path d="M664 424l10-6 4 8-8 4Z" fill="#c9524a"/>')+
+ hs('flyer',672,286,38,34,'<rect x="676" y="290" width="30" height="26" fill="#fbfbf7" stroke="#999" stroke-width="1"/><text x="691" y="300" text-anchor="middle" font-family="Arial,sans-serif" font-size="6.5" font-weight="700" fill="#b5322e">WE BUY</text><text x="691" y="308" text-anchor="middle" font-family="Arial,sans-serif" font-size="6.5" font-weight="700" fill="#b5322e">HOUSES</text><text x="691" y="314" text-anchor="middle" font-family="Arial,sans-serif" font-size="5" fill="#333">CASH 555-0199</text>')+
+ hs('flyer2',672,330,38,38,'<rect x="676" y="334" width="28" height="30" fill="#f6e27a" stroke="#b9a43e" stroke-width="1"/><text x="690" y="344" text-anchor="middle" font-family="Arial,sans-serif" font-size="5.5" font-weight="700" fill="#2b2b2b">YOUTH</text><text x="690" y="351" text-anchor="middle" font-family="Arial,sans-serif" font-size="5.5" font-weight="700" fill="#2b2b2b">FOOTBALL</text><text x="690" y="358" text-anchor="middle" font-family="Arial,sans-serif" font-size="4.6" fill="#2b2b2b">SIGN-UPS SAT</text>')+
+ hs('sign',704,334,74,40,'<rect x="710" y="340" width="62" height="28" fill="#f1ede2" stroke="#7c6a52" stroke-width="2"/><text x="741" y="352" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="10" font-weight="700" fill="#b5322e">NO DUMPING</text><text x="741" y="363" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="7" fill="#333">kids play here</text>')+
+ hs('memorial',784,286,56,72,'<path d="M800 330l-6-34M818 330l6-38" stroke="#777" stroke-width="1"/><ellipse cx="794" cy="292" rx="9" ry="11" fill="#c9a3e6"/><ellipse cx="824" cy="288" rx="9" ry="11" fill="#f2f2f2" stroke="#ccc"/><circle cx="798" cy="336" r="5" fill="#e05a8a"/><circle cx="808" cy="333" r="5" fill="#f2c94c"/><circle cx="818" cy="337" r="5" fill="#ffffff"/><circle cx="812" cy="342" r="5" fill="#9b59b6"/><rect x="803" y="344" width="10" height="12" fill="#efe6cf" stroke="#8a7a5a"/>')+
+ hs('tire',736,370,64,34,'<ellipse cx="752" cy="392" rx="15" ry="8" fill="#2a2b2e"/><ellipse cx="752" cy="392" rx="6" ry="3" fill="#5c5e62"/><ellipse cx="774" cy="388" rx="15" ry="8" fill="#232427"/><ellipse cx="774" cy="388" rx="6" ry="3" fill="#56585c"/><ellipse cx="764" cy="380" rx="15" ry="8" fill="#2d2e31"/><ellipse cx="764" cy="380" rx="6" ry="3" fill="#5f6165"/>')+
+ hs('build',806,368,64,36,'<rect x="812" y="384" width="50" height="7" fill="#a67c52" transform="rotate(-8 837 387)"/><rect x="818" y="378" width="40" height="6" fill="#8c6440" transform="rotate(10 838 381)"/><rect x="828" y="388" width="26" height="14" fill="#efede6" stroke="#bbb"/><path d="M846 396l10 6" stroke="#555" stroke-width="2"/>')+
+ hs('garden',866,320,64,44,'<rect x="872" y="346" width="52" height="12" fill="#7a5638"/><circle cx="880" cy="342" r="6" fill="#4f8a3b"/><circle cx="892" cy="340" r="7" fill="#5b9a45"/><circle cx="905" cy="342" r="6" fill="#4f8a3b"/><circle cx="916" cy="341" r="6" fill="#5b9a45"/><path d="M898 340V322" stroke="#3f6b2f" stroke-width="2"/><circle cx="898" cy="320" r="5" fill="#f2c94c"/><circle cx="898" cy="320" r="2" fill="#7a5638"/>')+
+ hs('sharps',860,388,40,22,'<rect x="866" y="397" width="22" height="3.5" fill="#f4f6f8" stroke="#9aa3ab" stroke-width=".8" transform="rotate(-12 877 398)"/><rect x="884" y="394" width="7" height="4" fill="#f39c12" transform="rotate(-12 887 396)"/><path d="M864 401l-6 1.5" stroke="#9aa3ab" stroke-width=".8"/>')+
+ hs('shop',958,278,108,80,'<rect x="972" y="292" width="46" height="18" rx="3" fill="#1d1f22"/><text x="995" y="305" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#ff5c8a">OPEN</text>')+
+ hs('mural',1116,204,68,188,'<rect x="1120" y="210" width="60" height="180" fill="#3a6f8f"/><circle cx="1150" cy="246" r="18" fill="#f2c94c"/><path d="M1124 390c10-50 26-70 26-70s16 20 26 70Z" fill="#c0533f"/><path d="M1138 300c4-10 20-10 24 0-2 10-12 14-12 20 0-6-10-10-12-20Z" fill="#f2a7c3"/><path d="M1120 350h60" stroke="#9fd0e8" stroke-width="5"/>')+
+ hs('lotto',1068,404,52,24,'<rect x="1074" y="412" width="12" height="8" fill="#e8b23a" transform="rotate(-15 1080 416)"/><rect x="1090" y="416" width="12" height="8" fill="#5bb8d6" transform="rotate(20 1096 420)"/><rect x="1104" y="410" width="12" height="8" fill="#e05a8a" transform="rotate(-5 1110 414)"/>')+
+ hs('fastfood',972,404,60,40,'<path d="M984 440l-5-26h18l-5 26Z" fill="#c8312b"/><rect x="978" y="412" width="20" height="4" fill="#f4f0e8"/><path d="M990 412l4-12" stroke="#f4f0e8" stroke-width="2"/><path d="M1004 442l2-18h18l2 18Z" fill="#b78b5a"/><path d="M1006 424l3-4h12l3 4" fill="#c99b68"/>')+
+ hs('water',1096,444,56,16,'<rect x="1102" y="448" width="34" height="9" rx="4" fill="#cfe8f5" stroke="#8fb9cf" stroke-width="1"/><rect x="1136" y="450" width="6" height="5" fill="#2f78b7"/>')+
+ hs('bus',1150,300,40,150,'<rect x="1168" y="306" width="4" height="140" fill="#7a7f85"/><rect x="1154" y="306" width="32" height="24" rx="3" fill="#1f5fa8"/><text x="1170" y="322" text-anchor="middle" font-family="Arial,sans-serif" font-size="8" font-weight="700" fill="#fff">MATA</text>')+
+ hs('soda',1118,422,40,24,'<rect x="1124" y="430" width="7" height="12" rx="1.5" fill="#c8312b" transform="rotate(70 1127 436)"/><rect x="1138" y="432" width="7" height="12" rx="1.5" fill="#cfd4d8" transform="rotate(-20 1141 438)"/><rect x="1146" y="428" width="7" height="12" rx="1.5" fill="#2a8c4a"/>')+
+ hs('smoke',1174,430,26,18,'<rect x="1178" y="438" width="6" height="2" fill="#f4f0e8"/><rect x="1184" y="438" width="2" height="2" fill="#d98a3a"/><rect x="1186" y="443" width="6" height="2" fill="#f4f0e8" transform="rotate(30 1189 444)"/><rect x="1180" y="444" width="5" height="2" fill="#f4f0e8" transform="rotate(-20 1182 445)"/>')+
+ hs('snack',1090,384,48,22,'<path d="M1096 400c2-10 12-12 18-8 4 6-2 12-10 12Z" fill="#e8b23a"/><path d="M1116 402c4-8 14-8 16-2-2 6-10 8-16 2Z" fill="#7b3fa0"/>')+
+ '</svg>';return s}
+var BK={seen:{},last:null,list:false};
+window.LAB_KINDS.Block=function(t,c,root){
+ function counts(){var o={t:[0,0],x:[0,0],c:[0,0],s:[0,0]};ITEMS.forEach(function(it){o[it.k][1]++;if(BK.seen[it.id])o[it.k][0]++});return o}
+ function draw(){var o=counts(),n=Object.keys(BK.seen).length,last=BK.last&&ITEMS.filter(function(i){return i.id===BK.last})[0];
+  root.innerHTML='<div class="claim"><b>This block is a composite.</b> It is drawn from things Memphis data and reporting say you could find on many streets: a church, two houses, a vacant lot, a corner store and a bus stop. It is not a picture of any one street or any one family.</div>'+
+   '<p>Click anything that catches your eye. <b>Pick up</b> the trash, <b>flag</b> what you should never touch, and <b>notice</b> what people take care of. Each one tells you something about this street.</p>'+
+   '<div class="bk-wrap">'+scene()+'</div>'+
+   '<div class="bk-count"><span><b>'+o.t[0]+'</b> of '+o.t[1]+' picked up</span><span><b>'+o.x[0]+'</b> of '+o.x[1]+' flagged</span><span class="g"><b>'+o.c[0]+'</b> of '+o.c[1]+' signs of care noticed</span><span><b>'+o.s[0]+'</b> of '+o.s[1]+' about the street itself</span></div>'+
+   '<div id="bk-card">'+(last?itemCard(last):'<p class="muted">Pick something on the street to read what it points to.</p>')+'</div>'+
+   '<p><button class="linkish" data-list>'+(BK.list?'Hide the list':'Can’t click the picture, or on a phone? Use a list instead')+'</button></p>'+
+   (BK.list?'<div class="wchoices bk-list">'+ITEMS.map(function(it){return '<button data-li="'+it.id+'" class="'+(BK.seen[it.id]?'on':'')+'">'+esc(it.label)+'</button>'}).join('')+'</div>':'')+
+   (n>=8?'<div class="sec"><p class="kick">Before you go</p><h3 style="margin-top:0">What will you look for?</h3>'+
+     '<p data-copyline>On the block I picked up '+o.t[0]+' kinds of trash, flagged '+o.x[0]+', and noticed '+o.c[0]+' signs of care.</p>'+
+     '<p>Now, honestly: who do you think leaves most of the trash on a block like this?</p><div class="wchoices">'+EXPECT.map(function(e,i){return '<button data-bexp="'+i+'" class="'+(store('block:exp')===String(i)?'on':'')+'">'+esc(e)+'</button>'}).join('')+'</div>'+
+     (store('block:exp')!==''?'<p class="muted" data-copyline>Before the trip, my guess about who leaves the trash: '+esc(EXPECT[+store('block:exp')])+'.</p>':'')+
+     box(t.id+':block:feel','What do you expect to feel when you pick up trash in Memphis?')+
+     box(t.id+':block:look','What will you look for on the real street that you would not have looked for before?')+
+     '<p class="muted">These stay on this device. After the trip, the reflection will show them to you again.</p>'+
+     '<p class="seenav"><a class="btn ghost" href="#memphis/labs/HOME">Next: try it on your own block →</a> <a class="btn" href="#memphis/labs/CARD">Print the pocket card →</a></p></div>':
+     '<p class="muted">Look at '+(8-n)+' more thing'+(8-n===1?'':'s')+' on the block to finish.</p>');
+  root.querySelectorAll('.hs').forEach(function(g){var go=function(){BK.seen[g.dataset.it]=1;BK.last=g.dataset.it;draw();var cd=root.querySelector('#bk-card');if(cd&&cd.scrollIntoView&&window.innerWidth<760)cd.scrollIntoView({block:'nearest'})};
+   g.onclick=go;g.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();go();var x=root.querySelector('[data-it="'+g.dataset.it+'"]');x&&x.focus()}};if(BK.seen[g.dataset.it])g.classList.add('done')});
+  root.querySelectorAll('[data-li]').forEach(function(b){b.onclick=function(){BK.seen[b.dataset.li]=1;BK.last=b.dataset.li;draw()}});
+  var lb=root.querySelector('[data-list]');lb.onclick=function(){BK.list=!BK.list;draw()};
+  root.querySelectorAll('[data-bexp]').forEach(function(b){b.onclick=function(){store('block:exp',b.dataset.bexp);draw()}});
+  root.querySelectorAll('textarea[data-k]').forEach(function(x){x.oninput=function(){store(x.dataset.k,x.value)}})}
+ draw()};
+
+/* ---------- 2. Your own block first ---------- */
+var HOMEQ=[
+ ['h1','How often is trash picked up on this street, and who pays for it?',N('**Denver** charges $9 to $21 a month for trash, by cart size, with recycling and compost included, and an instant rebate of up to 100% for low-income households.','9News Denver','https://www.9news.com/article/money/denver-trash-pickup/73-36f5480b-66db-44f1-82ea-163afe7457ef')],
+ ['h2','Is there a trash can at the nearest bus stop? Is there a bus stop at all? How often does the bus come?'],
+ ['h3','If your family had a couch to get rid of, how would you do it here?',N('Denver picks up large items once a month for households on city trash service.','Mile High on the Cheap','https://www.milehighonthecheap.com/denver-trash-collection-fee','care')],
+ ['h4','Who keeps this street clean: the city, a homeowners association, school custodians, neighbors, you?'],
+ ['h5','What surprised you about your own street?']];
+var HM=sget('home:tally',{found:{},care:{}});
+function homeRows(list,key,cls){return list.map(function(f){var n=HM[key][f.id]||0,sq='';for(var i=0;i<n;i++)sq+='<i class="'+cls+(cls==='pk'?' pk-'+f.id:'')+'"></i>';
+  return '<div class="pk-row"><div class="pk-l"><b>'+esc(f.label)+'</b>'+(f.r.safe?' <span class="pill no">do not touch</span>':'')+' <span class="muted">'+n+'</span></div><div class="pk-sq">'+sq+'</div><div class="pm"><button data-hm="'+key+':'+f.id+'" aria-label="One less: '+esc(f.label)+'"'+(n?'':' disabled')+'>−</button><button data-hp="'+key+':'+f.id+'" aria-label="One more: '+esc(f.label)+'">+</button></div></div>'}).join('')}
+function homeSum(){var a=TRASH.filter(function(f){return HM.found[f.id]}).map(function(f){return f.label.toLowerCase()+' '+HM.found[f.id]}),b=CAREL.filter(function(f){return HM.care[f.id]}).map(function(f){return f.label.toLowerCase()+' '+HM.care[f.id]});
+  return {t:a,c:b,line:(a.length?'On my own block I picked up: '+a.join(', ')+'. ':'')+(b.length?'Signs of care I saw: '+b.join(', ')+'.':'')}}
+window.LAB_KINDS.Home=function(t,c,root){
+ function draw(){var s=homeSum(),where=store('home:where');
+  root.innerHTML='<div class="claim"><b>Start with your own street.</b> Every street has trash and every street has care. The difference between streets is mostly how often trash is picked up, who is paid to do it, and what it costs to get rid of things. Looking at home first is how you will see Memphis fairly.</div>'+
+   '<p class="muted">Go in daylight, with family or a group. Wear gloves. <b>Do not touch</b> needles, broken glass or anything medical, and leave anything that looks like someone’s belongings. This is for your own street or the streets around RJ, not someone else’s neighborhood.</p>'+
+   '<p><b>Where did you walk?</b></p><div class="wchoices">'+['My own street','The streets around RJ','Another street I know well'].map(function(w){return '<button data-where="'+esc(w)+'" class="'+(where===w?'on':'')+'">'+esc(w)+'</button>'}).join('')+'</div>'+
+   (where?'<p class="muted" data-copyline>Where I walked: '+esc(where)+'.</p>':'')+
+   '<h3>What you picked up</h3>'+TRASHG.map(function(g){return '<p class="kick pk-g">'+esc(g[0])+'</p><div class="pk-grid">'+homeRows(TRASH.filter(function(x){return x.g===g[0]}),'found','pk')+'</div>'}).join('')+
+   '<h3>Signs of care you saw</h3><div class="pk-grid">'+homeRows(CAREL,'care','pkc')+'</div>'+
+   '<p class="muted" data-copyline>'+esc(s.line)+'</p>'+
+   '<h3>How is your street served?</h3>'+HOMEQ.map(function(q){return (q[2]?'<p class="rfact" style="margin-bottom:0">'+md(q[2].text)+' <small>Source: '+esc(q[2].src)+' '+(q[2].mark==='care'?'<span class="pill care">read with care</span>':'<span class="pill ok">checked</span>')+' · '+link(q[2].url,'Check it yourself')+'</small></p>':'')+box(t.id+':home:'+q[0],q[1])}).join('')+
+   '<p class="muted">Your counts stay on this device. After the trip, the reflection puts your street next to the Memphis street.</p>'+
+   '<p class="seenav"><a class="btn" href="#memphis/labs/CARD">Print the pocket card →</a></p>';
+  root.querySelectorAll('[data-where]').forEach(function(b){b.onclick=function(){store('home:where',b.dataset.where);draw()}});
+  root.querySelectorAll('[data-hp],[data-hm]').forEach(function(b){b.onclick=function(){var plus=!!b.dataset.hp,a=(b.dataset.hp||b.dataset.hm).split(':');HM[a[0]][a[1]]=Math.max(0,(HM[a[0]][a[1]]||0)+(plus?1:-1));sset('home:tally',HM);draw();var x=root.querySelector('[data-h'+(plus?'p':'m')+'="'+a.join(':')+'"]');x&&!x.disabled&&x.focus()}});
+  root.querySelectorAll('textarea[data-k]').forEach(function(x){x.oninput=function(){store(x.dataset.k,x.value)}})}
+ draw()};
+
+/* ---------- 3. The pocket card: printed, because there are no phones on the street ---------- */
+function pcard(){var tl=TRASHG.filter(function(g){return g[0]!=='Other'}).map(function(g){return '<li><b>'+esc(g[0])+':</b> '+g[1].map(function(x){return esc(x[1].replace(/ \(.*\)/,''))}).join(' · ')+'</li>'}).join('');
+ var cl=CARE.filter(function(x){return x[0]!=='other2'}).map(function(x){return '<li>▢ '+esc(x[1])+'</li>'}).join('');
+ return '<div class="pcard"><div class="pc-side"><p class="pc-h">Trash pickup · Memphis</p>'+
+  '<p class="pc-k">Safety first</p><ul><li>Gloves on.</li><li><b>Do not touch</b> a needle, a shell casing, broken glass or anything medical. Tell an adult.</li><li>Clothes, papers or a blanket by a tent may be someone’s belongings, not trash. Leave them. Tell an adult.</li><li>A memorial is never trash. Leave it as it is.</li></ul>'+
+  '<p class="pc-k">Notice three things</p><ol><li>What is <b>sold</b> and <b>advertised</b> here?</li><li>How is the street <b>served</b>? Cans, pickup, the bus stop, the vacant lot.</li><li>Who is <b>taking care</b> of it?</li></ol>'+
+  '<p class="pc-k">If a neighbor talks to you</p><p>Stop and listen. Let them lead. Ask about the street, not about their life.</p>'+
+  '<p class="pc-k">Remember one thing</p><p>Pick one thing you held and one sign of care you saw. You will write about both when you get home.</p></div>'+
+  '<div class="pc-side"><p class="pc-k">What I picked up (mark with a pen)</p><ul class="pc-t">'+tl+'</ul>'+
+  '<p class="pc-k">Signs of care I saw</p><ul class="pc-c">'+cl+'</ul><p class="pc-f">Raider Immersions · rjedtech.github.io/Raider-Immersions · After the trip: Labs → Read the street</p></div></div>'}
+window.LAB_KINDS.Card=function(t,c,root){
+ root.innerHTML='<p>Students will not have phones on the street, so this goes in a pocket. Each card is a half-sheet with everything on one side; one printed page makes two cards. Cut along the middle and fold.</p>'+
+  '<p><button class="btn" data-print>Print the pocket cards</button> <span class="muted">Print one-sided, portrait.</span></p>'+
+  '<div class="pc-sheet">'+pcard()+pcard()+'</div>';
+ root.querySelector('[data-print]').onclick=function(){document.body.classList.add('print-pcard');window.print();setTimeout(function(){document.body.classList.remove('print-pcard')},500)}};
+
+T.interactive.BLOCK={kind:'Block',title:'Trash pickup 1 · Before: walk one block',question:'A composite Memphis street. Pick up the trash, flag what you should never touch, and notice what people take care of. Each thing points to something about the street. Do this in class before the trip.',
+ notice:'On this block the trash points to what is sold, advertised and dumped here, and to how the street is served. The care points to the people who keep it going anyway. Neither pile tells you who the neighbors are; only they can.',
+ yourCall:'In two sentences: what is one thing on the block that you would have judged before, and what is behind it?'};
+T.interactive.HOME={kind:'Home',title:'Trash pickup 2 · Before: your own block first',question:'The same two lists, on your own street or the streets around RJ. Every street has trash and care; what differs is how it is served.',
+ notice:'Most students find trash on their own street too. What usually differs is how often it is collected, who is paid to collect it, and what it costs to get rid of a couch.',
+ yourCall:'What did your own street teach you that you want to remember in Memphis?'};
+T.interactive.CARD={kind:'Card',title:'Trash pickup 3 · During: the pocket card',question:'No phones on the street. Print the half-sheet: safety, three things to notice, what to do if a neighbor talks to you, and two lists to mark in pen. One page makes two cards.',
+ notice:'The card is short on purpose. The thinking happens before and after; on the street, the job is to notice and to listen.',yourCall:'Leaders: anything to add for your group?'};
+T.interactive.PICKUP.title='Trash pickup 4 · After: read the street';
+
+/* pointers: Before you go (parts 1 to 3) and After you return (part 4) */
 var prevBefore=T.beforeExtra;
 T.beforeExtra=function(p){if(prevBefore)prevBefore(p);var d=document.createElement('div');
- d.innerHTML='<a class="card seefirst" href="#memphis/labs/PICKUP" style="display:block;margin:16px 0"><span class="badge ready">If your group does a trash pickup</span><h3>Thrown away: what the street is left with, and who picks it up</h3><div class="meta">Count what you find and the signs of care around it, read what each points to, trace one thing, then hear from the neighbors.</div></a>';
+ d.innerHTML='<div class="sec"><p class="kick">If your group does a trash pickup</p><div class="grid">'+
+  '<a class="card seefirst" href="#memphis/labs/BLOCK"><span class="badge ready">1 · In class</span><h3>Walk one block</h3><div class="meta">A composite Memphis street. Pick up, flag, notice, and see what each thing points to.</div></a>'+
+  '<a class="card" href="#memphis/labs/HOME"><span class="badge ready">2 · At home</span><h3>Your own block first</h3><div class="meta">The same two lists on your own street, so you see Memphis fairly.</div></a>'+
+  '<a class="card" href="#memphis/labs/CARD"><span class="badge ready">3 · On the street</span><h3>The pocket card</h3><div class="meta">Print it. No phones on the street.</div></a></div></div>';
  p.insertBefore(d.firstChild,p.firstChild)};
+T.afterExtra=function(p){var d=document.createElement('div');
+ d.innerHTML='<a class="card seefirst" href="#memphis/labs/PICKUP" style="display:block;margin:0 0 16px"><span class="badge ready">4 · If your group did a trash pickup</span><h3>Read the street</h3><div class="meta">From memory: what you picked up, the care you saw, what each points to, and what the neighbors would want you to remember. Your predictions from before the trip are waiting.</div></a>';
+ p.insertBefore(d.firstChild,p.firstChild)};
+var pkMove=T.interactive.PICKUP;delete T.interactive.PICKUP;T.interactive.PICKUP=pkMove;
 })();
