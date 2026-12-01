@@ -186,31 +186,43 @@ function labs(t,p,sub){var L=labList(t);
   else if(cfg&&window.LAB_KINDS&&window.LAB_KINDS[cfg.kind])window.LAB_KINDS[cfg.kind](t,cfg,box);
   else box.innerHTML=(l.changes?'<div class="sec"><p class="kick">What you change</p><p>'+md(l.changes)+'</p></div>':'')+(l.data?'<div class="sec"><p class="kick">The real numbers</p><p>'+md(l.data)+'</p></div>':'')}
 
+/* One bad week in money (Dec 1, 2026): each family's weekly pay and weekly needs, so a share of a small paycheck is seen
+   against what it has to cover. f.money = {pay, needs (monthly, whole household), cur, payNote, needsNote, paySrc, needsSrc}.
+   A shock's leaveBy entry can be [weeks, share, note, source]; share null = not yet sourced. Sources are {t, u, mark}. */
+function srcA(o){if(!o)return '';return ' <a href="'+esc(o.u)+'" target="_blank" rel="noopener">'+esc(o.t)+'</a> <span class="pill '+(o.mark==='care'?'care':'ok')+'">'+(o.mark==='care'?'read with care':'checked')+'</span>'}
+function moneyBlock(r){var f=r.f,m=f.money;
+  if(!m)return '<p class="fsum muted">This family\'s pay and living costs are <b>not yet sourced</b> here, so it can only be shown in weeks of its own pay. Find them.</p>';
+  var cur=m.cur||'$',P=m.pay*12/52,N=m.needs*12/52,wk=r.wk,inc=r.ins?N:wk>0?r.leave*P/wk:P,pre=Math.min(150,P/N*100),dur=Math.min(150,inc/N*100);
+  function row(l,w,cls,v){return '<div class="mrow"><span class="ml">'+l+'</span><div class="stack mn"><span class="sg '+cls+'" style="width:'+(w/1.5)+'%"></span><i class="mark" style="left:'+(100/1.5)+'%"></i></div><span class="mv">'+v+'</span></div>'}
+  return '<div class="mneed">'+row('Before',pre,'pay',cur+fmt(P)+' a week')+row('During',dur,'leave',r.unk?'not yet sourced':cur+fmt(inc)+' a week')+'</div>'+
+   '<p class="fsum">Needs about <b>'+cur+fmt(N)+' a week</b> (the black line). '+(r.unk?'What comes in while the work is gone is <b>not yet sourced</b>: find it.':wk?'For '+wk+' weeks, '+cur+fmt(inc)+' a week comes in: <b>'+Math.round(inc/N*100)+'% of what it needs</b>'+(inc<N?', short '+cur+fmt(N-inc)+' a week.':'.'):'')+(P<N?' Even before anything went wrong, its pay covered only <b>'+Math.round(P/N*100)+'%</b> of what it needs.':'')+'</p>'+
+   '<p class="msrc">Pay: '+esc(m.payNote)+srcA(m.paySrc)+'<br>Needs: '+esc(m.needsNote)+srcA(m.needsSrc)+'</p>'}
 function oneBadWeek(t,c,box){
   var MINE_LEND=[{label:'Family who would lend at no interest',rate:0,note:'No interest, if someone can.'},{label:'A credit card',monthly:0.2119/12,note:'Average card rate: 21.19% a year (Federal Reserve, Q3 2026).'},{label:"A small loan under Colorado's 36% cap",monthly:0.03,note:'Colorado caps small loans at 36% a year (Prop 111, 2018).'},{label:'No one would lend',none:true,note:'Nowhere to borrow.'}];
   var fams=c.families.slice();if(c.mine!==false)fams.push({id:'mine',mine:true,label:'A family like mine'});
-  var st={shock:c.shocks[0].id,weeks:null,extra:null,sav:{},ins:{},ln:{},mine:{lw:0,ls:70,lend:0}};
+  var st={shock:c.shocks[0].id,weeks:null,extra:null,sav:{},ins:{},ln:{},unit:'weeks',mine:{lw:0,ls:70,lend:0}};
   fams.forEach(function(f){st.sav[f.id]=f.mine?2:f.savings;st.ins[f.id]=!!f.lifeInsLikely;st.ln[f.id]=0});
   function loanOf(f){if(f.mine)return MINE_LEND[st.mine.lend];var L=f.loanOptions;return L?L[st.ln[f.id]]:{rate:f.loanRate,note:f.loanNote}}
   function draw(){
     var s=c.shocks.filter(function(x){return x.id===st.shock})[0],wk=st.weeks==null?s.weeks:st.weeks,ex=st.extra==null?s.extra:st.extra,max=1;
     var rows=fams.map(function(f){
       var lb=(f.leaveBy||{})[s.id],lw=f.mine?st.mine.lw:lb?lb[0]:f.leaveWeeks,ls=f.mine?st.mine.ls/100:lb?lb[1]:f.leaveShare,lost=f.fixedIncome?0:wk;
+      var unk=!f.mine&&lb&&(lb[1]==null||lb[1]<0);if(unk)ls=0;
       var leave=Math.min(lost,lw)*ls,sav=st.sav[f.id],need=lost-leave+ex,ins=s.id==='death'&&st.ins[f.id],L=loanOf(f);
       if(ins){leave=0;need=0}
       var fromSav=Math.min(sav,need),gap=Math.max(0,need-fromSav),known=L.rate!=null||L.monthly!=null||L.none,
           interest=!known||L.none?0:L.monthly!=null?gap*L.monthly*6:gap*(Math.pow(1+L.rate,0.5)-1);
-      var r={f:f,L:L,known:known,leave:leave,sav:fromSav,gap:gap,interest:interest,ins:ins};max=Math.max(max,leave+fromSav+gap+interest);return r});
+      var r={f:f,L:L,known:known,leave:leave,sav:fromSav,gap:gap,interest:interest,ins:ins,unk:unk,lb:lb,wk:wk,ex:ex};max=Math.max(max,leave+fromSav+gap+interest);return r});
     var W=100/max;
     box.innerHTML=(c.note?'<p class="muted">'+esc(c.note)+'</p>':'')+'<div class="sec"><p class="kick">1 · Pick what happens</p><div class="sort">'+c.shocks.map(function(x){return '<button data-sh="'+x.id+'" class="'+(x.id===st.shock?'on':'')+'">'+esc(x.label)+'</button>'}).join('')+'</div>'+
      '<div class="sliders"><label>Weeks without pay: <b>'+wk+'</b><input type="range" min="0" max="52" value="'+wk+'" data-r="weeks"></label>'+
      '<label>Extra costs, in weeks of pay: <b>'+ex+'</b><input type="range" min="0" max="20" value="'+ex+'" data-r="extra"></label><p class="muted" style="font-size:14px">These two are examples you can change, not data. Everything below each family comes from a source.</p></div></div>'+
-     '<div class="sec"><p class="kick">2 · Watch '+(['','one family','two families','three families','four families','five families'][fams.length]||fams.length+' families')+'</p><p class="muted" style="font-size:14px">Measured in weeks of that family\'s own pay, so they can be compared.</p>'+
+     '<div class="sec"><p class="kick">2 · Watch '+(['','one family','two families','three families','four families','five families'][fams.length]||fams.length+' families')+'</p><div class="sort"><button data-u="weeks" class="'+(st.unit==='weeks'?'on':'')+'">In weeks of their own pay</button><button data-u="money" class="'+(st.unit==='money'?'on':'')+'">In money, against what they need</button></div>'+'<p class="muted" style="font-size:14px">'+(st.unit==='money'?'Each week: what comes in, against what the family needs to eat, pay rent and ride the bus (the black line). Half of a small paycheck is not half of a big one.':'Measured in weeks of that family\'s own pay, so they can be compared.')+'</p>'+
      rows.map(function(r){var f=r.f;return '<div class="fam"><h4>'+esc(f.label)+'</h4>'+
-       '<div class="stack" role="img" aria-label="'+esc(f.label)+': '+fmt(r.leave,1)+' weeks paid leave, '+fmt(r.sav,1)+' from savings, '+fmt(r.gap,1)+' borrowed'+(r.known?', '+fmt(r.interest,1)+' interest':', interest unknown')+'">'+
+       (st.unit==='money'?moneyBlock(r):('<div class="stack" role="img" aria-label="'+esc(f.label)+': '+fmt(r.leave,1)+' weeks paid leave, '+fmt(r.sav,1)+' from savings, '+fmt(r.gap,1)+' borrowed'+(r.known?', '+fmt(r.interest,1)+' interest':', interest unknown')+'">'+
         (r.ins?'<span class="sg ins" style="width:100%">Life insurance pays</span>':
         '<span class="sg leave" style="width:'+(r.leave*W)+'%"></span><span class="sg sav" style="width:'+(r.sav*W)+'%"></span><span class="sg gap" style="width:'+(r.gap*W)+'%"></span><span class="sg int" style="width:'+(r.interest*W)+'%"></span>')+'</div>'+
-       '<p class="fsum">'+(r.ins?'Covered by life insurance.':(r.gap>0&&r.L.none?'Is short <b>'+fmt(r.gap,1)+' weeks</b> of pay, with no one to borrow from: bills go unpaid.':r.gap>0?'Has to borrow <b>'+fmt(r.gap,1)+' weeks</b> of pay'+(r.known?' and pay back <b>'+fmt(r.interest,1)+' more</b> in six months of interest.':'. What that costs here is <b>not yet sourced</b>: find it.'):'Gets through without borrowing.'))+'</p>'+
+       '<p class="fsum">'+(r.unk?'<b>If nothing comes in</b> (what this family would receive is not sourced here): ':'')+(r.ins?'Covered by life insurance.':(r.gap>0&&r.L.none?'Is short <b>'+fmt(r.gap,1)+' weeks</b> of pay, with no one to borrow from: bills go unpaid.':r.gap>0?'Has to borrow <b>'+fmt(r.gap,1)+' weeks</b> of pay'+(r.known?' and pay back <b>'+fmt(r.interest,1)+' more</b> in six months of interest.':'. What that costs here is <b>not yet sourced</b>: find it.'):'Gets through without borrowing.'))+'</p>'))+
        '<label class="sl">Savings, in weeks of pay: <b>'+st.sav[f.id]+'</b><input type="range" min="0" max="26" value="'+st.sav[f.id]+'" data-sv="'+f.id+'"></label>'+
        (f.mine?'<p class="muted" style="font-size:14px">This card is yours to set. It stays on this page: it is not saved and not sent anywhere. RJ families are not all like the salaried family above; set what is true, or leave it.</p>'+
         '<label class="sl">Paid leave, in weeks: <b>'+st.mine.lw+'</b><input type="range" min="0" max="12" value="'+st.mine.lw+'" data-mn="lw"></label>'+
@@ -218,9 +230,10 @@ function oneBadWeek(t,c,box){
         '<label class="sl">Who would lend: <select data-mn="lend">'+MINE_LEND.map(function(o,i){return '<option value="'+i+'"'+(i===st.mine.lend?' selected':'')+'>'+esc(o.label)+'</option>'}).join('')+'</select></label>':'')+
        (f.loanOptions&&f.loanOptions.length>1?'<label class="sl">Who will lend: <select data-ln="'+f.id+'">'+f.loanOptions.map(function(o,i){return '<option value="'+i+'"'+(i===st.ln[f.id]?' selected':'')+'>'+esc(o.label)+'</option>'}).join('')+'</select></label>':'')+
        (s.id==='death'?'<label class="chk"><input type="checkbox" data-in="'+f.id+'"'+(st.ins[f.id]?' checked':'')+'> Has life insurance</label>':'')+
-       (f.mine?'<ul class="cus"><li>'+esc(r.L.note)+'</li></ul>':'<ul class="cus">'+(f.fixedIncome?'<li>'+esc(f.incomeNote||'')+'</li>':'')+'<li>'+esc(f.leaveNote)+'</li><li>'+esc(f.health)+'</li><li>'+esc(r.L.note||'')+'</li>'+(s.id==='death'?'<li>'+esc(f.lifeInsNote)+'</li>':'')+'</ul>')+'</div>'}).join('')+
+       (f.mine?'<ul class="cus"><li>'+esc(r.L.note)+'</li></ul>':'<ul class="cus">'+(f.fixedIncome?'<li>'+esc(f.incomeNote||'')+'</li>':'')+'<li>'+(r.lb&&r.lb[2]?esc(r.lb[2])+srcA(r.lb[3]):esc(f.leaveNote))+'</li><li>'+esc(f.health)+'</li><li>'+esc(r.L.note||'')+'</li>'+(s.id==='death'?'<li>'+esc(f.lifeInsNote)+'</li>':'')+'</ul>')+'</div>'}).join('')+
      '<p class="legend"><span class="sg leave"></span> paid leave <span class="sg sav"></span> savings <span class="sg gap"></span> borrowed <span class="sg int"></span> interest</p></div>';
     box.querySelectorAll('[data-sh]').forEach(function(b){b.onclick=function(){st.shock=b.dataset.sh;st.weeks=null;st.extra=null;draw()}});
+    box.querySelectorAll('[data-u]').forEach(function(b){b.onclick=function(){st.unit=b.dataset.u;draw()}});
     box.querySelectorAll('[data-r]').forEach(function(r){r.oninput=function(){st[r.dataset.r]=+r.value;draw();var x=box.querySelector('[data-r="'+r.dataset.r+'"]');x&&x.focus()}});
     box.querySelectorAll('[data-sv]').forEach(function(r){r.oninput=function(){st.sav[r.dataset.sv]=+r.value;draw();var x=box.querySelector('[data-sv="'+r.dataset.sv+'"]');x&&x.focus()}});
     box.querySelectorAll('[data-ln]').forEach(function(r){r.onchange=function(){st.ln[r.dataset.ln]=+r.value;draw();var x=box.querySelector('[data-ln="'+r.dataset.ln+'"]');x&&x.focus()}});

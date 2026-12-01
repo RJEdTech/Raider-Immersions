@@ -320,3 +320,8 @@ svg.tracks .guessmark line{stroke:var(--fg);stroke-width:2;stroke-dasharray:3 3}
 .reveal{font-weight:700;margin:8px 0 0}.reveal:empty{display:none}
 .shared{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.shared div{background:var(--card2);border-radius:10px;padding:10px 12px}.shared p{margin:4px 0 0;font-size:15px}
 @media (max-width:720px){.meet-grid,.shared{grid-template-columns:1fr}svg.tracks .bn{font-size:44px}svg.tracks .bs,svg.tracks .tt{font-size:30px}svg.tracks .lv{font-size:30px}svg.tracks .sub,svg.tracks .full,svg.tracks .axt{display:none}svg.tracks .short{display:inline}svg.tracks .guessmark text{font-size:26px}}
+
+/* One bad week in money (Dec 1, 2026) */
+.mneed .mrow{display:grid;grid-template-columns:64px 1fr 150px;gap:8px;align-items:center;margin:5px 0}.mneed .ml{font-size:14px;font-weight:700}.mneed .mv{font-size:14px;font-weight:700}
+.stack.mn{position:relative;overflow:visible}.sg.pay{background:#90a4ae}
+.msrc{font-size:13px;color:var(--muted);margin:4px 0 0}.msrc a{font-weight:600}

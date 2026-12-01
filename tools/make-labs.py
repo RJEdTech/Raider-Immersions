@@ -446,6 +446,10 @@ for tid, r in REPS.items():
     T[tid].setdefault('replace', []).extend(r)
 for tid, st in {'memphis': {'bank': True}, 'dc': {'bank': True}, 'kentucky': {'bank': True}, 'jfarm': {'bank': True}}.items():
     T[tid]['interactive']['E']['start'] = st
+import obw_money
+for tid, cfg in T.items():
+    obw_money.apply(tid, cfg.get('interactive', {}))
+obw_money.apply('peru', peru.get('interactive', {}))
 for tid, cfg in T.items():
     cfg = dict(cfg); cfg.setdefault('status', 'public'); cfg.setdefault('asOf', '2026-11-19')
     order = ['name', 'short', 'status', 'asOf', 'region', 'ft', 'lat', 'lon', 'lang', 'partner', 'currency']

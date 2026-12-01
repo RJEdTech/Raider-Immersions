@@ -1055,7 +1055,19 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-toe"]={
      ],
      "lifeInsLikely": false,
      "lifeInsNote": "22.9% of Mexican adults had any insurance policy (INEGI ENIF 2024).",
-     "savings": 1
+     "savings": 1,
+     "leaveBy": {
+      "layoff": [
+       0,
+       0,
+       "No contract, no claim: informal work comes with no pay while you look for new work.",
+       {
+        "t": "INEGI, ENOE results by city, Q1 2026",
+        "u": "https://www.inegi.org.mx/contenidos/programas/enoe/15ymas/doc/resultados_ciudades_enoe_2026_trim1.pdf",
+        "mark": "ok"
+       }
+      ]
+     }
     },
     {
      "id": "salaried",
@@ -1068,7 +1080,36 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-toe"]={
      "loanNote": "Average credit-card rate, 21.19% a year (Federal Reserve, Q3 2026).",
      "lifeInsNote": "71% of U.S. households earning $150,000+ own life insurance (LIMRA 2024).",
      "lifeInsLikely": true,
-     "savings": 8
+     "savings": 8,
+     "money": {
+      "pay": 7893,
+      "needs": 3268,
+      "cur": "$",
+      "payNote": "Denver median household income, $94,718 a year (2024): about $7,893 a month before taxes.",
+      "paySrc": {
+       "t": "Data USA (Census ACS)",
+       "u": "https://datausa.io/profile/geo/denver-co/",
+       "mark": "ok"
+      },
+      "needsNote": "Food for five on USDA’s Thrifty Food Plan ($1,273), Denver metro median rent ($1,874) and 44 bus rides ($121): about $3,268 a month (our arithmetic; rent from USAFacts, fares from RTD). Assumes five people, like each trip’s Hours of work lab.",
+      "needsSrc": {
+       "t": "USDA Thrifty Food Plan, via WTOP",
+       "u": "https://wtop.com/news/2026/07/how-much-should-i-spend-on-groceries/",
+       "mark": "ok"
+      }
+     },
+     "leaveBy": {
+      "layoff": [
+       25,
+       0.485,
+       "Colorado unemployment insurance: about half of past pay at this salary, capped at $884 a week for claims since July 1, 2026, for up to 26 weeks after one unpaid waiting week. Even in the U.S., many jobless workers never get it: in 2024, fewer than 9% did in Kentucky and nearly 59% in Minnesota (U.S. Labor Department data, via NELP).",
+       {
+        "t": "RecordingLaw: Colorado unemployment amounts (from CDLE)",
+        "u": "https://www.recordinglaw.com/us-laws/unemployment-benefits/colorado-unemployment-benefits/",
+        "mark": "care"
+       }
+      ]
+     }
     },
     {
      "id": "lowwage",
@@ -1081,7 +1122,36 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-toe"]={
      "loanNote": "Colorado caps small loans at 36% a year (Prop 111, 2018).",
      "lifeInsNote": "31% of U.S. households earning under $50,000 own life insurance (LIMRA 2024).",
      "lifeInsLikely": false,
-     "savings": 0
+     "savings": 0,
+     "money": {
+      "pay": 3344,
+      "needs": 3268,
+      "cur": "$",
+      "payNote": "Denver’s minimum wage, $19.29 an hour in 2026: about $3,344 a month full time, on paper. Cash day labor often pays less.",
+      "paySrc": {
+       "t": "Denver Department of Finance",
+       "u": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Department-of-Finance/News/2025/Denver-Local-Minimum-Wage-Adjusts-to-19.29-per-Hour-for-2026",
+       "mark": "ok"
+      },
+      "needsNote": "Food for five on USDA’s Thrifty Food Plan ($1,273), Denver metro median rent ($1,874) and 44 bus rides ($121): about $3,268 a month (our arithmetic; rent from USAFacts, fares from RTD). Assumes five people, like each trip’s Hours of work lab.",
+      "needsSrc": {
+       "t": "USDA Thrifty Food Plan, via WTOP",
+       "u": "https://wtop.com/news/2026/07/how-much-should-i-spend-on-groceries/",
+       "mark": "ok"
+      }
+     },
+     "leaveBy": {
+      "layoff": [
+       0,
+       0,
+       "Unemployment insurance is paid only on reported wages; cash day labor often has none, so there is no claim.",
+       {
+        "t": "NELP: who gets unemployment insurance",
+        "u": "https://www.nelp.org/insights-research/boosting-economic-resilience-seven-ways-states-can-support-more-workers-with-unemployment-insurance/",
+        "mark": "ok"
+       }
+      ]
+     }
     }
    ],
    "shocks": [
@@ -1090,6 +1160,12 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-toe"]={
      "label": "The earner is hurt at work",
      "weeks": 6,
      "extra": 1
+    },
+    {
+     "id": "layoff",
+     "label": "The work ends (laid off, or the stall closes)",
+     "weeks": 12,
+     "extra": 0
     },
     {
      "id": "rain",

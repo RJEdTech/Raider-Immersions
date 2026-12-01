@@ -1008,7 +1008,19 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["denver"]={
      "loanNote": "Average credit-card rate, 21.19% a year (Federal Reserve, Q3 2026).",
      "lifeInsNote": "71% of U.S. households earning $150,000+ own life insurance (LIMRA 2024).",
      "lifeInsLikely": true,
-     "savings": 8
+     "savings": 8,
+     "leaveBy": {
+      "layoff": [
+       25,
+       -1,
+       "Colorado unemployment insurance is capped at $884 a week for claims since July 1, 2026 (up to 26 weeks, after one unpaid waiting week), so the higher the pay, the smaller the share it replaces. This family’s pay is not sourced here: set a family like yours below.",
+       {
+        "t": "RecordingLaw: Colorado unemployment amounts (from CDLE)",
+        "u": "https://www.recordinglaw.com/us-laws/unemployment-benefits/colorado-unemployment-benefits/",
+        "mark": "care"
+       }
+      ]
+     }
     },
     {
      "id": "lowwage",
@@ -1021,7 +1033,19 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["denver"]={
      "loanNote": "Colorado caps small loans at 36% a year (Prop 111, 2018).",
      "lifeInsNote": "31% of U.S. households earning under $50,000 own life insurance (LIMRA 2024).",
      "lifeInsLikely": false,
-     "savings": 0
+     "savings": 0,
+     "leaveBy": {
+      "layoff": [
+       0,
+       -1,
+       "The hourly parent can claim unemployment insurance if the wages were reported; the corner work has none. How much this family would get is not sourced here.",
+       {
+        "t": "NELP: who gets unemployment insurance",
+        "u": "https://www.nelp.org/insights-research/boosting-economic-resilience-seven-ways-states-can-support-more-workers-with-unemployment-insurance/",
+        "mark": "ok"
+       }
+      ]
+     }
     }
    ],
    "shocks": [
@@ -1030,6 +1054,12 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["denver"]={
      "label": "A child has a mental-health crisis and needs care for weeks",
      "weeks": 4,
      "extra": 3
+    },
+    {
+     "id": "layoff",
+     "label": "The work ends (laid off, or the stall closes)",
+     "weeks": 12,
+     "extra": 0
     },
     {
      "id": "injury",
