@@ -25,16 +25,16 @@ function numberCard(t,n){var u=n.url||srcUrl(t,n.src);
    (n.mark==='ok'?'<span class="pill ok">checked</span>':n.mark==='care'?'<span class="pill care">read with care</span>':'')+
    (n.note?' <span class="note">'+md(n.note)+'</span>':'')+(u?' · <a href="'+esc(u)+'" target="_blank" rel="noopener">Check it yourself</a>':'')+'</div></li>'}
 
-var TABS=[['walk','Walk it'],['see','See it'],['bar','Barriers'],['cush','What catches you'],['labs','Labs'],['act','Respond'],['before','Before you go'],['after','After you return'],['over','The place'],['src','Sources']];
+var TABS=[['meet','Meet it'],['walk','Walk it'],['see','See it'],['bar','Barriers'],['cush','What catches you'],['labs','Labs'],['act','Respond'],['before','Before you go'],['after','After you return'],['over','The place'],['src','Sources']];
 
 function page(t,tab,sub){
-  document.title=t.name+' · Raider Immersions';tab=tab||(t.weekIntro?'over':obwOf(t)?'walk':allPics(t).length?'see':'over');if(tab==='faith')tab='act';if(tab==='see'&&!allPics(t).length)tab='over';
+  document.title=t.name+' · Raider Immersions';if(!t.meet&&window.MEET&&MEET[t.id])t.meet=MEET[t.id];if(tab==='meet'&&!t.meet)tab=null;tab=tab||(t.meet?'meet':t.weekIntro?'over':obwOf(t)?'walk':allPics(t).length?'see':'over');if(tab==='faith')tab='act';if(tab==='see'&&!allPics(t).length)tab='over';
   var app=$('#app');
   app.innerHTML='<a class="back" href="#">← All immersions</a><p class="kick">Immersion · research as of '+esc(t.asOf)+'</p><h2 style="margin-top:0">'+esc(t.name)+'</h2>'+
-   '<div class="tabs" role="tablist">'+TABS.map(function(x){return '<button role="tab" aria-selected="'+(x[0]===tab)+'" data-tab="'+x[0]+'">'+x[1]+'</button>'}).join('')+'</div><div id="pane"></div>';
+   '<div class="tabs" role="tablist">'+TABS.filter(function(x){return x[0]!=='meet'||t.meet}).map(function(x){return '<button role="tab" aria-selected="'+(x[0]===tab)+'" data-tab="'+x[0]+'">'+x[1]+'</button>'}).join('')+'</div><div id="pane"></div>';
   app.querySelectorAll('[data-tab]').forEach(function(b){b.onclick=function(){location.hash=t.id+'/'+b.dataset.tab}});
   var pane=$('#pane');
-  ({walk:walk,see:see,over:over,bar:barriers,cush:cushion,labs:labs,before:before,after:after,act:respond,src:sources}[tab]||over)(t,pane,sub);
+  ({meet:meet,walk:walk,see:see,over:over,bar:barriers,cush:cushion,labs:labs,before:before,after:after,act:respond,src:sources}[tab]||over)(t,pane,sub);
   wireAnswers(pane);wireCopy(pane,t.name+' · '+(TABS.filter(function(x){return x[0]===tab})[0]||TABS[0])[1]);
   if(sub==null||tab==='see')window.scrollTo(0,0)}
 
@@ -47,9 +47,65 @@ function over(t,p){var up=t.ft-D.ft;
    t.place.map(function(b){return '<h3>'+md(b.h)+'</h3>'+(b.text?'<p>'+md(b.text)+'</p>':'')+(b.items.length?'<ul class="tl">'+b.items.map(function(i){return '<li>'+md(i)+'</li>'}).join('')+'</ul>':'')}).join('')+
    (t.web?'<h3>How the barriers stack</h3><div class="claim">'+md(t.web)+'</div><p><a class="btn" href="#'+t.id+'/bar">See the barriers →</a></p>':'')}
 
+/* Meet it: what the place and its people give, BEFORE the barriers (data: trips/meet.js -> window.MEET) */
+var MICON={
+ music:'<path d="M18 34V10l20-4v24" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><circle cx="13" cy="34" r="5" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="33" cy="30" r="5" fill="none" stroke="currentColor" stroke-width="3"/>',
+ food:'<path d="M6 24h36a18 14 0 01-36 0z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M16 18c0-4 4-4 4-8M26 18c0-4 4-4 4-8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>',
+ faith:'<path d="M24 4v12M18 10h12M10 44V24l14-8 14 8v20z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M20 44v-9a4 4 0 018 0v9" fill="none" stroke="currentColor" stroke-width="3"/>',
+ care:'<path d="M24 42S6 31 6 18a9 9 0 0118-3 9 9 0 0118 3c0 13-18 24-18 24z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M24 20v10M19 25h10" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>',
+ land:'<path d="M3 40l14-22 9 13 6-8 13 17z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><circle cx="36" cy="10" r="4" fill="none" stroke="currentColor" stroke-width="3"/>',
+ build:'<path d="M6 22L24 8l18 14M11 18v24h26V18" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M20 42V30h8v12" fill="none" stroke="currentColor" stroke-width="3"/>',
+ people:'<circle cx="16" cy="15" r="6" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="33" cy="17" r="5" fill="none" stroke="currentColor" stroke-width="3"/><path d="M4 40c0-8 6-13 12-13s12 5 12 13M26 40c1-6 4-10 8-10s8 4 9 10" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>',
+ guide:'<circle cx="24" cy="24" r="18" fill="none" stroke="currentColor" stroke-width="3"/><path d="M30 18l-4 9-8 3 4-9z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>',
+ art:'<rect x="7" y="7" width="34" height="34" rx="3" fill="none" stroke="currentColor" stroke-width="3"/><path d="M7 24h34M24 7v34M7 7l34 34" fill="none" stroke="currentColor" stroke-width="2"/>',
+ history:'<path d="M6 16h36L24 6zM10 20v16M19 20v16M29 20v16M38 20v16M6 40h36" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>'};
+function micon(k){return '<svg viewBox="0 0 48 48" aria-hidden="true">'+(MICON[k]||MICON.people)+'</svg>'}
+function meet(t,p){var M=t.meet;
+  p.innerHTML='<p class="lede"><b>Start with what is here.</b> '+md(M.lede)+'</p>'+
+   '<p class="muted">Read these before the barriers. A barrier only makes sense once you know what it presses on.</p>'+
+   '<div class="meet-grid">'+M.cards.map(function(c,i){return '<article class="mcard"><div class="mhead"><span class="mic">'+micon(c.k)+'</span><h3>'+md(c.t)+'</h3></div>'+
+     (c.where?'<p class="mwhere"><b>Where you meet it:</b> '+md(c.where)+'</p>':'')+'<p>'+md(c.text)+'</p>'+
+     (c.n&&c.n.length?'<ul class="nums">'+c.n.map(function(n){return numberCard(t,n)}).join('')+'</ul>':'')+
+     (c.url?'<p class="mlink"><a href="'+esc(c.url)+'" target="_blank" rel="noopener">Read more from them</a></p>':'')+
+     (c.ask?'<p class="mask"><b>On the trip:</b> '+md(c.ask)+'</p>':'')+'</article>'}).join('')+'</div>'+
+   (M.both?bothHTML(t,M.both):'')+
+   '<h3>Before you read a single barrier</h3>'+
+   answerBox(t.id+':meet:1','Which of these do you most want to see for yourself? What would you ask the person who keeps it going?')+
+   answerBox(t.id+':meet:2','Name two things this place has that your own neighborhood could learn from.')+copyBtn('meet')+
+   '<p><a class="btn" href="#'+t.id+'/bar">Now the barriers →</a> <span class="muted">Keep this tab in mind: every barrier presses on something here.</span></p>';
+  if(M.both)wireBoth(t,p,M.both)}
+function bothHTML(t,B){var X=function(y){return 60+Math.round(y/90*880)},g=store(t.id+':meet:gap');
+  var houses=function(x0,n,w,h,gap){var o='';for(var i=0;i<n;i++){var x=x0+i*(w+gap),y=140-h;o+='<path class="bh" d="M'+x+' '+(y+h*.42)+'L'+(x+w/2)+' '+y+'L'+(x+w)+' '+(y+h*.42)+'V140H'+x+'Z"/><rect class="bw" x="'+(x+w*.2)+'" y="'+(y+h*.55)+'" width="'+(w*.18)+'" height="'+(h*.2)+'"/><rect class="bw" x="'+(x+w*.62)+'" y="'+(y+h*.55)+'" width="'+(w*.18)+'" height="'+(h*.2)+'"/>'}return o};
+  var ties='';for(var y=38;y<150;y+=12)ties+='<line x1="474" y1="'+y+'" x2="526" y2="'+y+'"/>';
+  var ticks='';[0,20,40,60,80].forEach(function(v){ticks+='<line class="tk" x1="'+X(v)+'" y1="300" x2="'+X(v)+'" y2="306"/><text class="tt" x="'+X(v)+'" y="322" text-anchor="middle">'+v+'</text>'});
+  return '<section class="both"><h3>'+md(B.t)+'</h3><p class="lede">'+md(B.lede)+'</p>'+
+   '<svg class="tracks" viewBox="0 0 1000 352" role="img" aria-label="Two neighborhoods '+esc(B.dist)+' on either side of the tracks, and how long people live in each">'+
+    '<line class="ground" x1="20" y1="140" x2="980" y2="140"/>'+houses(70,3,104,96,34)+houses(560,6,54,58,16)+
+    '<g class="rail">'+ties+'<line class="r" x1="484" y1="32" x2="484" y2="150"/><line class="r" x1="516" y1="32" x2="516" y2="150"/></g>'+
+    '<text class="bn full" x="250" y="172" text-anchor="middle">'+esc(B.a.name)+'</text><text class="bn short" x="250" y="180" text-anchor="middle">'+esc(B.a.short||B.a.name)+'</text><text class="bs sub" x="250" y="190" text-anchor="middle">'+esc(B.a.sub)+'</text>'+
+    '<text class="bn full" x="760" y="172" text-anchor="middle">'+esc(B.b.name)+'</text><text class="bn short" x="760" y="180" text-anchor="middle">'+esc(B.b.short||B.b.name)+'</text><text class="bs sub" x="760" y="190" text-anchor="middle">'+esc(B.b.sub)+'</text>'+
+    '<text class="bs" x="500" y="20" text-anchor="middle">'+esc(B.dist)+'</text>'+
+    '<g class="life" data-life style="display:none"><rect class="la" x="60" y="206" width="'+(X(B.a.v)-60)+'" height="38" rx="4"/><text class="lv in" x="'+(X(B.a.v)-12)+'" y="233" text-anchor="end">'+(B.a.plus?'more than ':'')+B.a.v+' years</text>'+
+     '<rect class="lb" x="60" y="252" width="'+(X(B.b.v)-60)+'" height="38" rx="4"/><text class="lv in" x="'+(X(B.b.v)-12)+'" y="279" text-anchor="end">'+B.b.v+' years</text>'+
+     '<rect class="lgap" x="'+X(B.b.v)+'" y="252" width="'+(X(B.a.v)-X(B.b.v))+'" height="38" rx="4"/></g>'+
+    '<g class="guessmark" data-gm style="display:none"><line x1="0" y1="248" x2="0" y2="294"/><text x="6" y="276">your guess</text></g>'+
+    '<line class="ax" x1="60" y1="300" x2="940" y2="300"/>'+ticks+'<text class="tt axt" x="500" y="346" text-anchor="middle">years of life expected at birth</text></svg>'+
+   '<div class="guess"><label for="gap-in"><b>Guess first.</b> How many more years, on average, do people in '+esc(B.a.name)+' live than people in this pocket of '+esc(B.b.name.split(',')[0])+'?</label>'+
+    '<div class="grow"><input id="gap-in" type="range" min="0" max="25" step="1" value="'+(g||5)+'"><output data-gv>'+(g||5)+' years</output><button class="btn" data-reveal>Show me</button></div>'+
+    '<p class="reveal" data-copyline data-rv>'+(g?revealText(B,g):'')+'</p></div>'+
+   '<ul class="nums">'+B.n.map(function(n){return numberCard(t,n)}).join('')+'</ul>'+
+   '<h4>What crosses the line</h4><div class="shared">'+B.shared.map(function(x){return '<div><b>'+md(x.t)+'</b><p>'+md(x.text)+'</p></div>'}).join('')+'</div>'+
+   answerBox(t.id+':meet:both',B.ask)+'</section>'}
+function revealText(B,g){return 'You guessed '+g+' years. The gap is '+B.gap+' ('+B.gapNote+').'}
+function wireBoth(t,p,B){var inp=$('#gap-in',p),out=$('[data-gv]',p),X=function(y){return 60+Math.round(y/90*880)};
+  function show(g){$('[data-life]',p).style.display='';var gm=$('[data-gm]',p),x=X(B.b.v+Number(g));gm.style.display='';gm.setAttribute('transform','translate('+Math.min(x,940)+',0)');var gt=$('text',gm);gt.setAttribute('x',x>820?-6:6);gt.setAttribute('text-anchor',x>820?'end':'start');$('[data-rv]',p).textContent=revealText(B,g)}
+  inp.oninput=function(){out.textContent=inp.value+' years'};
+  $('[data-reveal]',p).onclick=function(){store(t.id+':meet:gap',inp.value);show(inp.value)};
+  if(store(t.id+':meet:gap'))show(store(t.id+':meet:gap'))}
+
 function barriers(t,p,sub){
   var i=sub==null?null:sub;
-  p.innerHTML='<p class="lede">A barrier decides what an ordinary situation costs a family here. The test: if one family worked twice as hard, would they get past it? If not, it is built into the place. Pick one.</p>'+
+  p.innerHTML=(t.meet?'<p class="muted">Read <a href="#'+t.id+'/meet">Meet it</a> first: these barriers press on what people here have built.</p>':'')+'<p class="lede">A barrier decides what an ordinary situation costs a family here. The test: if one family worked twice as hard, would they get past it? If not, it is built into the place. Pick one.</p>'+
    '<div class="areas">'+t.barriers.map(function(b,k){return '<a class="area-btn" href="#'+t.id+'/bar/'+(k+1)+'" aria-current="'+(k===i)+'"><span class="n">'+(k+1)+'</span><b>'+md(b.title)+'</b></a>'}).join('')+'</div><div id="bar"></div>';
   if(i!=null&&t.barriers[i])barrier(t,i,$('#bar',p))}
 

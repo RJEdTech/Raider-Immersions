@@ -12,7 +12,7 @@ BAD = [('red mark (unverified)', r'\U0001F534'),
        ('builder note', r'Do not (tell students|publish)|Treat as history|Standard (history|reference|dates)'),
        ('key left in text', r'D-[A-Z]{3,}(?=[^A-Z]|$).|.D-[A-Z]{3,}|\bSee[.,]'),
        ('from student work', r'(?i)most journals|post-trip analyses|\(about \d+ of \d+\)|in either year|\b\d{5} \((Monaghan|Dawkins)')]
-dump = "global.window={};for(const f of process.argv.slice(1))require(require('path').resolve(f));console.log(JSON.stringify({t:window.TRIPS||{},m:window.DMIRROR||{}}))"
+dump = "global.window={};for(const f of process.argv.slice(1))require(require('path').resolve(f));console.log(JSON.stringify({t:window.TRIPS||{},m:window.DMIRROR||{},meet:window.MEET||{}}))"
 files = sorted(glob.glob('trips/*.js'))
 data = json.loads(subprocess.check_output(['node', '-e', dump] + files))
 def strings(o, path=''):

@@ -293,3 +293,30 @@ svg.block .hs.k-s.done .hit{stroke:#1f5fa8;stroke-width:3}
  body.print-pcard .pc-sheet{position:absolute;left:0;top:0;width:100%;gap:0}
  body.print-pcard .pcard{height:48vh;break-inside:avoid;border:1px dashed #999;border-radius:0;margin:0 0 2vh;font-size:10.5pt}
 }
+
+/* Meet it (30 Nov 2026) */
+.meet-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:14px 0 22px}
+.mcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px}
+.mcard h3{margin:0;font-size:19px;line-height:1.25}
+.mhead{display:flex;gap:12px;align-items:center;margin-bottom:6px}
+.mic{flex:0 0 44px;height:44px;border-radius:50%;background:var(--card2);color:var(--rj);display:grid;place-items:center}.mic svg{width:28px;height:28px}
+.mwhere{font-size:15px;color:var(--muted);margin:4px 0 8px}
+.mask{border-top:1px solid var(--line);padding-top:8px;margin-bottom:0}
+.mlink{font-size:15px}
+.both{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 20px 14px;margin:10px 0 22px}
+svg.tracks{width:100%;height:auto;display:block;margin:6px 0}
+svg.tracks .ground{stroke:var(--line);stroke-width:2}
+svg.tracks .bh{fill:var(--card2);stroke:var(--muted);stroke-width:1.5}
+svg.tracks .bw{fill:var(--line)}
+svg.tracks .rail line{stroke:var(--muted);stroke-width:4}svg.tracks .rail .r{stroke:var(--fg);stroke-width:3}
+svg.tracks .bn{font-weight:700;font-size:20px;fill:var(--fg)}svg.tracks .bs{font-size:15px;fill:var(--muted)}
+svg.tracks .la{fill:var(--muted);opacity:.55}svg.tracks .lb{fill:var(--rj)}
+svg.tracks .lgap{fill:none;stroke:var(--rj);stroke-width:2;stroke-dasharray:6 4}
+svg.tracks .lv{font-size:17px;font-weight:700;fill:#fff}svg.tracks .short{display:none}
+svg.tracks .ax,svg.tracks .tk{stroke:var(--muted);stroke-width:1.5}svg.tracks .tt{font-size:14px;fill:var(--muted)}
+svg.tracks .guessmark line{stroke:var(--fg);stroke-width:2;stroke-dasharray:3 3}svg.tracks .guessmark text{font-size:13px;fill:var(--fg)}
+.guess{background:var(--card2);border-radius:10px;padding:10px 14px;margin:8px 0 12px}
+.grow{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:6px}.grow input{flex:1 1 220px}.grow output{font-weight:700;min-width:6em}
+.reveal{font-weight:700;margin:8px 0 0}.reveal:empty{display:none}
+.shared{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.shared div{background:var(--card2);border-radius:10px;padding:10px 12px}.shared p{margin:4px 0 0;font-size:15px}
+@media (max-width:720px){.meet-grid,.shared{grid-template-columns:1fr}svg.tracks .bn{font-size:44px}svg.tracks .bs,svg.tracks .tt{font-size:30px}svg.tracks .lv{font-size:30px}svg.tracks .sub,svg.tracks .full,svg.tracks .axt{display:none}svg.tracks .short{display:inline}svg.tracks .guessmark text{font-size:26px}}
