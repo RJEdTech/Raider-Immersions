@@ -143,12 +143,12 @@ P['honduras-teg']={
  5:[{b:'Water every twelve days',k:'bar',t:'Water for Tegucigalpa, each day',u:' m³',s:['n0'],
    rows:[['What the city needs',250000],['What the utility can produce',181000,'x']],
    say:'About 40% of what is produced is then lost to leaks. The high neighborhoods are served last.'}],
- 6:[{b:'The road north',k:'bar',t:'Hondurans deported, January to June',u:'',s:['n1'],
+ 6:[{b:'Going north',k:'bar',t:'Hondurans deported, January to June',u:'',s:['n1'],
    rows:[['2025',17102],['2026',23952,'x']],
    say:'Up about 40% in a year. In June 2026, 88% came from the United States.'}]
 };
 Object.assign(P['honduras-teg'],{
- 7:[{b:'The money that comes back',k:'dots',t:'Of every $100 sent home to Honduras',u:'%',s:['n1'],
+ 7:[{b:'The money sent home',k:'dots',t:'Of every $100 sent home to Honduras',u:'%',s:['n1'],
    rows:[['Spent on basic needs (more than)',80,'x']],
    say:'Mothers are the largest group who receive it. Almost all of it comes from the United States.'}],
  8:[{b:'Papers',k:'bar',t:'The price of a legal title to your lot, Tegucigalpa',u:'L',pre:1,s:['n2'],

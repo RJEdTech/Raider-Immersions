@@ -48,10 +48,10 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-teg"]={
    ]
   }
  ],
- "web": "These land on the same family at once. One household: the mother picks cardboard and plastic at the dump for a price she does not set; a teenage son is at the age when school starts to cost money and the dump starts to pay; the bus he would take to school crosses routes whose drivers pay to drive them; water comes by tank or truck on a schedule set by reservoir levels; an uncle in the U.S. sends money most months, and a cousin was just sent back; the lot the house stands on has no registered title, so when the roof leaks the only lender who says yes is the one who collects every day. No single barrier decided this family's life. Together they set the price.",
+ "web": "All of this lands on one family at the same time. The mother picks cardboard and plastic at the dump for a price she doesn't set. Her teenage son is at the age when school starts costing money and the dump starts paying. The bus he'd take to school runs on routes whose drivers pay a gang to drive them. Water comes by tank or truck, on a schedule set by how full the reservoirs are. An uncle in the U.S. sends money most months, and a cousin was just sent back. The lot the house stands on has no official title, so when the roof leaks the only lender who says yes is the one who collects every day. No single barrier decided this family's life. All of them together did.",
  "barriers": [
   {
-   "title": "The price of a pound — work at the dump",
+   "title": "The price of a pound: working at the dump",
    "numbers": [
     {
      "text": "About **900 tonnes** of waste a day reach the dump from more than 892 neighborhoods.",
@@ -96,18 +96,18 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-teg"]={
      "note": ""
     }
    ],
-   "plain": "Hundreds of people work the city dump every day, picking cardboard, plastic and metal to sell. They are not employees of anyone. The price per pound is set by whoever buys at the site, and it is very low for the most common materials.",
+   "plain": "Hundreds of people work at the city dump every day, picking out cardboard, plastic and metal to sell. They don't work for anyone. The price per pound is set by whoever is buying that day, and for the most common materials it is very low.",
    "chain": [
-    "The capital produces about 900 tonnes of rubbish a day and trucks it all to one site",
-    "no formal separation of recyclables at source",
-    "people who need cash, many of them women who also care for children, sort it by hand at the dump",
-    "buyers weigh and pay on the spot; there is no posted price, contract or second buyer"
+    "The capital makes about 900 tons of trash a day and trucks all of it to one place",
+    "nobody separates recycling from trash before it gets there",
+    "people who need cash, many of them mothers who are also caring for children, sort it by hand at the dump",
+    "buyers weigh it and pay on the spot: no posted price, no contract, no second buyer"
    ],
    "oneDay": "a mother collects fifteen pounds of cardboard to earn the price of one egg.",
    "contested": "Whether the municipality registers or restricts pickers. Whether children work at the site — the 2022 article does not say; IS's blog implies children are present.",
-   "who": "The city decided to send everything to one open site and has not built separation at source; it gains a free sorting workforce that keeps tonnes of recyclables out of the dump. Buyers gain information — they know the resale price; pickers don't. Recycling industries downstream gain cheap material. Pickers pay in health, time and price.",
-   "nlb": "Nature: none. Luck: which truck arrives when. **People made it: all of it** — where waste goes, who may sort it, who buys and at what price.",
-   "doing": "Pickers specialize in materials and keep their own networks; families combine dump income with other work. IS's scholarship and Family Life Center exist precisely so a child's future does not depend on the dump.",
+   "who": "The city decided to send everything to one open dump and never set up recycling pickup, so it gets a free sorting crew that keeps tons of recyclables out of the dump. Buyers know what the material resells for; the sorters don't. Recycling companies get cheap material. The sorters pay with their health, their time and the low price.",
+   "nlb": "Nature: none. Luck: which truck arrives when. **People made it: all of it:** where the trash goes, who may sort it, and who buys it at what price.",
+   "doing": "Sorters specialize in certain materials and keep their own networks; families combine dump income with other work. IS's scholarships and its Family Life Center exist so that a child's future doesn't depend on the dump.",
    "denver": "Who is paid for the work no one sees? Day labor and cash work have no posted price either: in a survey of 411 day laborers at Denver-area hiring sites, 62% had experienced wage theft and fewer than 40% asked for help. — Galemba, University of Denver, 2016–17. ⚠️ Not recent. Denver Labor recovered a record $2.31 million for about 7,200 workers in its 2025 reporting year. — Denver Auditor via Denver7, Nov 2025. ✅",
    "denverKeys": [
     "D-INFORMAL",
@@ -116,7 +116,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-teg"]={
    "mirrorQ": "Who sorts what you put in the recycling bin, and do you know what they are paid?"
   },
   {
-   "title": "After sixth grade — what school costs, and what a scholarship changes",
+   "title": "After sixth grade: what school costs, and what a scholarship changes",
    "numbers": [
     {
      "text": "Of 234,087 children who entered first grade in 2012, **108,638 finished ninth grade** nine years later (≈46%, our arithmetic).",
@@ -161,18 +161,18 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-teg"]={
      "note": "(About L583 per student if spread across the 1.2 million planned, our arithmetic.) The article does not say whether schools charge parents to cover the gap."
     }
    ],
-   "plain": "Public school is free on paper. But half the children who start first grade do not reach ninth, and fewer than four in ten teenagers of high-school age are enrolled. The costs that matter start in the years when a child is also old enough to earn.",
+   "plain": "Public school is free on paper. But half the kids who start first grade don't make it to ninth, and fewer than four in ten teenagers of high-school age are in school. The costs that matter start in the same years a kid is old enough to earn money.",
    "chain": [
-    "Public schooling with fees, uniforms, shoes, supplies and bus fare left to families",
-    "in a household earning by the pound, each child in school is a cost and a child at the dump is an income",
-    "middle-school (*tercer ciclo*, grades 7–9) and high school (*media*, 10–12) are farther away and pricier",
-    "violence near schools and migration pull students out"
+    "Public school, with fees, uniforms, shoes, supplies and bus fare left to families",
+    "in a family paid by the pound, every child in school is a cost, and a child at the dump is an income",
+    "middle school (grades 7–9) and high school (grades 10–12) are farther away and cost more",
+    "violence near schools and family members leaving the country pull students out"
    ],
    "oneDay": "a 13-year-old who loves school is needed at the dump, and a scholarship is what decides whether she goes back in January.",
    "contested": "Reasons for dropping out are listed (poverty, violence, migration, work, a curriculum students call useless) but not ranked.",
-   "who": "The state funds teachers but leaves many costs to families; nobody gains from a child leaving school, but a budget that never had to cover uniforms and bus fare stays smaller. Employers of informal labor gain teenage workers. Families pay twice: the cost of school now, and the lost wage of the child who stays in.",
-   "nlb": "Nature: none — talent is everywhere. Luck: being one of 60 out of 920. **People made it:** what free school still charges, where secondary schools sit, how many scholarships exist.",
-   "doing": "Parents keep children in school against the arithmetic; older siblings pay for younger ones; IS scholars receive tutoring at the Family Life Center; graduates return as role models. A scholarship is a structure someone built — say so plainly, and say that 860 young people in the same community do not have one.",
+   "who": "The government pays the teachers but leaves many costs to families. No one gains when a kid leaves school, but a budget that never had to pay for uniforms and bus fare stays smaller. People who hire informal workers gain teenage workers. Families pay twice: the cost of school now, and the lost pay of the child who stays in.",
+   "nlb": "Nature: none; talent is everywhere. Luck: being one of the 60 scholarship winners out of 920 kids. **People made it:** what *free* school still charges, where the upper grades are, and how many scholarships exist.",
+   "doing": "Parents keep children in school even when the math says not to; older brothers and sisters pay for younger ones; IS scholars get tutoring at the Family Life Center; graduates come back as role models. A scholarship is something people built. Say that plainly, and say too that 860 young people in the same community don't have one.",
    "denver": "The ladder costs money here too. About half of Colorado graduates go to college, ten points below the national rate; only 28.6% of low-income graduates earned a credential within four years. — Keystone Policy Center via Chalkbeat, 2024. ✅ The average U.S. family spent $1,016 on a child's primary sport in 2024. — Aspen Institute, Project Play. ✅",
    "denverKeys": [
     "D-LADDER",
@@ -220,18 +220,18 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-teg"]={
      "note": "National."
     }
    ],
-   "plain": "Three in four Honduran workers are informal: no contract, no social security, no minimum wage that anyone enforces. Even among wage earners, almost half earn less than the legal minimum.",
+   "plain": "Three out of four Honduran workers are informal: no contract, no Social Security, and no minimum wage anyone enforces. Even among people paid a wage, almost half earn less than the legal minimum.",
    "chain": [
-    "Small firms and self-employment dominate",
-    "registering a business and paying social-security contributions costs more than many earn",
-    "most work stays off the books",
-    "the Instituto Hondureño de Seguridad Social (IHSS) covers only those who contribute"
+    "Most work is in small businesses or working for yourself",
+    "registering a business and paying into Social Security costs more than many people earn",
+    "so most work stays off the books",
+    "and Honduran Social Security (IHSS) only covers people who pay in"
    ],
    "oneDay": "a picker, a street vendor and a domestic worker all fall sick in the same week, and none of them is paid for the days they miss.",
    "contested": "",
-   "who": "The Labor Code and the IHSS were built for formal employers. Buyers of informal labor and informal goods gain lower costs; the state gains a smaller social-security bill. Workers carry every risk.",
-   "nlb": "Nature: none. Luck: a relative with a formal job. **People made it:** the cost of formality, who IHSS reaches, whether the minimum wage is enforced.",
-   "doing": "Families pool incomes across several informal jobs; women run *pulperías* (corner stores) from their homes; neighbors lend. IS's family support and Family Life Center kitchen fill a gap the IHSS was never designed to fill.",
+   "who": "The labor laws and Social Security were built for big employers. People who buy informal work and goods pay less, and the government pays less into Social Security. Workers carry every risk.",
+   "nlb": "Nature: none. Luck: a relative with a contract job. **People made it:** what it costs to go official, whom Social Security reaches, and whether anyone enforces the minimum wage.",
+   "doing": "Families combine income from several informal jobs; women run corner stores (*pulperías*) out of their homes; neighbors lend to each other. IS's family support and the Family Life Center kitchen fill a gap Social Security was never built to fill.",
    "denver": "Denver's minimum wage is $19.29/hour in 2026 (Colorado $15.16) and protects workers regardless of immigration status. — Denver Labor; CDLE. ✅ But the Colorado Fiscal Institute estimates about 440,000 Colorado workers lose more than $728 million a year to wage theft. — Denver Labor, 2023 report. ⚠️ Estimate, statewide. Colorado's paid sick leave (HFWA) gives every employee 1 hour per 30 worked, up to 48 hours a year, at employers of every size; it does not reach real independent contractors. — CDLE, Feb 2026. ✅",
    "denverKeys": [
     "D-INFORMAL",
@@ -241,7 +241,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-teg"]={
    "mirrorQ": "If the person who cleaned your school got sick this week, would they be paid for the days they missed?"
   },
   {
-   "title": "The war tax — extortion on buses and small businesses",
+   "title": "The war tax: extortion on buses and small businesses",
    "numbers": [
     {
      "text": "**About 304,000 households** were victims of extortion in 2024 (up from 226,262 in 2022); household victimization rose from 9% (2022) to 11.6% (2024).",
@@ -292,19 +292,19 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-teg"]={
      "note": "Old; do not present as current."
     }
    ],
-   "plain": "In many Honduran neighborhoods, criminal groups charge bus owners, taxi stands and small shops a regular payment — the *impuesto de guerra*, war tax — for permission to keep operating. People who refuse can be threatened or killed. It raises the price of moving around the city and of running a small business.",
+   "plain": "In many Honduran neighborhoods, criminal gangs force bus owners, taxi stands and small shops to pay them regularly (the *impuesto de guerra*, or war tax) for permission to keep working. People who refuse can be threatened or killed. It makes it more expensive to get around the city and to run a small business.",
    "chain": [
-    "Territorial gangs (MS-13 and Barrio 18 are the best known) and newer groups control neighborhoods",
-    "buses, taxis and corner stores are fixed, visible and cash-based",
-    "a weekly or monthly payment is demanded",
-    "refusing is dangerous; reporting rarely leads to a conviction",
-    "routes are suspended, stores close, owners raise fares or leave"
+    "Gangs (MS-13 and Barrio 18 are the best known) and newer groups control neighborhoods",
+    "buses, taxis and corner stores stay in one place, are easy to see, and take cash",
+    "the gang demands a weekly or monthly payment",
+    "refusing is dangerous, and reporting it rarely leads to a conviction",
+    "bus routes shut down, stores close, owners raise fares or leave"
    ],
-   "oneDay": "a bus route a student would take to school stops running after a driver is killed, and the family must pay for a longer, costlier trip.",
+   "oneDay": "the bus route a student would take to school stops running after a driver is killed, and the family has to pay for a longer, more expensive trip.",
    "contested": "Only IS staff can say whether it is relevant to the group's days.",
-   "who": "The gangs gain, plainly — and so does anyone who launders or protects the money. The state decided to answer with emergency powers; ASJ's figures suggest arrests rose while convictions fell. Passengers pay in fares and time, drivers and shopkeepers in fear and sometimes their lives, and emigration rises (Barrier 6).",
-   "nlb": "Nature: none. Luck: which route your neighborhood sits on. **People made it:** territorial control that went unchallenged for years, a justice system that rarely convicts, and cash businesses with nowhere to turn.",
-   "doing": "Drivers suspend routes together rather than pay alone; transport leaders speak publicly; **ASJ** (Asociación para una Sociedad más Justa) tracks extortion and the state of exception; **CONADEH** receives complaints of abuses under it (798 between Dec 2022 and Dec 2024). Families arrange children's routes and hours around known risks.",
+   "who": "The gangs gain, plainly, and so does anyone who hides or protects their money. The government chose to answer with emergency powers that suspend some rights; figures from ASJ, a Honduran watchdog group, suggest arrests went up while convictions went down. Passengers pay with fares and time, drivers and shopkeepers with fear and sometimes their lives, and more people leave the country (Barrier 6).",
+   "nlb": "Nature: none. Luck: which route runs through your neighborhood. **People made it:** gangs allowed to control neighborhoods for years, a justice system that rarely convicts, and cash businesses with nowhere to turn.",
+   "doing": "Drivers shut down routes together instead of paying alone; transport leaders speak out in public; **ASJ** (the Association for a More Just Society) tracks extortion and the emergency measures; Honduras's human rights office (**CONADEH**) took 798 complaints of abuse under those measures between December 2022 and December 2024. Families plan children's routes and hours around known risks.",
    "denver": "The mechanism to look for is a cut taken from someone's earnings by a person with power over them, and the silence around it. Among Denver-area day laborers who were cheated of wages, fewer than 40% asked for help. — Galemba, DU, 2016–17. ⚠️",
    "denverKeys": [
     "D-IMMIGRATION",
@@ -347,19 +347,19 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-teg"]={
      "note": "Contested."
     }
    ],
-   "plain": "Tegucigalpa does not have enough water for its people. In 2026 the city rationed piped water to cycles of up to twelve days; neighborhoods without pipes depend on tanker trucks. The hills are served last, and private tankers charge more as the crisis deepens.",
+   "plain": "Tegucigalpa doesn't have enough water for the people who live there. In 2026 the city rationed tap water so that some neighborhoods got it only once every twelve days; neighborhoods with no pipes depend on water trucks. The hills get water last, and private water trucks charge more as the shortage gets worse.",
    "chain": [
-    "Reservoirs (La Concepción about 60% of supply, Los Laureles about 20%, sources in La Tigra about 20%) built for a smaller city",
-    "about 40% of the water lost to leaking, aging pipes",
-    "a dry year (El Niño) drops the reservoirs",
-    "rationing by sector; lower areas are filled first because water runs downhill",
-    "hillside and peri-urban colonias get trucks"
+    "The reservoirs (La Concepción about 60% of the supply, Los Laureles about 20%, springs in La Tigra about 20%) were built for a smaller city",
+    "about 40% of the water leaks out of old pipes",
+    "a dry year (El Niño) drains the reservoirs",
+    "water is rationed by area, and lower areas fill first because water runs downhill",
+    "neighborhoods on the hills and the city's edge get trucks"
    ],
    "oneDay": "a family stores water in barrels for nine or twelve days and decides whether today's water is for drinking, cooking, washing clothes or a child's bath.",
    "contested": "How many colonias have no network at all (no figure found). Whether the 2026 crisis reached Buen Samaritano's tank. The barrel price is disputed.",
-   "who": "Nature set a dry year. People set the rest: decades of under-investment in storage and pipes, and growth on hillsides the network was never extended to. Private tanker owners gain when the crisis deepens. Families in the hills pay in money, time and illness.",
-   "nlb": "Nature: drought, El Niño — real, say it first. Luck: whether your street sits below or above the tank. **People made it:** reservoir capacity, leaking pipes, which colonias got a network, who gets the truck first.",
-   "doing": "Barrels, roof tanks and careful schedules; neighbors share; IS and donors built Buen Samaritano's own tank. The city runs free tanker delivery and fines waste.",
+   "who": "Nature brought a dry year. People decided the rest: decades of not building enough storage or fixing the pipes, and neighborhoods on hillsides the pipes never reached. Private water-truck owners gain when the shortage gets worse. Families in the hills pay with money, time and illness.",
+   "nlb": "Nature: drought and El Niño are real, so say it first. Luck: whether your street sits below or above the tank. **People made it:** how much the reservoirs hold, leaking pipes, which neighborhoods got pipes, and who gets the truck first.",
+   "doing": "Families use barrels, roof tanks and careful schedules; neighbors share; IS and donors built Buen Samaritano its own water tank. The city sends free water trucks and fines people who waste water.",
    "denver": "Denver Water estimates 60,000–64,000 customer-owned lead service lines and has replaced more than 36,000 since 2020 at no direct cost to the customer. — Denver Water, Year in Review 2025. ✅ A roughly $670 million program. — Inside Climate News. ⚠️",
    "denverKeys": [
     "D-COMMON",
@@ -368,7 +368,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-teg"]={
    "mirrorQ": "Denver decided to spend $670 million so the water at the tap would be safe. Who decided how much Tegucigalpa could spend on its pipes?"
   },
   {
-   "title": "The road north and the road back — migration and deportation",
+   "title": "Going north and being sent back: migration and deportation",
    "numbers": [
     {
      "text": "About **42,000 Hondurans returned in 2025** (about 44,000 in 2024); the U.S. is the main sender, then Mexico and Guatemala; most are adult men, then minors, many unaccompanied. Departments of origin include **Francisco Morazán** (the capital's department).",
@@ -395,19 +395,19 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-teg"]={
      "note": "IS's figure; IS does not attribute it to migration. **Do not imply every absent father migrated.**"
     }
    ],
-   "plain": "For many families, the work that pays enough is in the United States. Many Hondurans go; many are sent back. In the first half of 2026, deportations to Honduras rose by about 40%.",
+   "plain": "For many families, the work that pays enough is in the United States. Many Hondurans go; many are sent back. In the first half of 2026, deportations to Honduras went up by about 40%.",
    "chain": [
-    "Informal work at L10,000 a month or less (Barrier 3) + extortion (Barrier 4) + school that ends at sixth grade (Barrier 2)",
+    "Informal work at L10,000 a month or less (Barrier 3), plus gangs demanding payments (Barrier 4), plus school that ends at sixth grade (Barrier 2)",
     "a job abroad pays several times more",
-    "the journey through Guatemala and Mexico is costly and dangerous",
-    "U.S. enforcement decides who stays",
-    "returnees arrive with debts and no job"
+    "the trip through Guatemala and Mexico is expensive and dangerous",
+    "U.S. enforcement decides who gets to stay",
+    "people who are sent back arrive with debts and no job"
    ],
    "oneDay": "a mother raises children alone while their father works in the U.S.; a cousin who was deported last month is looking for work at the dump.",
    "contested": "How many Buen Samaritano families have a member abroad or deported — no source. Whether deportees settle near the dump — no source; do not assume.",
-   "who": "Two governments decide: Honduras's (wages, security, schools) and the U.S.'s (who may enter and stay). U.S. employers gain workers; Honduras gains remittances (Barrier 7). Migrants pay with the journey; the children left behind pay in absence.",
-   "nlb": "Nature: Mitch and droughts have pushed waves of migration. Luck: whether you have a relative already there. **People made it:** border policy, deportation policy, the wage gap.",
-   "doing": "Families make the decision together and share the cost; returnee reception centers receive deportees; grandmothers and aunts raise children; the Jesuit migration network accompanies migrants.",
+   "who": "Two governments decide: Honduras's (wages, safety, schools) and the U.S.'s (who can enter and stay). U.S. employers gain workers; Honduras gains the money sent home (Barrier 7). Migrants pay with the journey; the children left behind pay with absence.",
+   "nlb": "Nature: Hurricane Mitch (1998) and droughts pushed waves of people to leave. Luck: whether you already have a relative there. **People made it:** border policy, deportation policy, and the gap in pay.",
+   "doing": "Families make the decision together and share the cost; returnee centers receive people who are deported; grandmothers and aunts raise children; the Jesuit migration network walks with migrants.",
    "denver": "Denver's minimum wage protects workers regardless of immigration status. — Denver Labor. ✅for Denver's immigrant population and the 2025–26 enforcement picture.",
    "denverKeys": [
     "D-IMMIGRATION"
@@ -415,7 +415,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-teg"]={
    "mirrorQ": "Who in Denver came from Central America to do work that pays here, and what would your city look like without them?"
   },
   {
-   "title": "The money that comes back — remittances",
+   "title": "The money sent home",
    "numbers": [
     {
      "text": "**US$12.212 billion in remittances in 2025, up 25.3%; more than 25% of GDP; 98.46% from the U.S.**",
@@ -436,19 +436,19 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-teg"]={
      "note": "(Read beside the 40% rise in deportations.)"
     }
    ],
-   "plain": "Money sent home by Hondurans abroad is more than a quarter of the whole economy. For many families it is the only safety net they have — and it depends on another country's laws.",
+   "plain": "Money sent home by Hondurans working abroad (remittances) is more than a quarter of the country's whole economy. For many families it's the only safety net they have, and it depends on another country's laws.",
    "chain": [
-    "Wages abroad several times higher (Barrier 6)",
-    "workers send money home, mostly to mothers",
-    "over 80% goes to food, health and school",
-    "the safety net holds while the sender keeps a job and status",
-    "enforcement or a lost job stops it overnight"
+    "Pay abroad is several times higher (Barrier 6)",
+    "workers send money home, mostly to their mothers",
+    "more than 80% of it goes to food, health care and school",
+    "the safety net holds as long as the sender keeps a job and legal status",
+    "deportation or a lost job stops it overnight"
    ],
    "oneDay": "a family that paid for a son's school with an uncle's transfers loses both when the uncle is deported.",
    "contested": "",
-   "who": "The U.S. decides who can earn there; transfer companies earn fees on each send; the Honduran economy runs on the transfers. The sender pays in years away; the family pays when the transfer stops.",
-   "nlb": "Nature: none. Luck: a relative abroad with a job. **People made it:** visa and deportation rules, transfer fees, an economy that exports people instead of paying them at home.",
-   "doing": "Families share remittances across households; senders pay school fees directly; some returnees invest savings in small businesses.",
+   "who": "The U.S. decides who can work there; money-transfer companies earn a fee every time money is sent; Honduras's economy runs on the transfers. The sender pays with years away; the family pays when the money stops.",
+   "nlb": "Nature: none. Luck: a relative abroad with a job. **People made it:** visa and deportation rules, transfer fees, and an economy that sends its people abroad instead of paying them enough at home.",
+   "doing": "Families share the money across households; senders pay school fees directly; some people who come back use their savings to start small businesses.",
    "denver": "4.2% of U.S. households are unbanked (2023), 12.3% of single-parent households. — FDIC. ✅ National. Read from Denver, this barrier runs the other way: some Denver paychecks are another family's safety net.",
    "denverKeys": [
     "D-BANK",
@@ -457,7 +457,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-teg"]={
    "mirrorQ": "Does anyone in your family send money to someone else every month — and who would catch them if it stopped?"
   },
   {
-   "title": "Papers — a title, an ID card, a visa",
+   "title": "Papers: a land title, an ID card, a visa",
    "numbers": [
     {
      "text": "The city recognizes **940 barrios and colonias**; at least **90 began as land invasions**, home to an estimated 240,000–245,000 people (about 20% of the population at the time).",
@@ -514,19 +514,19 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-teg"]={
      "note": "Not Tegucigalpa. It shows how papers, loans and the war tax connect (Barriers 4 and 9)."
     }
    ],
-   "plain": "Papers decide what a family can keep and where it can go. A house on land with no registered title cannot back a loan and can be disputed. An ID card (the DNI) is needed to open a bank account, do any public paperwork or vote. A passport and a U.S. visitor visa application together cost more than a month's average income, paid before anyone says yes. A deportee comes home with whatever papers survived the trip.",
+   "plain": "Papers decide what a family can keep and where it can go. A house on land with no official title can't back a loan, and someone can dispute who owns it. An ID card (the DNI) is needed to open a bank account, do any government paperwork or vote. A passport plus a U.S. visa application cost more than a month's average income, paid before anyone says yes. A person who is deported comes home with whatever papers survived the trip.",
    "chain": [
-    "From the 1960s, families settle hillsides and city edges by occupation or informal sale",
-    "titles stall for years at the Instituto de la Propiedad, and legalizing a lot has cost tens of thousands of lempiras",
-    "no title means no collateral, so no formal home loan (Barrier 9)",
-    "meanwhile the legal road north costs a passport plus a visa application fee, with no promise of a yes",
-    "the road without papers costs more and risks more (Barrier 6)",
-    "a returnee gets a one-time payment at the reception center and needs a DNI before a bank or a formal employer will deal with him"
+    "Since the 1960s, families have settled on hillsides and the city's edge, by moving onto open land or buying lots informally",
+    "titles get stuck for years at the national property office, and making a lot official has cost tens of thousands of lempiras",
+    "no title means nothing to back a loan, so no bank home loan (Barrier 9)",
+    "meanwhile, going north legally takes a passport plus a visa application fee, with no promise of a yes",
+    "going without papers costs more and is more dangerous (Barrier 6)",
+    "a returnee gets a one-time payment at the returnee center and needs an ID card before a bank or employer will deal with him"
    ],
-   "oneDay": "a mother who has lived on her lot for twenty years cannot use it to borrow for a new roof, because the paper that would say it is hers is still in a queue.",
+   "oneDay": "a mother who has lived on her lot for twenty years can't use it to borrow for a new roof, because the paper that would say it's hers is still waiting in line.",
    "contested": "Whether any Buen Samaritano families are in the lot-legalization program. Do not guess about anyone's status.",
-   "who": "The Instituto de la Propiedad and the city decide how fast a title moves and what it costs; the RNP sets the DNI fee; the U.S. government sets the visa fee and decides who gets a visa. Notaries, surveyors and sellers of informal lots earn fees; the U.S. collects the visa fee whether or not it says yes. Families pay in what they cannot borrow, claim or prove.",
-   "nlb": "Nature: none. Luck: settling in a colonia the city later legalized; a lost wallet. **People made it:** the title process and its price, the DNI fee and its amnesties, the visa fee, and what counts as proof.",
+   "who": "The national property office and the city decide how fast a title moves and what it costs; the national registry sets the ID-card fee; the U.S. government sets the visa fee and decides who gets a visa. Notaries, surveyors and people selling lots informally earn fees; the U.S. keeps the visa fee whether or not it says yes. Families pay with what they can't borrow, claim or prove.",
+   "nlb": "Nature: none. Luck: settling in a neighborhood the city later made official, or losing your wallet. **People made it:** how the title process works and what it costs, the ID-card fee and when it's waived, the visa fee, and what counts as proof.",
    "doing": "",
    "denver": "Papers decide the safety nets here too: who can get a Social Security number, Medicaid, FAMLI, a bank account or a mortgage. From 1 Oct 2026, many lawfully present immigrants (refugees, asylees, humanitarian parolees and others) lose Health First Colorado eligibility; 6,000–7,000 Coloradans are expected to lose coverage. — HCPF. ✅ Denver's minimum wage protects workers regardless of status. — Denver Labor. ✅",
    "denverKeys": [
@@ -536,7 +536,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-teg"]={
    "mirrorQ": "Which papers does your family hold that you have never had to think about, and what would you lose without one of them?"
   },
   {
-   "title": "What a loan costs — fixing the house or restocking the store",
+   "title": "What a loan costs: fixing the house or restocking the store",
    "numbers": [
     {
      "text": "**Bank loans up to L500,000: average 20.97% a year (June 2025) → 20.11% (June 2026)**, while the system-wide average fell from 15.90% to 12.33%.",
@@ -581,20 +581,20 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-teg"]={
      "note": "The report gives no microcredit interest rate."
     }
    ],
-   "plain": "To put a roof on before the rains, or restock a corner store (*pulpería*), a family needs a few thousand lempiras at once. Banks lend small amounts at about 20% a year to people with an ID, provable income and often a title. The state's micro-business line charges 22% a year, and only to registered businesses. Everyone else borrows from a lender who asks only for a signature, collects every day, and has charged about 20% a month. In the capital's markets, police have tied some of those lenders to the same groups that collect the war tax.",
+   "plain": "To put on a roof before the rains, or restock a corner store (*pulpería*), a family needs a few thousand lempiras all at once. Banks lend small amounts at about 20% a year to people with an ID card, proof of income and often a land title. The government's small-business loans charge 22% a year, and only to registered businesses. Everyone else borrows from a street lender who asks only for a signature, collects every day, and has charged about 20% a month. In the capital's markets, police have linked some of those lenders to the same gangs that collect the war tax.",
    "chain": [
-    "Informal income (Barrier 3) + no title (Barrier 8)",
-    "a bank or the state's MyPE+ line says no or asks for papers the family does not have",
-    "savings in an account are rare (18% of adults save in one)",
+    "Informal income (Barrier 3) and no land title (Barrier 8)",
+    "the bank or the government's small-business loan program says no, or asks for papers the family doesn't have",
+    "savings accounts are rare (18% of adults save in one)",
     "a street lender (*gota a gota*, drop by drop) asks only for a signature",
     "a collector comes to the stall every day",
     "a missed day brings threats",
     "the debt and the war tax land on the same counter (Barrier 4)"
    ],
-   "oneDay": "a vendor in a capital market borrows to restock before Christmas and owes back more than twice what she borrowed.",
+   "oneDay": "a vendor in a market in the capital borrows to restock before Christmas and owes back more than twice what she borrowed.",
    "contested": "Whether lending and extortion in the capital are run by the same groups today (2022 reporting says yes for some markets; 2026 data say half of extortion complaints point to independent groups, Barrier 4).",
-   "who": "The banks decide whom to lend to, at what rate, and what counts as collateral; Banhprovi decided its micro line would require a registered business; the state decides how hard usury is to report. Street lenders gain, and some are tied to organized crime. The smallest borrowers pay the highest price, often women running a stall or a pulpería.",
-   "nlb": "Nature: none. Luck: a relative who can lend, or a remittance that arrives the week the roof leaks. **People made it:** collateral rules, the formalization requirement, rate levels, and how safe it is to report a lender.",
+   "who": "Banks decide whom to lend to, at what rate, and what can back a loan; the government's development bank decided its small-business loans would require a registered business; the government decides how hard it is to report a lender who charges sky-high interest. Street lenders gain, and some are tied to organized crime. The smallest borrowers pay the highest price, often women running a stall or a corner store.",
+   "nlb": "Nature: none. Luck: a relative who can lend, or money from abroad that arrives the week the roof leaks. **People made it:** what can back a loan, the rule that a business must be registered, how high rates are, and how safe it is to report a lender.",
    "doing": "",
    "denver": "The same emergency costs one family a mortgage rate (7.11% for a 30-year fixed, week of 12 Nov 2026, Freddie Mac ✅) and another a credit-card rate (21.19%, Q3 2026, Federal Reserve G.19 ✅). Colorado capped payday loans at 36% APR in 2019 (Proposition 111), down from an average of about 129% in 2016 (CPR ✅). 63% of U.S. adults could cover a $400 emergency in cash (Federal Reserve SHED 2025 ✅, national).",
    "denverKeys": [
@@ -788,27 +788,27 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-teg"]={
    }
   }
  ],
- "cushionNotice": "Stack the rows. A Buen Samaritano family meets an illness, a slide or a death with almost nothing underneath: no contract, no IHSS, six in ten adults without an account, a house that cannot back a loan, credit at the street rate, and a safety net — remittances — that depends on another country's border. Most RJ families meet the same events with five or six safety nets they did not build and rarely see. That insulation is the fence we can't see from inside.",
+ "cushionNotice": "Put the rows together. When an illness, a landslide or a death hits a Buen Samaritano family, they have almost nothing underneath them: no contract, no Social Security, six in ten adults without a bank account, a house that can't back a loan, loans at the street rate, and a safety net (money from abroad) that depends on another country's border. What holds them up is people: family, neighbors, the parish, IS. Most RJ families face the same events with five or six safety nets they didn't build and rarely notice. That is one of the fences that is hard to see from the inside.",
  "fences": [
   {
-   "h": "Insulation",
-   "text": "Paid leave, health insurance, a bank account, water that is always on, a bus no one charges a tax to drive. These are invisible from inside, so another family's fall looks like a choice."
+   "h": "Insulation: protected without noticing",
+   "text": "Paid leave, health insurance, a bank account, water that's always on, a bus nobody has to pay a gang to drive. When you have always had these, they are invisible, so another family's fall can look like their choice."
   },
   {
-   "h": "Physical",
-   "text": "The group sleeps in a hotel with a mall across the street and rides a bus into the community each day. We meet people at the dump while handing them a meal — across a table, for a few minutes. We see Buen Samaritano by daylight, never in a night without water. Language is a wall too: 2024 writers leaned on translators and noticed how much was lost (C, both Honduras groups)."
+   "h": "Physical: where we are and how long",
+   "text": "The group sleeps in a hotel with a mall across the street and rides a bus into the community each day. We meet people at the dump while handing them a meal, across a table, for a few minutes. We see Buen Samaritano in daylight, never on a night without water. Language is a wall too: students in 2024 leaned on translators and noticed how much got lost."
   },
   {
-   "h": "Cognitive",
-   "text": "The dump sounds like the absence of work. It is a workplace with a price list, a hierarchy and long hours. We arrive knowing Honduras from headlines about gangs and caravans, so we read every street as dangerous and every family as about to leave. We don't know Mitch, the hillside migrations of the 1960s–70s, or that a quarter of the country's income is mailed home. The 2024 writing shows two more: **the rescue question** (*what are we going to do to fix this?*), which can keep you from listening until late in the week; and **the privilege comparison** (our tuition against a family's yearly income; a car repair paid on a card). The comparison is a door if it leads to structure (who built each safety net?) and a fence if it stops at guilt or gratitude."
+   "h": "What we don’t know",
+   "text": "*The dump* sounds like a place with no work. It is actually a workplace, with a price list, a pecking order and long hours. We arrive knowing Honduras from headlines about gangs and caravans, so we see every street as dangerous and every family as about to leave. We don't know about Hurricane Mitch, the families who moved onto the hillsides in the 1960s and 70s, or that a quarter of the country's income is sent home from abroad. Students in 2024 showed two more fences: **the rescue question** (*what are we going to do to fix this?*), which can keep you from listening until late in the week; and **the privilege comparison** (our tuition next to a family's yearly income; a car repair paid on a credit card). That comparison helps if it leads you to ask who built each safety net, and becomes a fence if it stops at guilt or gratitude."
   },
   {
-   "h": "Affective",
-   "text": "Disgust at the smell and the flies, which can slide into disgust at people. Pity — needing the trip to be sad — or they have so little but they are so happy.\" Fear: hearing about extortion produces it, and fear writes conclusions (everyone pays the gangs, they all want to leave). Keep apart what you saw, what you were told and by whom, and what you concluded. Smell and heat were the first wall 2024 writers named. **Joy as proof**: the welcome dances and soccer can turn into they're resilient, which closes the question of why people live beside the dump; one 2024 writer insisted the smiles did not erase the inequality. **Intrusiveness**: on home visits, a family's hardest story is sometimes told in front of the group, and you may feel you have walked into something that is not yours to hear."
+   "h": "What we feel",
+   "text": "Disgust at the smell and the flies, which can slide into disgust at people. Pity, which needs the trip to be sad, or the line *they have so little but they are so happy*. Fear: hearing about extortion makes us afraid, and fear jumps to conclusions (*everyone pays the gangs*, *they all want to leave*). Keep separate what you saw, what you were told and by whom, and what you concluded. Smell and heat were the first walls 2024 students named. **Seeing joy as proof**: the welcome dances and soccer can turn into *they're resilient*, which closes the question of why people live next to the dump; one 2024 student insisted the smiles did not erase the unfairness. **Feeling like an intruder**: on home visits, a family sometimes tells its hardest story in front of the group, and you may feel you've walked into something that isn't yours to hear."
   },
   {
-   "h": "Theological",
-   "text": "We arrive in a community named after the Good Samaritan and quietly cast ourselves as the Samaritan. In Luke 10, the one who stops is the outsider *the listener looks down on* — and the question Jesus ends with is who acted as neighbor, not who was helped. We're so blessed reads our comfort as God's favor and their hardship as its absence. It is natural to ask, on the dump, whether God is there. Keep that question open; don't answer it for the people who live there."
+   "h": "What we believe",
+   "text": "We arrive in a community named after the Good Samaritan and quietly cast ourselves as the Samaritan. But in Luke 10, the one who stops is the outsider *the listeners looked down on*, and Jesus ends by asking who acted as a neighbor, not who got helped. *We're so blessed* can turn our comfort into a sign of God's favor, and their hardship into a sign of its absence. On the dump, it is natural to ask whether God is there. Keep that question open, and don't answer it for the people who live there."
   }
  ],
  "voices": [
@@ -847,20 +847,20 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-teg"]={
   {
    "h": "Handle with care (adults first)",
    "items": [
-    "Extortion, gangs, deportation and absent parents are present in families students meet. **Never ask a family about them.** Structural questions go to IS staff.",
-    "Do not photograph people working at the dump, or inside homes, without explicit permission — and never as scenery.",
-    "The meal delivery at the dump is a moment of encounter, not a photo opportunity. Students serve and then listen; they don't film."
+    "Extortion, gangs, deportation and absent parents are part of life for some families you will meet. **Never ask a family about them.** Questions about causes go to IS staff.",
+    "Don't take photos of people working at the dump, or inside homes, without clear permission, and never as scenery.",
+    "Handing out meals at the dump is a moment of meeting someone, not a photo opportunity. Serve, then listen; don't film."
    ]
   },
   {
-   "h": "Framings that would be disrespectful or turn the trip into poverty tourism",
+   "h": "Ways of talking that disrespect people or turn the trip into poverty tourism",
    "items": [
-    "Scavengers, garbage people, living in trash. Say *recyclers*, *pickers* (*recicladores*, *pepenadores*), *people who work at the dump*.",
-    "Children as suffering. IS's and students' own accounts are of children who welcome visitors, dance and beat them at soccer.",
-    "they have so little but they are so happy (romanticizing) and why don't they just… (demonizing).",
-    "Treating every young man as a gang member or every family as about to migrate.",
-    "Partisan framing of Honduran politics (the 2009 crisis, current governments, the state of exception). State what was decided and what the figures show; take no side.",
-    "The structure decides everything — it erases the 60 scholars and the parents who keep children in school against the arithmetic."
+    "*Scavengers*, *garbage people*, *living in trash*. Say *recyclers*, *sorters* (*recicladores*, *pepenadores*), or *people who work at the dump*.",
+    "Seeing children only as suffering. IS's and students' own stories are of children who welcome visitors, dance, and beat them at soccer.",
+    "Saying *they have so little but they are so happy* (making poverty pretty) or asking *why don't they just…* (blaming).",
+    "Treating every young man as a gang member, or every family as about to leave.",
+    "Taking sides in Honduran politics (the 2009 crisis, current governments, the emergency measures). Say what was decided and what the numbers show; take no side.",
+    "Saying the system decides everything. That erases the 60 scholars and the parents who keep children in school even when the math says not to."
    ]
   }
  ],
@@ -871,55 +871,54 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-teg"]={
    "question": "The same thing happens to three families. Why does it cost them so differently?",
    "changes": "paid leave yes/no; health coverage; a bank account and savings; the loan rate available (bank 20%/yr, state micro line 22%/yr if registered, street lender ~20%/month); life insurance; whether a remittance arrives; whether the family holds a DNI and a title; who they can call.",
    "data": "every row of 2c — dump prices (2022 ⚠️), average labor income L10,356, informality 74.8%, IHSS ≈22% (66% of wage from day 4 for those covered), Findex 42% with an account, Hospital Escuela families buying their own supplies (2026); Denver $19.29 minimum wage, FAMLI 12 weeks at up to 90%, HFWA 48 hours, uninsured 5.9%, unbanked 4.2% / 12.3%, card APR 21.19% vs payday cap 36%, life insurance 31% vs 71%; day-laborer wage theft 62%.",
-   "notice": "the event is luck; the price is mostly built. The Denver day-labor family sits closer to the Buen Samaritano family than to the salaried one. The deported uncle shock exists only in one column — and in Denver it lands on the day-labor family too.",
-   "yourCall": "Which of your family's safety nets did you earn, and which were built around you? Which one could be built in Buen Samaritano, and who already has a hand on it?"
+   "notice": "The event is bad luck; what it costs is mostly decided by people. The Denver day-labor family is closer to the Buen Samaritano family than to the salaried family. And the shock of a deported uncle shows up in only one column here, but in Denver it can hit the day-labor family too.",
+   "yourCall": "Which of your family's safety nets did you earn, and which were built around you? Which one could be built in Buen Samaritano, and who is already working on it?"
   },
   {
    "key": "B",
    "title": "What a scholarship changes",
-   "question": "Why does a family earning by the pound pull a child out of school at 13 — and what does a scholarship actually buy?",
-   "changes": "number of children of school age; the child's age (7 vs 13 vs 16); what the dump pays per pound; how many pounds a teenager could sort in a day; the yearly cost of school (tuition, uniform, shoes, supplies, bus fare); whether a scholarship covers it; whether a remittance arrives.",
-   "notice": "once a child can earn, school costs twice — the fees and the lost income. A scholarship that pays the fees but not the lost income may not be enough; IS's family support line exists for that reason. Sixty out of 920 is also a number.",
+   "question": "Why does a family paid by the pound pull a child out of school at 13, and what does a scholarship actually buy?",
+   "changes": "How many school-age children there are; the child's age (7, 13 or 16); what the dump pays per pound; how many pounds a teenager could sort in a day; what school costs in a year (fees, uniform, shoes, supplies, bus fare); whether a scholarship covers it; whether money from abroad arrives.",
+   "notice": "Once a child can earn, school costs twice: the fees and the lost income. A scholarship that pays the fees but not the lost income may not be enough, which is why IS also supports families. And 60 out of 920 is a number too.",
    "yourCall": "If you could fund 60 more scholarships or a recycling cooperative that raised every picker's price by half, which would you choose — and who should decide?",
-   "denverRun": "set the costs to a Denver family's: club sport ($1,016 a year on average, Project Play 2024) and the four-year credential gap for low-income graduates (28.6%). Who pays for the ladder here?"
+   "denverRun": "set the costs to a Denver family's: club sports ($1,016 a year on average, Aspen Institute 2024) and the gap for graduates from low-income families (only 28.6% finish a degree or certificate in four years). Who pays for the ladder here?"
   },
   {
    "key": "C",
    "title": "The price of a pound",
    "question": "How many pounds of what you threw away this week would it take to buy a day's food?",
-   "changes": "material (cardboard, plastic, aluminum); price per pound; hours worked; whether a second buyer shows up; whether the city separates recyclables before they reach the dump.",
+   "changes": "The material (cardboard, plastic, aluminum); the price per pound; hours worked; whether a second buyer shows up; whether the city separates recycling before it reaches the dump.",
    "data": "cardboard L0.20, plastic L1–2, metal L5/lb (≈60 cans/lb) (2022 ⚠️); 15 lb of cardboard = one L3 egg; a day at the smallest-firm minimum wage ≈ L443 (our arithmetic, L13,292.06 ÷ 30) = about 2,200 lb of cardboard, ~300 lb of plastic or ~90 lb of aluminum; 900 t of waste a day; 5.44 t of recyclables picked a day. Second price list, one step up the chain: cardboard L0.50–1, plastic bottles L3/lb at Tegucigalpa collection centers (2023 ⚠️). Plastic's national price halved 2022–26 (⚠️).",
-   "notice": "aluminum pays 25 times cardboard but is the scarcest; the buyer, not the picker, knows the resale price; a citywide separation program would change who earns.",
-   "yourCall": "If the city builds the new engineered landfill and closes the open dump, what happens to the people who work there — and who should have been asked?",
+   "notice": "Aluminum pays 25 times as much as cardboard but is the hardest to find. The buyer, not the sorter, knows the resale price. A citywide recycling program would change who earns.",
+   "yourCall": "If the city builds its new landfill and closes the open dump, what happens to the people who work there, and who should have been asked?",
    "denverRun": "look up who sorts Denver's recycling and what the job pays. Who earns from what you throw away here?"
   },
   {
    "key": "D",
    "title": "Water every twelve days",
    "question": "How do you plan a family's week when water comes every twelve days?",
-   "changes": "family size; barrels owned; days between deliveries (5, 7, 9, 12); whether your street is up the hill or below; whether you buy a private tanker load; what the water is for (drinking, cooking, laundry, washing, toilet).",
+   "changes": "Family size; how many barrels you own; days between deliveries (5, 7, 9 or 12); whether your street is up the hill or below; whether you buy a load from a private water truck; what the water is for (drinking, cooking, laundry, washing, the toilet).",
    "data": "cycles up to 12 days (Sept 2026); reservoirs ~24%; 40% lost to leaks; demand 250,000 vs production 181,000 m³/day; private loads L1,200–2,000 (2026 ⚠️); free municipal trucks; high areas served last.",
-   "notice": "the hill decides first; money decides second. Laundry and bathing are the first things cut, which is why detergent is among what the group delivers.",
-   "yourCall": "Fixing the leaks would recover more water than a new reservoir. Why does the city run trucks instead — and what would you fund?",
-   "denverRun": "Denver Water's lead-line program (36,000+ replaced, no direct cost to owners). Who decided that was worth $670 million?"
+   "notice": "The hill decides first; money decides second. Laundry and baths get cut first, which is why detergent is one of the things the group delivers.",
+   "yourCall": "Fixing the leaks would save more water than building a new reservoir. Why does the city send trucks instead, and what would you pay for?",
+   "denverRun": "Denver Water's lead-pipe program (more than 36,000 replaced, at no direct cost to owners). Who decided that was worth $670 million?"
   },
   {
    "key": "E",
-   "title": "Fix the roof or restock the pulpería",
-   "question": "A family needs L5,000 this month — to fix a leaking tin roof before the rains, or to restock a corner store before Christmas. Where can it get the money, and what will it cost?",
+   "title": "Fix the roof or restock the corner store",
+   "question": "A family needs L5,000 this month to fix a leaking tin roof before the rains, or to restock a corner store before Christmas. Where can they get the money, and what will it cost?",
    "changes": "DNI yes/no; title to the lot yes/no; a registered business yes/no; provable income (IHSS, a contract) yes/no; a relative abroad who can send money; membership in a cooperative; a war-tax payment due the same week (state it as a cost; never as a story).",
    "data": "bank loans up to L500,000 at 20.11% a year (June 2026 ✅); Banhprovi MyPE+ 22% a year, registered businesses only (2025 ✅); street lenders about 20% a month, collected daily, L100,000 repaid as L220,000 (2022 ⚠️); 18% of adults save in an account (Findex 2025 ✅); lot legalization L50,000–100,000 (2026 ✅); DNI replacement L200 (✅); 89 supervised cooperatives (CNBS 2024 ✅).",
-   "notice": "the same L5,000 costs a family with papers and a title about L1,000 over a year at the bank rate, and costs a family without them about L1,000 every month at the street rate *(our arithmetic, simple interest)*. The lowest-income borrower pays the highest price, and the collector comes to her counter every day, sometimes beside the one who collects the war tax.",
-   "yourCall": "Which single paper would change this family's rate the most, and whose rule is it to change: the bank's, the city's, or the state's?",
-   "denverRun": "the same emergency in Denver with a credit card (21.19%), a 36%-capped loan, borrowing against a house (the 30-year mortgage rate was 7.11%), or a family member. Who in Denver can't use the cheapest one?"
+   "notice": "The same L5,000 costs a family with papers and a title about L1,000 over a whole year at the bank's rate, and costs a family without them about L1,000 every month at the street rate *(our arithmetic, simple interest)*. Borrowers with the least money pay the highest price, and the collector comes to her counter every day, sometimes right next to the one who collects the war tax.",
+   "yourCall": "Which single paper would lower this family's rate the most, and whose rule is it to change: the bank's, the city's, or the national government's?",
+   "denverRun": "the same emergency in Denver with a credit card (21.19%), a loan capped at 36%, borrowing against a house (a 30-year home loan was 7.11%), or a family member. Who in Denver can't use the cheapest option?"
   }
  ],
  "theology": {
   "readings": [
-   "**Luke 10:25–37, the Good Samaritan.** The community carries its name. Read it slowly before the trip: a lawyer asks who is my neighbor? and Jesus answers with a story in which the despised outsider is the one who stops. He ends with a different question — who *became* a neighbor. Students arrive at Buen Samaritano and are tempted to cast themselves as the Samaritan. The text resists that.",
-   "Stands on its own without the course."
+   "**Luke 10:25–37, the Good Samaritan.** The community is named after it. Read it slowly before the trip. A lawyer asks Jesus *who is my neighbor?* Jesus answers with a story in which the outsider everyone looked down on is the one who stops to help. Then he ends with a different question: who *became* a neighbor. When you arrive at Buen Samaritano you may be tempted to see yourself as the Samaritan. The story pushes back on that."
   ],
-  "question": "The people who work at the dump were here before I came and will be here after I leave. When I hand someone a meal and get back on the bus, which character in Luke 10 am I — and what would it take to become a neighbor rather than a visitor?"
+  "question": "The people who work at the dump were here before I came and will be here after I leave. When I hand someone a meal and get back on the bus, which character in Luke 10 am I, and what would it take to become a neighbor instead of a visitor?"
  },
  "sources": [
   {
