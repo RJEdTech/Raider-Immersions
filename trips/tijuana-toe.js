@@ -537,7 +537,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-toe"]={
   {
    "label": "Paid leave: sick, injured, new baby",
    "there": {
-    "text": "Formal workers: 12 weeks of paid maternity leave and 5 paid days for fathers under Mexico's Federal Labor Law (articles 170 and 132), and Social Security sick pay at 60% of wages from the fourth day of illness (Social Security Law, articles 96 and 98). Informal workers: none.",
+    "text": "Formal workers: 12 weeks of paid maternity leave and 5 paid days for fathers under Mexico's Federal Labor Law (articles 170 and 132), and Social Security sick pay at 60% of wages from the fourth day of illness (Social Security Law, articles 97–98). Informal workers: none.",
     "mark": "care",
     "keys": []
    },

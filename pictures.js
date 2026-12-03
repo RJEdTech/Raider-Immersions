@@ -222,14 +222,14 @@ P['tijuana-toe']={
    say:'These are the legal, formal lenders. Only 15.1% of adults borrow from one.'}]
 };
 P['tijuana-doc']={
- 1:[{b:'The paycheck and the basket',k:'bar',t:'One month in Tijuana, in pesos',u:'',s:['n1','n3'],
+ 1:[{b:'The paycheck and the cost of living',k:'bar',t:'One month in Tijuana, in pesos',u:'',s:['n1','n3'],
    rows:[['Full-time pay at the border minimum wage (our arithmetic)',13400],['What a household of four needs to reach the poverty line',19372,'x']],
    say:'One full-time legal wage covers the line for about 2.7 people.'}],
  2:[{b:'Work with no safety net',k:'bar',t:'Tijuana workers who are jobless, short of hours, or working full weeks for a minimum wage or less',u:'%',s:['n5'],
    rows:[['Mid-2025',33.7],['Early 2026',43.0,'x']],
    say:'Tijuana has fewer informal jobs than most Mexican cities. The formal ones are getting harder to live on.'}],
- 3:[{b:'The lot and the title',k:'dots',t:'Tijuana’s 957 colonias',u:'%',s:['n2'],w:'Eight in ten',
-   rows:[['Never formally received by the city (about eight in ten)',80,'x']],
+ 3:[{b:'The lot and the title',k:'dots',t:'Tijuana’s 957 neighborhoods (colonias)',u:'%',s:['n2'],w:'Eight in ten',
+   rows:[['Never officially accepted by the city (about eight in ten)',80,'x']],
    say:'Those areas are harder to serve with garbage trucks and paving. A title costs about 6,000 pesos.'}],
  4:[{b:'Water in, water out',k:'bar',t:'Sewage, in millions of gallons a day',u:'',s:['n0','n1'],
    rows:[['What the repaired Mexican plant can treat',18],['What was flowing toward the U.S. in late 2025 (at least)',35,'x']],
@@ -242,7 +242,7 @@ P['tijuana-doc']={
    say:'The app has ended. Today asylum is not available at the southern border at all.'}]
 };
 Object.assign(P['tijuana-doc'],{
- 7:[{b:'Care that depends on your job',k:'bar',t:'Share of your wage paid while you are sick',u:'%',s:['n0','n2'],
+ 7:[{b:'Health care that depends on your job',k:'bar',t:'Share of your wage paid while you are sick',u:'%',s:['n0','n2'],
    rows:[['Hurt on the job, enrolled in social security',100],['Ill, enrolled in social security (from the fourth day)',60],['Any illness, working informally',0,'x']],
    say:'The same flu. What it costs depends on whether your job is on the books.'}],
  11:[{b:'What a loan costs',k:'bar',t:'What a loan costs for a year',u:'%',s:['n0','n1','n3','d'],
