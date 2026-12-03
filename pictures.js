@@ -15,10 +15,10 @@ P.memphis={
  3:[{b:'The district line',k:'bar',t:'Students lost in ten years',u:'%',s:['n1'],
    rows:[['Memphis-Shelby County Schools',9,'x'],['Tennessee as a whole',2.5]],
    say:'Fewer students means less money for the same old buildings.'}],
- 6:[{b:'A wage with no floor',k:'bar',lead:1,t:'The lowest legal pay for one hour of work',u:'$',pre:1,s:['n0','n1','d'],
+ 6:[{b:'Pay with no safety net',k:'bar',lead:1,t:'The lowest legal pay for one hour of work',u:'$',pre:1,s:['n0','n1','d'],
    rows:[['Memphis (the city is not allowed to set its own)',7.25,'x'],['Colorado',15.16,'h'],['Denver',19.29,'h']],
    say:'Same country, same hour of work. The difference is who is allowed to decide.'},
-  {b:'A wage with no floor',k:'dots',t:'Living below the poverty line',u:'%',s:['n7','d'],
+  {b:'Pay with no safety net',k:'dots',t:'Living below the poverty line',u:'%',s:['n7','d'],
    rows:[['Memphis children',38.8,'x'],['Everyone in Memphis',24.0],['Everyone in Denver',11.2,'h']],
    say:'Each dot is one person out of 100.'}],
  8:[{b:'Starting over',k:'bar',t:'Refugees expected in a year',u:'',s:['n0','n1'],
@@ -363,10 +363,10 @@ add('memphis',1,{b:'The eviction docket',k:'bar',t:'Eviction cases filed in cour
    s:['n0',{t:'Axios Denver, 29 Jul 2026 (figures from Denver’s Department of Housing Stability)',u:'https://www.axios.com/local/denver/2026/07/29/eviction-assistance-grows-after-near-record-filings',mark:'ok',v:[15953]}],
    rows:[['Shelby County (Memphis)',27658,'x'],['Denver',15953,'h']],
    say:'Denver’s number is near its own record. The two places are different sizes, so read these as two dockets, not a ranking.'});
-add('memphis',6,{b:'A wage with no floor',k:'bar',t:'People with no health insurance',u:'%',s:['n4','d'],
+add('memphis',6,{b:'Pay with no safety net',k:'bar',t:'People with no health insurance',u:'%',s:['n4','d'],
    rows:[['Tennessee',9.7,'x'],['United States',8.2,'u'],['Colorado',5.9,'h']],
    say:'Tennessee is one of 10 states that have not expanded Medicaid.'});
-add('memphis',6,{b:'A wage with no floor',k:'bar',t:'Median household income',u:'$',pre:1,s:['n7','d'],
+add('memphis',6,{b:'Pay with no safety net',k:'bar',t:'Median household income',u:'$',pre:1,s:['n7','d'],
    rows:[['Memphis',52679,'x'],['Denver',94718,'h']],
    say:'Half of households earn less than this, half earn more.'});
 add('peru',8,{b:'Who speaks',k:'dots',t:'Living in two languages',u:'%',s:['n0','m:D-LANGUAGE'],

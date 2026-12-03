@@ -57,10 +57,10 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
    ]
   }
  ],
- "web": "These barriers land on the same people at once. One mother of two in South Memphis: works full-time at about $14 an hour, which puts her just over TennCare's line for a parent ($2,277 a month for a family of three) *(our arithmetic: 14 × 40 × 52 ÷ 12 ≈ $2,427)*, and too short of money to buy insurance; she has no paid sick days; her apartment complex files evictions on a schedule; her car needs a repair and the lender down the street is licensed to charge up to 279.5% a year; her child's school is on a closure list; the air outside the school has a permit and an appeal pending. No one barrier decided her life. Together they set the price.",
+ "web": "All of these barriers land on the same people at once. Picture one mother of two in South Memphis. She works full time at about $14 an hour, which puts her just over the income limit for TennCare for a parent ($2,277 a month for a family of three) *(our arithmetic: 14 × 40 × 52 ÷ 12 ≈ $2,427)*, but she can't afford to buy insurance. She has no paid sick days. Her apartment complex files evictions on a schedule. Her car needs a repair, and the lender down the street is licensed to charge up to 279.5% a year. Her child's school is on a closure list. The air outside the school has a permit, and an appeal is pending. No single barrier decided her life. All of them together did.",
  "barriers": [
   {
-   "title": "The eviction docket — renting in a filing city",
+   "title": "The eviction docket: renting where landlords file all the time",
    "numbers": [
     {
      "text": "27,658 eviction filings in Shelby County in 2025.",
@@ -93,18 +93,18 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
      "note": ""
     }
    ],
-   "plain": "In Shelby County, eviction is not a rare event at the end of a long crisis. It is a routine business practice for some large landlords, who file against tenants many times a year — often as a way to collect rent and fees.",
+   "plain": "In Shelby County, an eviction case is not a rare event at the end of a long crisis. Some big landlords file eviction cases against tenants many times a year, as a routine way to collect rent and late fees.",
    "chain": [
-    "Large apartment complexes are bought by out-of-state companies",
-    "some file eviction cases routinely, whenever rent is late",
-    "a filing is public and follows the tenant into future rental applications, whether or not they are evicted",
-    "tax incentives (PILOTs) help some of the same complexes"
+    "Out-of-state companies buy large apartment complexes",
+    "some file an eviction case whenever rent is late",
+    "the filing is public, and it follows the tenant to every future rental application, even if they were never evicted",
+    "some of the same complexes get tax breaks from the county (called PILOTs: payments in lieu of taxes)"
    ],
    "oneDay": "a mother is a week late after a cut in hours; by the end of the month her name is on a court docket, and the next landlord who screens her will see it.",
    "contested": "How many filings end in an actual move-out — a filing is not an eviction, and a trade-press post claims one in three ends without the landlord getting possession (⚠️ unvetted). Landlords' side: high late-payment rates and thin margins in older stock are real; ask Serve901 or a housing speaker how small local landlords see it.",
-   "who": "Filing is cheap and legal; repeat filing lets a landlord collect late fees and court costs. Owners and their investors gain predictable collections. The county's PILOT board decided which complexes get tax breaks — and, until MLK50 compared the lists, no one had to look at the overlap. Tenants pay in fees, in records, and in moves.",
-   "nlb": "Nature: none. Luck: a cut in hours, a sick child, a car repair. **People made it:** how cheap filing is, what screening companies report, which properties get tax breaks, and whether anyone tracks the overlap.",
-   "doing": "MLK50: Justice Through Journalism publishes the filers' names and the data; Memphis Area Legal Services represents tenants; a Shelby County judge runs an eviction-education program. Families double up with relatives to avoid the record.",
+   "who": "Filing is cheap and legal, and filing again and again lets a landlord collect late fees and court costs. Owners and their investors get steady payments. The county board that grants tax breaks decided which complexes get them, and until the news site MLK50 compared the two lists, no one had to notice the overlap. Tenants pay in fees, in records and in moves.",
+   "nlb": "Nature: none. Luck: a cut in hours, a sick child, a car repair. **People made it:** how cheap filing is, what tenant-screening companies report, which buildings get tax breaks, and whether anyone tracks the overlap.",
+   "doing": "MLK50: Justice Through Journalism publishes the names of the landlords who file and the data behind them; Memphis Area Legal Services gives tenants free lawyers; a Shelby County judge runs a program teaching tenants about eviction. Families move in with relatives to avoid getting a record.",
    "denver": "About 49% of Colorado renter households are cost-burdened, and Denver-metro median rent was about $1,874/month, 31.9% of renter income.",
    "denverKeys": [
     "D-HOUSING"
@@ -112,7 +112,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
    "mirrorQ": "If your family were a week late on rent, what would happen first — a phone call, or a court filing? Who decided that?"
   },
   {
-   "title": "No bed tonight — shelter, day services, and the camping felony",
+   "title": "No bed tonight: shelters, day centers, and the law against sleeping outside",
    "numbers": [
     {
      "text": "2022: Tennessee became the first state to make camping on public land a **Class E felony** — up to six years in prison and a $3,000 fine — expanding a 2012 ban on state property that was raised to a felony in 2020.",
@@ -133,19 +133,19 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
      "note": ""
     }
    ],
-   "plain": "When someone loses housing in Memphis, the help that exists is mostly run by churches and nonprofits — day centers, rotating congregational shelters, street meals. If they sleep outside on public land, Tennessee law can treat it as a felony.",
+   "plain": "When someone loses their home in Memphis, most of the help comes from churches and nonprofits: day centers, church shelters that rotate from congregation to congregation, and meals on the street. If a person sleeps outside on public land, Tennessee law can treat it as a felony, a serious crime.",
    "chain": [
-    "Eviction or job loss (Barriers 1 and 6)",
-    "shelters fill",
+    "An eviction or a lost job (Barriers 1 and 6)",
+    "shelters fill up",
     "people sleep outside",
-    "Tennessee makes camping on public land a felony (2022)",
-    "a felony record makes jobs and housing harder to get"
+    "since 2022 Tennessee has made camping on public land a felony",
+    "a felony record makes it harder to get a job or an apartment"
    ],
    "oneDay": "a man who sleeps in a park is told to move; if he is charged, the record follows him to every job application.",
    "contested": "Whether camping bans move people into shelter or just out of sight; supporters argue they push people toward services and keep public space usable. Both claims need data that has not been published for Memphis.",
-   "who": "The Tennessee General Assembly, by statute. Neighbors and businesses who want parks and underpasses cleared gain a tool. People without housing pay — and so do the congregations that end up running the beds.",
-   "nlb": "Nature: Memphis summers and winters make sleeping outside dangerous. Luck: whether a bed is open tonight. **People made it:** the law, the shelter count, and the choice to fund shelter through volunteers.",
-   "doing": "Manna House offers showers, coffee and clothes; Room in the Inn congregations host guests overnight; the Urban Bicycle Food Ministry has delivered meals by bicycle twice a week for years. CAFTH runs a housing-first model and reported that 96% of people placed in permanent supportive housing stayed (*Memphis Flyer*, 2020 ✅ ⚠️ old).",
+   "who": "The Tennessee legislature, by law. Neighbors and businesses who want parks and underpasses cleared gain a tool. People without homes pay, and so do the congregations that end up running the beds.",
+   "nlb": "Nature: Memphis summers and winters make sleeping outside dangerous. Luck: whether a bed is open tonight. **People made it:** the law, the number of shelter beds, and the choice to run shelters on volunteers.",
+   "doing": "Manna House offers showers, coffee and clothes; Room in the Inn congregations host guests overnight; the Urban Bicycle Food Ministry has brought meals by bicycle twice a week for years. CAFTH places people straight into permanent housing with support, and reported that 96% of people it placed stayed housed (*Memphis Flyer*, 2020 ✅ ⚠️ older).",
    "denver": "The Jan 2026 Point-in-Time count found 6,411 people without housing in Denver, 518 of them unsheltered; MDHI's full-year data counted 35,601 across the metro, more than three times the one-night count. — MDHI via Denver7 and *Colorado Politics*, May 2026. ✅ / ⚠️ (reporting year). Denver also bans urban camping by city ordinance rather than state felony.",
    "denverKeys": [
     "D-HOUSING"
@@ -153,7 +153,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
    "mirrorQ": "Where does a person in Denver go at 9 p.m. with nowhere to sleep — and who decided whether that's a crime?"
   },
   {
-   "title": "The district line — who leaves, and who keeps the buildings",
+   "title": "The district line: who leaves, and who keeps the old buildings",
    "numbers": [
     {
      "text": "Tennessee lets a municipality with at least 1,500 students leave a district **without the approval of the district it leaves behind** — ranked among the most permissive of 30 states that allow secession.",
@@ -198,19 +198,19 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
      "note": ""
     }
    ],
-   "plain": "In 2013 the Memphis city schools merged with the county schools. Within a year, six suburbs — mostly white and more affluent — left to form their own districts, as Tennessee law allowed. The Memphis district kept the oldest buildings, the lowest-income students and the repair bill.",
+   "plain": "In 2013 the Memphis city schools merged with the county schools. Within a year, six suburbs, mostly white and wealthier, left to start their own school districts, as a change in Tennessee law allowed. The Memphis district kept the oldest buildings, the students from families with the lowest incomes, and the repair bill.",
    "chain": [
-    "Memphis City Schools gives up its charter (2010–11) and merges with Shelby County Schools (2013)",
-    "the legislature changes state law so towns can form their own districts",
+    "Memphis City Schools gives up its charter (2010–11) and merges with the county schools (2013)",
+    "the state legislature changes the law so towns can form their own districts",
     "Arlington, Bartlett, Collierville, Germantown, Lakeland and Millington leave (2014)",
-    "Memphis-Shelby County Schools (MSCS) keeps the city's aging buildings",
-    "enrollment falls, and state money follows enrollment",
-    "closures land in the oldest neighborhoods"
+    "the merged district (MSCS) keeps the city's aging buildings",
+    "enrollment drops, and state money follows the number of students",
+    "school closures land in the oldest neighborhoods"
    ],
    "oneDay": "a South Memphis elementary absorbs another school's students after a library ceiling collapses; two years later, a closure list is drawn up.",
    "contested": "Supporters of the municipal districts argue for local control and smaller districts; EdBuild argues secession concentrates poverty. Supporters of state oversight cite results; opponents cite local democracy. Describe both; take neither.",
-   "who": "The Tennessee General Assembly wrote the rule that lets towns leave. Families in the six towns gained districts drawn around their tax base. MSCS families pay in buildings, closures and longer rides. *Nobody — a budget that never had to grow* fits the repair bill: no one decided to let the roofs fail.",
-   "nlb": "Nature: none. Luck: which side of a municipal line your house is on. **People made it:** the secession law, county capital budgets, state formulas tied to enrollment.",
+   "who": "The Tennessee legislature wrote the rule that lets towns leave. Families in the six towns gained districts drawn around their tax money. MSCS families pay with old buildings, closures and longer bus rides. For the repair bill, *nobody; a budget that never had to grow* is a fair answer: no one decided to let the roofs fail.",
+   "nlb": "Nature: none. Luck: which side of a town line your house is on. **People made it:** the law letting towns leave, the county's building budget, and state funding tied to enrollment.",
    "doing": "Parents organize to keep community schools open; MSCS teachers stay in priority schools with retention bonuses; churches and nonprofits run tutoring and after-school programs; Junior Achievement BizTown brings MSCS fifth-graders to run a simulated economy (RJ students help).",
    "denver": "Denver families may choose schools outside their zone, but transport limits who can use the choice; RTD youth fares are free. ⚠️ Denver had its own fight over a district line: after the Supreme Court's *Keyes v. School District No. 1* (1973) ordered Denver to desegregate, Colorado voters passed the Poundstone Amendment (1974), which made it far harder for Denver to annex suburban land.",
    "denverKeys": [
@@ -219,7 +219,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
    "mirrorQ": "Which district line runs closest to your house, and what would your school be like if your town had stayed on the other side of it?"
   },
   {
-   "title": "Water underneath, air above — the aquifer and South Memphis industry",
+   "title": "Water underneath, air above: the aquifer and South Memphis industry",
    "numbers": [
     {
      "text": "The Memphis Sand Aquifer is Shelby County's primary water supply; most water pumped is over 2,000 years old; 36 suspected and 6 known breaches in its protective clay.",
@@ -258,17 +258,17 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
      "note": ""
     }
    ],
-   "plain": "Memphis drinks some of the best water of any American city — pumped from deep sand, much of it more than 2,000 years old. But the clay that protects it has holes, and the neighborhoods above the holes are also where the city has put its refinery, its power plants and now the world's largest AI supercomputer.",
+   "plain": "Memphis drinks some of the best water of any U.S. city, pumped from deep sand underground (the aquifer), much of it more than 2,000 years old. But the clay layer that protects it has holes, and the neighborhoods above those holes are also where the city has put its oil refinery, its power plants, and now the world's largest AI supercomputer.",
    "chain": [
-    "Industry clustered in South and Southwest Memphis for a century (a refinery, steel, power plants)",
-    "pipelines, turbines and plants seek permits where land is industrial and resistance is expected to be low",
-    "a pipeline company calls a Black neighborhood the path of least resistance (2021)",
-    "xAI runs dozens of gas turbines to power Colossus before a permit covers them (2024–25)"
+    "For a century, industry has clustered in South and Southwest Memphis (a refinery, steel, power plants)",
+    "pipelines and plants look for permits where land is zoned industrial and people are expected to push back the least",
+    "in 2021 a pipeline company called a Black neighborhood the path of least resistance",
+    "in 2024–25 the company xAI ran dozens of gas turbines to power its supercomputer (Colossus) before it had a permit for them"
    ],
-   "oneDay": "a child at a school near the corridor breathes air under a Code Orange alert the day after the turbines' permit is approved; her family's tap water comes from a wellfield a pipeline was routed through.",
+   "oneDay": "a child at a school near the industrial area breathes air under an unhealthy-air alert the day after the turbines get their permit; her family's tap water comes from the wells a pipeline was planned to run through.",
    "contested": "Whether Colossus's jobs and tax revenue outweigh its air and water costs is a live public argument in Memphis. Present it as one: the Chamber, the mayor and xAI on one side; MCAP, Young, Gifted & Green, the NAACP and SELC on the other; residents on both. What the aquifer can sustain long-term (recharge is poorly understood, per CAESER).",
-   "who": "Permits are decided by the Shelby County Health Department and the Memphis and Shelby County Air Pollution Control Board, under EPA rules; siting follows zoning decided decades ago. The company and the region's economic-development leaders gain a marquee project; MLGW and TVA gain a large customer. Neighbors in South and Southwest Memphis carry the air.",
-   "nlb": "Nature: the aquifer itself — a gift. Luck: where the clay happens to be thin. **People made it:** where industry is zoned, where pipelines may run, what a temporary turbine needs, and whose objections are expected.",
+   "who": "Permits are decided by the Shelby County Health Department and a county air pollution board, under EPA rules; where industry can go was decided by zoning decades ago. The company and the region's business leaders gain a famous project, and the local and regional power companies (MLGW and TVA) gain a big customer. Neighbors in South and Southwest Memphis breathe the air.",
+   "nlb": "Nature: the aquifer itself, a gift. Luck: where the protective clay happens to be thin. **People made it:** where industry is zoned, where pipelines may run, what a temporary turbine needs, and whose objections are expected.",
    "doing": "**Memphis Community Against the Pipeline** (founded Oct 2020 in Boxtown, led by Justin J. Pearson, now a state representative) stopped Byhalia; it continues as **Memphis Community Against Pollution** (KeShaun Pearson, director). **Protect Our Aquifer** won wellhead and setback rules; **Young, Gifted & Green** organizes youth on air quality; **CAESER** at the University of Memphis maps the breaches. Students meet Protect Our Aquifer.",
    "denver": "Denver's lead service lines are the water mirror: an estimated 60,000–64,000 remain, more than 36,000 replaced since 2020 at no direct cost to customers, in a roughly $670 million program. — Denver Water, *Year in Review* 2025 ✅; Inside Climate News ⚠️. The air mirror is the industrial corridor along I-70 — Globeville, Elyria-Swansea and the Suncor refinery in Commerce City.",
    "denverKeys": [
@@ -298,12 +298,12 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
      "note": "No numbers given; the study is unnamed."
     }
    ],
-   "plain": "Many of the neighborhoods students pass through were built by Black Memphians who owned their homes and businesses — and then graded, bypassed and disinvested by lenders and governments. What looks like a poor neighborhood is often a neighborhood whose value was taken out by decision.",
+   "plain": "Many of the neighborhoods you will pass through were built by Black Memphians who owned their homes and businesses. Then lenders and governments graded those neighborhoods as risky, ran highways around or through them, and stopped investing in them. A neighborhood that looks run-down is often one whose value was taken out by decisions.",
    "chain": [],
    "contested": "Economic historians (e.g., Fishback and co-authors, NBER 2020 / *Journal of Economic History* 2023) argue HOLC maps mostly **recorded** existing segregation and lending patterns rather than creating them; others argue the maps entrenched them. Both views agree the patterns were built. Teach the debate honestly: the map may be a symptom, but the lending was a decision.",
-   "who": "Lenders, appraisers and federal agencies decided where credit went; white suburban buyers gained subsidized mortgages and rising home values. Black homeowners paid twice — in credit they couldn't get, and in value their homes never gained.",
+   "who": "Lenders, home appraisers and federal agencies decided where loans went. White buyers in the suburbs got government-backed home loans and rising home values. Black homeowners paid twice: in loans they couldn't get, and in value their homes never gained.",
    "nlb": "Nature: none. Luck: none. **People made it: all of it — and well documented.**",
-   "doing": "Orange Mound residents and alumni keep Melrose High's identity alive across cities; the city is pursuing National Register status and an **ABODE** affordable-house demonstration project with Self+Tucker Architects, a Black-owned Memphis firm (✅ survey; ⚠️ firm ownership). The Stax Museum and Stax Music Academy anchor Soulsville (⚠️). The Four Way has fed Soulsville for decades (⚠️).",
+   "doing": "Orange Mound residents and graduates keep Melrose High's pride alive in cities across the country; the city is pursuing National Register status for the neighborhood, and an affordable-house demonstration project (ABODE) with Self+Tucker Architects, a Black-owned Memphis firm (✅ survey; ⚠️ firm ownership). The Stax Museum and Stax Music Academy anchor Soulsville (⚠️). The Four Way has fed Soulsville for decades (⚠️).",
    "denver": "Denver was mapped by HOLC too, and the neighborhoods graded worst — including parts of Five Points, Globeville and Elyria-Swansea — are among those later cut by I-70 and I-25.",
    "denverKeys": [
     "D-HOMEINS",
@@ -312,7 +312,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
    "mirrorQ": "Find your own street on Denver's 1938 map. What grade did it get, and who could buy a house there then?"
   },
   {
-   "title": "A wage with no floor — work, health care and leave decided in Nashville",
+   "title": "Pay with no safety net: wages, health care and leave decided in Nashville",
    "numbers": [
     {
      "text": "Tennessee has no state minimum wage; the federal $7.25/hour applies.",
@@ -363,18 +363,18 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
      "note": "Full-time at $7.25 ≈ $15,080 a year *(our arithmetic: 7.25 × 2,080)*."
     }
    ],
-   "plain": "Tennessee has no state minimum wage, so the federal $7.25 is the floor. The state did not expand Medicaid, so many working adults earn too much for TennCare and too little to buy insurance. There is no state paid sick or family leave. A job here can be full-time and still leave a family one illness from losing housing.",
+   "plain": "Tennessee has no state minimum wage, so the federal minimum of $7.25 an hour is the lowest legal pay. The state chose not to expand Medicaid, so many working adults earn too much for TennCare (Tennessee's Medicaid) and too little to buy insurance. There is no state paid sick leave or family leave. A full-time job here can still leave a family one illness away from losing their home.",
    "chain": [
-    "State decisions in Nashville (no state minimum, no Medicaid expansion, no paid-leave law)",
-    "a warehouse, retail or care job pays above $7.25 but carries few safety nets",
-    "a sick day is an unpaid day; an ER visit is a bill",
-    "late rent",
-    "a filing (Barrier 1)"
+    "Decisions made in Nashville, the state capital (no state minimum wage, no Medicaid expansion, no paid-leave law)",
+    "a warehouse, store or caregiving job pays more than $7.25 but comes with few safety nets",
+    "a sick day is an unpaid day; an emergency room visit is a bill",
+    "rent is late",
+    "and an eviction filing follows (Barrier 1)"
    ],
    "oneDay": "a worker who did everything right is a week behind because she stayed home with a feverish child.",
    "contested": "Supporters of Tennessee's choices argue low costs and no state income tax attract employers (FedEx, logistics); opponents argue the cost moves to families and hospitals. Present the trade, not a verdict.",
-   "who": "The General Assembly and the governor, in writing. Employers gain lower labor costs; taxpayers avoid the state share of expansion. Workers pay in unpaid sick days and medical debt; hospitals absorb uncompensated care.",
-   "nlb": "Nature: illness. Luck: which employer hires you. **People made it:** the wage floor, the coverage rules, the leave rules.",
+   "who": "The Tennessee legislature and the governor, in writing. Employers pay less for labor; taxpayers avoid the state's share of Medicaid expansion. Workers pay with unpaid sick days and medical debt; hospitals absorb care no one pays for.",
+   "nlb": "Nature: illness. Luck: which employer hires you. **People made it:** the minimum wage, who gets health coverage, and the leave rules.",
    "doing": "Job-training programs; construction-trade pipelines such as We Build 901 (Chamber, 2019 ✅ ⚠️); church-based clinics; families pooling care. **Junior Achievement BizTown** teaches MSCS children budgeting and paychecks — RJ students help run it. Ask them: what wage did the simulation use?",
    "denver": "Denver's minimum wage is $19.29/hour (2026), Colorado's $15.16, protected regardless of immigration status (Denver Labor; CDLE ✅). Denver median household income $94,718, poverty 11.2% (2024, Data USA ⚠️). FAMLI pays up to 12 weeks; HFWA gives up to 48 hours of paid sick leave a year at every employer. ✅ Colorado's uninsured rate is 5.9% (2025 ✅); Health First Colorado covers adults 19–64, with or without children, up to 133% of the poverty level. ✅ the floor holds only where it is enforced.",
    "denverKeys": [
@@ -408,18 +408,18 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
      "note": "Secondary, informal."
     }
    ],
-   "plain": "In parts of Memphis the nearest full grocery store is a bus ride away, so families buy from corner and dollar stores or rely on food pantries. The pantries are stocked by a regional food bank — which RJ students help sort.",
+   "plain": "In parts of Memphis, the nearest full grocery store is a bus ride away, so families buy from corner stores and dollar stores or get food from food pantries. The pantries are stocked by a regional food bank, which RJ students help sort.",
    "chain": [
-    "Grocers locate where incomes and sales are highest",
-    "disinvested neighborhoods (Barrier 5) lose stores",
-    "families without cars shop where they can",
-    "SNAP benefits run out before the month does",
+    "Grocery chains build where incomes and sales are highest",
+    "neighborhoods that lost investment (Barrier 5) lose their stores",
+    "families without cars shop wherever they can reach",
+    "food assistance (SNAP) runs out before the month does",
     "churches and the Mid-South Food Bank fill the gap"
    ],
    "oneDay": "a grandmother takes two buses for fresh vegetables, or buys what the corner store has.",
    "contested": "Whether food desert describes distance or price; whether new stores change diets. Research is mixed.",
-   "who": "Grocery chains decide where to build; the city and county decide incentives; Congress decides SNAP. Food banks absorb what is left. Families pay in time and health.",
-   "nlb": "Nature: none. Luck: a car. **People made it:** store siting, incentives, SNAP rules.",
+   "who": "Grocery chains decide where to build; the city and county decide what incentives to offer; Congress decides food-assistance (SNAP) rules. Food banks take what is left. Families pay with time and health.",
+   "nlb": "Nature: none. Luck: having a car. **People made it:** where stores are built, incentives, and food-assistance rules.",
    "doing": "",
    "denver": "About 612,700 Coloradans received SNAP each month in FY2025 (10.2% of the population, vs.",
    "denverKeys": [
@@ -449,17 +449,17 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
      "note": "Applies to undocumented people, not refugees, who have legal status — **do not conflate them on the site.**"
     }
    ],
-   "plain": "Refugees arrive after years of screening, with a few months of federal help to find an apartment and a job. How many come, and how much help they get, is decided in Washington; whether the rent and the job work out is decided in Memphis.",
+   "plain": "Refugees arrive after years of security checks, with a few months of federal help to find an apartment and a job. How many come, and how much help they get, is decided in Washington. Whether the rent and the job work out is decided in Memphis.",
    "chain": [
-    "The President sets the annual refugee admissions ceiling",
-    "resettlement agencies receive per-person federal funds for a short initial period",
+    "The President sets how many refugees the U.S. will accept each year",
+    "resettlement agencies get a set amount of federal money per person for the first few months",
     "a family arrives to a furnished apartment set up by volunteers",
-    "rent, jobs and English classes must come together within months"
+    "rent, a job and English classes all have to come together within months"
    ],
    "oneDay": "a father with professional training takes a night warehouse shift because the first job offered must be accepted.",
    "contested": "The right number of admissions is a political question.",
-   "who": "The President, by determination; Congress, by appropriation; the state, by its laws on charities. Employers gain workers; congregations and volunteers fill gaps. Refugee families carry the risk of the short runway.",
-   "nlb": "Nature: none. Luck: enormous — which camp, which year, which ceiling. **People made it:** the ceiling, the runway, the funding.",
+   "who": "The President decides the number; Congress decides the money; the state sets rules for charities. Employers gain workers; congregations and volunteers fill the gaps. Refugee families carry the risk of having so little time.",
+   "nlb": "Nature: none. Luck: a huge amount: which refugee camp, which year, what limit the President set. **People made it:** the yearly limit, how short the help lasts, and the funding.",
    "doing": "",
    "denver": "From 1 Oct 2026, refugees, asylees and other lawfully present immigrants lose Health First Colorado eligibility; 6,000–7,000 Coloradans are expected to lose coverage. Colorado keeps children and pregnant people covered regardless of status (Cover All Coloradans). ✅ 40.8% of DPS students speak another language at home. ✅",
    "denverKeys": [
@@ -496,20 +496,20 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
      "note": "Keep the categories apart."
     }
    ],
-   "plain": "In Memphis the papers that decide the most are **records**. A criminal record or an eviction filing is public, and it shows up every time a person applies for a job or an apartment. For a newcomer, the paper is the legal status itself: it decides which help they can get, and the rules can change after they arrive.",
+   "plain": "In Memphis, the papers that decide the most are **records**. A criminal record or an eviction filing is public, and it shows up every time a person applies for a job or an apartment. For a newcomer, the paper is their legal status itself: it decides which help they can get, and the rules can change after they arrive.",
    "chain": [
-    "A charge (sometimes for sleeping outside — Barrier 2) or an eviction filing (Barrier 1)",
+    "A criminal charge (sometimes just for sleeping outside, Barrier 2) or an eviction filing (Barrier 1)",
     "it becomes a public record",
-    "background and tenant-screening checks report it",
-    "employers and landlords screen it out",
-    "clearing a record means a court petition, and not every record qualifies",
-    "for refugees, legal status decides benefits, and from Oct 2026 federal law removes Medicaid for many of them (Barrier 8)"
+    "background checks and tenant-screening companies report it",
+    "employers and landlords screen people out because of it",
+    "clearing a record (expungement) takes a court request, and not every record can be cleared",
+    "for refugees, legal status decides benefits, and from October 2026 a federal law takes Medicaid away from many of them (Barrier 8)"
    ],
    "oneDay": "a man with a ten-year-old conviction applies for a warehouse job and an apartment in the same week, and both applications ask the same question.",
    "contested": "Employers and landlords say screening protects other workers and tenants and limits their liability; reentry advocates say old or minor records shut out people who have done their time. Both can be true at once; present the trade.",
-   "who": "The Tennessee General Assembly decides what is a felony and what can be expunged; court clerks set the process; private screening companies decide what appears on a report and for how long; employers and landlords decide what to do with it. Congress and the President decide refugees' status and benefits. Landlords and employers gain a quick filter. People with records pay in jobs and apartments they never hear back from — and so do their families.",
-   "nlb": "Nature: none. Luck: whether a charge was filed, whether a landlord files or calls, which year a refugee arrived. **People made it:** what counts as a felony, what can be cleared and at what cost, what screening companies report, and which benefits depend on status.",
-   "doing": "Free expungement clinics run by the county clerk, held in churches; legal-aid lawyers; shelter caseworkers who help with IDs and applications; former refugees who become caseworkers and interpreters.",
+   "who": "The Tennessee legislature decides what counts as a felony and what can be cleared; court clerks run the process; private screening companies decide what shows up on a report and for how long; employers and landlords decide what to do with it. Congress and the President decide refugees' status and benefits. Landlords and employers get a quick way to sort applicants. People with records pay with jobs and apartments they never hear back about, and so do their families.",
+   "nlb": "Nature: none. Luck: whether a charge was filed, whether a landlord files or just calls, which year a refugee arrived. **People made it:** what counts as a felony, what can be cleared and what it costs, what screening companies report, and which benefits depend on legal status.",
+   "doing": "Free record-clearing clinics run by the county clerk, held in churches; legal-aid lawyers; shelter caseworkers who help people get IDs and fill out applications; former refugees who become caseworkers and interpreters.",
    "denver": "Count the safety nets under a family and ask which would vanish if one paper changed.",
    "denverKeys": [
     "D-IMMIGRATION",
@@ -539,19 +539,19 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
      "note": "National — the same in both states."
     }
    ],
-   "plain": "To fix a car, patch a roof or start a small food business, a family needs a few hundred to a few thousand dollars at once. Banks lend cheaply to people with good credit and something to secure the loan. Many Memphians without those borrow from **licensed high-cost lenders**. Tennessee law allows rates that Colorado voters banned. A small number of community lenders (CDFIs) sit in between.",
+   "plain": "To fix a car, patch a roof or start a small food business, a family needs a few hundred to a few thousand dollars all at once. Banks lend cheaply to people with good credit and something to back the loan. Many Memphians without those borrow from **licensed high-cost lenders**, at rates Tennessee law allows but Colorado voters banned. A few community lenders (called CDFIs) sit in between.",
    "chain": [
-    "a thin or damaged credit file (an eviction judgment — Barrier 1; a record — Barrier 9)",
+    "A thin or damaged credit history (an eviction judgment, Barrier 1; a record, Barrier 9)",
     "the bank says no",
-    "Tennessee licenses payday, car-title and flex loans, each with its own legal ceiling",
-    "the fee comes due every few weeks while the principal stays",
-    "a missed payment becomes a lawsuit or a repossession"
+    "Tennessee licenses payday loans, car-title loans and *flex* loans, each with its own legal limit",
+    "a fee comes due every few weeks while the amount borrowed stays the same",
+    "a missed payment becomes a lawsuit or a repossessed car"
    ],
    "oneDay": "a mother borrows $500 against her car title to fix the car she drives to work. Every 30 days she can owe $110 just to renew, and she still owes the $500 *(our arithmetic: 2% interest + 20% fee on $500)*.",
    "contested": "Lenders argue that high-cost credit serves people banks will not, and that small loans to risky borrowers cost more to make; critics argue that repeat renewals are the business model. Present the trade, not a verdict.",
-   "who": "The Tennessee General Assembly wrote each ceiling; flex loans became legal in 2015 under a bill signed by Gov. Bill Haslam (ProPublica ✅). Banks decide whom they lend to. Licensed lenders and their investors gain. Borrowers with the least safety net pay the highest rates for the smallest loans. The history is older than the statutes: the lending map drawn in the 1930s (Barrier 5) decided whose families built equity to borrow against.",
+   "who": "The Tennessee legislature wrote each limit; flex loans became legal in 2015 under a bill signed by Gov. Bill Haslam (ProPublica ✅). Banks decide whom to lend to. Licensed lenders and their investors gain. Borrowers with the smallest safety net pay the highest rates for the smallest loans. The history goes back further than the laws: the lending map drawn in the 1930s (Barrier 5) decided which families built up home value they could borrow against.",
    "nlb": "Nature: the breakdown, the storm. Luck: a relative who can lend. **People made it:** the rate ceilings, what counts as collateral, what a credit file holds, and where banks and lenders open branches.",
-   "doing": "CDFIs and HOPE Credit Union; River City Capital's loans with coaching on cash flow and paperwork; church benevolence funds; families pooling money. **Junior Achievement BizTown** teaches MSCS fifth-graders budgets and paychecks — ask the staff whether it teaches borrowing.",
+   "doing": "Community lenders (CDFIs) and HOPE Credit Union; River City Capital's loans, which come with coaching on money and paperwork; church emergency funds; families pooling money. **Junior Achievement BizTown** teaches MSCS fifth-graders about budgets and paychecks; ask the staff whether it teaches borrowing.",
    "denver": "",
    "denverKeys": [
     "D-BANK",
@@ -791,39 +791,39 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
    }
   }
  ],
- "cushionNotice": "Federal programs (Social Security, SSDI, SSI, SNAP) are the same in both places. The gaps open where **states** decide: the wage floor and whether a city may raise it, Medicaid, leave, loan ceilings, eviction rules, what counts as a felony. Stack them: a Memphis single parent of two earning $14 an hour meets a broken leg with no paid leave, no Medicaid, and a 279.5% loan as the fastest cash; most RJ families meet it with employer insurance, paid leave, savings and a lender who charges a fraction of that. That is the fence we can't see from inside.",
+ "cushionNotice": "Federal programs (Social Security, disability benefits, food assistance) are the same in both places. The gaps open where **states** decide: the minimum wage and whether a city may raise it, Medicaid, paid leave, loan limits, eviction rules, what counts as a felony. Put them together: a single parent of two in Memphis earning $14 an hour faces a broken leg with no paid leave, no Medicaid, and a 279.5% loan as the fastest cash. Most RJ families face it with insurance from work, paid leave, savings and a lender who charges a small fraction of that. That is one of the fences that is hard to see from the inside.",
  "fences": [
   {
-   "h": "Insulation",
-   "text": "Our families' safety nets — employer insurance, paid leave, a landlord who calls instead of filing, a Colorado wage floor — feel like normal life, not like decisions. So a Memphis family's fall looks like a choice."
+   "h": "Insulation: protected without noticing",
+   "text": "Our families' safety nets (insurance through work, paid leave, a landlord who calls instead of filing, Colorado's minimum wage) feel like normal life, not like decisions someone made. So a Memphis family's fall can look like their own choice."
   },
   {
-   "h": "Physical",
+   "h": "Physical: where we are and how long",
    "text": "We sleep in Midtown, eat at well-known restaurants, and move by van from site to site. We see shelters and pantries — places people go *after* something went wrong — not the apartment complex, the courtroom or the factory fence line where the price was set. Memphis is also a destination city (Beale Street, Graceland, the pyramid); it is easy to be a tourist and a volunteer in the same afternoon without noticing the switch."
   },
   {
-   "h": "Cognitive",
-   "text": "What Denver students already know about Memphis usually comes from crime headlines, music history and the civil rights movement. Each is partial. The headlines erase the neighborhoods; the music erases the economics; the museum can make 1968 feel finished. We also arrive not knowing that Tennessee and Colorado have different laws about wages, health care and schools — so we read state decisions as local character."
+   "h": "What we don’t know",
+   "text": "What Denver students know about Memphis usually comes from crime headlines, music history and the civil rights movement. Each is only part of the story. The headlines erase the neighborhoods; the music erases the money; the museum can make 1968 feel finished. We also arrive not knowing that Tennessee and Colorado have different laws about wages, health care and schools, so we mistake state decisions for the character of the city."
   },
   {
-   "h": "Affective",
-   "text": "Fear (of neighborhoods we've only seen in the news), which can turn into avoidance or into a brave story to tell at home. Guilt, especially for white students in a majority-Black city, which can make a student perform or go silent. Pity at a shelter, which needs the guest to be sad. Satisfaction at a finished task — boxes sorted, apartment set up — that can stand in for understanding why it was needed. Keep three things apart: what you saw, what you were told and by whom, and what you concluded."
+   "h": "What we feel",
+   "text": "Fear of neighborhoods we've only seen on the news, which can turn into avoiding them or into a brave story to tell back home. Guilt, especially for white students in a majority-Black city, which can make a student perform or go quiet. Pity at a shelter, which needs the guest to be sad. Feeling good about a finished task (boxes sorted, apartment set up), which can take the place of understanding why the task was needed. Keep three things separate: what you saw, what you were told and by whom, and what you concluded."
   },
   {
-   "h": "Theological",
-   "text": "We're so blessed — reading our comfort as God's favor. Treating service as charity *to* Memphis rather than as meeting a city whose churches built the civil rights movement and run much of its safety net now. Remembering that King came to Memphis for workers' wages and dignity — not for a day of service."
+   "h": "What we believe",
+   "text": "*We're so blessed* can turn our comfort into a sign of God's favor. It is easy to treat service as charity *to* Memphis instead of meeting a city whose churches built the civil rights movement and run much of its safety net today. Remember that Dr. King came to Memphis for workers' pay and dignity, not for a day of service."
   },
   {
    "h": "Fear brought from Denver",
-   "text": "— of the most dangerous city and of people without housing, learned from family, friends, news and Denver street corners."
+   "text": "Fear of *the most dangerous city* and of people without homes, learned from family, friends, the news and Denver street corners."
   },
   {
    "h": "Race, felt but not placed",
    "text": "For some students this is the first time being among the only white people in a room. Name the discomfort honestly, then connect it to Memphis history and to who lives where in Denver."
   },
   {
-   "h": "Helper and impact framing",
-   "text": "— guests described as the people we helped, a mission to make Memphis better, staying late as proof of commitment. A finished task stands in for understanding."
+   "h": "Seeing ourselves as the helpers",
+   "text": "Calling guests *the people we helped*, talking about a mission to *make Memphis better*, or treating staying late as proof that we care. A finished task can take the place of understanding."
   },
   {
    "h": "The group as refuge",
@@ -831,19 +831,19 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
   },
   {
    "h": "Reluctance",
-   "text": "— not the immersion a student wanted; not wanting to miss school."
+   "text": "This isn't the immersion you wanted, or you don't want to miss school."
   },
   {
    "h": "Comparison to home",
-   "text": "— gated suburbs, a Denver boulevard, service hours done only to meet a graduation requirement. Useful when it turns into a question about Denver; a fence when it stays a contrast."
+   "text": "Gated suburbs, a Denver boulevard, service hours done only to graduate. Comparing helps when it turns into a question about Denver; it becomes a fence when it stays a contrast."
   },
   {
-   "h": "Joy read as proof",
-   "text": "— smiles at a dinner or a rec center taken to mean poverty is bearable."
+   "h": "Seeing joy as proof",
+   "text": "Taking smiles at a dinner or a rec center to mean that poverty must be bearable."
   },
   {
    "h": "Letting a machine do the noticing",
-   "text": "— pasting a chatbot's evaluation of whether you encountered people. The noticing is the part only you can do."
+   "text": "Pasting in a chatbot's opinion of whether you really encountered people. The noticing is the part only you can do."
   }
  ],
  "voices": [
@@ -894,20 +894,20 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
   {
    "h": "Handle with care (adults first)",
    "items": [
-    "Many guests at Manna House, Room in the Inn and on the bicycle route have been evicted, jailed, or lost family. **Never ask a guest how they became homeless.** Structural questions go to Serve901 and partner staff.",
+    "Many guests at Manna House, Room in the Inn and on the bicycle route have been evicted, jailed or lost family. **Never ask a guest how they became homeless.** Questions about causes go to Serve901 and partner staff.",
     "Refugee families have survived things students should not ask about. Set up the apartment; let them tell what they choose.",
     "Do not photograph guests at shelters or meals, children at LaRose or BizTown, or the inside of a refugee family's home."
    ]
   },
   {
-   "h": "Framings that would be disrespectful or turn the trip into poverty tourism",
+   "h": "Ways of talking that disrespect people or turn the trip into poverty tourism",
    "items": [
-    "Bad neighborhoods, the hood, sketchy — and driving tours of poverty.",
-    "they have so little but they are so happy and *why don't they just move / get a job.*",
-    "Treating Memphis's Black churches as backdrop rather than as the institutions that built the city's civil rights and safety-net history.",
-    "Using partners' donor language (transform, impact) as if it were the neighborhood's own description.",
-    "Saving Memphis. Memphians organized the 1968 strike, stopped a pipeline in 2021, and publish the eviction data themselves.",
-    "The structure decides everything — it erases the people working on the door."
+    "Calling places *bad neighborhoods*, *the hood* or *sketchy*, and taking driving tours of poverty.",
+    "Saying *they have so little but they are so happy*, or asking *why don't they just move / get a job*.",
+    "Treating Memphis's Black churches as background scenery instead of the institutions that built the city's civil rights movement and much of its safety net.",
+    "Using partners' fundraising words (*transform*, *impact*) as if that were how the neighborhood describes itself.",
+    "Talking about *saving Memphis*. Memphians organized the 1968 sanitation strike, stopped a pipeline in 2021, and publish the eviction data themselves.",
+    "Saying the system decides everything. That erases the people working to change it."
    ]
   }
  ],
@@ -915,46 +915,46 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
   {
    "key": "A",
    "title": "The filing",
-   "question": "Why would a landlord file an eviction against a tenant he doesn't want to evict?",
-   "changes": "days late; filing cost and late fee; whether the complex gets a PILOT; owner (local family vs. out-of-state fund); whether the tenant has a lawyer; how many past filings a screening company reports.",
+   "question": "Why would a landlord file an eviction against a tenant he doesn't actually want to evict?",
+   "changes": "How many days late the rent is; the filing cost and the late fee; whether the complex gets a county tax break; who owns it (a local family or an out-of-state investment fund); whether the tenant has a lawyer; how many past filings a screening company reports.",
    "data": "27,658 Shelby County filings (2025); top 100 complexes = 9,781; top complex 420 (≈8/week); ~70 per 100 units at two complexes; 29 of the top 100 on PILOTs; Black renters ~81% of those facing eviction vs. 67% of renters (MLK50 / Eviction Lab ✅).",
-   "notice": "for the owner, filing is a collection tool; for the tenant, it is a permanent record. The same tax incentive the public pays for sits under a third of the filings.",
-   "yourCall": "Should a complex that files against a quarter of its tenants every year keep a public tax break? Who should decide — and who would gain from nobody asking?"
+   "notice": "For the owner, filing is a way to collect. For the tenant, it is a permanent record. And the same tax break the public pays for sits under a third of the filings.",
+   "yourCall": "Should a complex that files against a quarter of its tenants every year keep a public tax break? Who should decide, and who gains when nobody asks?"
   },
   {
    "key": "B",
    "title": "The permit",
    "question": "Who decides what a neighborhood breathes?",
-   "changes": "number of turbines (15 permitted / 35 reported); permit type (minor vs. major source); months running before a permit; public comments filed (2,000+); share of tax revenue sent to nearby neighborhoods (Council: 25%); water source (aquifer vs. recycled wastewater).",
+   "changes": "How many turbines (15 permitted, 35 reported); what kind of permit (small source or major source); how many months they ran before a permit; how many public comments were filed (more than 2,000); what share of tax money goes to nearby neighborhoods (the city council proposed 25%); where the cooling water comes from (the aquifer or recycled wastewater).",
    "data": "SELC and Chamber figures side by side (NOx 2 ppm with SCR vs. 2,000+ tons/yr estimated unpermitted); 1 million gallons/day vs. 4.745 billion gallons/yr conserved by the recycling plant; the Byhalia route through the Davis Well Field and its cancellation.",
-   "notice": "each side's numbers are true about different things; the decision ran through a county health department and a board most residents have never heard of; the 2021 neighborhood won by changing the rules (setbacks, overlay), not one permit.",
-   "yourCall": "If you sat on the Air Pollution Control Board, what would you need to know before voting — and whom would you ask first?",
-   "denverRun": "the Suncor refinery's permits and the I-70 corridor. Who sits on Colorado's air board, and how would you find out?"
+   "notice": "Each side's numbers are true about different things. The decision went through a county health department and a board most residents have never heard of. In 2021 the neighborhood won by changing the rules (distance limits, special zoning), not by beating one permit.",
+   "yourCall": "If you sat on the county's air pollution board, what would you need to know before voting, and whom would you ask first?",
+   "denverRun": "the Suncor refinery's permits and the I-70 highway corridor. Who sits on Colorado's air quality board, and how would you find out?"
   },
   {
    "key": "C",
    "title": "Draw the line",
    "question": "What happens to a school district when the richest towns leave?",
-   "changes": "which towns leave; what share of the tax base they take; how many old buildings stay; enrollment decline per year; state per-pupil funding following enrollment; the county's capital contribution.",
+   "changes": "Which towns leave; how much of the tax money they take; how many old buildings stay; how fast enrollment drops each year; state money per student following enrollment; how much the county puts into buildings.",
    "data": "six towns left in 2014 under a law needing no consent from the district left behind; MSCS enrollment 116,000 → 105,000; >$1 billion in repairs; one in four schools under 60% full; 35 schools closed in the west since 2010; $750 million / 10 years requested; $35 million request not filled (Chalkbeat ✅).",
-   "notice": "closures follow old buildings and empty seats, which follow the neighborhoods that lost people and value first (Barrier 5); no one chose the leaking roofs.",
-   "yourCall": "Should a town be able to leave a school district without the district's consent? What would you give the families left behind?",
-   "denverRun": "*Keyes* (1973) and the Poundstone Amendment (1974). What line was drawn around Denver, and does it still shape where you go to school?"
+   "notice": "Closures follow old buildings and empty seats, which follow the neighborhoods that lost people and value first (Barrier 5). No one chose the leaking roofs.",
+   "yourCall": "Should a town be able to leave a school district without the district agreeing? What would you give the families left behind?",
+   "denverRun": "*Keyes v. School District No. 1* (1973) and the Poundstone Amendment (1974). What line was drawn around Denver, and does it still shape where you go to school?"
   },
   {
    "key": "D",
    "title": "One bad week",
    "question": "The same thing happens to three families. Why does it cost them so differently?",
    "changes": "paid leave yes/no; health coverage (employer / TennCare / Health First Colorado / none); household income against TennCare's parent line ($2,277/month for three) and Colorado's 133%; savings in a bank; the loan rate available (title ≈264%, flex 279.5%, Colorado payday 36%, card 21.19%); renters insurance; who they can call; whether a filing or a record is on their file.",
-   "notice": "the event is luck; the price is mostly built — and much of it was built by a state legislature, not by the family or the city.",
+   "notice": "The event is bad luck; what it costs is mostly decided by people, and much of it was decided by a state legislature, not by the family or the city.",
    "yourCall": "Which of your family's safety nets did you earn, and which were voted in around you? Which one would you build in Tennessee first?"
   },
   {
    "key": "E",
    "title": "Fix the car or open the kitchen",
    "question": "A family needs $500 this month to fix the car the earner drives to work, or $3,000 to start a weekend food business. Where can the money come from, and what will it cost?",
-   "changes": "credit file (good / thin / an eviction judgment on it); a bank account or not; a paid-off car title or not; a relative who can lend; whether a CDFI or credit union is reachable; which state the family lives in.",
-   "notice": "the same $500 costs a family with credit and a bank a little, and a family without them a lot, again every 30 days. The cheapest money needs the most paper.",
+   "changes": "Credit history (good, thin, or with an eviction judgment on it); a bank account or not; a car that is paid off or not; a relative who can lend; whether a community lender or credit union is close by; which state the family lives in.",
+   "notice": "The same $500 costs a family with good credit and a bank account a little, and a family without them a lot, again every 30 days. The cheapest money takes the most paperwork.",
    "yourCall": "Tennessee and Colorado chose different ceilings. If you were drafting Tennessee's next rule, what would you change, and who would object?",
    "denverRun": "the same $500 in Denver with a credit card, a 36%-capped loan, or a parent's savings."
   },
@@ -962,17 +962,17 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
    "key": "F",
    "title": "The background check",
    "question": "Two people apply for the same warehouse job and the same apartment. One has a ten-year-old record. What happens next?",
-   "changes": "kind of record (camping charge, old felony, eviction filing that was dismissed); whether it was expunged; the employer's and landlord's screening rule; the cost and wait for expungement; whether a lawyer or clinic helped.",
-   "notice": "the record outlasts the sentence; the screening rule, not the person, decides who hears back.",
+   "changes": "The kind of record (a charge for sleeping outside, an old felony, an eviction filing that was dismissed); whether it was cleared; the employer's and landlord's screening rules; what clearing a record costs and how long it takes; whether a lawyer or clinic helped.",
+   "notice": "The record lasts longer than the sentence. The screening rule, not the person, decides who hears back.",
    "yourCall": "How long should a record follow a person, and who should decide?"
   }
  ],
  "theology": {
   "readings": [
-   "**Martin Luther King Jr., I've Been to the Mountaintop (Mason Temple, Memphis, 3 April 1968).** The night before he was killed, King retold the Good Samaritan: the priest and the Levite asked what would happen to *them* if they stopped; the Samaritan asked what would happen to the man if he didn't. King applied it to the sanitation workers. Students stand at the Lorraine Motel the speech points to.",
-   "**Pope Francis, *Fratelli Tutti*, ch. 2 (2020).** A long meditation on the same parable: every person is the wounded man, a passer-by or the Samaritan, and the question is not who is my neighbor? but whether I become one. Francis also asks who robbed the man — structures, not only bandits."
+   "**Martin Luther King Jr., *I've Been to the Mountaintop* (Mason Temple, Memphis, April 3, 1968).** The night before he was killed, Dr. King retold the story of the Good Samaritan. The priest and the Levite asked what would happen to *them* if they stopped; the Samaritan asked what would happen to the hurt man if he didn't. King applied it to the sanitation workers. You will stand at the Lorraine Motel, where he was killed the next day.",
+   "**Pope Francis, *Fratelli Tutti*, chapter 2 (2020).** A long reflection on the same parable: every person is the hurt man, a passer-by or the Samaritan, and the real question is not *who is my neighbor?* but whether I will become one. Francis also asks who robbed the man: systems, not only bandits."
   ],
-  "question": "King asked what would happen to the workers if he did not stop. In Memphis, who is on the road — and what will happen to them after I go home?"
+  "question": "Dr. King asked what would happen to the workers if he didn't stop. In Memphis, who is on that road today, and what will happen to them after I go home?"
  },
  "sources": [
   {

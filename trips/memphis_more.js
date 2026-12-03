@@ -38,7 +38,7 @@ var LAYERS={
   hear:'Someone may talk with pride about a neighborhood Black families built and owned, and about the stores and neighbors that used to be there.',
   behind:'Orange Mound, platted in 1890, was one of the first communities in the U.S. built by and for African Americans. Binghampton was redlined in the 1930s. In 2025 a city survey counted 173 vacant lots in a 106-acre part of Orange Mound.',
   feel:'What would it feel like to grow up on a street your great-grandparents built, and hear visitors call it a bad neighborhood?'},
- 'A wage with no floor':{
+ 'Pay with no safety net':{
   see:'Warehouses, fast-food counters, hospitals and hotels downtown: the jobs that keep a city running.',
   hear:'A worker may mention a second job, a shift they could not miss, or a sick child left with a neighbor.',
   behind:'Tennessee has no state minimum wage, so $7.25 an hour applies, and Memphis is not allowed to set a higher one. The state did not expand Medicaid, and there is no state paid sick leave.',
