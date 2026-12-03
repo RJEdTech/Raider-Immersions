@@ -51,10 +51,10 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
    ]
   }
  ],
- "web": "These land on the same household at once. One family: water arrives some days through a hose system the neighbors built, and they buy drinking water by the jug; the tobacco is sold at the company's price; the oldest son drives a motoconcho in Santiago, off the books; a daughter in New York sends money most months; the grandmother has no pension; the October rains flood the lower field and there is no insurance; the land has no registered title, so the money to replant comes from a *prestamista* at 20% a month. No single barrier decided this family's year. Together they set the price.",
+ "web": "All of this lands on one family at the same time. Picture it: water comes some days through a hose system the neighbors built, so they also buy drinking water by the jug. The tobacco sells for whatever the company pays. The oldest son drives a motorcycle taxi in Santiago, paid in cash. A daughter in New York sends money most months. Grandma has no pension. The October rains flood the lower field, and there is no insurance. The land has no title, so the money to replant comes from a moneylender at 20% a month. No single barrier decided this family's year. All of them together did.",
  "barriers": [
   {
-   "title": "The campo builds its own water",
+   "title": "Water the neighbors build themselves",
    "numbers": [
     {
      "text": "**Santiago province, rural (IDB survey, 2019–21):** practically every rural household has *some* water service, but **none reaches safely managed.** Only **4%** of the rural population gets a correct chlorine dose (0.2–1.0 ppm); in Jánico municipality, 0%. **44%** get more than 12 hours of service a day; **35%** get more than 50 liters per person per day.",
@@ -99,25 +99,25 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
      "note": "That is roughly **RD$6,000 per meter** *(our arithmetic)*. A utility-built urban-edge network, not a campo gravity line built with community labor; use it to show what the neighbors' digging is worth, not as the cost of the group's aqueduct."
     }
    ],
-   "plain": "In the campos, water usually does not come from a city utility. Neighbors build and run a small gravity system from a spring or stream — an *acueducto rural* — through a community association. Students join the last stretch: digging trench, gluing PVC and backfilling, on the main line from the source and the smaller lines to each house. While they work, they live five days without running water in the house — the arrangement the aqueduct is meant to change.",
+   "plain": "In the *campos* (small farming villages), no city water company brings water to the house. The neighbors build their own system: a pipe from a spring or stream up the hill that lets gravity carry water down to the homes. They run it together and each family pays a small monthly fee. On the trip, you help with the last part: digging the trench, gluing the plastic pipe and filling the trench back in. For those five days you also live without running water in the house, which is exactly what the pipe is meant to fix.",
    "chain": [
-    "National water institutions (INAPA from the 1960s; provincial utilities such as CORAASAN in Santiago later) built city systems first",
-    "in the 1990s INAPA, with USAID support, began **transferring rural aqueducts to community associations (ASOCARs)** — 250 planned nationally, starting with 12 in 1997",
-    "in Santiago province the provincial utility is legally responsible for rural water but runs mostly urban systems and has not formally handed rural ones over",
-    "most rural systems are run by informal committees, with almost no treatment",
-    "families store water in tanks and buy drinking water by the jug"
+    "The national water agency (INAPA) and the city water company in Santiago (CORAASAN) built water systems for the cities first",
+    "in the 1990s, with U.S. aid money, the government decided to **hand country water systems over to the villages themselves** to build and run: 250 were planned, starting with 12 in 1997",
+    "around Santiago, the city water company is legally responsible for country water, but it mostly runs city systems and never fully took the country ones on",
+    "so most country systems are run by volunteer committees, and almost none of them treat the water",
+    "families store water in tanks for the days it does not come, and buy drinking water by the jug"
    ],
-   "oneDay": "a campo has a pipe, a committee and a monthly fee, but the water comes some days and not others, nobody chlorinates it, and the family pays for a *botellón* to drink.",
-   "contested": "Whether the aqueduct the group finishes is run by a registered ASOCAR, an informal committee or ILAC; whether it is chlorinated; what the monthly fee is. The 2021 IDB numbers are a survey of part of Santiago province, not every campo. Coverage figures (85% urban / 58% rural in one government source) disagree with ENHOGAR because they count different things — **teach the gap between a pipe and safe water, not one coverage number.**",
-   "who": "Decided in writing: INAPA's transfer policy (1990s) and the law that makes CORAASAN responsible in Santiago. Who gains: a utility budget that never has to grow into the hills — nobody, a budget is a fair answer — and the bottled-water companies, who sell to the poorest households at the highest price per liter. Who pays: campo families, in labor (digging), fees, and the *botellón*; women and girls, who most often carry and manage the water (UNICEF, no figure).",
-   "nlb": "Nature: springs, slope, drought years (Santiago had a drought-driven shortage reported in the north) ⚠️. Luck: whether your campo has a spring above it — gravity is free, pumps cost electricity. **Built:** who is responsible for rural water, whether anyone chlorinates, whether the state or the campo pays for pipe.",
-   "doing": "Campos organize, elect, dig and collect fees — that is what an ASOCAR is. In **La Sierra** (San José de las Matas, Santiago province) the community council **COCODESI** built the **Antonzapemalo** gravity aqueduct: RD$46 million raised from the European Union in 1992, 46 km of main line and 175 km of pipe for **25 communities and 2,800 families (~13,000 people)**; COCODESI took full control in 1997 with 10 hired technicians and 25 volunteer community representatives collecting fees, and **85% of families paid**, enough to run without subsidy. — Radamés Martínez, *Acento*, Nov 2026, citing his PUCMM-USAID study (2002). ⚠️ One author's account; a strong regional model. ILAC's cooperadores and campo juntas choose water projects; students join them.",
-   "denver": "Denver's water was built and is paid for by the whole city's ratepayers, and when lead lines threatened children, the utility decided to replace them at no direct cost to the owner: more than 36,000 replaced since 2020 of an estimated 60,000–64,000, in a roughly $670 million program. — Denver Water, Lead Reduction Program Year in Review 2025 ✅; Inside Climate News ⚠️.",
+   "oneDay": "a campo has a pipe, a water committee and a monthly fee. But the water comes some days and not others, nobody adds chlorine to make it safe, so the family also buys big jugs of drinking water (*botellones*).",
+   "contested": "Who will run the pipe your group finishes (a registered water association, a volunteer committee or ILAC), whether its water will be treated, and what the monthly fee will be. The 2021 survey covers part of Santiago province, not every village. Different government reports give different coverage numbers because they count different things. The point to hold onto: **having a pipe is not the same as having safe water.**",
+   "who": "Decided on paper: the 1990s plan to hand water systems to villages, and the law that makes Santiago's city water company responsible for the area. Who gains: a water budget that never has to stretch into the hills, and the bottled-water companies, which sell to the poorest families at the highest price per gallon. Who pays: village families, with their digging, their monthly fees and the jugs they buy. Women and girls usually do most of the carrying and managing of water (UNICEF, no figure).",
+   "nlb": "Nature: springs, steep hills, dry years ⚠️. Luck: whether your village happens to have a spring above it (gravity is free; a pump needs electricity). **People made it:** who is responsible for country water, whether anyone adds chlorine, and whether the government or the village pays for the pipe.",
+   "doing": "Villages organize, elect a committee, dig and collect fees. In **La Sierra**, in the hills of Santiago province, a community council built a gravity water system in the 1990s with **RD$46 million** from the European Union: 175 km of pipe for **25 villages and 2,800 families (about 13,000 people)**. The community took it over completely in 1997, hired 10 technicians, and **85% of families paid their fees**, enough to run it without government money. Radamés Martínez, *Acento*, Nov 2026, from his 2002 study. ⚠️ One author's account. In the villages ILAC works with, the health leaders and village councils choose the water projects; students join work the village already chose.",
+   "denver": "In Denver, everyone who pays a water bill pays for the pipes together. When old lead pipes put children at risk, Denver Water decided to replace them at no direct cost to homeowners: more than 36,000 replaced since 2020, out of about 60,000–64,000, in a program of roughly $670 million. Denver Water, Lead Reduction Program 2025 ✅; Inside Climate News ⚠️.",
    "denverKeys": [
     "D-COMMON",
     "D-WATER"
    ],
-   "mirrorQ": "In Denver, who dug the trench for the water you drank this morning — and who paid them? In the campo, the answer is the neighbors."
+   "mirrorQ": "Who dug the trench for the water you drank this morning, and who paid them? In the campo, the answer is the neighbors."
   },
   {
    "title": "The price of what you grow",
@@ -135,25 +135,25 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
      "note": ""
     }
    ],
-   "plain": "Campo farmers sell tobacco, plantain, cacao or coffee to a buyer who sets the price — a cigar company, an exporter, or an intermediary with a truck. A farmer can grow more; she cannot decide what a quintal is worth.",
+   "plain": "Farm families in the campo sell their tobacco, plantains (a kind of cooking banana), cacao (the bean chocolate comes from) or coffee to a buyer who sets the price: a cigar company, an exporter, or a middleman with a truck. A farmer can work harder and grow more. She cannot decide what her crop is worth.",
    "chain": [
-    "Small plots, little storage and a perishable or single-buyer crop",
-    "tobacco is often grown for a company that sets grade and price; cacao goes through intermediaries to exporters; plantain must be sold within days",
-    "world prices (cacao especially) swing far beyond anything a campo controls"
+    "Small farms, little place to store a crop, and crops that spoil fast or have only one buyer",
+    "tobacco is often grown for a company that decides the grade and the price; cacao passes through middlemen to exporters; plantains have to be sold within days before they rot",
+    "world prices, especially for cacao, rise and crash for reasons no village controls"
    ],
-   "oneDay": "a family harvests a good crop and learns the price at the moment of sale.",
-   "contested": "What a sale looks like in the group's campo: contract grower or open market, one buyer or several. Price-taking works in both directions — when cacao spiked, some farmers gained; the 2024–26 figures above show the gain reached the farm gate only partly, and growers on contracts signed before the spike were paid far below the market price. Buyers say quality (rain, poor drying) also lowers what they pay; both are reported.",
-   "who": "No one decides a world price. But someone decides how much of it the farmer sees: the buyer who grades the leaf, the intermediary who knows the export price, the absence of a public farm-gate price. The buyer also carries real risk (rot, transport, credit to the farmer). Farmers pay in uncertainty.",
-   "nlb": "Nature: plantain rots; storms flatten it (Barrier 3). Luck: the world price the year you harvest. **Built:** contracts, grading, which prices are published, whether farmers sell together.",
-   "doing": "Cooperatives and associations sell together — **CONACADO** in cacao ⚠️; tobacco growers' associations; families plant several crops so one bad price is not the whole year; *víveres* grown for the house are food that no buyer can price.",
-   "denver": "Who sets your price when you can't see the market? App-based drivers and delivery workers are paid a rate the app sets; Denver Labor found workers misclassified as independent contractors at two staffing apps in its 2025 reporting year.",
+   "oneDay": "a family brings in a good harvest and only finds out what it is worth on the day they sell it.",
+   "contested": "How selling works in your group's village: a contract with one company, or the open market with several buyers. Price swings cut both ways: when the cacao price shot up, some farmers gained, but the 2024–26 figures show only part of the rise reached the farm, and farmers on contracts signed before the jump were paid far below the market. Buyers say rain and poor drying also lower the price; both sides are reported.",
+   "who": "No one person sets a world price. But someone decides how much of it the farmer gets: the buyer who grades the tobacco leaf, the middleman who knows the export price, and the lack of any public price list. Buyers take real risks too (crops rot, trucks break down, farmers borrow from them). Farmers pay with never knowing what a year's work will earn.",
+   "nlb": "Nature: plantains rot; storms flatten them (Barrier 3). Luck: what the world price happens to be the year you harvest. **People made it:** contracts, who grades the crop, whether prices are made public, and whether farmers sell together.",
+   "doing": "Farmers sell together through cooperatives (farmer-owned businesses), like **CONACADO** for cacao ⚠️, and through tobacco growers' associations. Families plant several crops so one bad price does not ruin the whole year, and grow *víveres* (root crops like yuca and sweet potato) to eat, which no buyer can underprice.",
+   "denver": "Who sets your pay when you can't see the whole market? In Denver, ride-share and delivery drivers are paid a rate the app decides. In 2025 Denver's labor office found two staffing apps treating workers as independent contractors when they should have been employees.",
    "denverKeys": [
     "D-INFORMAL"
    ],
-   "mirrorQ": "Name one thing you bought this month whose grower's price you have never seen — and who has seen it."
+   "mirrorQ": "Name one thing you bought this month without ever seeing what the grower was paid. Who does know that price?"
   },
   {
-   "title": "Storm season, uninsured",
+   "title": "Hurricane season with no insurance",
    "numbers": [
     {
      "text": "**Who is insured:** about 14,000 crop producers and 5,000 livestock producers a year are insured by AGRODOSA — **about 14% of all agricultural producers**.",
@@ -186,25 +186,25 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
      "note": "(*elDinero*) La Vega and Duarte are Cibao; Santiago itself was not listed."
     }
    ],
-   "plain": "The trip falls inside hurricane season. Storms and floods hit the Dominican Republic every few years, and most farmers carry no crop insurance, so one storm can erase a year's income.",
+   "plain": "Your trip falls during hurricane season. Storms and floods hit the Dominican Republic every few years, and most farmers have no crop insurance. One storm can wipe out a whole year's income.",
    "chain": [
-    "Atlantic hurricane season (June–November)",
-    "hurricanes and tropical storms cross or brush the island; floods follow heavy rain in the Cibao's rivers",
-    "a public crop insurer exists (AGRODOSA, premium half-subsidized by law), but coverage concentrates on a few crops"
+    "Atlantic hurricane season runs from June through November",
+    "hurricanes and tropical storms cross or brush the island, and heavy rain floods the rivers of the Cibao valley",
+    "there is a government crop insurer (AGRODOSA), and the law pays half the cost, but it mostly covers a few big crops like rice and bananas"
    ],
-   "oneDay": "the plantain field is flattened in October, the family has no insurance payout, and the loan for the seed is still due.",
-   "contested": "Whether the group's campo crops (tobacco? cacao?) are even insurable through AGRODOSA in practice. The two *elDinero* figures (14% of producers, 17% of area) measure different things — say both.",
-   "who": "Nature sends the storm. People decided the insurance: Law 157-09 created the subsidy; the insurer's portfolio follows the crops banks lend on (rice, banana, plantain). Insurance follows credit, and credit follows larger farms. Small, unbanked farmers pay the full loss.",
-   "nlb": "**Nature first — say it plainly.** Luck: which valley the rain falls on, which year. **Built:** who is insured, what a dam operator decides at night, whether a farm road washes out because no one paved it.",
-   "doing": "Plant mixed crops and *víveres* that recover fast; keep animals as savings; rebuild together; send for help through relatives abroad (Barrier 6); farmers' associations negotiate collective policies. ILAC's campo network and cooperadores coordinate after emergencies — CESI trains cooperadores to respond to emergencies. ✅ (Creighton)",
-   "denver": "Colorado's storm is hail; the cushion is homeowners, renters and auto insurance. No law requires homeowners insurance, but mortgage lenders do, so the loan builds the cushion in: **6%** of U.S. homeowners had none in 2025 — **3%** of those with a mortgage vs **13%** of those who own free and clear.",
+   "oneDay": "in October a storm flattens the plantain field. There is no insurance check, and the loan the family took out to buy seed is still due.",
+   "contested": "Whether the crops in your group's village (tobacco? cacao?) can actually get insurance in practice. The two news figures (14% of farmers, 17% of farmland) measure different things, so give both.",
+   "who": "Nature sends the storm. People decided who is insured: a 2009 law created the subsidy, and the insurer mostly covers the crops banks lend money for (rice, bananas, plantains). Insurance follows loans, and loans go to bigger farms. Small farmers with no bank loan pay for the whole loss themselves.",
+   "nlb": "**Nature comes first here, so say it plainly.** Luck: which valley the rain falls on, and in which year. **People made it:** who gets insured, what a dam operator decides to release at night, and whether a farm road washes out because no one ever paved it.",
+   "doing": "Families plant mixed crops and root crops that grow back fast, keep animals as a kind of savings, rebuild together, and ask relatives abroad for help (Barrier 6). Farmers' associations bargain for group insurance. After emergencies, ILAC's network of village health leaders helps coordinate the response; ILAC trains them for it. ✅ (Creighton)",
+   "denver": "Colorado's big storm is hail, and the protection is home, renter's and car insurance. No law makes homeowners buy insurance, but banks require it for anyone with a mortgage, so the loan builds in the protection. In 2025, **6%** of U.S. homeowners had no insurance: **3%** of those with a mortgage, but **13%** of those who own their home outright.",
    "denverKeys": [
     "D-HOMEINS"
    ],
-   "mirrorQ": "If a hailstorm destroyed your family's car tomorrow, who would pay for the next one — and who built that arrangement?"
+   "mirrorQ": "If hail wrecked your family's car tomorrow, who would pay for the next one? Who set that up?"
   },
   {
-   "title": "Care that is covered but far",
+   "title": "Health care: covered, but far away",
    "numbers": [
     {
      "text": "SENASA subsidized regime: **5,655,485 affiliates**; contributory regime 4,833,892.",
@@ -225,26 +225,26 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
      "note": "(Creighton)"
     }
    ],
-   "plain": "Most poor Dominicans are enrolled in free public health insurance (SENASA's subsidized plan). Enrollment is not the same as care: a campo may have a primary-care post, but specialists, surgery and many medicines are in the city, and the trip, the lost workday and some payments fall on the family.",
+   "plain": "Most poor Dominicans are signed up for free public health insurance (the government plan called SENASA). But having a card is not the same as getting care. A village may have a small clinic, but specialists, surgery and many medicines are in the city, and the family pays for the trip, loses a day of work, and often pays some costs out of pocket.",
    "chain": [
-    "Law 87-01 (2001) creates the social security system with a contributory plan for formal workers and a subsidized plan for the poor",
-    "enrollment depends on the state's poverty register (SIUBEN) ⚠️",
-    "the subsidized plan is paid far less per person than the contributory one",
-    "rural primary care is thin; surgery waits are long"
+    "A 2001 law set up two health plans: one for people with formal jobs, who pay into it, and one for the poor, paid for by the government",
+    "who gets into the free plan depends on the government's list of poor households ⚠️",
+    "the government pays far less per person into the free plan than the job-based plan gets",
+    "village clinics are few and thinly staffed, and the wait for surgery is long"
    ],
-   "oneDay": "a campesino who needs a hernia repaired waits for ILAC's surgical team because the cooperador put his name on the list.",
-   "contested": "How much a SENASA-enrolled campo family actually pays for medicines and transport. Stay out of debates over how SENASA is run; the structure (two plans, two prices per person) is the teaching point.",
-   "who": "Law 87-01 decided the two-tier design; the per-person payments are set by the national social-security council. Private providers receive a growing share of SENASA payments (the same report: 67% of subsidized-plan payments in 2024) ⚠️. Families pay in travel, waiting and lost wages.",
-   "nlb": "Nature: illness and injury. Luck: whether the cooperador catches it early. **Built:** two plans, where the specialists are, whether the bus runs.",
-   "doing": "The campo chooses its own cooperador ✅. ILAC's medical program exists because communities and CESI decided surgery should come to people who could not reach it. Families pool money for a trip to Santiago; relatives abroad pay for medicine (Barrier 6).",
-   "denver": "Colorado's uninsured rate was 5.9% in 2025. — Colorado Health Access Survey (Colorado Health Institute). ✅ Health First Colorado (Medicaid) covers about 1 in 4 Coloradans; from 1 Jan 2027 expansion adults face work requirements and six-month renewals, and HCPF expects about 377,000 members to be subject to them. — HCPF fact sheet, Jul 2026 ✅.",
+   "oneDay": "a farmer who needs a hernia repaired waits for ILAC's visiting surgery team, because the village health leader put his name on the list.",
+   "contested": "How much a village family on the free plan actually pays for medicine and travel. Stay out of arguments about how the plan is managed; the point to learn is the structure: two plans, two very different amounts per person.",
+   "who": "The 2001 law created the two-plan system, and a national council sets how much each plan gets per person. Private clinics and hospitals receive a growing share of the free plan's money (67% in 2024, same report) ⚠️. Families pay with travel, waiting and lost wages.",
+   "nlb": "Nature: illness and injury. Luck: whether the village health leader catches it early. **People made it:** two plans with two price tags, where the specialists work, and whether a bus runs.",
+   "doing": "Each village chooses its own health leader (*cooperador*) ✅. ILAC's medical program exists because villages and ILAC's Dominican partner decided surgery should come to people who could not get to it. Families pool money for a trip to Santiago, and relatives abroad pay for medicine (Barrier 6).",
+   "denver": "In 2025, 5.9% of Coloradans had no health insurance (Colorado Health Access Survey ✅). Colorado's Medicaid plan covers about 1 in 4 Coloradans. Starting January 1, 2027, many adults on it will have to show they work and re-apply every six months; the state expects about 377,000 people to face those rules (state fact sheet, July 2026 ✅).",
    "denverKeys": [
     "D-HEALTH"
    ],
-   "mirrorQ": "Being insured got you to which doctor, how fast? Who in Denver has a card but no ride?"
+   "mirrorQ": "When you got sick last, how far did you go to see a doctor, and how fast did you get in? Who in Denver has an insurance card but no ride?"
   },
   {
-   "title": "Work with no floor",
+   "title": "Work with no safety net",
    "numbers": [
     {
      "text": "**54.1%** of the employed were informal, Q1 2026 (5,236,178 employed; 2,403,395 formal). Of net new jobs over the year, **82.7% were informal**. The rate has averaged 56.7% since 2014.",
@@ -265,27 +265,27 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
      "note": "Most campo work is for micro-employers or no employer at all."
     }
    ],
-   "plain": "More than half of Dominican workers are informal — no contract, no social security, no paid sick day. In the campo, day labor, small shops and motoconcho driving are almost all off the books, so cash comes in irregularly and nothing catches a family when it stops.",
+   "plain": "More than half of Dominican workers work *informally*: no contract, no payroll, no paid sick days, no retirement savings. In the campo, farm day labor, small shops and driving a motorcycle taxi (*motoconcho*) are almost all paid in cash, off the books. Money comes in unevenly, and when the work stops, nothing replaces it.",
    "chain": [
-    "Small farms and family businesses",
-    "registering and paying social-security contributions costs more than a small earner can carry",
-    "most new jobs are informal",
-    "no contract means no health subsidy, no leave, no pension"
+    "Most jobs are on small farms and in family businesses",
+    "signing up workers and paying into the government's job benefits costs more than a small business can afford",
+    "so most new jobs are informal",
+    "and no contract means no health plan from work, no paid leave and no pension"
    ],
-   "oneDay": "a man paints houses all week, is paid for four days, and has no office to call; the house he's building for his own family gets a room at a time.",
-   "contested": "Informality is often a choice and a trap at once: flexible, family-run, and unprotected.",
-   "who": "Formal rules were written for firms with payrolls. The minimum wage is set by size of employer, so the smallest employers — the campo's — have the lowest floor. Buyers of informal labor gain lower costs; workers carry the risk.",
-   "nlb": "Nature: none. Luck: a relative with a formal job. **Built:** the cost of formality, the tiered minimum wage, who is inspected.",
-   "doing": "*Juntas* (work bees) and *convites* — neighbors working one another's land or a house roof in turn ⚠️; *san* — rotating savings groups where each member pays a fixed amount weekly, biweekly or monthly and one member takes the whole pot each round (*El Día*, June 2026 ✅; see Barrier 9); colmado credit (*fiao*) that lets a family eat until payday.",
-   "denver": "About 440,000 Colorado workers lose more than $728 million a year to wage theft (Colorado Fiscal Institute estimate). — Denver Labor, 2023 report ⚠️. In a survey of 411 day laborers at Denver-area hiring sites, 62% had experienced wage theft and fewer than 40% asked for help. — Galemba, University of Denver, 2016–17 ⚠️. Denver Labor recovered a record $2.31 million for about 7,200 workers in its 2025 reporting year. — Denver Auditor via Denver7 ✅. Off-the-books work also misses FAMLI, unemployment insurance and Social Security credits, which all run on reported wages.",
+   "oneDay": "a man paints houses all week but gets paid for only four days, and there is no one to complain to. He builds his own family's house one room at a time, when there is money.",
+   "contested": "Informal work is often both a choice and a trap: it is flexible and family-run, and it has no protection.",
+   "who": "The job rules were written for companies with payrolls. The minimum wage depends on the size of the employer, so the smallest employers, the kind found in the campo, have the lowest minimum. People who hire cash labor save money; the workers carry the risk.",
+   "nlb": "Nature: none. Luck: having a relative with a real job and a contract. **People made it:** what it costs a business to go official, a minimum wage that is lower for small employers, and who gets inspected.",
+   "doing": "Neighbors work each other's fields or put on each other's roofs in turn (*juntas* and *convites*) ⚠️. In a *san*, a savings circle, each member puts in the same amount every week or month, and each round one member takes the whole pot (*El Día*, June 2026 ✅; see Barrier 9). The village shop (*colmado*) lets families buy food on credit (*fiao*) until payday.",
+   "denver": "Wage theft is when an employer doesn't pay what it owes. About 440,000 Colorado workers lose more than $728 million a year to it (Colorado Fiscal Institute estimate, in Denver Labor's 2023 report ⚠️). In a survey of 411 day laborers at Denver-area hiring corners, 62% had been cheated and fewer than 40% asked for help (Galemba, University of Denver, 2016–17 ⚠️). Denver's labor office recovered a record $2.31 million for about 7,200 workers in 2025 (Denver Auditor via Denver7 ✅). Cash work also misses Colorado's paid family leave (FAMLI), unemployment pay and Social Security, which all depend on reported wages.",
    "denverKeys": [
     "D-INFORMAL",
     "D-LEAVE"
    ],
-   "mirrorQ": "Who painted or built something you used this week — and did they have a contract?"
+   "mirrorQ": "Who painted or built something you used this week? Did they have a contract?"
   },
   {
-   "title": "The road out — Santiago, Santo Domingo, New York, Madrid",
+   "title": "Leaving to work far away: Santiago, Santo Domingo, New York, Madrid",
    "numbers": [
     {
      "text": "**37% of Dominican adults receive international remittances** — fifth-highest share among the economies surveyed.",
@@ -300,28 +300,28 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
      "note": "National; the province share is one month, by where the money is collected, not where the family lives."
     }
    ],
-   "plain": "Many campo families have a parent, child or sibling working in Santiago, Santo Domingo, the United States or Spain. Money sent home is often the household's real insurance — and absence is its price.",
+   "plain": "Many campo families have a parent, son, daughter or sibling working in a Dominican city, in the United States or in Spain. The money they send home (*remittances*) is often what really protects the family when something goes wrong. The price is that someone they love is gone.",
    "chain": [
-    "Farm and day-labor income (Barriers 2, 5)",
-    "city and foreign wages many times higher",
-    "migration chains since the 1960s (New York first, Spain from the 1990s) ⚠️",
-    "visas are expensive and scarce, so some travel irregularly ⚠️",
-    "remittances pay for houses, school, medicine"
+    "Farm and day-labor pay is low and uncertain (Barriers 2 and 5)",
+    "pay in the cities and abroad is many times higher",
+    "since the 1960s families have followed relatives, first to New York, then to Spain from the 1990s ⚠️",
+    "visas are expensive and hard to get, so some people travel without them ⚠️",
+    "the money sent home pays for houses, school and medicine"
    ],
-   "oneDay": "a grandmother raises two grandchildren while their mother cleans offices in New York; the new room on the house was built with that money.",
-   "contested": "How many households in the group's campo have someone abroad; how many children live with grandparents. Students may hear this; **never ask a family about it** — questions go to ILAC staff. This barrier is easy to miss.",
-   "who": "No one decided that a campo family must split to survive. But visa rules, labor demand in New York and Madrid, and the wage gap are all built. Receiving countries gain workers they did not raise; the DR gains remittances; families pay in absence.",
-   "nlb": "Nature: none. Luck: having a relative already there. **Built:** the wage gap, visa rules, the cost of sending money.",
-   "doing": "Extended families raise children together; *hometown* associations in New York send money for campo projects ⚠️; remittances become houses, school fees, a colmado.",
-   "denver": "Denver's minimum wage, $19.29 an hour in 2026, protects workers regardless of immigration status. — Denver Labor ✅. Full-time at that wage is about $40,120 a year (our arithmetic). Many Denver families send money home too; which cushions a worker can use here depends on papers.",
+   "oneDay": "a grandmother raises her two grandchildren while their mother cleans offices in New York. The new room on the house was built with the money she sends.",
+   "contested": "How many families in your group's village have someone abroad, and how many children live with grandparents. You may hear about it. **Never ask a family about it**; questions go to ILAC staff. This barrier is easy to miss.",
+   "who": "No one decided that a campo family has to split up to get by. But visa rules, the demand for workers in New York and Madrid, and the pay gap were all made by people. The countries that receive workers get adults they did not have to raise; the Dominican Republic gets the money sent home; families pay with being apart.",
+   "nlb": "Nature: none. Luck: having a relative already there. **People made it:** the gap in pay, visa rules, and what it costs to send money home.",
+   "doing": "Grandparents, aunts and uncles raise children together. Dominican hometown clubs in New York send money for village projects ⚠️. The money sent home becomes houses, school fees and small shops.",
+   "denver": "Denver's minimum wage, $19.29 an hour in 2026, protects every worker, whatever their immigration status (Denver Labor ✅). Full time, that is about $40,120 a year (our arithmetic). Many Denver families send money home too. Which protections a worker can use here depends on their immigration papers.",
    "denverKeys": [
     "D-IMMIGRATION",
     "D-MINWAGE"
    ],
-   "mirrorQ": "Who in your extended family moved for work — and what did it cost the people who stayed?"
+   "mirrorQ": "Who in your extended family moved away for work? What did it cost the people who stayed?"
   },
   {
-   "title": "School past the campo",
+   "title": "High school is in another town",
    "numbers": [
     {
      "text": "**Upper secondary (ages 15–17), net attendance:** **rural 56.9%** vs urban 69.2% (national 65.8%; Cibao Norte 68.1%). Another **23.0%** of rural 15–17-year-olds are still in lower secondary — in school but behind — and **19.8%** are out of school (urban 15.1%).",
@@ -342,27 +342,27 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
      "note": ""
     }
    ],
-   "plain": "Most campos have a primary school. The *liceo* (secondary school) is usually in the municipal town, so a teenager's schooling depends on a motorcycle fare, a road and a family that can spare the work hours.",
+   "plain": "Most villages have an elementary school. The high school (*liceo*) is usually in a bigger town. So whether a teenager keeps going to school depends on bus or motorcycle-taxi fare, a passable road, and whether the family can get by without the hours that teenager could be working.",
    "chain": [
-    "Schools sited where enough students are",
-    "secondary consolidated in towns",
-    "transport costs fall on families (motoconcho or *guagua* fare)",
-    "teenage boys can earn day wages; teenage girls are often needed at home ⚠️"
+    "Schools are built where there are enough students",
+    "high schools are grouped in the towns",
+    "families pay the fare themselves (motorcycle taxi or the small local bus, the *guagua*)",
+    "teenage boys can earn a day's wage; teenage girls are often needed at home ⚠️"
    ],
-   "oneDay": "a fifteen-year-old who wants to finish school weighs the fare against what his family needs.",
-   "contested": "Whether this is a barrier in *this* campo depends on the road and the town. **If ILAC says the liceo is close and the bus runs, drop this barrier.**",
-   "who": "Ministry rules on where schools open; the budget for school transport. Families pay in fares and lost labor; students pay in narrowed choices.",
-   "nlb": "Nature: rain on a dirt road. Luck: where your house sits. **Built:** where the liceo is and whether a bus runs.",
+   "oneDay": "a fifteen-year-old who wants to finish school weighs the daily fare against what his family needs.",
+   "contested": "Whether this is a real barrier in your group's village depends on the road and how far the town is. **If ILAC says the high school is close and the bus runs, skip this barrier.**",
+   "who": "The education ministry decides where schools open, and the budget decides whether there is school transport. Families pay with fares and lost work; students pay with fewer choices.",
+   "nlb": "Nature: rain turns a dirt road to mud. Luck: where your house happens to be. **People made it:** where the high school was built, and whether a bus runs.",
    "doing": "",
-   "denver": "DPS has given bus fare to high schoolers who leave their zone and runs shuttles in some zones. — Denverite 2017; STN ⚠️ older. RTD has offered free fares to riders 19 and under since a 2023 pilot. About half of Colorado graduates go to college; 28.6% of low-income grads earn a credential in four years. — Keystone Policy Center via Chalkbeat, 2024 ✅.",
+   "denver": "Denver Public Schools has given bus fare to high schoolers who go to school outside their zone, and runs shuttles in some zones (Denverite 2017; STN ⚠️ older). RTD has let riders 19 and under ride free since 2023. About half of Colorado graduates go on to college, but only 28.6% of graduates from low-income families finish a degree or certificate within four years (Keystone Policy Center via Chalkbeat, 2024 ✅).",
    "denverKeys": [
     "D-LADDER",
     "D-SCHOOL"
    ],
-   "mirrorQ": "Who drives you to school — and whose parent loses work hours to do it?"
+   "mirrorQ": "Who drives you to school? Whose parent loses work hours to do it?"
   },
   {
-   "title": "Papers: the land title and the birth certificate",
+   "title": "Missing papers: the land title and the birth certificate",
    "numbers": [
     {
      "text": "About **74%** of agricultural producers (more than 150,000) had no title proving they owned the land they work; producers without title are not eligible for formal credit and pay the highest rates when they borrow.",
@@ -389,28 +389,28 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
      "note": ""
     }
    ],
-   "plain": "Many campo families farm land their families have worked for generations without a registered title, or farm an agrarian-reform parcel without a definitive one. A bank will not take untitled land as a guarantee. A second paper matters too: a child needs a birth certificate to get a *cédula* (the national ID card), and rural children are less often registered on time.",
+   "plain": "Many campo families farm land their family has worked for generations, but they have no official deed (*title*) proving they own it. Others got land from the government's land reform program but never received a final title. A bank will not lend money against land with no title. A second paper matters too: a child needs a birth certificate to get the national ID card (*cédula*), and children in the country are more often registered late.",
    "chain": [
-    "Land passed down and divided among heirs without registering each split; agrarian-reform parcels handed out by the Instituto Agrario Dominicano (IAD) without definitive titles ⚠️",
-    "registering a title takes surveying, legal steps and money a small farmer must front",
-    "in 2013 the agriculture minister put producers without title at about three-quarters",
-    "without title the land cannot back a bank loan, so credit comes from the costliest sources (Barrier 9)"
+    "Land is passed down and split among children without registering each split; the government handed out land-reform plots without final titles ⚠️",
+    "registering a title takes surveyors, legal steps and money a small farmer has to pay up front",
+    "in 2013 the agriculture minister said about three out of four farmers had no title",
+    "without a title, land cannot back a bank loan, so the family has to borrow from the most expensive lenders (Barrier 9)"
    ],
-   "oneDay": "a farmer wants a loan for a curing barn, a pump or a block room before hurricane season; the bank asks for a guarantee he has worked all his life but cannot show on paper.",
-   "contested": "Whether families in the group's campo hold title, an agrarian-reform parcel, or land inherited without registration. Reporting on families without birth certificates comes mostly from the south (Azua, San Juan), not the Cibao. **Never ask a family about title or documents**; ask ILAC.",
-   "who": "The state decided how agrarian reform would hand out land, what registering a title requires and what banks may take as a guarantee. No one profits from a missing title — *nobody, a registry that was never finished* is a fair answer — though lenders who don't need a title (Barrier 9) gain the borrowers banks turn away. Families pay in credit they cannot get and in costlier loans.",
-   "nlb": "Nature: none. Luck: whether a grandparent registered the land, and whether the birth was in a hospital. **Built:** the registration process, its cost, the deadline for a birth, what a bank accepts.",
-   "doing": "Families divide land by agreement and keep the boundaries everyone in the campo knows; growers borrow through associations and the state farm bank, which lends on crop contracts (Barrier 9); parceleros press for and receive titles under the current titling plan.",
-   "denver": "What can a family borrow against? Here it is a titled house, and the gap is who owns one: Denver's homeownership rate was 48.8% (2024). — Data USA (ACS) ⚠️. And one paper decides many cushions: Social Security, FAMLI's reported wages, Medicaid for many lawfully present immigrants from Oct 2026.",
+   "oneDay": "a farmer wants a loan for a tobacco-drying barn, a water pump, or a concrete-block room before hurricane season. The bank asks for proof he owns the land he has farmed all his life, and he has nothing on paper.",
+   "contested": "Whether families in your group's village have titles, land-reform plots, or inherited land never registered. Most reporting on missing birth certificates comes from the south of the country, not the Cibao. **Never ask a family about titles or documents**; ask ILAC.",
+   "who": "The government decided how land reform would give out land, what it takes to register a title and what banks may accept as a guarantee. No one really profits from a missing title (a registry that was never finished is a fair answer), though lenders who don't need a title (Barrier 9) get the customers banks turn away. Families pay with loans they cannot get and more expensive loans they can.",
+   "nlb": "Nature: none. Luck: whether a grandparent registered the land, and whether a child was born in a hospital. **People made it:** how the registration process works, what it costs, the deadline for registering a birth, and what a bank will accept.",
+   "doing": "Families divide land by agreement and keep boundaries everyone in the village knows. Farmers borrow through their associations and from the government farm bank, which lends against crop contracts (Barrier 9). Land-reform farmers push for their titles, and some are receiving them under the government's current titling plan.",
+   "denver": "What can a family borrow against? Here it is usually a house with a deed, and the gap is who owns one: 48.8% of Denver homes were owned by the people living in them in 2024 (Data USA ⚠️). And one paper decides many protections: Social Security, paid family leave based on reported wages, and, from October 2026, Medicaid for many immigrants who are here legally.",
    "denverKeys": [
     "D-BANK",
     "D-HOMEINS",
     "D-IMMIGRATION"
    ],
-   "mirrorQ": "Which of your family's cushions would you lose if you lost one paper — a deed, a Social Security card, a birth certificate?"
+   "mirrorQ": "Which of your family's protections would disappear if you lost one paper: a deed, a Social Security card, a birth certificate?"
   },
   {
-   "title": "What a loan costs: fixing the house or starting a farm or a colmado",
+   "title": "What a loan costs: fixing the house, planting a field, opening a shop",
    "numbers": [
     {
      "text": "**Formal rates (Superintendencia de Bancos, March 2026):** microcredit averages **35.8% a year**, personal credit cards **57.8%**, consumer loans 19.1%, mortgages 11.5%. Only **9 of 44** financial institutions offer microcredit, and the three largest banks do not.",
@@ -443,36 +443,36 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
      "note": ""
     }
    ],
-   "plain": "To finish a room, fix a roof before the storms, plant a field or stock a colmado, a campo family needs money at once. A bank lends cheaply to people with a payslip and a title. The state farm bank lends to growers at low rates. Everyone else uses a microlender, a *prestamista* (an informal moneylender) at rates many times higher, or saves in a *san*.",
+   "plain": "To finish a room, fix a roof before the storms, plant a field or stock a little shop (*colmado*), a campo family needs money all at once. A bank lends cheaply, but only to people with a pay stub and a land title. The government farm bank lends cheaply to some farmers. Everyone else borrows from a small-loan company at much higher rates, from a *prestamista* (a private moneylender who charges about 20% a month), or saves up in a *san*, a savings circle.",
    "chain": [
-    "Informal income (Barrier 5) and untitled land (Barrier 8)",
-    "banks will not lend without proof of income or a guarantee; only a few institutions offer microcredit at all",
-    "the state farm bank lends to growers it can reach, often tied to a crop or a buyer",
-    "the *prestamista* asks for almost nothing and charges about 20% a month; in 2002 the Monetary and Financial Law (183-02) repealed the penalties for usury, and in May 2026 the Constitutional Tribunal ruled that repeal unconstitutional and urged Congress to legislate"
+    "Cash work (Barrier 5) and land with no title (Barrier 8)",
+    "banks will not lend without proof of income or something to back the loan; only a few offer small loans at all",
+    "the government farm bank lends to the farmers it can reach, often tied to a specific crop or buyer",
+    "the *prestamista* asks for almost nothing and charges about 20% a month. A 2002 law removed the penalties for charging sky-high interest; in May 2026 the country's highest court said that was unconstitutional and told Congress to write a new law"
    ],
-   "oneDay": "a family borrows to put a block room on the house and pays interest every month for a year and a half before it can pay back the principal.",
-   "contested": "How many campo families borrow from *prestamistas*, and at what rate. Whether the group's campo has a *san*, a cooperative or a growers' association that lends. Ask ILAC staff; never ask families about debts.",
-   "who": "Congress and the regulators decide what a lender must ask for and whether usury is penalized; banks decide whom to lend to; the state decided to subsidize farm credit. *Prestamistas* gain and also carry real risk of not being repaid. The smallest borrowers pay the highest price for the smallest loans.",
-   "nlb": "Nature: none — though a storm (Barrier 3) is often what sends a family to the lender. Luck: a relative abroad who can send the money instead (Barrier 6). **Built:** collateral rules, which documents a loan needs, the usury law, where the state bank's subsidy goes.",
-   "doing": "The *san*; *fiao* at the colmado; *convites* that replace hired labor with neighbors' labor; remittances that pay for the room instead of a loan; growers' associations and the state farm bank.",
-   "denver": "Credit-card APR averaged **21.19%** (Q3 2026); a 30-year fixed mortgage was **7.11%** (12 Nov 2026); Colorado caps payday loans at **36% APR** (Prop 111, 2018). — Federal Reserve G.19; Freddie Mac; Ballotpedia ✅. **63%** of U.S. adults could pay a $400 surprise with cash (2025). — SHED ✅",
+   "oneDay": "a family borrows to add a concrete-block room to the house, and for a year and a half every payment goes to interest before they can start paying back what they borrowed.",
+   "contested": "How many village families borrow from moneylenders, and at what rate. Whether your group's village has a savings circle, a cooperative or a farmers' association that lends. Ask ILAC staff; never ask families about debts.",
+   "who": "Congress and the regulators decide what lenders must ask for and whether sky-high interest is punished; banks decide whom to lend to; the government decided to make farm loans cheaper. Moneylenders profit, and they also risk not being paid back. The poorest borrowers pay the highest price for the smallest loans.",
+   "nlb": "Nature: none, though a storm (Barrier 3) is often what sends a family to the moneylender. Luck: a relative abroad who can send the money instead (Barrier 6). **People made it:** what a lender can demand as a guarantee, which documents a loan needs, the law on sky-high interest, and where the government's cheap farm loans go.",
+   "doing": "Savings circles (*san*); buying on credit at the village shop (*fiao*); neighbors trading work days instead of hiring help (*convites*); money from relatives abroad that pays for the room instead of a loan; farmers' associations and the government farm bank.",
+   "denver": "Credit cards averaged **21.19%** interest a year (Q3 2026); a 30-year home loan was **7.11%** (Nov 12, 2026); Colorado caps payday loans at **36%** a year (Prop 111, 2018). Federal Reserve; Freddie Mac; Ballotpedia ✅. **63%** of U.S. adults could cover a surprise $400 bill with cash (2025, Federal Reserve survey ✅).",
    "denverKeys": [
     "D-CREDIT",
     "D-SAVINGS"
    ],
-   "mirrorQ": "If your family needed $500 tomorrow to fix a roof, where would it come from — and what would it cost? ### Context, not a barrier · Neighbors from Haiti, the bateyes, and the 2013 ruling"
+   "mirrorQ": "If your family needed $500 tomorrow to fix the roof, where would it come from, and what would it cost?"
   }
  ],
  "cushion": [
   {
    "label": "What work pays",
    "there": {
-    "text": "Field-worker minimum **RD$714.60/day** (from Feb 2026). — CNS-01-2025 Cacao growers were paid RD$7,000–8,000 a quintal in May 2026, down from RD$20,000–30,000 a year earlier. — *El Día* (Barrier 2)",
+    "text": "Legal minimum for farm workers: **RD$714.60 a day** (from Feb 2026; national wage council). Cacao farmers were paid RD$7,000–8,000 for a 100-pound sack in May 2026, down from RD$20,000–30,000 a year earlier (*El Día*; Barrier 2).",
     "mark": "ok",
     "keys": []
    },
    "denver": {
-    "text": "Denver minimum wage $19.29/hr (2026), protected regardless of immigration status; Colorado $15.16. — Denver Labor; CDLE Denver median household income $94,718 (2024). — Data USA (ACS)",
+    "text": "Denver minimum wage: $19.29 an hour (2026), for every worker whatever their immigration status; Colorado's is $15.16 (Denver Labor; state labor department). Denver's middle household income: $94,718 a year (2024, Data USA).",
     "mark": "care",
     "keys": [
      "D-MINWAGE",
@@ -483,12 +483,12 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
   {
    "label": "Does the minimum wage reach you?",
    "there": {
-    "text": "Tiered by employer size: RD$29,988/month (large) down to **RD$16,993.20 (micro)**. — CNS-01-2025 But **54.1%** of all workers are informal (Q1 2026), where no floor applies. — BCRD ENCFT",
+    "text": "The minimum depends on the size of the employer: RD$29,988 a month at big companies, down to **RD$16,993.20** at very small ones (national wage council). But **54.1%** of all workers have no contract, and no minimum applies to them (Central Bank survey, early 2026).",
     "mark": "ok",
     "keys": []
    },
    "denver": {
-    "text": "Applies to all workers; enforced by an office: Denver Labor recovered $2.31M for ~7,200 workers (2025). — Denver Auditor Wage theft still common among day laborers (62%, DU 2016–17).",
+    "text": "It covers every worker, and a city office enforces it: Denver Labor won back $2.31 million for about 7,200 workers in 2025 (Denver Auditor). Wage theft is still common for day laborers: 62% in a University of Denver survey (2016–17).",
     "mark": "care",
     "keys": [
      "D-INFORMAL"
@@ -498,12 +498,12 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
   {
    "label": "Health care",
    "there": {
-    "text": "SENASA subsidized plan: ~5.66 million affiliates, paid RD$327 per person vs RD$1,888 in the contributory plan. — UASD/Fundación Juan Bosch, May 2026. Specialists and surgery in Santiago; ILAC surgical teams fill part of the gap.",
+    "text": "About 5.66 million people are on the free government plan (SENASA). It gets RD$327 per person a month, compared with RD$1,888 for the plan for people with formal jobs (UASD/Fundación Juan Bosch, May 2026). Specialists and surgery are in Santiago; ILAC's visiting surgery teams fill part of the gap.",
     "mark": "care",
     "keys": []
    },
    "denver": {
-    "text": "Colorado uninsured 5.9% (2025). — CHAS Medicaid to 133% of the poverty line; Hospital Discounted Care caps payment plans at 4% of monthly income.",
+    "text": "5.9% of Coloradans had no health insurance in 2025 (Colorado Health Access Survey). Medicaid covers adults up to 133% of the poverty line, and hospitals' discount program limits payment plans to 4% of monthly income.",
     "mark": "ok",
     "keys": [
      "D-HEALTH"
@@ -511,14 +511,14 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
    }
   },
   {
-   "label": "Paid leave — sick, injured, new baby",
+   "label": "Paid leave: sick, injured, new baby",
    "there": {
-    "text": "**Maternity:** 14 weeks of paid subsidy, up from 12, for women in the contributory (formal) regime, paid through SISALRIL. — CNSS Res. 418-02 (2017), via *Diario Libre*. A labor-code reform passed by the Senate in Oct 2025 writes 14 weeks (7 before birth, 7 after) and 4 paid days for fathers into the Code. Informal workers (54.1%): none.",
+    "text": "**Maternity:** 14 paid weeks (up from 12) for women with formal jobs who pay into the system (2017 rule, via *Diario Libre*). A labor-law change the Senate passed in October 2025 would write in 14 weeks for mothers and 4 paid days for fathers. Workers with no contract (54.1%): nothing.",
     "mark": "ok",
     "keys": []
    },
    "denver": {
-    "text": "FAMLI: up to 12 weeks paid (+4 pregnancy complications, +12 NICU from 2026); 90% of wage for lower earners; max $1,448.02/week from July 2026; job protected after 180 days. — CDLE HFWA paid sick leave: 1 hour per 30 worked, up to 48 hours a year, all employers. — CDLE FAMLI misses the self-employed and anyone without $2,500 in reported wages.",
+    "text": "Colorado's paid family leave (FAMLI): up to 12 paid weeks, plus more for pregnancy complications or a newborn in intensive care; 90% of pay for lower earners, up to $1,448.02 a week from July 2026. Paid sick leave: 1 hour for every 30 worked, up to 48 hours a year, at every employer (state labor department). FAMLI misses the self-employed and anyone without $2,500 in reported wages.",
     "mark": "ok",
     "keys": [
      "D-LEAVE"
@@ -528,12 +528,12 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
   {
    "label": "A bank account",
    "there": {
-    "text": "**65%** of adults (2024 data), up from 51% in 2021; 53% in the lowest strata; Latin America and Caribbean average 76%. — Global Findex 2025 via *Acento* secondary.",
+    "text": "**65%** of adults had one in 2024, up from 51% in 2021; 53% among the poorest; the Latin American average is 76% (World Bank Global Findex 2025, via *Acento*).",
     "mark": "care",
     "keys": []
    },
    "denver": {
-    "text": "4.2% of U.S. households unbanked (2023); 12.3% single-parent; 11.2% working-age disabled. — FDIC 94% of U.S. adults have an account; 77% of those earning under $25,000. — SHED 2025 National.",
+    "text": "4.2% of U.S. households had no bank account (2023); 12.3% of single-parent households (FDIC). 94% of U.S. adults have an account, and 77% of those earning under $25,000 (Federal Reserve, 2025). National figures.",
     "mark": "ok",
     "keys": [
      "D-BANK"
@@ -541,14 +541,14 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
    }
   },
   {
-   "label": "A paper that opens the door",
+   "label": "Papers that open doors",
    "there": {
-    "text": "About **74%** of producers had no title to the land they farm (2013). — Agriculture Ministry via *elDinero* old. Children under 5 registered at birth: rural **87.1%** vs urban 94.0% (2019). — ENHOGAR-MICS (Barrier 8)",
+    "text": "About **74%** of farmers had no title to the land they farm (2013, agriculture ministry, via *elDinero*; old). Children under 5 registered at birth: **87.1%** in the country vs 94.0% in cities (2019 national survey; Barrier 8).",
     "mark": "care",
     "keys": []
    },
    "denver": {
-    "text": "Denver homeownership 48.8% (2024). — Data USA From 1 Oct 2026 many lawfully present immigrants lose Medicaid; Social Security needs a valid SSN; FAMLI needs reported wages. — HCPF; SSA",
+    "text": "48.8% of Denver homes are owned by the people who live there (2024, Data USA). From October 1, 2026, many immigrants who are here legally lose Medicaid; Social Security needs a valid Social Security number; paid family leave needs reported wages (state health department; SSA).",
     "mark": "care",
     "keys": [
      "D-HOMEINS",
@@ -559,12 +559,12 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
   {
    "label": "What borrowing costs",
    "there": {
-    "text": "Microcredit average **35.8% a year**; personal credit cards 57.8%; consumer loans 19.1%; mortgages 11.5% (March 2026); only 9 of 44 institutions offer microcredit. — Superintendencia de Bancos via *elDinero* Farm loans 11.0% (Dec 2025); Banco Agrícola 8%, 7% for rural women, 0% for young producers — if you can reach it. *Prestamista*: about **20% a month**. (Barrier 9)",
+    "text": "Small-loan companies average **35.8% a year**; credit cards 57.8%; consumer loans 19.1%; home loans 11.5% (March 2026). Only 9 of 44 lenders make small loans at all (Dominican bank regulator, via *elDinero*). Farm loans: 11.0%; the government farm bank charges 8%, 7% for women farmers, 0% for young farmers, if you can get to it. A private moneylender: about **20% a month** (Barrier 9).",
     "mark": "care",
     "keys": []
    },
    "denver": {
-    "text": "Credit cards 21.19% APR (Q3 2026); 30-year mortgage 7.11% (12 Nov 2026); payday loans capped at 36% APR since 2019. — Fed G.19; Freddie Mac; Prop 111 63% could cover a $400 surprise in cash (2025). — SHED",
+    "text": "Credit cards 21.19% a year (Q3 2026); 30-year home loan 7.11% (Nov 12, 2026); payday loans capped at 36% a year since 2019 (Federal Reserve; Freddie Mac; Prop 111). 63% of adults could cover a surprise $400 bill in cash (2025, Federal Reserve survey).",
     "mark": "ok",
     "keys": [
      "D-CREDIT",
@@ -573,14 +573,14 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
    }
   },
   {
-   "label": "If the earner dies",
+   "label": "If the main earner dies",
    "there": {
-    "text": "Insurance of all kinds came to **1.4% of GDP** in 2022, half the Latin American average of 2.8%. Survivor pensions only through formal systems.",
+    "text": "Dominicans spend about 1.4% of the whole economy on insurance of every kind, half the Latin American average of 2.8% (2022). Payments to a widow or children only come through formal-job pension plans.",
     "mark": "",
     "keys": []
    },
    "denver": {
-    "text": "52% of U.S. adults own life insurance (2026); 31% in households under $50k vs 71% at $150k+ (2024). — LIMRA / Life Happens Employer life insurance reaches 28% of the lowest-paid quarter vs 87% of the highest. — BLS National.",
+    "text": "52% of U.S. adults have life insurance (2026); 31% in households earning under $50,000 vs 71% at $150,000 and up (2024, LIMRA / Life Happens). Life insurance through work reaches 28% of the lowest-paid quarter of workers vs 87% of the highest-paid (BLS). National figures.",
     "mark": "ok",
     "keys": [
      "D-LIFEINS"
@@ -590,12 +590,12 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
   {
    "label": "If the storm comes",
    "there": {
-    "text": "Crop insurance (AGRODOSA, 50% premium subsidy): ~**14% of producers**, ~17% of planted area; 90% of coverage is rice, banana and plantain. — *elDinero*, May & June 2026.",
+    "text": "Crop insurance from the government insurer, which pays half the cost: about **14% of farmers** and 17% of farmland; 90% of what is covered is rice, bananas and plantains (*elDinero*, May and June 2026).",
     "mark": "ok",
     "keys": []
    },
    "denver": {
-    "text": "6% of U.S. homeowners uninsured (2025): 3% with a mortgage vs 13% owning free and clear.",
+    "text": "6% of U.S. homeowners had no home insurance in 2025: 3% of those with a mortgage vs 13% of those who own outright.",
     "mark": "",
     "keys": [
      "D-HOMEINS"
@@ -605,12 +605,12 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
   {
    "label": "Disability",
    "there": {
-    "text": "Contributory disability pensions exist for formal workers; the figures found (14,261 current beneficiaries, average RD$12,977.90/month, 2025) are from the **state employees' system** (Ley 379-81). — SIPEN via *El Día*, June 2025 narrow.",
+    "text": "Disability pensions exist for workers with formal jobs. The only figures found are for government employees: 14,261 people receive one, averaging RD$12,977.90 a month (2025; SIPEN via *El Día*; a narrow group).",
     "mark": "care",
     "keys": []
    },
    "denver": {
-    "text": "SSDI average $1,630/month; SSI $994 (2026). — SSA Employer long-term disability reaches 37% of private workers. — BLS SSDI misses people who worked off the books.",
+    "text": "Social Security disability averages $1,630 a month; the program for people with little work history (SSI) pays $994 (2026, SSA). Long-term disability insurance through work reaches 37% of private-sector workers (BLS). Social Security disability misses people who worked off the books.",
     "mark": "ok",
     "keys": [
      "D-DISABILITY"
@@ -620,12 +620,12 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
   {
    "label": "Old age",
    "there": {
-    "text": "Non-contributory *pensión solidaria*: **RD$6,000/month**, unchanged since 2019, reaching **2.8% of people 60+** (Sept 2023). Contributory coverage low: 12.4% of older women, 17.2% of men. — Díaz Santana, *Acento*, Aug 2024, citing CEPAL.",
+    "text": "The government's pension for older people who never paid in: **RD$6,000 a month**, unchanged since 2019, reaching only **2.8% of people over 60** (Sept 2023). Few get a work pension: 12.4% of older women and 17.2% of older men (Díaz Santana, *Acento*, Aug 2024, citing the UN's CEPAL).",
     "mark": "care",
     "keys": []
    },
    "denver": {
-    "text": "Average retired-worker Social Security benefit $2,071/month (Jan 2026). — SSA Misses lifetime informal workers and unpaid caregivers.",
+    "text": "The average Social Security retirement check was $2,071 a month (Jan 2026, SSA). It misses people who worked off the books their whole lives and people who cared for family without pay.",
     "mark": "ok",
     "keys": [
      "D-OLDAGE"
@@ -633,31 +633,31 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
    }
   }
  ],
- "cushionNotice": "No single row is the story. Stack them: a campo family meets a broken leg, a flood or a death with no contract, no paid leave, no crop or life insurance, maybe a bank account, no title to borrow against, and credit at 36–58% a year from a bank or about 20% a month from a *prestamista*. What catches them is family — a remittance, a neighbor, the *san*, the colmado's credit, the cooperador's list. Most RJ families meet the same events with five or six cushions they did not build and rarely see. That insulation is the fence we can't see from inside.",
+ "cushionNotice": "No one row tells the story. Put them together: when a broken leg, a flood or a death hits a campo family, they have no contract, no paid leave, no crop or life insurance, maybe a bank account, no land title to borrow against, and loans at 36–58% a year from a bank or about 20% a month from a moneylender. What gets them through is people: money from a relative abroad, a neighbor, the savings circle, credit at the village shop, the health leader's list. Most RJ families face the same events with five or six safety nets they didn't build and rarely notice. That is one of the fences that is hard to see from the inside.",
  "fences": [
   {
-   "h": "Insulation",
-   "text": "Paid leave, insurance, a bank that lends at single digits, water that is clean every day without anyone asking who dug for it."
+   "h": "Insulation: protected without noticing",
+   "text": "Paid sick days, insurance, a bank that lends at low rates, clean water every day without anyone asking who dug for it. When you have always had these, it is hard to picture life without them."
   },
   {
-   "h": "The resort Dominican Republic",
-   "text": "Most Americans who know the DR know Punta Cana: an all-inclusive behind a wall, a beach, a wristband. Some students' families have been. That picture puts the country on the far side of a gate — Dominicans as staff, the countryside as the view from the airport bus. The campo is a different country from the resort, and the resort is built to keep it out of sight."
+   "h": "The resort version of the Dominican Republic",
+   "text": "Most Americans who know the DR know Punta Cana: an all-inclusive resort behind a wall, a beach, a wristband. Some of your families may have been. That picture puts Dominicans in the role of hotel staff and the countryside out the window of the airport bus. The campo is a different world from the resort, and the resort is built to keep it out of sight."
   },
   {
-   "h": "Physical",
-   "text": "A week in one campo, among families who welcome guests. The aqueduct, the paint and the proyectico can make the trip feel like our project — but the trench was started before we came and the committee runs it after we leave."
+   "h": "Physical: where we are and how long",
+   "text": "A week in one village, with families who welcome guests. The water pipe, the painting and the small project can make the trip feel like it is our project. But the trench was started before we came, and the village committee runs the system after we leave."
   },
   {
-   "h": "Cognitive",
-   "text": "We arrive not knowing the occupation, Trujillo, 1965 or why so many families have someone in New York. Baseball and merengue stand in for a country. Fast Cibao Spanish makes people seem harder to follow than they are. Haiti arrives as a set of opinions students have absorbed, not knowledge. And place names blur: region, town and campo are mixed up."
+   "h": "What we don't know",
+   "text": "We arrive not knowing about the U.S. occupation, the Trujillo dictatorship, the 1965 civil war or why so many families have someone in New York. Baseball and merengue end up standing in for a whole country. Fast Cibao Spanish makes people seem harder to understand than they are. Ideas about Haiti arrive as opinions we picked up, not knowledge. And we mix up the region, the town and the village."
   },
   {
-   "h": "Affective",
-   "text": "Pity — needing people to be poor so the trip means something; or they have so little but they are so happy which erases the structure. The warmth of host families can be read as simple, when hospitality here is a practiced skill and a moral commitment. Working hard on the aqueduct can make us feel we have paid our way."
+   "h": "What we feel",
+   "text": "Pity, which can mean needing people to be poor so the trip feels meaningful. Or the thought *they have so little but they are so happy*, which hides the reasons they have so little. A host family's warmth can look simple, when hospitality here is a practiced skill and a moral commitment. And working hard on the water line can make us feel we have paid our way."
   },
   {
-   "h": "Theological",
-   "text": "We brought them water — the savior story. Both put us at the center; the better question is whose work it is. We're so blessed — reading our comfort as God's favor. Treating devotion to the Virgen de la Altagracia or the Santo Cerro as folklore instead of living Catholic faith."
+   "h": "What we believe",
+   "text": "*We brought them water* is the savior story: it puts us at the center, when the better question is whose work it is. *We're so blessed* can turn our comfort into a sign of God's favor. And it is easy to treat devotion to Our Lady of Altagracia or the Santo Cerro shrine as folklore instead of living Catholic faith."
   }
  ],
  "voices": [
@@ -687,47 +687,47 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
   {
    "h": "Handle with care (adults first)",
    "items": [
-    "Absent parents, migration status, land title, documents and debts (Barriers 6, 8, 9) are present in families students meet. **Never ask a family about them.** These questions go to ILAC staff.",
-    "Do not use a family's hardship to make the trip feel serious."
+    "Absent parents, immigration status, land titles, documents and debts (Barriers 6, 8 and 9) are part of life for families you will meet. **Never ask a family about them.** Take those questions to ILAC staff.",
+    "Don't use a family's hardship to make the trip feel more serious."
    ]
   },
   {
-   "h": "Framings that would be disrespectful or turn the trip into poverty tourism",
+   "h": "Ways of talking that disrespect people or turn the trip into poverty tourism",
    "items": [
-    "Photos of houses, children or the aqueduct as before/after — the campo is not a project site.",
-    "they have so little but they are so happy and why don't they just….",
-    "Using ILAC's or Creighton's donor language (life-changing, not forgotten or forsaken) as if it were the campo's own description.",
-    "The structure decides everything — it erases the people who dug the trench and run the committee."
+    "Before-and-after photos of houses, children or the water line. The village is a home, not a project site.",
+    "Saying *they have so little but they are so happy*, or asking *why don't they just…*",
+    "Using ILAC's or Creighton's fundraising language (*life-changing*, *forgotten*) as if it were how the village describes itself.",
+    "Saying the system decides everything. That erases the people who dug the trench and run the committee."
    ]
   }
  ],
  "labs": [
   {
    "key": "A",
-   "title": "How far to water — and who pays for the pipe? *(the water lab)*",
-   "question": "Why does a campo build its own aqueduct, and what does it really cost a family?",
-   "changes": "source (spring above the campo = gravity; well = pump and electricity; tanker truck; rain tank); days of service per week; tank size; whether the family buys a *botellón* to drink; monthly committee fee; days of community labor per household; whether anyone chlorinates.",
-   "notice": "gravity is free and pumps are not; the cheapest water to deliver is not the cheapest water to drink; the family pays twice — fee for the pipe, jug for drinking; a 1997 decision made the campo the utility.",
-   "yourCall": "If you were INAPA or CORAASAN, would you chlorinate 200 small systems, or hand them to the communities? Who should pay for the chlorine? *Second call (from a question students were asked at home):* someone asks why not just send the money instead of going. Using the cost per meter and the hours of digging, what would the money buy, what would it not buy, and who would own the aqueduct either way?",
-   "denverRun": "Denver Water replaced 36,000+ lead lines at no direct cost to owners (~$670M). Who paid instead, and how did Denver decide it had to?"
+   "title": "How far to water, and who pays for the pipe?",
+   "question": "Why does a village build its own water system, and what does it really cost a family?",
+   "changes": "Where the water comes from: a spring above the village (gravity, free), a well (needs a pump and electricity), a water truck, or a rain tank. How many days a week it arrives, and how big a tank you need for the dry days. Whether the family still buys jugs of drinking water. The monthly fee to the water committee. How many days each household spends digging. Whether anyone adds chlorine.",
+   "notice": "Gravity is free and pumps are not. The cheapest water to deliver is not always safe to drink, so the family pays twice: a fee for the pipe and jugs for drinking. And a 1990s government decision made the village its own water company.",
+   "yourCall": "If you ran the national water agency, would you add chlorine to 200 small village systems, or hand them to the villages to run? Who should pay for the chlorine? And a harder one: someone asks why your group doesn't just send the money instead of going. What would the money buy, what would it not buy, and who would own the water system either way?",
+   "denverRun": "Denver Water replaced more than 36,000 lead pipes at no direct cost to homeowners, about $670 million in all. Who paid instead, and how did Denver decide it had to?"
   },
   {
    "key": "B",
    "title": "Insure the harvest?",
-   "question": "Why do most campo farmers carry no crop insurance in a country where storms are certain?",
-   "changes": "crop (plantain, tobacco, cacao, rice); farm size; whether you have a bank loan (insurers follow lenders); premium with and without the 50% subsidy; storm year (none, flood, hurricane).",
-   "data": "~14% of producers and ~17% of planted area insured; rice/banana/plantain 90% of coverage; 50% premium subsidy (Law 157-09); RD$2,227M paid to 10,249 producers 2020–24 (*elDinero*; *Acento*) ✅; David/Federico 1979 ≈ 16% of GDP ⚠️.",
-   "notice": "the storm is nature; who is covered is built; insurance follows credit.",
-   "yourCall": "What would it take to cover a tobacco or cacao farmer in a campo — and who should pay the other 50%?",
-   "denverRun": "a hail year in Colorado with and without homeowners/auto insurance: 3% of mortgaged owners are uninsured vs 13% of free-and-clear owners (SHED 2025 ✅). Who built the cushion in — the family or the lender?"
+   "question": "Storms hit almost every year. So why do most farmers in the campo have no crop insurance?",
+   "changes": "Which crop (plantains, tobacco, cacao, rice). How big the farm is. Whether the farmer has a bank loan (insurers mostly follow the banks). What insurance costs with and without the government paying half. What kind of year it is: no storm, a flood, a hurricane.",
+   "data": "About 14% of farmers and 17% of farmland are insured; rice, bananas and plantains make up 90% of what is covered; the government pays 50% of the cost (2009 law); RD$2,227 million paid to 10,249 farmers in 2020–24 (*elDinero*; *Acento*) ✅. Hurricanes David and Federico in 1979 did damage equal to about 16% of the whole economy ⚠️.",
+   "notice": "The storm is nature. Who is covered is a choice people made. Insurance follows loans.",
+   "yourCall": "What would it take to insure a tobacco or cacao farmer in a campo, and who should pay the other half?",
+   "denverRun": "a hail year in Colorado, with and without home and car insurance: 3% of homeowners with a mortgage have no insurance, compared with 13% who own outright (Federal Reserve survey 2025 ✅). Who built in the protection: the family or the bank?"
   },
   {
    "key": "C",
-   "title": "The road out",
-   "question": "Why would a loving parent leave a campo for Santiago, New York or Madrid?",
-   "changes": "destination (Santiago informal job, Santo Domingo, New York, Spain); wage (Dominican micro-firm minimum RD$16,993/month vs field day rate RD$714.60/day vs a Denver job at $19.29/hr, about $40,120 a year full-time — ✅); cost of the move; remittance sent per month; who raises the children; years away.",
-   "notice": "the decision is rational; the cost is absence; remittances are the family's insurance.",
-   "yourCall": "What would have to be true in the campo for the same parent to stay?"
+   "title": "Leaving to work far away",
+   "question": "Why would a loving parent leave the campo to work in Santiago, New York or Madrid?",
+   "changes": "Where the parent goes: a cash job in Santiago, Santo Domingo, New York or Spain. What it pays: the lowest Dominican minimum wage (RD$16,993 a month), a day's farm work (RD$714.60), or a Denver job at $19.29 an hour, about $40,120 a year full time ✅. What the move costs. How much they send home each month. Who raises the children. How many years they are gone.",
+   "notice": "Leaving makes sense. The cost is being apart. The money sent home is how the family protects itself.",
+   "yourCall": "What would have to change in the campo for the same parent to stay?"
   },
   {
    "key": "D",
@@ -735,25 +735,25 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
    "question": "The same thing happens to three families. Why does it cost them so differently?",
    "changes": "paid leave yes/no; health coverage and distance to care; a bank account; the loan rate available (Banco Agrícola 8% if reachable, 35.8% microcredit, 57.8% credit card, about 20% a month from a *prestamista* there; 21.19% card APR, 7.11% mortgage, 36% payday cap here —); title to borrow against (Barrier 8); a *san* turn coming up; crop or car insurance; life insurance; a relative abroad who can send money; who they can call (the cooperador, the junta, a neighbor).",
    "data": "every row of 2c.",
-   "notice": "the event is luck; the price is mostly built. Count the cushions each family had, and who built each one. Notice what the campo family has that the Denver families may not — a cooperador who knows them, a campo that digs together.",
+   "notice": "The event is bad luck; what it costs a family is mostly decided by people. Count the safety nets each family had, and who built each one. And notice what the campo family has that the Denver families may not: a health leader who knows them, and a village that digs together.",
    "yourCall": "Which of your family's cushions did you earn, and which were built around you? What would it take to build one there?"
   },
   {
    "key": "E",
-   "title": "Fix the room or start the colmado *(papers and what a loan costs)*",
-   "question": "A campo family needs RD$100,000 this year — to put a block room and roof on the house before hurricane season, to replant after a flood, or to stock a small colmado. Where can it get the money, and what will it cost?",
+   "title": "Fix the house or open a shop: where does the money come from?",
+   "question": "A campo family needs RD$100,000 this year: to add a concrete room and roof before hurricane season, to replant after a flood, or to stock a small shop. Where can they borrow it, and what will it cost?",
    "changes": "title to the land (registered, agrarian-reform parcel, or inherited and unregistered); documented income (a formal job, a crop contract with a buyer, or cash day labor); whether the family can reach Banco Agrícola (8%; 7% for a woman-led business; 0% for a young producer) or a bank (microcredit 35.8%); a *prestamista* at 20% a month, interest only until the principal is paid; a *san* turn (when does your turn come?); a relative abroad who can send part of it (Barrier 6).",
    "data": "SB rates March 2026 (microcredit 35.8%, cards 57.8%, mortgages 11.5%; 9 of 44 institutions offer microcredit) ✅; farm loans 11.0%, Banco Agrícola 31.9% of the farm portfolio (Dec 2025) ✅; Banco Agrícola's own rates (Jun 2025) ✅; *prestamista* 20% a month / ~240% a year ⚠️; ~74% of producers without title (2013) ⚠️; *san* rules (*El Día* 2026) ✅; TC/0235/26 on usury ✅.",
-   "notice": "the same loan costs a titled, documented family a little and an untitled, cash-earning family a lot. A paper, not the family's effort, decides which lender will say yes. The *san* charges no interest, but you wait for your turn — and storms don't wait.",
-   "yourCall": "If you could change one rule — what a bank accepts as a guarantee, the cost of registering a title, the usury law the Constitutional Tribunal sent back to Congress, or where the state bank lends — which would help this family most, and who would object?"
+   "notice": "The same loan costs a family with a land title and proof of income a little, and a family with no title and cash pay a lot. A piece of paper, not how hard the family works, decides which lender says yes. The savings circle charges no interest, but you have to wait for your turn, and storms don't wait.",
+   "yourCall": "If you could change one rule, which would help this family most: what a bank accepts as a guarantee, what it costs to register a land title, the interest-rate law the high court sent back to Congress, or where the government farm bank lends? Who would push back?"
   }
  ],
  "theology": {
   "readings": [
-   "**Antonio de Montesinos, Advent sermon, Santo Domingo, 1511. On the Fourth Sunday of Advent, a Dominican friar, speaking for his community, told the Spanish colonists of Hispaniola that they were in mortal sin for the way they treated the Taíno. His central question — Are these not human beings? — is preserved in Bartolomé de las Casas's *Historia de las Indias* (Book III). The colonists demanded he retract; the next Sunday he preached it again. It is the first recorded public sermon for human rights in the Americas, and it was preached on this island, to the people who had the comfortable seats. A statue of Montesinos stands on Santo Domingo's Malecón ⚠️.",
-   "Pair with Barrier 1: whose right, and whose job to deliver it?"
+   "**Antonio de Montesinos, Santo Domingo, 1511.** On the Fourth Sunday of Advent, a Dominican friar, speaking for his whole community, told the Spanish colonists on this island that they were in mortal sin for how they treated the Taíno, the island's native people. He asked whether the Taíno were not human beings too. (Bartolomé de las Casas recorded the sermon in his *History of the Indies*, Book III.) The colonists demanded he take it back; the next Sunday he preached it again. It is the first recorded public sermon for human rights in the Americas, preached on this island to the people in the comfortable seats. A statue of Montesinos stands on Santo Domingo's seafront ⚠️.",
+   "Read it alongside Barrier 1: whose right is clean water, and whose job is it to deliver it?"
   ],
-  "question": "Montesinos asked the people with the comfortable seats whether the people working beside them were human beings like them. In this campo I will be the guest with the comfortable seat. What will I let my host family teach me that I could not have learned from the resort side of the wall?"
+  "question": "Montesinos asked the people in the comfortable seats whether the people working for them were human beings just like them. In the campo, I will be the guest in the comfortable seat. What will I let my host family teach me that I could never learn from the resort side of the wall?"
  },
  "sources": [
   {
@@ -1011,30 +1011,30 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
    "families": [
     {
      "id": "there",
-     "label": "A farm family in a Cibao campo",
+     "label": "A farm family in a Cibao village",
      "leaveWeeks": 0,
      "leaveShare": 0,
-     "leaveNote": "No paid leave: 54.1% of Dominican workers are informal (Q1 2026). Paid maternity (14 weeks) reaches only the formal regime.",
-     "health": "Covered by SENASA's subsidized plan, but specialists and surgery are in Santiago.",
+     "leaveNote": "No paid leave: 54.1% of Dominican workers have no contract (early 2026). Paid maternity leave (14 weeks) only reaches women with formal jobs.",
+     "health": "On the free government health plan, but specialists and surgery are in Santiago, the nearest city.",
      "loanOptions": [
       {
-       "label": "A prestamista (moneylender)",
+       "label": "A private moneylender (prestamista)",
        "monthly": 0.2,
-       "note": "Prestamistas: about 20% a month, interest only (read with care)."
+       "note": "About 20% a month, and every payment is interest until the whole loan is paid off (read with care)."
       },
       {
-       "label": "Bank microcredit",
+       "label": "A small-loan company",
        "rate": 0.358,
-       "note": "Microcredit averaged 35.8% a year (Superintendencia de Bancos, March 2026)."
+       "note": "Small loans averaged 35.8% a year (Dominican bank regulator, March 2026)."
       },
       {
-       "label": "Banco Agrícola, if they can reach it",
+       "label": "The government farm bank, if they can get to it",
        "rate": 0.08,
-       "note": "Banco Agrícola lends at 8% (June 2025), if the family can reach it and has title."
+       "note": "Banco Agrícola lends at 8% (June 2025), if the family can get to an office and has a land title."
       }
      ],
      "lifeInsLikely": false,
-     "lifeInsNote": "Insurance of all kinds came to 1.4% of GDP, half the Latin American average (2022; read with care).",
+     "lifeInsNote": "Dominicans spend about half as much on insurance of every kind as the Latin American average (2022; read with care).",
      "savings": 1
     },
     {
@@ -1042,7 +1042,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
      "label": "A Denver family with a salaried parent",
      "leaveWeeks": 12,
      "leaveShare": 0.7,
-     "leaveNote": "Colorado FAMLI: up to 12 paid weeks; about 70% of pay at this salary (90% up to half the state average wage, 50% above).",
+     "leaveNote": "Colorado's paid family leave (FAMLI): up to 12 paid weeks, at about 70% of pay at this salary.",
      "health": "Insured through work. Colorado's uninsured rate is 5.9% (2025).",
      "loanRate": 0.2119,
      "loanNote": "Average credit-card rate, 21.19% a year (Federal Reserve, Q3 2026).",
@@ -1072,8 +1072,8 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
      "label": "A Denver family whose father does day labor for cash",
      "leaveWeeks": 0,
      "leaveShare": 0,
-     "leaveNote": "FAMLI needs $2,500 in reported Colorado wages; cash day labor often has none.",
-     "health": "Coverage is uncertain; Denver Health is the city's safety net.",
+     "leaveNote": "Colorado's paid family leave needs $2,500 in reported wages; cash day labor often has none on record.",
+     "health": "Coverage is uncertain; Denver Health is the city hospital that treats people who can't pay.",
      "loanRate": 0.36,
      "loanNote": "Colorado caps small loans at 36% a year (Prop 111, 2018).",
      "lifeInsNote": "31% of U.S. households earning under $50,000 own life insurance (LIMRA 2024).",
@@ -1107,7 +1107,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
     },
     {
      "id": "storm",
-     "label": "A hurricane destroys the crop (hail totals the car here)",
+     "label": "A hurricane destroys the crop (in Denver: hail wrecks the car)",
      "weeks": 0,
      "extra": 8
     },
@@ -1140,7 +1140,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
    "months": 12,
    "options": [
     {
-     "label": "Banco Agrícola",
+     "label": "Government farm bank (Banco Agrícola)",
      "needs": [
       "title",
       "reach"
@@ -1149,7 +1149,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
      "rate": 0.08
     },
     {
-     "label": "Bank microcredit",
+     "label": "A small-loan company",
      "needs": [
       "papers",
       "income"
@@ -1167,24 +1167,24 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
      "rate": 0.578
     },
     {
-     "label": "A prestamista",
+     "label": "A private moneylender (prestamista)",
      "needs": [],
      "src": "About 20% a month, interest only until the loan is paid (read with care)",
      "monthly": 0.2
     },
     {
-     "label": "A san (rotating savings)",
+     "label": "A savings circle (san)",
      "needs": [
       "san"
      ],
-     "src": "No interest, but you wait for your turn, and storms don't wait",
+     "src": "No interest, but you wait for your turn to get the pot, and storms don't wait",
      "rate": 0
     }
    ],
    "gates": [
     {
      "id": "papers",
-     "label": "Has a cédula (national ID)"
+     "label": "Has a national ID card (cédula)"
     },
     {
      "id": "title",
@@ -1192,15 +1192,15 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
     },
     {
      "id": "income",
-     "label": "Has documented income (a formal job or a crop contract)"
+     "label": "Has proof of income (a formal job or a contract to sell a crop)"
     },
     {
      "id": "reach",
-     "label": "Can reach a Banco Agrícola office"
+     "label": "Can get to a government farm bank office"
     },
     {
      "id": "san",
-     "label": "Has a san turn coming up"
+     "label": "Has a turn coming up in a savings circle"
     }
    ],
    "denver": {
@@ -1246,14 +1246,14 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
   },
   "FLOOR": {
    "kind": "NoFloor",
-   "title": "Work with no floor: the campo and Denver",
-   "question": "More than half of Dominican workers are informal. What does that take away, and what does a quintal of cacao pay by the hour?",
+   "title": "Work with no safety net: the campo and Denver",
+   "question": "More than half of Dominican workers have no contract and no job benefits. What does that take away? And how much does a 100-pound sack of cacao pay for each hour of work?",
    "hereLabel": "Informal work in the campo",
-   "guessIntro": "For each item, guess whether the work comes with it. Then check, and compare with two Denver workers: one with a payslip and one paid in cash.",
+   "guessIntro": "For each item, guess whether the work comes with it. Then check, and compare with two Denver workers: one with a regular paycheck and one paid in cash.",
    "rates": [
     {
      "big": "54.1%",
-     "text": "of employed Dominicans were informal in early 2026, and 82.7% of the year's net new jobs were informal.",
+     "text": "of working Dominicans had no contract and no job benefits in early 2026, and 82.7% of the new jobs added that year were the same.",
      "src": "Banco Central, ENCFT, via Revista Mercado, May 2026",
      "url": "https://revistamercado.do/money-invest/republica-dominicana/record-y-realidad-rd-alcanza-5-2-millones-de-trabajadores-pero-la-informalidad-no-da-tregua/"
     }
@@ -1264,7 +1264,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
       "q": "A minimum wage that applies to you",
       "here": {
        "v": false,
-       "text": "Outside a contract, the minimum wage doesn't reach you.",
+       "text": "Without a contract, the minimum wage doesn't reach you.",
        "src": "Banco Central, ENCFT, via Revista Mercado, May 2026",
        "url": "https://revistamercado.do/money-invest/republica-dominicana/record-y-realidad-rd-alcanza-5-2-millones-de-trabajadores-pero-la-informalidad-no-da-tregua/"
       },
@@ -1307,7 +1307,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
       "q": "Paid time off after a new baby or a serious illness or injury",
       "here": {
        "v": false,
-       "text": "Paid leave runs through the social security system, and only for people who pay in.",
+       "text": "Paid leave comes through the government's job-benefits system, and only for workers who pay into it.",
        "src": "Banco Central, ENCFT, via Revista Mercado, May 2026",
        "url": "https://revistamercado.do/money-invest/republica-dominicana/record-y-realidad-rd-alcanza-5-2-millones-de-trabajadores-pero-la-informalidad-no-da-tregua/"
       },
@@ -1349,7 +1349,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
       "q": "Credit toward a pension in old age",
       "here": {
        "v": false,
-       "text": "No contributions to the social security system, no pension from work.",
+       "text": "No payments into the system, so no pension from work.",
        "src": "Banco Central, ENCFT, via Revista Mercado, May 2026",
        "url": "https://revistamercado.do/money-invest/republica-dominicana/record-y-realidad-rd-alcanza-5-2-millones-de-trabajadores-pero-la-informalidad-no-da-tregua/"
       },
@@ -1370,7 +1370,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
       "q": "Health care that comes with the work",
       "here": {
        "v": "Depends",
-       "text": "Not through work. A subsidized public plan covers families on the poverty register, but it is paid far less per person than the workers' plan.",
+       "text": "Not through work. A free government plan covers families on the official list of poor households, but it gets far less money per person than the plan for people with jobs.",
        "src": "This trip’s Barriers page, Barrier 4",
        "mark": "care"
       },
@@ -1389,13 +1389,13 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
       "q": "A pay record a bank or landlord will accept",
       "here": {
        "v": false,
-       "text": "No payslip, so no bank loan or formal lease on that income.",
+       "text": "No pay stub, so no bank loan or official lease based on that income.",
        "src": "Banco Central, ENCFT, via Revista Mercado, May 2026",
        "url": "https://revistamercado.do/money-invest/republica-dominicana/record-y-realidad-rd-alcanza-5-2-millones-de-trabajadores-pero-la-informalidad-no-da-tregua/"
       },
       "w2": {
        "v": true,
-       "text": "A payslip and a tax record.",
+       "text": "A pay stub and a tax record.",
        "src": "our reading of the eligibility rules (Denver mirror)",
        "mark": "care"
       },
@@ -1428,7 +1428,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
       }
      }
     ],
-    "after": "Informal doesn't mean illegal or lazy. It means work that the protections were never built to reach: social insurance, paid sick days, paid leave. Denver has informal work too. The difference is how much of all the work it is.",
+    "after": "Informal doesn't mean illegal or lazy. It means work that the protections were never built to reach: retirement, paid sick days, paid leave. Denver has informal work too. The difference is how much of all the work it is.",
     "def": {
      "src": "ILO (ILOSTAT), definition of informal employment",
      "url": "https://ilostat.ilo.org/blog/decent-work-reality-check-informality-is-everywhere/"
@@ -1436,22 +1436,22 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
    },
    "piece": {
     "cur": "RD$",
-    "unit": "quintal of cacao",
+    "unit": "quintal (100-pound sack) of cacao",
     "units": "quintals",
     "minHour": 89.33,
-    "minText": "the field workers' minimum, RD$714.60 for an 8-hour day",
-    "intro": "A cacao grower learns the price on the day of sale. Turn a quintal into hours of work.",
+    "minText": "the legal minimum for farm workers, RD$714.60 for an 8-hour day",
+    "intro": "A cacao farmer only finds out the price on the day of the sale. Turn one quintal (a 100-pound sack) into hours of work.",
     "optLabel": "Which year's price",
     "options": [
      {
-      "label": "Farm-gate price, May 2026",
+      "label": "What farmers were paid, May 2026",
       "price": 7500,
       "text": "RD$7,000–8,000 a quintal; this uses the middle (our arithmetic).",
       "src": "El Día, May 2026",
       "url": "https://eldia.com.do/precio-del-cacao-cae-hasta-un-60-y-preocupa-al-sector-exportador/"
      },
      {
-      "label": "Farm-gate price, a year earlier",
+      "label": "What farmers were paid a year earlier",
       "price": 25000,
       "text": "RD$20,000–30,000 a quintal; this uses the middle (our arithmetic).",
       "src": "El Día, May 2026",
@@ -1470,9 +1470,9 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
      "max": 400,
      "step": 5,
      "label": "Hours of work for one quintal (your estimate)",
-     "note": "Pruning, harvest, fermenting and drying, over a season. No source gives it. Set your own, and leave out what the inputs cost."
+     "note": "Pruning, picking, fermenting and drying, over a whole season. No source gives this number, so set your own, and leave out what supplies cost."
     },
-    "after": "Work paid by the piece is counted in pieces and prices, never in hours. The hours disappear, and so does the comparison with a wage."
+    "after": "When work is paid by the sack, nobody counts the hours. The hours disappear, and so does any comparison with a wage."
    },
    "month": {
     "days": 26,
@@ -1480,7 +1480,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
      "src": "CDLE, Healthy Families and Workplaces Act",
      "url": "https://cdle.colorado.gov/sites/cdle/files/info_%236b_rights_and_obligations_under_hfwa_2.27.2026.pdf"
     },
-    "denNote": "Paid sick leave (48 hours a year) covers your own illness, a child's, and weather closures. FAMLI covers a longer illness or injury once you have $2,500 in reported wages. Both need a payslip; cash work gets neither in practice.",
+    "denNote": "Paid sick leave (48 hours a year) covers your own illness, a sick child and weather closures. Colorado's paid family leave covers a longer illness or injury once you have $2,500 in reported wages. Both need a regular paycheck; cash work gets neither in practice.",
     "cur": "RD$",
     "pay": {
      "monthly": 16993.2,
@@ -1488,7 +1488,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
      "max": 40000,
      "step": 250,
      "mark": "care",
-     "text": "The lowest legal monthly minimum (micro firms), RD$16,993.20 from Feb 2026. What informal campo work pays is not published, so set your own.",
+     "text": "The lowest legal monthly minimum wage (for very small businesses), RD$16,993.20 from Feb 2026. What informal campo work pays is not published, so set your own.",
      "src": "CNS via Revista Mercado",
      "url": "https://revistamercado.do/money-invest/daily-news/salario-minimo-en-rd/"
     },
@@ -1528,36 +1528,36 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
     }
    ],
    "doing": {
-    "text": "Neighbors work each other's land or roof in turn; rotating savings groups (san) pay out one pot a round; the colmado gives credit (fiao) until payday.",
+    "text": "Neighbors work each other's fields or roofs in turn; savings circles (san) pay out one member's pot each round; the village shop (colmado) lets families buy on credit (fiao) until payday.",
     "src": "This trip’s Barriers page, Barrier 5"
    },
-   "notice": "Switch the year. The same quintal, grown the same way, paid more than three times as much in hours one year as the next. A grower who signed a contract before a spike kept none of it.",
+   "notice": "Switch the year. The same sack of cacao, grown the same way, paid more than three times as much per hour one year as the next. A farmer who signed a fixed-price contract before the price jumped got none of the rise.",
    "yourCall": "If you grew cacao, would you sign a contract at a fixed price? What would you gain, and what would you give up?"
   },
   "HOURS": {
    "kind": "HoursOfWork",
    "title": "What the pay has to cover: the campo and Denver",
-   "question": "What share of a month's pay does the basic basket for the lowest-income households take? Compare it with Denver.",
+   "question": "A basic monthly budget for the poorest families (food and other needs) costs a set amount. What share of a month's pay does it take, here and in Denver?",
    "people": 4,
    "rides": 44,
-   "notice": "The basket here is the Banco Central's own measure for the poorest fifth of households, and it already includes more than food. One field worker at the legal minimum covers less than two-thirds of it.",
-   "yourCall": "What fills the gap: a second earner, money from New York or Madrid, or credit at the colmado? What does each one cost?",
+   "notice": "The budget here is the Central Bank's own measure for the poorest fifth of families, and it already includes more than food. One farmworker at the legal minimum covers less than two-thirds of it.",
+   "yourCall": "What fills the gap: a second earner, money from New York or Madrid, or credit at the village shop? What does each one cost?",
    "places": [
     {
      "id": "do",
-     "label": "Northern Cibao campo",
+     "label": "A village in the northern Cibao",
      "cur": "RD$",
      "month": 208,
      "pays": [
       {
-       "label": "The field workers' minimum (26 days)",
+       "label": "The legal minimum for farm workers (26 days)",
        "monthly": 18579.6,
        "note": "RD$714.60 for an 8-hour day, × 26 days (our arithmetic).",
        "src": "CNS via Revista Mercado",
        "url": "https://revistamercado.do/money-invest/daily-news/salario-minimo-en-rd/"
       },
       {
-       "label": "The micro-firm minimum wage",
+       "label": "The lowest legal monthly minimum wage",
        "monthly": 16993.2,
        "note": "RD$16,993.20 a month from Feb 2026, the lowest legal monthly minimum.",
        "src": "CNS via Revista Mercado",
@@ -1576,9 +1576,9 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
      ],
      "food": {
       "hh": 29489.84,
-      "short": "The basic basket",
-      "lab": "Basic basket, lowest-income fifth of households",
-      "text": "Banco Central: RD$29,489.84 a month for a household in the lowest-income fifth, food and other needs (May 2026).",
+      "short": "The basic monthly budget",
+      "lab": "Basic monthly budget for the poorest fifth of families",
+      "text": "Dominican Central Bank: RD$29,489.84 a month covers food and other basic needs for a family in the poorest fifth of households (May 2026).",
       "src": "BCRD via Revista Mercado",
       "url": "https://revistamercado.do/nacional/cuanto-cuesta-vivir-en-rd-segun-tu-region-e-ingresos-la-canasta-basica-en-mayo-2026/"
      },

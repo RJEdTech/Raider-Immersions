@@ -517,15 +517,15 @@ window.DENVER={ft:5280,lat:39.74,lon:-104.99};
 window.BEFORE=[
  'Write a letter to a person you will meet. What do you hope they will know about you, and what do you hope to learn?',
  'Make a gut guess for one number in each barrier area before you research it. Keep your guesses; you will compare later.',
- 'Mapping the fences: name one system (Level 1), one story in your head (Level 2), one blind spot (Level 3) and one daily choice (Level 4) between you and the people you will meet.',
+ 'Mapping the fences: what stands between you and the people you will meet? Name one system (like where you live or go to school), one story in your head about them, one blind spot you might have, and one choice you make every day.',
  'What did you picture when you first heard the name of this place? Where did that picture come from?'
 ];
 window.AFTER=[
  'Go back to your gut guesses. Which number surprised you most, and what did meeting people add that the number could not?',
  'Six words: describe the immersion in exactly six words.',
- 'Pick one barrier. Sort it again into nature, luck and built. Did the trip change your sort?',
+ 'Pick one barrier. Do you still think it comes mostly from nature, bad luck or choices people made? Did the trip change your answer?',
  'Who gains? Name one way your own daily choices connect to a barrier you saw.',
- 'Tell one story (Moth-style, five minutes) that a number could never tell.'
+ 'Tell one true story from the trip, about five minutes long, that a number could never tell.'
 ];
 
 var C='https://rjedtech.github.io/Raider-CivicsLab/#',M='https://rjedtech.github.io/Raider-MathLab/#';

@@ -25,7 +25,7 @@ function numberCard(t,n){var u=n.url||srcUrl(t,n.src);
    (n.mark==='ok'?'<span class="pill ok">checked</span>':n.mark==='care'?'<span class="pill care">read with care</span>':'')+
    (n.note?' <span class="note">'+md(n.note)+'</span>':'')+(u?' · <a href="'+esc(u)+'" target="_blank" rel="noopener">Check it yourself</a>':'')+'</div></li>'}
 
-var TABS=[['meet','Meet it'],['walk','Walk it'],['see','See it'],['bar','Barriers'],['cush','What catches you'],['labs','Labs'],['act','Respond'],['before','Before you go'],['after','After you return'],['over','The place'],['src','Sources']];
+var TABS=[['meet','Meet it'],['walk','Walk it'],['see','See it'],['bar','Barriers'],['cush','Safety nets'],['labs','Labs'],['act','Respond'],['before','Before you go'],['after','After you return'],['over','The place'],['src','Sources']];
 
 function page(t,tab,sub){
   document.title=t.name+' · Raider Immersions';if(!t.meet&&window.MEET&&MEET[t.id])t.meet=MEET[t.id];if(tab==='meet'&&!t.meet)tab=null;tab=tab||(t.meet?'meet':t.weekIntro?'over':obwOf(t)?'walk':allPics(t).length?'see':'over');if(tab==='faith')tab='act';if(tab==='see'&&!allPics(t).length)tab='over';
@@ -61,18 +61,18 @@ var MICON={
  history:'<path d="M6 16h36L24 6zM10 20v16M19 20v16M29 20v16M38 20v16M6 40h36" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>'};
 function micon(k){return '<svg viewBox="0 0 48 48" aria-hidden="true">'+(MICON[k]||MICON.people)+'</svg>'}
 function meet(t,p){var M=t.meet;
-  p.innerHTML='<p class="lede"><b>Start with what is here.</b> '+md(M.lede)+'</p>'+
-   '<p class="muted">Read these before the barriers. A barrier only makes sense once you know what it presses on.</p>'+
+  p.innerHTML='<p class="lede"><b>Start with what is good here.</b> '+md(M.lede)+'</p>'+
+   '<p class="muted">Get to know the people, their culture and what they have built before you read about what makes life hard. The hard parts mean more once you know who and what they affect.</p>'+
    '<div class="meet-grid">'+M.cards.map(function(c,i){return '<article class="mcard"><div class="mhead"><span class="mic">'+micon(c.k)+'</span><h3>'+md(c.t)+'</h3></div>'+
-     (c.where?'<p class="mwhere"><b>Where you meet it:</b> '+md(c.where)+'</p>':'')+'<p>'+md(c.text)+'</p>'+
+     (c.where?'<p class="mwhere"><b>Where you will see it:</b> '+md(c.where)+'</p>':'')+'<p>'+md(c.text)+'</p>'+
      (c.n&&c.n.length?'<ul class="nums">'+c.n.map(function(n){return numberCard(t,n)}).join('')+'</ul>':'')+
      (c.url?'<p class="mlink"><a href="'+esc(c.url)+'" target="_blank" rel="noopener">Read more from them</a></p>':'')+
      (c.ask?'<p class="mask"><b>On the trip:</b> '+md(c.ask)+'</p>':'')+'</article>'}).join('')+'</div>'+
    (M.both?bothHTML(t,M.both):'')+
-   '<h3>Before you read a single barrier</h3>'+
-   answerBox(t.id+':meet:1','Which of these do you most want to see for yourself? What would you ask the person who keeps it going?')+
+   '<h3>Before you move on</h3>'+
+   answerBox(t.id+':meet:1','Which of these do you most want to see in person? What would you ask the people who keep it going?')+
    answerBox(t.id+':meet:2','Name two things this place has that your own neighborhood could learn from.')+copyBtn('meet')+
-   '<p><a class="btn" href="#'+t.id+'/bar">Now the barriers →</a> <span class="muted">Keep this tab in mind: every barrier presses on something here.</span></p>';
+   '<p><a class="btn" href="#'+t.id+'/bar">Next: what makes life hard here →</a> <span class="muted">Keep these in mind. Each barrier makes something on this page harder to keep going.</span></p>';
   if(M.both)wireBoth(t,p,M.both)}
 function bothHTML(t,B){var X=function(y){return 60+Math.round(y/90*880)},g=store(t.id+':meet:gap');
   var houses=function(x0,n,w,h,gap){var o='';for(var i=0;i<n;i++){var x=x0+i*(w+gap),y=140-h;o+='<path class="bh" d="M'+x+' '+(y+h*.42)+'L'+(x+w/2)+' '+y+'L'+(x+w)+' '+(y+h*.42)+'V140H'+x+'Z"/><rect class="bw" x="'+(x+w*.2)+'" y="'+(y+h*.55)+'" width="'+(w*.18)+'" height="'+(h*.2)+'"/><rect class="bw" x="'+(x+w*.62)+'" y="'+(y+h*.55)+'" width="'+(w*.18)+'" height="'+(h*.2)+'"/>'}return o};
@@ -105,7 +105,7 @@ function wireBoth(t,p,B){var inp=$('#gap-in',p),out=$('[data-gv]',p),X=function(
 
 function barriers(t,p,sub){
   var i=sub==null?null:sub;
-  p.innerHTML=(t.meet?'<p class="muted">Read <a href="#'+t.id+'/meet">Meet it</a> first: these barriers press on what people here have built.</p>':'')+'<p class="lede">A barrier decides what an ordinary situation costs a family here. The test: if one family worked twice as hard, would they get past it? If not, it is built into the place. Pick one.</p>'+
+  p.innerHTML=(t.meet?'<p class="muted">Read <a href="#'+t.id+'/meet">Meet it</a> first, so you know the people and places these barriers affect.</p>':'')+'<p class="lede">A barrier is something about how life is set up here that makes ordinary things (clean water, a doctor, a loan, school) harder or more expensive for families. It is not about anyone being lazy: if a family worked twice as hard, the barrier would still be there. Pick one to read.</p>'+
    '<div class="areas">'+t.barriers.map(function(b,k){return '<a class="area-btn" href="#'+t.id+'/bar/'+(k+1)+'" aria-current="'+(k===i)+'"><span class="n">'+(k+1)+'</span><b>'+md(b.title)+'</b></a>'}).join('')+'</div><div id="bar"></div>';
   if(i!=null&&t.barriers[i])barrier(t,i,$('#bar',p))}
 
@@ -128,21 +128,21 @@ function barrier(t,i,box,keep){
   var keys=(b.denverKeys||[]).filter(function(x){return M[x]}),nums=b.numbers.filter(function(n){return n.src||!/:\s*$/.test(n.text)}),pics=picsHTML(t,i,true);
   box.innerHTML='<div class="area" id="bar-top"><p class="kick">Barrier '+(i+1)+' of '+t.barriers.length+'</p><h3 style="margin-top:0">'+md(b.title)+'</h3>'+layersHTML(t,i,b)+
    (b.plain?'<p class="lede">'+md(b.plain)+'</p>':'')+
-   (b.oneDay?'<div class="oneday"><b>One day:</b> '+md(cap(b.oneDay))+'</div>':'')+
+   (b.oneDay?'<div class="oneday"><b>Picture this:</b> '+md(cap(b.oneDay))+'</div>':'')+
    (pics?'<div class="sec"><p class="kick">See it</p>'+pics+'</div>':'')+
    (b.chain&&b.chain.length?'<div class="sec"><p class="kick">How it got this way</p><ol class="chain">'+b.chain.map(function(s){return '<li>'+md(cap(s))+'</li>'}).join('')+'</ol></div>':'')+
-   '<div class="sec"><p class="kick">Pull it apart</p><p>Before you read ours: where does most of this barrier come from?</p><div class="sort">'+['Nature','Luck','Built'].map(function(n){return '<button data-s="'+n+'" class="'+(mine===n?'on':'')+'">'+n+'</button>'}).join('')+'</div>'+
+   '<div class="sec"><p class="kick">What causes it? Guess first</p><p>Pick the one you think causes most of this problem. Then you will see what we found.</p><div class="sort">'+[['Nature','Nature (weather, land, disease)'],['Luck','Bad luck (timing, one event)'],['Built','People made it (laws, prices, who pays)']].map(function(n){return '<button data-s="'+n[0]+'" class="'+(mine===n[0]?'on':'')+'">'+n[1]+'</button>'}).join('')+'</div>'+
    (mine?(b.nlb?'<div class="nlbt">'+md(b.nlb)+'</div>':'')+
      (b.who?'<p class="kick" style="margin-top:14px">Who decided, who gains, who pays</p><div class="gains">'+md(b.who)+'</div>':'')+
      (b.contested?'<p class="kick" style="margin-top:14px">What nobody knows yet</p><p>'+md(b.contested)+'</p>':''):'')+'</div>'+
-   (b.doing?'<div class="sec doing"><p class="kick">What people here already do</p><p>'+md(b.doing)+'</p></div>':'')+
+   (b.doing?'<div class="sec doing"><p class="kick">What people here already do about it</p><p>'+md(b.doing)+'</p></div>':'')+
    (b.reporting&&b.reporting.length?'<div class="sec voicesec"><p class="kick">In their own words</p><p class="muted" style="margin-top:0">Local reporters let the people who live with this tell it themselves. Pick one and read it.</p><ul class="voices">'+b.reporting.map(function(v){return '<li><a href="'+esc(v.url)+'" target="_blank" rel="noopener">'+esc(v.text)+'</a> <span class="muted">'+esc(v.src)+'</span></li>'}).join('')+'</ul></div>':'')+
-   ((b.denver||b.mirrorQ)?'<div class="sec mirror"><p class="kick">The same structure in Denver</p>'+(b.denver?'<p>'+md(b.denver)+'</p>':'')+
+   ((b.denver||b.mirrorQ)?'<div class="sec mirror"><p class="kick">Is there something like this in Denver?</p>'+(b.denver?'<p>'+md(b.denver)+'</p>':'')+
      (keys.length?'<p class="muted">More on Denver: '+keys.map(function(x){return '<a href="#denver-mirror/'+x+'">'+esc(M[x].title)+'</a>'}).join(' · ')+'</p>':'')+
      (b.mirrorQ?answerBox(t.id+':mirror:'+i,b.mirrorQ):'')+'</div>':'')+
-   '<div class="sec"><p class="kick">Three ways to respond</p>'+hoursHTML(t,i,'What would actually help here?','Why did you split it that way? What would your first block actually be?')+
-     '<p class="muted" style="font-size:14px"><a href="#'+t.id+'/act">What the three mean →</a></p></div>'+
-   (nums.length?'<div class="sec"><details class="numsd"><summary><b>Check the numbers</b> ('+nums.length+')</summary><ul class="nums">'+nums.map(function(n){return numberCard(t,n)}).join('')+'</ul></details></div>':'')+
+   '<div class="sec"><p class="kick">What would help?</p>'+hoursHTML(t,i,'What would help most here?','Why did you split it that way? What would you actually do first?')+
+     '<p class="muted" style="font-size:14px"><a href="#'+t.id+'/act">More on these three choices →</a></p></div>'+
+   (nums.length?'<div class="sec"><details class="numsd"><summary><b>See every number and where it comes from</b> ('+nums.length+')</summary><ul class="nums">'+nums.map(function(n){return numberCard(t,n)}).join('')+'</ul></details></div>':'')+
    copyBtn('bar')+
    '<p style="margin-top:16px">'+(i>0?'<a class="btn ghost" href="#'+t.id+'/bar/'+i+'">← Barrier '+i+'</a> ':'')+(i<t.barriers.length-1?'<a class="btn" style="text-decoration:none" href="#'+t.id+'/bar/'+(i+2)+'">Barrier '+(i+2)+' →</a>':'')+'</p></div>';
   function again(){barrier(t,i,box,true);wireAnswers(box);wireCopy(box,t.name+' · Barrier '+(i+1))}
@@ -155,9 +155,9 @@ function barrier(t,i,box,keep){
 function mirrorLine(keys){var k=(keys||[]).filter(function(x){return M[x]})[0];if(!k)return '';var f=(M[k].figures||[])[0];
   return (f?md(f.text):md(M[k].plain||''))+' <a href="#denver-mirror/'+k+'">More</a>'}
 function cushion(t,p){var I=t.interactive||{},obw=Object.keys(I).filter(function(k){return I[k].kind==='OneBadWeek'})[0]||'E';
-  p.innerHTML='<p class="lede">When something goes wrong (a broken leg, a hailstorm, a death), what catches a family? Most of these cushions are invisible to the people inside them.</p>'+
-   '<a class="card seefirst" href="#'+t.id+'/labs/'+obw+'"><span class="badge ready">See it happen</span><h3>One bad week</h3><div class="meta">Pick what goes wrong. Watch a family here and a family in Denver get through it, side by side.</div></a>'+
-   '<h3>Question by question</h3><p class="muted">Open one. Read across: there, and at home.</p><div class="cush">'+
+  p.innerHTML='<p class="lede">When something goes wrong, like a broken leg, a storm or a death in the family, what keeps a family from going under? Paid sick days, health insurance, savings, a loan you can afford: these are safety nets. Most Denver families have several and hardly notice them.</p>'+
+   '<a class="card seefirst" href="#'+t.id+'/labs/'+obw+'"><span class="badge ready">Try it</span><h3>One bad week</h3><div class="meta">Pick what goes wrong. See how a family here and a family in Denver get through it, side by side.</div></a>'+
+   '<h3>Compare them one at a time</h3><p class="muted">Open one to see what a family has here and what a family has in Denver.</p><div class="cush">'+
    t.cushion.map(function(r){var dv=r.denver.text?md(r.denver.text):mirrorLine(r.denver.keys);
      return '<details class="crd"><summary>'+md(r.label)+'</summary><div class="cr2"><div class="there"><b>'+esc(t.short)+'</b>'+(r.there.text?md(r.there.text):'<span class="muted">We have not found a sourced answer yet.</span>')+'</div><div class="home"><b>Denver and Colorado</b>'+(dv||'<span class="muted">We have not found a sourced answer yet.</span>')+'</div></div></details>'}).join('')+'</div>'+
    (t.cushionNotice?'<div class="claim">'+md(t.cushionNotice)+'</div>':'')}
@@ -168,12 +168,12 @@ function labList(t){var L=(t.labs||[]).slice(),I=t.interactive||{};
   return L}
 function labs(t,p,sub){var L=labList(t);
   if(sub==null||!L.filter(function(l){return l.key===sub})[0]){
-    p.innerHTML='<p class="lede">Change the numbers and watch what happens. Every number in a lab comes from a source you can check.</p><div class="grid">'+(t.noRoad?'':'<a class="card" href="#road"><span class="badge ready">Simulation · every trip</span><h3>The road north</h3><div class="meta">Six people, six starting points, the rules of November 2026. Every chance is shown with its source. No winning ending.</div></a><a class="card" href="#rules"><span class="badge ready">Simulation · every trip</span><h3>Different rules</h3><div class="meta">Twelve weeks on a real income with real prices. Then the same weeks under Denver\'s rules.</div></a>')+'<a class="card" href="#family"><span class="badge ready">For every trip</span><h3>Your family’s road</h3><div class="meta">How did your family come to be here, under what rules, and why? Compare it with the stories you will hear. Nothing you enter is saved.</div></a>'+
-     L.map(function(l){var kind=(t.interactive||{})[l.key];return '<a class="card" href="#'+t.id+'/labs/'+l.key+'"><span class="badge'+(kind?' ready':'')+'">'+(kind?'Interactive':'Think it through')+'</span><h3>'+md(l.title)+'</h3><div class="meta">'+md(l.question)+'</div></a>'}).join('')+'</div>';return}
+    p.innerHTML='<p class="lede">Change the numbers and see what happens. Every number in a lab comes from a source you can check.</p><div class="grid">'+(t.noRoad?'':'<a class="card" href="#road"><span class="badge ready">Simulation · every trip</span><h3>The road north</h3><div class="meta">Six people, six starting points, the rules of November 2026. Every chance is shown with its source. No winning ending.</div></a><a class="card" href="#rules"><span class="badge ready">Simulation · every trip</span><h3>Different rules</h3><div class="meta">Twelve weeks on a real income with real prices. Then the same weeks under Denver\'s rules.</div></a>')+'<a class="card" href="#family"><span class="badge ready">For every trip</span><h3>Your family’s road</h3><div class="meta">How did your family come to be here, under what rules, and why? Compare it with the stories you will hear. Nothing you enter is saved.</div></a>'+
+     L.map(function(l){var kind=(t.interactive||{})[l.key];return '<a class="card" href="#'+t.id+'/labs/'+l.key+'"><span class="badge'+(kind?' ready':'')+'">'+(kind?'Try it':'Talk it through')+'</span><h3>'+md(l.title)+'</h3><div class="meta">'+md(l.question)+'</div></a>'}).join('')+'</div>';return}
   var l=L.filter(function(x){return x.key===sub})[0],cfg=(t.interactive||{})[sub];
   p.innerHTML='<a class="back" href="#'+t.id+'/labs">← All labs</a><h3>'+md(l.title)+'</h3><p class="lede">'+md(l.question)+'</p><div id="lab"></div>'+
-   '<div class="sec"><details><summary><b>What to notice</b> (open after you try it)</summary><p>'+md(l.notice||'')+'</p></details></div>'+
-   (l.denverRun&&!(cfg&&cfg.denver)?'<div class="sec mirror"><p class="kick">Run it in Denver</p><p>'+md(l.denverRun.charAt(0).toUpperCase()+l.denverRun.slice(1))+'</p></div>':'')+
+   '<div class="sec"><details><summary><b>What to notice</b> (open after you '+(cfg?'try it':'talk it through')+')</summary><p>'+md(l.notice||'')+'</p></details></div>'+
+   (l.denverRun&&!(cfg&&cfg.denver)?'<div class="sec mirror"><p class="kick">Now think about Denver</p><p>'+md(l.denverRun.charAt(0).toUpperCase()+l.denverRun.slice(1))+'</p></div>':'')+
    answerBox(t.id+':lab:'+sub,l.yourCall||'Your call')+copyBtn('lab');
   var box=$('#lab',p);
   if(cfg&&cfg.kind==='OneBadWeek')oneBadWeek(t,cfg,box);
@@ -184,7 +184,7 @@ function labs(t,p,sub){var L=labList(t);
   else if(cfg&&cfg.kind==='NoFloor')noFloor(t,cfg,box);
   else if(cfg&&cfg.kind==='SimpleWeek'&&window.SIMPLE_WEEK)window.SIMPLE_WEEK(t,cfg,box);
   else if(cfg&&window.LAB_KINDS&&window.LAB_KINDS[cfg.kind])window.LAB_KINDS[cfg.kind](t,cfg,box);
-  else box.innerHTML=(l.changes?'<div class="sec"><p class="kick">What you change</p><p>'+md(l.changes)+'</p></div>':'')+(l.data?'<div class="sec"><p class="kick">The real numbers</p><p>'+md(l.data)+'</p></div>':'')}
+  else box.innerHTML=(l.changes?'<div class="sec"><p class="kick">Things to weigh</p><p>'+md(l.changes)+'</p></div>':'')+(l.data?'<div class="sec"><p class="kick">The real numbers</p><p>'+md(l.data)+'</p></div>':'')}
 
 /* One bad week in money (Dec 1, 2026): each family's weekly pay and weekly needs, so a share of a small paycheck is seen
    against what it has to cover. f.money = {pay, needs (monthly, whole household), cur, payNote, needsNote, paySrc, needsSrc}.
@@ -255,7 +255,7 @@ function whoDecides(t,c,box){var st={dv:false,g:{},rev:{}};
   function draw(){var set=st.dv?c.denver:c,L=set.levels,D=set.decisions,pre=st.dv?'d':'t',done=0,right=0,cnt={};
     L.forEach(function(l){cnt[l.id]=0});
     var tried=0;D.forEach(function(d,i){cnt[d.level]++;var g=st.g[pre+i];if(g!=null){done++;if(!st.rev[pre+i]){tried++;if(g===d.level)right++}}});
-    box.innerHTML=(c.denver?'<div class="sec"><div class="sort"><button data-dv="0" class="'+(!st.dv?'on':'')+'">'+esc(t.short)+'</button><button data-dv="1" class="'+(st.dv?'on':'')+'">Run it in Denver</button></div></div>':'')+
+    box.innerHTML=(c.denver?'<div class="sec"><div class="sort"><button data-dv="0" class="'+(!st.dv?'on':'')+'">'+esc(t.short)+'</button><button data-dv="1" class="'+(st.dv?'on':'')+'">Switch to Denver</button></div></div>':'')+
      '<p class="muted">For each decision, tap who you think made it. Then read what happened.</p>'+
      D.map(function(d,i){var k=pre+i,g=st.g[k];return '<div class="wd'+(g!=null?' done':'')+'"><p class="wq">'+md(d.q)+'</p><div class="sort">'+
        L.map(function(l){var cls=g==null?'':l.id===d.level?' right':g===l.id?' wrong':'';return '<button data-k="'+k+'" data-l="'+l.id+'" class="'+cls.trim()+'">'+esc(l.label)+'</button>'}).join('')+'</div>'+
@@ -351,7 +351,7 @@ function loanCost(t,c,box){var start=function(d){return JSON.parse(JSON.stringif
     opts.forEach(function(o){var n=o.months||c.months,ok=o.needs.every(function(g){return st.g[g]}),size=(o.maxAmt&&st.amt>o.maxAmt)?'Lends at most '+cur+fmt(o.maxAmt)+'.':(o.minAmt&&st.amt<o.minAmt)?'Won\'t lend less than '+cur+fmt(o.minAmt)+'.':'',
       r=o.monthly!=null?o.monthly:o.apr?o.rate/12:Math.pow(1+o.rate,1/12)-1,pay=r?st.amt*r/(1-Math.pow(1+r,-n)):st.amt/n,tot=pay*n;if(o.capTotal)tot=Math.min(tot,st.amt*(1+o.capTotal));
       res.push({o:o,n:n,ok:ok&&!size,size:size,need:!ok,tot:tot,int:tot-st.amt});if(ok&&!size)max=Math.max(max,tot)});
-    box.innerHTML='<div class="sec"><div class="sort"><button data-dv="0" class="'+(!st.dv?'on':'')+'">'+esc(t.short)+'</button>'+(c.denver?'<button data-dv="1" class="'+(st.dv?'on':'')+'">Run it in Denver</button>':'')+'</div>'+
+    box.innerHTML='<div class="sec"><div class="sort"><button data-dv="0" class="'+(!st.dv?'on':'')+'">'+esc(t.short)+'</button>'+(c.denver?'<button data-dv="1" class="'+(st.dv?'on':'')+'">Switch to Denver</button>':'')+'</div>'+
      '<div class="sliders"><label>How much: <b>'+cur+fmt(st.amt)+'</b><input type="range" min="'+(dv?(c.denver.min||100):c.min)+'" max="'+(dv?(c.denver.max||3000):c.max)+'" step="'+(dv?(c.denver.step||50):c.step)+'" value="'+st.amt+'" data-amt></label><p class="muted" style="font-size:14px">Paid back in equal monthly payments: '+c.months+' months unless a lender sets its own term.</p></div>'+
      '<p class="kick">What this family has</p>'+gates.map(function(g){return '<label class="chk"><input type="checkbox" data-g="'+g.id+'"'+(st.g[g.id]?' checked':'')+'> '+esc(g.label)+'</label>'}).join('')+'</div>'+
      '<div class="sec">'+res.map(function(r){var o=r.o;return '<div class="loan'+(r.ok?'':' off')+'"><div class="lt"><b>'+esc(o.label)+'</b> · '+rateText(o)+(o.months?' · '+o.months+' months':'')+'<br><small>'+esc(o.src)+'</small>'+(o.wait?'<br><small><b>The wait:</b> '+esc(o.wait)+'</small>':'')+'</div>'+
@@ -381,7 +381,7 @@ function gstep(p,ax){if(p.k==='dots')return 1;var d=dec(p),s=nice(ax/200);return
 function dgrid(tot,n,ghost,mark){var s='';for(var i=0;i<tot;i++)s+='<i class="'+(i<n?'on':'')+(mark!=null&&i===mark-1?' gm':'')+'"></i>';return '<div class="dgrid'+(tot!==100?' few':'')+'">'+s+'</div>'}
 var SEG=['var(--rj)','#1565c0','#2e7d32','#d08a2c','#6a1b9a'];
 function picSrc(t,b,p,inBar){var out=[];p.s.forEach(function(s){var x;
-    if(s==='d')x='Denver and Colorado figures: '+(inBar?'see “The same structure in Denver” on this page.':'see the Denver note on the barrier page.');
+    if(s==='d')x='Denver and Colorado figures: '+(inBar?'see “Is there something like this in Denver?” on this page.':'see the Denver note on the barrier page.');
     else if(typeof s==='object')x=esc(s.t)+' '+(s.mark==='care'?'<span class="pill care" title="Not double-checked against the original source">read with care</span>':'<span class="pill ok">checked</span>')+(s.u?' · <a href="'+esc(s.u)+'" target="_blank" rel="noopener">Check it yourself</a>':'');
     else if(s.indexOf('m:')===0){var mk=M[s.slice(2)];if(!mk)return;x='Denver and U.S. figures: <a href="#denver-mirror/'+esc(s.slice(2))+'">'+esc(mk.title)+'</a>'}
     else{var n=b.numbers[+s.slice(1)];if(!n)return;var u=n.url||srcUrl(t,n.src);
@@ -483,21 +483,21 @@ function walk(t,p){var o=obwOf(t);if(!o){over(t,p);return}
 function see(t,p,sub){var F=allPics(t);if(!F.length){over(t,p);return}
   var i=sub==null?0:Math.max(0,Math.min(F.length,sub));
   var steps='<div class="steps" role="navigation" aria-label="Pictures">'+F.map(function(x,k){return '<a href="#'+t.id+'/see/'+(k+1)+'" class="'+(k===i?'on':k<i?'done':'')+'" aria-label="Picture '+(k+1)+'"'+(k===i?' aria-current="step"':'')+'></a>'}).join('')+
-    '<a href="#'+t.id+'/see/'+(F.length+1)+'" class="end'+(i===F.length?' on':'')+'" aria-label="How it stacks up"></a></div>';
+    '<a href="#'+t.id+'/see/'+(F.length+1)+'" class="end'+(i===F.length?' on':'')+'" aria-label="All of it at once"></a></div>';
   if(i<F.length){var x=F[i],b=t.barriers[x.bi];
-    p.innerHTML=(i===0?'<p class="lede">The numbers behind the walk. Every dot and bar here stands for people: neighbors of the family you walked beside. Guess first, then look.</p>':'')+steps+
+    p.innerHTML=(i===0?'<p class="lede">The numbers behind the family you just walked beside. Every bar and dot stands for real people, their neighbors. Guess first, then look.</p>':'')+steps+
      '<div class="frame"><p class="kick">Picture '+(i+1)+' of '+F.length+'</p><h3 style="margin-top:0">'+md(b.title)+'</h3>'+
-     (b.oneDay?'<div class="oneday"><b>One day:</b> '+md(cap(b.oneDay))+'</div>':b.plain?'<p>'+md(first(b.plain))+'</p>':'')+
+     (b.oneDay?'<div class="oneday"><b>Picture this:</b> '+md(cap(b.oneDay))+'</div>':b.plain?'<p>'+md(first(b.plain))+'</p>':'')+
      picHTML(t,x.bi,x.k,x.p,store('pic:'+t.id+':'+(x.bi+1)+':'+x.k),false)+
-     '<p class="seenav"><a class="btn ghost" href="#'+t.id+'/bar/'+(x.bi+1)+'">Why is it like this?</a> <a class="btn" href="#'+t.id+'/see/'+(i+2)+'">'+(i<F.length-1?'Next picture →':'How it stacks up →')+'</a></p></div>';
+     '<p class="seenav"><a class="btn ghost" href="#'+t.id+'/bar/'+(x.bi+1)+'">Why is it like this?</a> <a class="btn" href="#'+t.id+'/see/'+(i+2)+'">'+(i<F.length-1?'Next picture →':'All of it at once →')+'</a></p></div>';
     wirePics(p,t,false)}
-  else p.innerHTML=steps+'<div class="frame"><p class="kick">All '+F.length+' pictures</p><h3 style="margin-top:0">How it stacks up</h3>'+
+  else p.innerHTML=steps+'<div class="frame"><p class="kick">All '+F.length+' pictures</p><h3 style="margin-top:0">All of it at once</h3>'+
      (t.web?'<div class="claim">'+md(t.web)+'</div>':'')+
      '<p>No picture here is the whole story of anyone you will meet. Two questions are left: why it is like this, and what would actually help.</p>'+
-     '<p class="seenav"><a class="btn ghost" href="#'+t.id+'/bar">Why: the barriers →</a> <a class="btn" href="#'+t.id+'/act">What would actually help? →</a></p></div>'}
+     '<p class="seenav"><a class="btn ghost" href="#'+t.id+'/bar">Why is it like this? →</a> <a class="btn" href="#'+t.id+'/act">What would actually help? →</a></p></div>'}
 
 /* ---------- Respond: help today, change the rule, stand with ---------- */
-var LANES=[['help','Help today','Meet the need in front of you.'],['rule','Change the rule','Change what it costs everyone.'],['with','Stand with','Join the people already working on it.']];
+var LANES=[['help','Help today','Meet the need in front of you.'],['rule','Change the rule','Change the law, price or system that makes it hard for everyone.'],['with','Stand with','Back the local people already working on it, and follow their lead.']];
 function hrs(t,key){var s=store('hrs:'+t.id+':'+key).split(',').map(Number);return s.length===3&&!s.some(isNaN)?s:[0,0,0]}
 function hoursHTML(t,key,ask,why){var v=hrs(t,key),left=10-v[0]-v[1]-v[2];
   return '<div class="act3" data-hrs="'+key+'"><p>'+ask+' Tap <b>+</b> to place your <b>10 blocks of time</b>.</p><div class="lanes">'+LANES.map(function(L,k){var bl='';for(var j=0;j<v[k];j++)bl+='<i></i>';
@@ -518,7 +518,7 @@ var WAYS=[['help','Help today','Someone is hungry tonight, and you bring food. T
 function respond(t,p){var th=t.theology||{readings:[]},n=0,sum=[0,0,0];
   t.barriers.forEach(function(b,i){var v=hrs(t,i);if(v[0]+v[1]+v[2]===10){n++;sum[0]+=v[0];sum[1]+=v[1];sum[2]+=v[2]}});
   var wk=hrs(t,'week'),doing=t.barriers.map(function(b,i){return b.doing?'<li><a href="#'+t.id+'/bar/'+(i+1)+'">'+md(bare(b.title).split(/ [—:] | — /)[0])+'</a><span>'+md(first(b.doing))+'</span></li>':''}).join('');
-  p.innerHTML='<p class="lede">Seeing a barrier is not the end. There are three ways to respond. All three are needed, and they are not the same thing.</p>'+
+  p.innerHTML='<p class="lede">Once you see a barrier, what do you do about it? There are three kinds of response. All three are needed, and none of them can replace the others.</p>'+
    '<div class="ways">'+WAYS.map(function(w){return '<div class="way '+w[0]+'">'+w[4]+'<h3>'+w[1]+'</h3><p>'+w[2]+'</p><p class="cant"><b>What it cannot do:</b> '+w[3]+'</p></div>'}).join('')+'</div>'+
    '<div class="sec"><h3>Where does a week like yours go?</h3>'+hoursHTML(t,'week','Think about what your group will actually do this week.','')+'</div>'+
    '<div class="sec"><h3>Your week, and what you would do</h3><p class="muted">On each barrier page you place 10 blocks. They add up here.</p>'+mix(wk,'The week we have')+mix(sum,n?'What I would do, across '+n+' barrier'+(n>1?'s':''):'What I would do')+
@@ -536,7 +536,7 @@ function respond(t,p){var th=t.theology||{readings:[]},n=0,sum=[0,0,0];
   wireHours(p,t,function(key,dir,k){respond(t,p);wireAnswers(p);wireCopy(p,t.name+' · Respond');var b=p.querySelector('[data-hrs="'+key+'"] [data-'+dir+'="'+k+'"]');if(b&&!b.disabled)b.focus()})}
 
 function before(t,p){
-  p.innerHTML='<h3>The fences in us</h3><p class="lede">What keeps us from seeing this place clearly. Open each one. Mark the ones that are yours.</p><div class="fences">'+
+  p.innerHTML='<h3>The fences in us</h3><p class="lede">Fences are the things in us that keep us from seeing a place and its people clearly: where we live, what we assume, what we feel, what we believe. Open each one, and check the ones that fit you.</p><div class="fences">'+
    (t.fences||[]).map(function(f,i){var k=t.id+':fence:'+i,on=store(k)==='1';return '<details class="fence'+(on?' mine':'')+'"><summary><b>'+md(f.h)+'</b></summary><p>'+md(f.text)+'</p><label class="chk"><input type="checkbox" data-fence="'+k+'" data-h="'+esc(bare(f.h))+'"'+(on?' checked':'')+'> This one is mine</label></details>'}).join('')+'</div><p class="muted" data-copyline id="fmine"></p>'+
    (t.carry||[]).map(function(c){return '<h3>'+md(c.h.replace(/\s*\(.*\)/,''))+'</h3><ul>'+c.items.map(function(i){return '<li>'+md(i)+'</li>'}).join('')+'</ul>'}).join('')+
    '<h3>Before you go</h3><p class="muted">Your answers stay on this device.</p>'+(window.BEFORE||[]).map(function(q,i){return answerBox(t.id+':before:'+i,(i+1)+'. '+q)}).join('')+copyBtn('before');

@@ -30,7 +30,7 @@ window.DMIRROR={
  },
  "D-MINWAGE": {
   "key": "D-MINWAGE",
-  "title": "The floor under an hour of work",
+  "title": "The lowest legal pay for an hour of work",
   "figures": [
    {
     "text": "Denver minimum wage **$19.29/hr** (2026). Colorado **$15.16/hr** (2026). Denver's wage protects workers regardless of immigration status. — Denver Labor; CDLE.",
@@ -47,7 +47,7 @@ window.DMIRROR={
  },
  "D-INFORMAL": {
   "key": "D-INFORMAL",
-  "title": "Work with no floor: day labor, gig work, misclassification, wage theft",
+  "title": "Work with no safety net: day labor, gig work, wage theft",
   "figures": [
    {
     "text": "Colorado Fiscal Institute estimate: about **440,000** Colorado workers lose more than **$728 million** a year to wage theft. — cited in Denver Labor's 2023 Annual Wage Theft Report. Estimate, statewide.",
@@ -539,7 +539,7 @@ window.DMIRROR={
  },
  "D-IMMIGRATION": {
   "key": "D-IMMIGRATION",
-  "title": "What status changes about the cushions",
+  "title": "How immigration status changes the safety nets",
   "figures": [],
   "misses": [
    "Mixed-status families, common in the communities several trips visit and in Denver, can have a citizen child covered, a parent not, and a grandparent on a third rule."

@@ -73,7 +73,7 @@ M.memphis={
 
 /* ---------------- Peru ---------------- */
 M.peru={
- lede:'The South Valley of Quispicanchi holds one of the most beautiful churches in the Americas, a pilgrimage the whole world has recognized, and fields that keep thousands of kinds of potatoes alive. Meet that first.',
+ lede:'The South Valley of Quispicanchi holds one of the most beautiful churches in the Americas, a pilgrimage the whole world has recognized, and fields that keep thousands of kinds of potatoes alive.',
  cards:[
   {k:'faith',t:'A painted church: the Sistine Chapel of the Americas',where:'San Pedro Apóstol, on the plaza in Andahuaylillas. Your group is here.',
    text:'Plain whitewashed walls outside; inside, every surface painted. Andean painters worked beside a Spanish master, and you can find Andean signs inside the Bible scenes. The parish still runs social programs from it. Look up slowly.',
@@ -96,7 +96,7 @@ M.peru={
 
 /* ---------------- Quito ---------------- */
 M.quito={
- lede:'Quito is a city of volcanoes, painted churches and long memory. It was the first city on earth recognized as world heritage, and Ecuador is the first country to write the rights of nature into its constitution. Meet that first.',
+ lede:'Quito is a city of volcanoes, painted churches and long memory. It was the first city on earth recognized as world heritage, and Ecuador is the first country to write the rights of nature into its constitution.',
  cards:[
   {k:'faith',t:'The first city named world heritage',where:'The colonial center, including La Compañía, the Jesuit church where the Center began.',
    text:'Quito\'s old center is one of the largest and best preserved in the Americas: plazas, cloisters and churches built by Indigenous and mestizo artisans of the Quito School of art. La Compañía, covered in gold leaf inside, is the Jesuit church where your partner organization started in 1964.',
@@ -120,7 +120,7 @@ M.quito={
 
 /* ---------------- Kentucky ---------------- */
 M.kentucky={
- lede:'Floyd County sits on the Country Music Highway, in hills where neighbors still show up with a truck and a casserole. When the 2022 flood came, people who had lost everything turned around and helped the next town. Meet that first.',
+ lede:'Floyd County sits on the Country Music Highway, in hills where neighbors still show up with a truck and a casserole. When the 2022 flood came, people who had lost everything turned around and helped the next town.',
  cards:[
   {k:'music',t:'The Country Music Highway',where:'U.S. 23 runs through Prestonsburg, a few minutes from Auxier. The Mountain Arts Center is in Prestonsburg.',
    text:'So many singers grew up along this road that Kentucky named it for them. Loretta Lynn, Ricky Skaggs, Patty Loveless and others came from these counties. In Prestonsburg a local music teacher dreamed up a concert hall, and her Kentucky Opry still plays there.',
@@ -144,7 +144,7 @@ M.kentucky={
 
 /* ---------------- Washington, D.C. ---------------- */
 M.dc={
- lede:'D.C. is a hometown before it is a capital: Chocolate City, home of go-go, Howard University and churches that fed the city. The men at the McKenna Center are neighbors in it. Meet that first.',
+ lede:'D.C. is a hometown before it is a capital: Chocolate City, home of go-go, Howard University and churches that fed the city. The men at the McKenna Center are neighbors in it.',
  cards:[
   {k:'music',t:'Go-go: the city\'s own beat',where:'On corner speakers, at Howard, and on the walk from Union Station.',
    text:'Go-go is funk that never stops: congas, cowbells and call-and-response, born in D.C. in the 1970s with Chuck Brown. When a store was told to turn its go-go down in 2019, the city answered by making go-go its official music.',
@@ -164,22 +164,22 @@ M.dc={
 
 /* ---------------- Dominican Republic ---------------- */
 M.dr={
- lede:'The Cibao is where merengue was born, where cacao and tobacco grow on small farms, and where each campo chooses its own health leader. Meet that first.',
+ lede:'The Cibao is the green valley in the north of the Dominican Republic. It is where merengue was born, where families grow cacao and tobacco on small farms, and where each *campo* (farming village) chooses one of its own neighbors to be its health leader.',
  cards:[
-  {k:'music',t:'Merengue from the Cibao',where:'Accordion, güira and tambora at any campo gathering.',
-   text:'Merengue típico, the accordion style also called *perico ripiao*, comes from this valley. Bachata grew from guitar songs in poor neighborhoods. Both started as music of ordinary people and became the sound of the whole country.',
+  {k:'music',t:'Merengue from the Cibao',where:'At any village get-together: accordion, a metal scraper called the güira, and a two-sided drum called the tambora.',
+   text:'The old-school accordion merengue (also called *perico ripiao*) comes from this valley. Bachata started as guitar songs in poor neighborhoods. Both began as the music of ordinary people and became the sound of the whole country.',
    n:[N('UNESCO inscribed Dominican merengue on its list of humanity\'s intangible heritage in **2016**, and bachata in **2019**.','UNESCO Intangible Cultural Heritage','https://ich.unesco.org/en/RL/merengue-music-and-dance-of-the-dominican-republic-01162'),
       N('Bachata is learned spontaneously from a young age, and more than **100** academies and schools also teach it.','UNESCO Intangible Cultural Heritage','https://ich.unesco.org/en/RL/bachata-music-and-dance-01514')],
    ask:'If someone offers to teach you to dance, say yes.'},
   {k:'land',t:'Cacao grown by small farmers',where:'Farms in the hills; ask your host family what they grow.',
-   text:'Much of the world\'s organic chocolate starts on small Dominican farms. In 1988 farmers organized their own cooperative to get better prices and sell abroad together.',
+   text:'Cacao is the bean chocolate is made from, and a lot of the world\'s organic chocolate starts on small Dominican farms. In 1988 farmers started their own cooperative, a business they own together, so they could get better prices and sell overseas as a group.',
    n:[N('The Dominican Republic is the largest exporter of certified organic cocoa in the world; about **40,000** farm families depend on cocoa.','UNDP, remarks of the Minister of Agriculture (2016)','https://www.undp.org/sites/g/files/zskgke326/files/migration/gcp/UNDP-GCP-DRNAP-2016.pdf','care'),
       N('CONACADO, founded in **1988**, has more than **9,000** members and exports about a quarter of the country\'s cacao.','Equal Exchange','https://equalexchange.coop/sites/default/files/CoopProfile_CONACADO.pdf','care')],
    ask:'Ask who decides the price of what this family grows.'},
-  {k:'people',t:'Each campo chooses its health leader',where:'The campos CESI accompanies.',
-   text:'Since 1982 each campo has chosen one of its own to be trained as a *cooperador de salud*, a community health leader. The person who checks on the sick and teaches clean water is a neighbor, not a visitor.',
+  {k:'people',t:'Each campo chooses its health leader',where:'In the villages ILAC and its Dominican partner (CESI) work with.',
+   text:'Since 1982, each village has picked one of its own people to be trained as its health leader (*cooperador de salud*). The person who checks on the sick and teaches families about clean water is a neighbor, not an outsider.',
    n:[N('Since **1982**, each campo chooses a community health leader (*cooperador*), trained at CESI.','Creighton University ILAC','https://www.creighton.edu/geo/ilac/missionpartnership','care')],
-   ask:'Meet the cooperador. Ask what they wish visitors understood.'}
+   ask:'Meet the health leader. Ask what they wish visitors understood.'}
  ]};
 
 /* ---------------- Honduras (shared facts) ---------------- */
@@ -197,14 +197,14 @@ function hondurasCards(city){return [
    text:'The Garífuna are an Afro-Indigenous people of the Caribbean coast with their own language, drums and dance. Their punta is music the whole country dances to.',n:[GARI],
    ask:'Listen for punta. Ask who taught the dancers.'}]}
 M['honduras-sps']={
- lede:'San Pedro Sula is the hardworking industrial heart of Honduras, in a country of Maya cities, Garífuna drums and deep Marian faith. The families of El Ocotillo are part of it. Meet that first.',
+ lede:'San Pedro Sula is the hardworking industrial heart of Honduras, in a country of Maya cities, Garífuna drums and deep Marian faith. The families of El Ocotillo are part of it.',
  cards:[
   {k:'people',t:'Scholars from El Ocotillo',where:'The school International Samaritan scholars attend.',
    text:'Children from the community beside the dump are going to school, and some are going on to college, on scholarships that cover tuition, supplies and support. The community welcomes visitors with food it cooks itself.',
    n:[N('International Samaritan has worked in El Ocotillo since **2013**.','International Samaritan','https://www.internationalsamaritan.org','care')],
    ask:'Ask a scholar what they want to study, and why.'}].concat(hondurasCards('sps'))};
 M['honduras-teg']={
- lede:'Tegucigalpa is a city of hills, the home of the Virgin of Suyapa, and the capital of a country with Maya cities and Garífuna drums. Buen Samaritano is a neighborhood in it, building what it needs. Meet that first.',
+ lede:'Tegucigalpa is a city of hills, the home of the Virgin of Suyapa, and the capital of a country with Maya cities and Garífuna drums. Buen Samaritano is a neighborhood in it, building what it needs.',
  cards:[
   {k:'build',t:'Water, and a place to learn',where:'Buen Samaritano.',
    text:'Neighbors and International Samaritan built a large water tank for the community and, in 2024, a family life center with computers, a library, art and tutoring.',
@@ -213,7 +213,7 @@ M['honduras-teg']={
 
 /* ---------------- Kansas City ---------------- */
 M.jfarm={
- lede:'The Historic Northeast is one of the most mixed neighborhoods in the Midwest: old mansions and bungalows, Somali and Salvadoran kitchens, and a park older than most of the city. Meet that first.',
+ lede:'The Historic Northeast is one of the most mixed neighborhoods in the Midwest: old mansions and bungalows, Somali and Salvadoran kitchens, and a park older than most of the city.',
  cards:[
   {k:'people',t:'Dozens of languages on one avenue',where:'Independence Avenue, a few blocks from Jerusalem Farm.',
    text:'Families from Mexico, Central America, Vietnam, Bosnia, Somalia, Sudan and many other places live beside longtime Black and white homeowners. Local businesses have branded the avenue an international marketplace.',
@@ -233,7 +233,7 @@ M.jfarm={
 
 /* ---------------- Denver ---------------- */
 M.denver={
- lede:'Tennyson Center began with two teachers, a farm and a lot of pennies. It has cared for Colorado children for more than 120 years. Meet that first.',
+ lede:'Tennyson Center began with two teachers, a farm and a lot of pennies. It has cared for Colorado children for more than 120 years.',
  cards:[
   {k:'history',t:'Built from a farm and pennies',where:'2950 Tennyson Street, Berkeley, northwest Denver.',
    text:'John and Mary Warren, both teachers, gave their own farm near Loveland to open a home for children. Church members across the region saved pennies to pay for it. It moved to Denver to reach more kids.',
@@ -251,7 +251,7 @@ M.denver={
 
 /* ---------------- Panama ---------------- */
 M.panama={
- lede:'Tierras Altas grows some of the most prized coffee and vegetables in Panama on the slopes of Volcán Barú. Ngäbe families, whose own comarca is nearby, bring its harvest in. Meet that first.',
+ lede:'Tierras Altas grows some of the most prized coffee and vegetables in Panama on the slopes of Volcán Barú. Ngäbe families, whose own comarca is nearby, bring its harvest in.',
  cards:[
   {k:'land',t:'Coffee the world bids on',where:'The farms of Tierras Altas and nearby Boquete.',
    text:'The cool mist and volcanic soil of the Chiriquí highlands grow Geisha coffee, which sells for record prices. Every cherry is picked by hand, mostly by Ngäbe workers.',
