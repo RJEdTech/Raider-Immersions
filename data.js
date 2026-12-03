@@ -525,6 +525,7 @@ window.AFTER=[
  'Six words: describe the immersion in exactly six words.',
  'Pick one barrier. Do you still think it comes mostly from nature, bad luck or choices people made? Did the trip change your answer?',
  'Who gains? Name one way your own daily choices connect to a barrier you saw.',
+ 'Describe one person you met using only strength words: what they know, what they do, what they love. Then name one barrier they face and who made it.',
  'Tell one true story from the trip, about five minutes long, that a number could never tell.'
 ];
 

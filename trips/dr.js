@@ -109,7 +109,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
    ],
    "oneDay": "a campo has a pipe, a water committee and a monthly fee. But the water comes some days and not others, nobody adds chlorine to make it safe, so the family also buys big jugs of drinking water (*botellones*).",
    "contested": "Who will run the pipe your group finishes (a registered water association, a volunteer committee or ILAC), whether its water will be treated, and what the monthly fee will be. The 2021 survey covers part of Santiago province, not every village. Different government reports give different coverage numbers because they count different things. The point to hold onto: **having a pipe is not the same as having safe water.**",
-   "who": "Decided on paper: the 1990s plan to hand water systems to villages, and the law that makes Santiago's city water company responsible for the area. Who gains: a water budget that never has to stretch into the hills, and the bottled-water companies, which sell to the poorest families at the highest price per gallon. Who pays: village families, with their digging, their monthly fees and the jugs they buy. Women and girls usually do most of the carrying and managing of water (UNICEF, no figure).",
+   "who": "Decided on paper: the 1990s plan to hand water systems to villages, and the law that makes Santiago's city water company responsible for the area. Who gains: a water budget that never has to stretch into the hills, and the bottled-water companies, which sell to families with the lowest incomes at the highest price per gallon. Who pays: village families, with their digging, their monthly fees and the jugs they buy. Women and girls usually do most of the carrying and managing of water (UNICEF, no figure).",
    "nlb": "Nature: springs, steep hills, dry years ⚠️. Luck: whether your village happens to have a spring above it (gravity is free; a pump needs electricity). **People made it:** who is responsible for country water, whether anyone adds chlorine, and whether the government or the village pays for the pipe.",
    "doing": "Villages organize, elect a committee, dig and collect fees. In **La Sierra**, in the hills of Santiago province, a community council built a gravity water system in the 1990s with **RD$46 million** from the European Union: 175 km of pipe for **25 villages and 2,800 families (about 13,000 people)**. The community took it over completely in 1997, hired 10 technicians, and **85% of families paid their fees**, enough to run it without government money. Radamés Martínez, *Acento*, Nov 2026, from his 2002 study. ⚠️ One author's account. In the villages ILAC works with, the health leaders and village councils choose the water projects; students join work the village already chose.",
    "denver": "In Denver, everyone who pays a water bill pays for the pipes together. When old lead pipes put children at risk, Denver Water decided to replace them at no direct cost to homeowners: more than 36,000 replaced since 2020, out of about 60,000–64,000, in a program of roughly $670 million. Denver Water, Lead Reduction Program 2025 ✅; Inside Climate News ⚠️.",
@@ -225,9 +225,9 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
      "note": "(Creighton)"
     }
    ],
-   "plain": "Most poor Dominicans are signed up for free public health insurance (the government plan called SENASA). But having a card is not the same as getting care. A village may have a small clinic, but specialists, surgery and many medicines are in the city, and the family pays for the trip, loses a day of work, and often pays some costs out of pocket.",
+   "plain": "Most Dominicans with low incomes are signed up for free public health insurance (the government plan called SENASA). But having a card is not the same as getting care. A village may have a small clinic, but specialists, surgery and many medicines are in the city, and the family pays for the trip, loses a day of work, and often pays some costs out of pocket.",
    "chain": [
-    "A 2001 law set up two health plans: one for people with formal jobs, who pay into it, and one for the poor, paid for by the government",
+    "A 2001 law set up two health plans: one for people with formal jobs, who pay into it, and one for families with low incomes, paid for by the government",
     "who gets into the free plan depends on the government's list of poor households ⚠️",
     "the government pays far less per person into the free plan than the job-based plan gets",
     "village clinics are few and thinly staffed, and the wait for surgery is long"
@@ -452,7 +452,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
    ],
    "oneDay": "a family borrows to add a concrete-block room to the house, and for a year and a half every payment goes to interest before they can start paying back what they borrowed.",
    "contested": "How many village families borrow from moneylenders, and at what rate. Whether your group's village has a savings circle, a cooperative or a farmers' association that lends. Ask ILAC staff; never ask families about debts.",
-   "who": "Congress and the regulators decide what lenders must ask for and whether sky-high interest is punished; banks decide whom to lend to; the government decided to make farm loans cheaper. Moneylenders profit, and they also risk not being paid back. The poorest borrowers pay the highest price for the smallest loans.",
+   "who": "Congress and the regulators decide what lenders must ask for and whether sky-high interest is punished; banks decide whom to lend to; the government decided to make farm loans cheaper. Moneylenders profit, and they also risk not being paid back. Borrowers with the least money pay the highest price for the smallest loans.",
    "nlb": "Nature: none, though a storm (Barrier 3) is often what sends a family to the moneylender. Luck: a relative abroad who can send the money instead (Barrier 6). **People made it:** what a lender can demand as a guarantee, which documents a loan needs, the law on sky-high interest, and where the government's cheap farm loans go.",
    "doing": "Savings circles (*san*); buying on credit at the village shop (*fiao*); neighbors trading work days instead of hiring help (*convites*); money from relatives abroad that pays for the room instead of a loan; farmers' associations and the government farm bank.",
    "denver": "Credit cards averaged **21.19%** interest a year (Q3 2026); a 30-year home loan was **7.11%** (Nov 12, 2026); Colorado caps payday loans at **36%** a year (Prop 111, 2018). Federal Reserve; Freddie Mac; Ballotpedia ✅. **63%** of U.S. adults could cover a surprise $400 bill with cash (2025, Federal Reserve survey ✅).",
@@ -528,7 +528,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
   {
    "label": "A bank account",
    "there": {
-    "text": "**65%** of adults had one in 2024, up from 51% in 2021; 53% among the poorest; the Latin American average is 76% (World Bank Global Findex 2025, via *Acento*).",
+    "text": "**65%** of adults had one in 2024, up from 51% in 2021; 53% among people with the lowest incomes; the Latin American average is 76% (World Bank Global Findex 2025, via *Acento*).",
     "mark": "care",
     "keys": []
    },
@@ -1370,7 +1370,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
       "q": "Health care that comes with the work",
       "here": {
        "v": "Depends",
-       "text": "Not through work. A free government plan covers families on the official list of poor households, but it gets far less money per person than the plan for people with jobs.",
+       "text": "Not through work. A free government plan covers families on the official list of low-income households, but it gets far less money per person than the plan for people with jobs.",
        "src": "This trip’s Barriers page, Barrier 4",
        "mark": "care"
       },
@@ -1537,10 +1537,10 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
   "HOURS": {
    "kind": "HoursOfWork",
    "title": "What the pay has to cover: the campo and Denver",
-   "question": "A basic monthly budget for the poorest families (food and other needs) costs a set amount. What share of a month's pay does it take, here and in Denver?",
+   "question": "A basic monthly budget for the lowest-income families (food and other needs) costs a set amount. What share of a month's pay does it take, here and in Denver?",
    "people": 4,
    "rides": 44,
-   "notice": "The budget here is the Central Bank's own measure for the poorest fifth of families, and it already includes more than food. One farmworker at the legal minimum covers less than two-thirds of it.",
+   "notice": "The budget here is the Central Bank's own measure for the lowest-income fifth of families, and it already includes more than food. One farmworker at the legal minimum covers less than two-thirds of it.",
    "yourCall": "What fills the gap: a second earner, money from New York or Madrid, or credit at the village shop? What does each one cost?",
    "places": [
     {
@@ -1577,8 +1577,8 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
      "food": {
       "hh": 29489.84,
       "short": "The basic monthly budget",
-      "lab": "Basic monthly budget for the poorest fifth of families",
-      "text": "Dominican Central Bank: RD$29,489.84 a month covers food and other basic needs for a family in the poorest fifth of households (May 2026).",
+      "lab": "Basic monthly budget for the lowest-income fifth of families",
+      "text": "Dominican Central Bank: RD$29,489.84 a month covers food and other basic needs for a family in the lowest-income fifth of households (May 2026).",
       "src": "BCRD via Revista Mercado",
       "url": "https://revistamercado.do/nacional/cuanto-cuesta-vivir-en-rd-segun-tu-region-e-ingresos-la-canasta-basica-en-mayo-2026/"
      },

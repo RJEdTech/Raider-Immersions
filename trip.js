@@ -72,6 +72,7 @@ function meet(t,p){var M=t.meet;
    '<h3>Before you move on</h3>'+
    answerBox(t.id+':meet:1','Which of these do you most want to see in person? What would you ask the people who keep it going?')+
    answerBox(t.id+':meet:2','Name two things this place has that your own neighborhood could learn from.')+copyBtn('meet')+
+   '<p class="muted">How you talk about people shapes what you see. <a href="#'+t.id+'/before">Words that see strengths</a> (on Before you go) shows how.</p>'+
    '<p><a class="btn" href="#'+t.id+'/bar">Next: what makes life hard here →</a> <span class="muted">Keep these in mind. Each barrier makes something on this page harder to keep going.</span></p>';
   if(M.both)wireBoth(t,p,M.both)}
 function bothHTML(t,B){var X=function(y){return 60+Math.round(y/90*880)},g=store(t.id+':meet:gap');
@@ -539,6 +540,7 @@ function before(t,p){
   p.innerHTML='<h3>The fences in us</h3><p class="lede">Fences are the things in us that keep us from seeing a place and its people clearly: where we live, what we assume, what we feel, what we believe. Open each one, and check the ones that fit you.</p><div class="fences">'+
    (t.fences||[]).map(function(f,i){var k=t.id+':fence:'+i,on=store(k)==='1';return '<details class="fence'+(on?' mine':'')+'"><summary><b>'+md(f.h)+'</b></summary><p>'+md(f.text)+'</p><label class="chk"><input type="checkbox" data-fence="'+k+'" data-h="'+esc(bare(f.h))+'"'+(on?' checked':'')+'> This one is mine</label></details>'}).join('')+'</div><p class="muted" data-copyline id="fmine"></p>'+
    (t.carry||[]).map(function(c){return '<h3>'+md(c.h.replace(/\s*\(.*\)/,''))+'</h3><ul>'+c.items.map(function(i){return '<li>'+md(i)+'</li>'}).join('')+'</ul>'}).join('')+
+   (window.ASSET_WORDS?window.ASSET_WORDS(t,answerBox):'')+
    '<h3>Before you go</h3><p class="muted">Your answers stay on this device.</p>'+(window.BEFORE||[]).map(function(q,i){return answerBox(t.id+':before:'+i,(i+1)+'. '+q)}).join('')+copyBtn('before');
   function mine(){var L=[];p.querySelectorAll('[data-fence]').forEach(function(c){if(c.checked)L.push(c.dataset.h)});var o=$('#fmine',p);if(o)o.textContent=L.length?'Fences I marked as mine: '+L.join('; ')+'.':''}
   p.querySelectorAll('[data-fence]').forEach(function(c){c.onchange=function(){store(c.dataset.fence,c.checked?'1':'0');c.closest('.fence').classList.toggle('mine',c.checked);mine()}});mine();

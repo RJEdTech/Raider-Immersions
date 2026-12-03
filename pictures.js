@@ -166,7 +166,7 @@ P.dr={
    rows:[['Farmland with any crop insurance',17,'x']],
    say:'83% has none. Rice, bananas and plantains make up 90% of what is covered.'}],
  4:[{b:'Health care: covered',k:'bar',lead:1,t:'What the health system spends per person in a month, by plan',u:'RD$',pre:1,s:['n1'],
-   rows:[['The plan for people with a formal job',1887.53],['The free plan for poor families',327.02,'x']],
+   rows:[['The plan for people with a formal job',1887.53],['The free plan for low-income families',327.02,'x']],
    say:'Both groups count as insured. But far less money stands behind each person on the free plan.'}],
  5:[{b:'Work with no safety net',k:'dots',t:'Jobs with no contract and no benefits',u:'%',s:['n0'],
    rows:[['Of all workers',54.1],['Of the new jobs added in a year',82.7,'x']],

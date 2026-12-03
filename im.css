@@ -325,3 +325,17 @@ svg.tracks .guessmark line{stroke:var(--fg);stroke-width:2;stroke-dasharray:3 3}
 .mneed .mrow{display:grid;grid-template-columns:64px 1fr 150px;gap:8px;align-items:center;margin:5px 0}.mneed .ml{font-size:14px;font-weight:700}.mneed .mv{font-size:14px;font-weight:700}
 .stack.mn{position:relative;overflow:visible}.sg.pay{background:#90a4ae}
 .msrc{font-size:13px;color:var(--muted);margin:4px 0 0}.msrc a{font-weight:600}
+/* Words that see strengths */
+.words{margin-top:26px}
+.swaps{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));margin:12px 0}
+.swap{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--card)}
+.swap p{margin:0 0 6px}.swap span{display:block;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.swap .sw-no i{text-decoration:line-through;text-decoration-color:var(--muted)}
+.swap .sw-why{font-size:14px;color:var(--muted);margin:0}
+.kinds{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));margin:8px 0 12px}
+.kinds div{border-left:4px solid var(--good);background:var(--card);padding:8px 10px;border-radius:0 10px 10px 0}
+.kinds b{display:block}.kinds span{font-size:14px;color:var(--muted)}
+.rw{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:10px 0}
+.rw-bad{margin:0 0 6px}.rw-bad span{font-weight:700}
+.rw summary{cursor:pointer;font-weight:600}
+.words details.more summary{cursor:pointer;margin:4px 0 8px}
