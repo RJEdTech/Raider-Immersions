@@ -202,7 +202,7 @@ P['tijuana-toe']={
  2:[{b:'Deported to a city',k:'bar',t:'Mexicans returned through Baja California, January to April',u:'',s:['n2'],
    rows:[['2024',21209],['2026',5747,'x']],
    say:'Fewer people are arriving through Tijuana. The ones who do often have never lived here.'}],
- 4:[{b:'A formal job',k:'dots',t:'Workers in Baja California (2026)',u:'%',s:['n0'],
+ 4:[{b:'A real job',k:'dots',t:'Workers in Baja California (2026)',u:'%',s:['n0'],
    rows:[['Earn one minimum wage or less',43.4,'x']],
    say:'A legal, formal job, and the question is still whether it covers the rent.'}],
  5:[{b:'The house on the slope',k:'dots',t:'Tijuana’s 54 informal settlements',u:'%',s:['n0'],
