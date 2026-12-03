@@ -48,10 +48,10 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
    ]
   }
  ],
- "web": "These barriers land on the same household at once. One older homeowner: the roof she has patched for years finally fails (1); a 311 complaint brings a 30-day notice (2); her tax bill rose in 2023 while her Social Security check did not (3); the bank was never generous with this side of town (4); a cash buyer slips a card in her door offering to take the house as is (5); her neighbor who would help translates the city's letter for her own parents (6); her son, who could do the roofing, works cash jobs with no sick days (7); the deed is still in her late husband's name, so the city program asks for papers she doesn't have (9); and the bank's smallest repair loan is $10,000 against her house, while a payday lender will hand her $300 today (10). No one barrier decides whether she stays in her house. Together they set the price.",
+ "web": "All of these barriers land on one household at the same time. Picture one older homeowner. The roof she has patched for years finally fails (1). A 311 complaint brings a 30-day notice (2). Her tax bill went up in 2023, but her Social Security check didn't (3). The bank was never generous with this side of town (4). A cash buyer slips a card in her door offering to take the house as-is (5). The neighbor who would help is busy translating the city's letter for her own parents (6). Her son, who could do the roofing, works cash jobs with no sick days (7). The deed is still in her late husband's name, so the city program asks for papers she doesn't have (9). And the bank's smallest repair loan is $10,000 against her house, while a payday lender will hand her $300 today (10). No single barrier decides whether she gets to stay in her house. All of them together do.",
  "barriers": [
   {
-   "title": "The repair that can't wait — old houses, fixed incomes, and a year-long line",
+   "title": "The repair that can't wait: old houses, fixed incomes, and a year-long line",
    "numbers": [
     {
      "text": "Jackson County: 329,579 housing units; 66% over 50 years old, 24% over 75.",
@@ -108,21 +108,21 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
      "note": "National."
     }
    ],
-   "plain": "The Northeast's houses are among the oldest in the city. A failing roof, furnace or porch costs thousands of dollars. Many owners are older people on fixed incomes. The programs that help have far more applicants than money, so people wait months or a year — while the damage grows.",
+   "plain": "The houses in Kansas City's Historic Northeast are some of the oldest in the city. A failing roof, furnace or porch costs thousands of dollars. Many owners are older people living on fixed incomes, like Social Security checks that don't grow. The programs that help have far more people asking than money to give, so people wait months or a year while the damage gets worse.",
    "chain": [
-    "Houses built 1880s–1920s",
-    "generations of owners age in place",
+    "The houses were built from the 1880s to the 1920s",
+    "the same families grow old in them",
     "a roof or furnace wears out on its own schedule, not the family's",
-    "repair costs rose after COVID",
-    "city and nonprofit programs get far more eligible applicants than they can fund",
-    "a homeowner waits, patches, and hopes",
-    "water gets in; a code violation, a health problem or an insurance problem follows",
-    "selling as is to a cash buyer starts to look like the only way out"
+    "repair costs went up after COVID",
+    "city and nonprofit repair programs get far more qualified applicants than they can pay for",
+    "so a homeowner waits, patches and hopes",
+    "water gets in; then a code violation, a health problem or an insurance problem follows",
+    "selling the house as-is to a cash buyer starts to look like the only way out"
    ],
    "oneDay": "a widow who paid off her house decades ago watches a stain spread across the bedroom ceiling, with her name on a waiting list that will take a year to reach her.",
    "contested": "Whether repair prevents displacement is widely argued by providers and plausible, but the study does not measure it.",
-   "who": "Nobody decided that roofs fail; physics did. What was decided is how much public money goes to repair (mostly federal block grants passed through the city), and that it is far less than the need. Repair rarely makes a ribbon-cutting. Who gains when an older owner can't repair: a cash buyer who gets the house at a discount, and an investor who rents or flips it. The homeowner and the block pay.",
-   "nlb": "Nature: weather, age, wear. Luck: whether the roof fails the year after you retire or the year before. **People made it:** program budgets, waitlists, income limits, and the lack of a county-wide count.",
+   "who": "Nobody decided that roofs fail; physics did. What people decided is how much public money goes to repairs (mostly federal grants passed through the city), and it is far less than what's needed. Repairs rarely get a ribbon-cutting. Who gains when an older owner can't make repairs: a cash buyer who gets the house at a discount, and an investor who rents it out or fixes and resells it. The homeowner and the whole block pay.",
+   "nlb": "Nature: weather, age, wear. Luck: whether the roof fails the year after you retire or the year before. **People made it:** program budgets, waiting lists, income limits, and the fact that no one counts the need across the county.",
    "doing": "Jerusalem Farm's model: the homeowner works alongside the crew and repays materials without interest, so the house is still theirs, by their own labor. Westside Housing, Rebuilding Together KC, Habitat, Children's Mercy's healthy-homes work, MARC Aging Services and Front Porch Alliance run repair programs. LISC's 2023 study recommends a shared intake for all providers, a multilingual resource list and more contractor training. ✅ (LISC 2023.) In 2026 the Urban League's **Operation Rebuild** began giving up to $20,000 per home to 43 homeowners in the Santa Fe neighborhood, using leftover federal pandemic money. ✅ (KCUR, Sep 2026; not the Northeast, but the same idea.)",
    "denver": "About 34% of Colorado households are cost-burdened (49% of renters). — Colorado statewide housing needs assessment, Nov 2026, via *Colorado Newsline*. ✅ Owners who own outright, as many older owners do, are the ones most likely to have no homeowners insurance: 13% of free-and-clear owners vs 3% with a mortgage (U.S., 2025).",
    "denverKeys": [
@@ -133,7 +133,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
    "mirrorQ": "When something big breaks in your house, who pays, how fast — and what would happen if you had to wait a year?"
   },
   {
-   "title": "The citation — when the fine takes the repair money",
+   "title": "The citation: when the fine takes the repair money",
    "numbers": [
     {
      "text": "Enforcement is complaint-driven through 311; reports can be anonymous; officers must respond to every report; 10 days for nuisance and 30 days for property violations; Housing Court is the last resort, and judges can refer owners to nonprofits like Jerusalem Farm or the Municipal Court Fund.",
@@ -154,21 +154,21 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
      "note": ""
     }
    ],
-   "plain": "Kansas City enforces its property code mostly through complaints. Anyone can call 311, anonymously. An inspector must respond and give the owner a deadline. If it isn't met, the case can go to Housing Court. For an owner without money, a fine or a day in court costs exactly what the repair needed.",
+   "plain": "Kansas City mostly enforces its rules about property upkeep when someone complains. Anyone can call 311, without giving their name. An inspector has to come and give the owner a deadline. If the owner misses it, the case can go to Housing Court. For an owner without money, the fine or a day in court costs exactly what the repair would have.",
    "chain": [
     "Old houses and low incomes (Barrier 1)",
     "a neighbor, landlord or passer-by calls 311",
-    "an inspector must respond to every report",
-    "**10 days** for nuisance items (trash, tall weeds, untagged cars), **30 days** for property items (peeling paint, broken windows)",
+    "an inspector has to respond to every report",
+    "**10 days** to fix nuisance problems (trash, tall weeds, cars without plates), **30 days** for problems with the house (peeling paint, broken windows)",
     "the owner can't afford the repair in 30 days",
-    "Housing Court",
-    "fines, plus a lost workday for court"
+    "so Housing Court",
+    "fines, plus a lost workday to go to court"
    ],
    "oneDay": "an owner who needed $1,500 for paint and a window now owes a fine too, and still has the peeling paint.",
-   "contested": "Whether complaint-driven enforcement falls harder on poorer neighborhoods. Jerusalem Farm and Legal Aid say it does; the article gives no numbers. The city's stated goal is to catch problems early and keep neighborhoods well kept — also true. Hold both.",
-   "who": "The City Council wrote the code and chose complaint-driven enforcement. That is cheaper than inspecting every block, and it sends inspectors where someone is bothered. The neighbor who complains gains a tidier block; a developer gains when an owner gives up. The owner pays twice — in fines and in hourly wages lost to court, as Jordan Schiele pointed out (KCUR 2021). ✅",
+   "contested": "Whether complaint-based enforcement falls harder on neighborhoods with lower incomes. Jerusalem Farm and Legal Aid say it does; the news report gives no numbers. The city's stated goal is to catch problems early and keep neighborhoods in good shape, and that's true too. Hold both.",
+   "who": "The City Council wrote the rules and chose to act on complaints. That costs less than inspecting every block, and it sends inspectors where someone is bothered. The neighbor who complains gets a tidier block; a developer gains when an owner gives up. The owner pays twice, with fines and with the pay lost to go to court, as Jordan Schiele pointed out (KCUR 2021 ✅).",
    "nlb": "Nature: paint peels, weeds grow. Luck: whether your neighbor calls 311. **People made it:** the deadlines, the fines, the court, and whether the city sends help or a penalty first.",
-   "doing": "Jerusalem Farm's restorative approach: treat the complaint as a repair request, not a penalty, and work with the owner. Neighborhood associations (Indian Mound, Pendleton Heights) and Housing Court's Neighborhood Accountability Board for the Northeast; Legal Aid of Western Missouri works with associations on abandoned properties. The city ran a similar partnership with Northland Neighborhoods, Inc. ✅ (KCUR 2021; LISC 2023.)",
+   "doing": "Jerusalem Farm's approach: treat a complaint as a request for repair, not a reason to punish, and work alongside the owner. Neighborhood associations (Indian Mound, Pendleton Heights) and Housing Court's neighborhood board for the Northeast; Legal Aid of Western Missouri works with associations on abandoned houses. The city ran a similar partnership with Northland Neighborhoods, Inc. ✅ (KCUR 2021; LISC 2023.)",
    "denver": "",
    "denverKeys": [
     "D-CODE",
@@ -228,19 +228,19 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
      "note": ""
     }
    ],
-   "plain": "Jackson County reassesses every property every two years. In 2023, assessed values jumped about 30% on average, and much more for some homes. Owners who meant to stay — not sell — got a bigger bill and nothing to pay it with. A state commission and a judge later found the county had broken notice rules. But refunds aren't coming: owners get credits spread over 2026–2028.",
+   "plain": "Jackson County re-figures what every property is worth every two years, and taxes are based on that number. In 2023, the values jumped about 30% on average, and much more for some homes. Owners who planned to stay, not sell, got a bigger tax bill and no extra money to pay it. A state commission and a judge later found the county had broken the rules about notifying owners. But refunds aren't coming: owners get credits spread out over 2026–2028.",
    "chain": [
-    "A hot housing market plus investors buying in older neighborhoods raises sale prices",
-    "the county revalues every home to market (state law)",
-    "in 2023 more than 200,000 parcels rose over 15%",
-    "many owners got no proper notice and no interior inspection",
-    "tens of thousands appealed; many older people couldn't get through on the phone",
-    "bills rise; the money is collected and spent"
+    "A hot housing market, plus investors buying in older neighborhoods, push up sale prices",
+    "state law makes the county value every home at what it would sell for",
+    "in 2023, more than 200,000 properties went up more than 15%",
+    "many owners didn't get a proper notice, and nobody looked inside their homes",
+    "tens of thousands appealed, and many older people couldn't get through on the phone",
+    "the bills went up, and the money was collected and spent"
    ],
-   "oneDay": "a retired homeowner's tax bill rises again, a cash buyer's offer arrives the same week, and the higher value of her house is money she can see only by leaving it.",
-   "contested": "Whether the senior freeze helps the people who need it most (no income cap, so it also helps wealthy seniors — the county executive's objection at the time). Whether the rollback just pushes bigger increases into the next cycle.",
-   "who": "State law requires market-value assessment; the county ran the process; schools, libraries, cities and fire districts depend on the money. The State Tax Commission found the county had broken the notice rules. Who gains from rising values: sellers, and investors who buy before prices rise. Who pays: owners who mean to stay — especially those on fixed incomes, whose house is worth more on paper while their income stays the same.",
-   "nlb": "Nature: none. Luck: whether your block got hot. **People made it:** the two-year cycle, market-value assessment, the notice rules, the freeze's age and value limits, and credits instead of refunds.",
+   "oneDay": "a retired homeowner's tax bill goes up again, a cash buyer's offer arrives the same week, and the higher value of her house is money she can only get by leaving it.",
+   "contested": "Whether the freeze for seniors helps the people who need it most (it has no income limit, so it also helps wealthy seniors, which the county executive objected to). Whether rolling values back just pushes bigger increases into the next cycle.",
+   "who": "State law requires taxing homes at what they'd sell for; the county ran the process; schools, libraries, cities and fire departments depend on the money. The State Tax Commission found the county broke the notice rules. Who gains from rising values: sellers, and investors who buy before prices rise. Who pays: owners who plan to stay, especially those on fixed incomes, whose house is worth more on paper while their income stays the same.",
+   "nlb": "Nature: none. Luck: whether your block became popular. **People made it:** the two-year cycle, taxing homes at sale value, the notice rules, the age and value limits on the senior freeze, and credits instead of refunds.",
    "doing": "Neighbors and realtors helped seniors file appeals; residents packed county meetings; the County Legislature voted (5–4) to comply with the rollback; the state passed the freeze.",
    "denver": "",
    "denverKeys": [
@@ -250,7 +250,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
    "mirrorQ": "If your house's value doubled tomorrow, would your family be richer — or just owe more?"
   },
   {
-   "title": "The line on the map — lending, covenants and who got a loan",
+   "title": "The line on the map: lending, deed rules, and who got a loan",
    "numbers": [
     {
      "text": "Northeast KCMO is one of three areas with the **lowest loan application rates and the highest loan denial rates** in the city.",
@@ -265,22 +265,28 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
      "note": "Regional, not the Northeast. J.C. Nichols was among the first KC developers to use deed restrictions and homes associations to keep people of color out. — MARC 2023."
     }
    ],
-   "plain": "For most of the 1900s, where you could buy a house in Kansas City — and whether a bank would lend you the money to buy or fix one — was decided by maps, deed restrictions and lending rules. Troost Avenue became the line between white and Black Kansas City. Those decisions still show in who gets a loan today.",
+   "plain": "For most of the 1900s, where you could buy a house in Kansas City, and whether a bank would lend you money to buy or fix one, was decided by maps, rules written into deeds, and bank lending rules. Troost Avenue became the line between white and Black Kansas City. Those decisions still show up in who gets a loan today.",
    "chain": [
-    "Developers wrote racial restrictions into deeds west of Troost ✅ (MARC 2023, on J.C."
+    "Developers wrote rules into house deeds west of Troost saying who could and couldn't live there by race ✅ (MARC 2023, on J.C. Nichols)",
+    "federal appraisers graded neighborhoods where people of color lived as *hazardous*, a practice called redlining ✅ (MARC 2023)",
+    "banks lent less, or not at all, east of the line",
+    "owners couldn't borrow to buy or to repair",
+    "real estate agents scared white owners into selling cheap, white families left for the suburbs, and home values were held down",
+    "today the Northeast still has some of the city's lowest rates of people applying for loans and highest rates of being turned down"
    ],
-   "contested": "How much of today's lending gap is the old maps vs. today's incomes, credit scores and old houses that appraise low. Economists argue this. Students should hold the documented history and the current number together without forcing one to explain the other completely.",
-   "who": "Historically, explicitly and in writing: developers who wrote covenants, federal agencies that drew maps, and banks that followed them. The covenants are no longer enforceable (Supreme Court, 1948), and redlining has been illegal since the Fair Housing Act (1968). Who gained: people who could buy where values were protected, and their heirs — including, for some RJ families, our own grandparents' houses. Who pays now: owners who still can't get a loan on this side of the map.",
+   "contested": "How much of today's lending gap comes from the old maps, and how much from today's incomes, credit scores and old houses that get valued low. Economists argue about this. Hold the history and today's number together without making one fully explain the other.",
+   "who": "In the past, openly and in writing: the developers who wrote the deed rules, the federal agencies that drew the maps, and the banks that followed them. The deed rules can't be enforced anymore (Supreme Court, 1948), and redlining has been illegal since the Fair Housing Act (1968). Who gained: people who could buy where home values were protected, and their heirs, including, for some RJ families, our own grandparents' houses. Who pays now: owners who still can't get a loan on this side of the map.",
    "nlb": "Nature: none. Luck: which side of a street your family arrived on. **People made it: all of it — and the original decisions are on paper.**",
-   "doing": "Jerusalem Farm's no-interest materials loans work, in effect, as a bank where the banks don't lend. CDBG-funded city repair, Westside Housing and the Urban League's Operation Rebuild do the same.",
-   "denver": "What a loan costs today is in a 30-year mortgage at 7.11% (12 Nov 2026) and credit cards at 21.19% (Q3 2026), priced by credit score.",
+   "doing": "Jerusalem Farm's no-interest loans for materials work like a bank where the banks don't lend. The city's federally funded repair program, Westside Housing and the Urban League's Operation Rebuild do the same.",
+   "denver": "What a loan costs today: a 30-year home loan at 7.11% (Nov 12, 2026) and credit cards at 21.19% (Q3 2026), priced by credit score.",
    "denverKeys": [
     "D-CREDIT"
    ],
-   "mirrorQ": "Which neighborhood was your family *allowed* to buy in, two generations ago — and does that still help you today?"
+   "mirrorQ": "Which neighborhood was your family *allowed* to buy in, two generations ago — and does that still help you today?",
+   "oneDay": "a homeowner who has paid her mortgage for thirty years is turned down for a $10,000 home-repair loan, and a nonprofit's waiting list becomes her bank."
   },
   {
-   "title": "The empty house next door — investors, vacancy, and who ends up owning the block",
+   "title": "The empty house next door: investors, empty houses, and who ends up owning the block",
    "numbers": [
     {
      "text": "In the KC region, investors who own 10 or more homes hold about **29,500 single-family homes**, about 20% of the region's 157,000 single-family rentals.",
@@ -313,17 +319,17 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
      "note": "A tool that cuts both ways: it rescues empty houses and can take a house from an owner who didn't know a case was filed."
     }
    ],
-   "plain": "In the Northeast, a restored Victorian can stand next to a boarded-up house. Some empty houses belong to heirs who can't afford to fix them or can't sort out the title. Some belong to the city's land bank. Some belong to investors who bought cheap to rent out or flip. Each kind of owner decides something different about what happens to the block — and to the neighbors.",
+   "plain": "In the Northeast, a restored Victorian house can stand right next to a boarded-up one. Some empty houses belong to the children of an owner who died and can't afford to fix it or sort out who owns it. Some belong to the city's land bank (an office that takes over abandoned properties). Some belong to investors who bought cheap to rent out or fix and resell. Each kind of owner decides something different about what happens to the block, and to the neighbors.",
    "chain": [
-    "Older owners who can't repair (Barrier 1) or can't keep up with taxes (Barrier 3)",
+    "Older owners who can't make repairs (Barrier 1) or keep up with taxes (Barrier 3)",
     "a sale to a cash buyer, or a death with no clear will",
-    "the house sits empty, or is rented by a distant company",
-    "vacant buildings draw code complaints (Barrier 2) and fires; values for the remaining owners fall — or rise, if flippers move in"
+    "the house sits empty, or is rented out by a company far away",
+    "empty buildings bring code complaints (Barrier 2) and fires; values for the owners who stay fall, or rise if investors move in"
    ],
-   "oneDay": "an older homeowner gets her third postcard offering cash as is, and the house across the street has been empty since its owner died.",
-   "contested": "Whether investor buying saves vacant houses or pushes out the people who were there — both happen, sometimes on one block. Blight and revitalization are both words outsiders use for the same street. Who owns each empty house in the Northeast is knowable, parcel by parcel, but nobody has published it.",
+   "oneDay": "an older homeowner gets her third postcard offering cash for her house as-is, and the house across the street has been empty since its owner died.",
+   "contested": "Whether investors buying houses saves empty homes or pushes out the people who lived there. Both happen, sometimes on the same block. *Blight* and *revitalization* are both words outsiders use for the same street. Who owns each empty house in the Northeast could be found out, one property at a time, but nobody has published it.",
    "who": "No single decision; many small ones. Cash buyers and investors gain discounted houses. The city gains tax revenue when a flipped house sells high, and pays for demolitions when one falls down. Neighbors who stay carry the risk: fire, lost value, or values that rise until they can't pay the taxes.",
-   "nlb": "Nature: houses decay when empty. Luck: who owns the house beside yours. **People made it:** what the land bank does with what it holds, how fast the city acts on dangerous buildings, whether a land trust exists, and the rules (or lack of them) on cash-buyer offers.",
+   "nlb": "Nature: houses fall apart when they're empty. Luck: who owns the house next to yours. **People made it:** what the land bank does with its houses, how fast the city deals with dangerous buildings, whether a community land trust exists, and the rules (or lack of rules) about cash offers.",
    "doing": "Jerusalem Farm and partners renovated the St. Francis building so it would not be demolished. ✅ (Flatland 2022.) JF's land trust takes a house off the investor market for good. ✅ (Northeast News 2023.) Legal Aid of Western Missouri's **property donation** program lets an owner donate a house to a neighborhood group, which sells it to a contractor who must repair it. ✅ (Housing Court page.) Neighborhood associations track vacant houses. Jerusalem Farm's community research report goes to residents *and developers*, so newcomers hear what the neighborhood wants. ✅ (*Northeast Narratives*.)",
    "denver": "Denver-metro median rent is about $1,874/month, 31.9% of renter income; 49% of Colorado renters are cost-burdened.",
    "denverKeys": [
@@ -332,7 +338,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
    "mirrorQ": "Who owns the houses on your street — families who live there, or companies? How would you find out?"
   },
   {
-   "title": "Who speaks — the city's language and the neighborhood's",
+   "title": "Who speaks: the city's language and the neighborhood's",
    "numbers": [
     {
      "text": "Northeast High School: students speak **more than 50 languages**; the school houses KCPS's New Americans program.",
@@ -365,17 +371,17 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
      "note": ""
     }
    ],
-   "plain": "The Northeast is one of Kansas City's most diverse areas: many households speak Spanish, Vietnamese, Somali, Arabic, Swahili or another language at home. A code notice, an assessment letter, a court date or a repair-program form usually arrives in English. Children interpret for parents. (What immigration status decides is in Barrier 9.)",
+   "plain": "The Northeast is one of Kansas City's most diverse areas. Many families speak Spanish, Vietnamese, Somali, Arabic, Swahili or another language at home. But a code notice, a tax letter, a court date or a repair-program form usually arrives in English. Children translate for their parents. (What immigration status decides is in Barrier 9.)",
    "chain": [
-    "Refugee resettlement and immigration bring new families to the Northeast's affordable older houses",
-    "city, county and court systems work mostly in English",
+    "Refugees and immigrants settle in the Northeast's older, more affordable houses",
+    "city, county and court offices work mostly in English",
     "a notice with a deadline arrives in a language the owner can't read",
-    "a deadline passes (Barrier 2) or an appeal window closes (Barrier 3)"
+    "a deadline passes (Barrier 2), or the window to appeal closes (Barrier 3)"
    ],
-   "oneDay": "a 14-year-old reads her father a Housing Court notice and has to explain abatement.",
+   "oneDay": "a 14-year-old reads her father a Housing Court notice and has to explain what *abatement* means.",
    "contested": "How many Northeast homeowners are immigrants, as opposed to renters.",
-   "who": "Every office that never had to translate. One language is cheaper to print, staff and answer. Nobody gains when a family misses a deadline, but the cost of translation stays off the city's books and lands on the family — often on a child.",
-   "nlb": "Nature: none. Luck: whether your neighbor speaks your language. **People made it:** which languages a notice is printed in, and whether an interpreter is offered.",
+   "who": "Every office that never had to translate. One language is cheaper to print, staff and answer in. No one gains when a family misses a deadline, but the cost of translating stays off the city's books and lands on the family, often on a child.",
+   "nlb": "Nature: none. Luck: whether your neighbor speaks your language. **People made it:** which languages notices are printed in, and whether anyone offers an interpreter.",
    "doing": "Della Lamb Community Services (founded 1897) and Jewish Vocational Service resettle refugees; Mattie Rhodes Center (since 1894) has offered bilingual counseling since the late 1980s, plus ESL and workforce programs; RISE at the North-East Branch Library; the Latinx Education Collaborative; Northeast News publishes in Spanish. Jerusalem Farm offers interpreters at its listening sessions. ✅ (*Northeast Narratives*; KCUR 2024.) Bilingual children and multilingual neighbors are a resource this neighborhood has and most of Denver's suburbs do not.",
    "denver": "40.8% of DPS students speak another language at home; 25.8% of multilingual learners currently receive services; 200+ languages. — DPS Thrives Roadmap, 2024. ✅ The mirror's warning fits the Northeast too: offices that work in English and Spanish leave speakers of other languages with a second language at best.",
    "denverKeys": [
@@ -411,19 +417,19 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
      "note": "Testimony, not a measure."
     }
    ],
-   "plain": "What a job pays and whether you can take a sick day without losing it are decided by law. In Missouri, voters raised the minimum wage and created paid sick leave in 2024; the legislature then repealed the sick-leave part in 2025. Many Northeast workers do cash or irregular work — construction, landscaping, cleaning, restaurants — where even those rules are hard to enforce. A day in Housing Court, a day waiting for an inspector, or a day sick costs a day's pay.",
+   "plain": "What a job pays, and whether you can take a sick day without losing your job, are decided by law. In Missouri, voters raised the minimum wage and created paid sick leave in 2024; then the state legislature repealed the sick-leave part in 2025. Many Northeast workers do cash or on-and-off work (construction, landscaping, cleaning, restaurants), where even those rules are hard to enforce. A day in Housing Court, a day waiting for an inspector, or a sick day costs a day's pay.",
    "chain": [
     "Low-wage and cash jobs",
     "no paid sick days",
-    "a day off for court, an inspection, a medical visit or a repair crew means a day's pay lost",
-    "owners delay repairs and court dates (Barriers 1–2)"
+    "a day off for court, an inspection, a doctor's visit or a repair crew means a day's pay lost",
+    "so owners put off repairs and court dates (Barriers 1 and 2)"
    ],
    "oneDay": "a homeowner must choose between showing up for a Housing Court date and showing up for a shift.",
    "contested": "Whether voters will be asked again about sick leave or yearly wage increases. How much informal work there is in the Northeast — no one counts it.",
-   "who": "Voters decided (2024); the legislature and governor decided again (2025). Both are on the record. Employers save on sick leave; workers carry the risk of every illness and appointment. It is also a time barrier: the system assumes you can take a weekday morning off.",
-   "nlb": "Nature: people get sick. Luck: an employer who lets you swap a shift. **People made it:** the wage floor, the leave law, and courts and offices that are open only during working hours.",
+   "who": "Voters decided (2024); then the legislature and the governor decided again (2025). Both are on the record. Employers save on sick leave; workers carry the risk of every illness and appointment. It's also a time barrier: the system assumes you can take a weekday morning off.",
+   "nlb": "Nature: people get sick. Luck: a boss who lets you swap shifts. **People made it:** the minimum wage, the sick-leave law, and courts and offices that are only open during working hours.",
    "doing": "",
-   "denver": "Denver's minimum wage is $19.29/hour in 2026 (Colorado $15.16), protected regardless of immigration status. — Denver Labor; CDLE. ✅ Colorado's sick-leave law (HFWA, 2020) still stands: 1 hour per 30 worked, up to 48 hours a year, at employers of every size. — CDLE, Feb 2026. ✅ Denver Labor recovered $2.31 million for about 7,200 workers in 2025. — Denver Auditor via Denver7. ✅",
+   "denver": "Denver's minimum wage is $19.29 an hour in 2026 (Colorado's is $15.16), and it protects every worker whatever their immigration status (Denver Labor; state labor department ✅). Colorado's sick-leave law (2020) still stands: 1 hour for every 30 worked, up to 48 hours a year, at employers of every size (state labor department, Feb 2026 ✅). Denver's labor office won back $2.31 million for about 7,200 workers in 2025 (Denver Auditor via Denver7 ✅).",
    "denverKeys": [
     "D-INFORMAL",
     "D-LEAVE",
@@ -465,18 +471,18 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
      "note": ""
     }
    ],
-   "plain": "Kansas City Public Schools lost state accreditation twice — in 2000, the first district in the country to lose it, and again in 2012 — and only regained full accreditation in January 2022. Through those decades, families with means left the district, enrollment fell, and dozens of buildings closed. A school's standing was decided district-wide; the families on each block lived with it.",
+   "plain": "Kansas City Public Schools lost its state accreditation (official approval) twice, in 2000 (the first district in the country to lose it) and again in 2012, and only got full accreditation back in January 2022. Over those decades, families who could afford to left the district, enrollment dropped, and dozens of buildings closed. A school's standing was decided for the whole district; the families on each block lived with it.",
    "chain": [
-    "Segregated schooling and white flight",
-    "a federal desegregation order (1985–1999) poured money into magnet schools, without the hoped-for results",
-    "enrollment kept falling",
-    "accreditation lost (2000, 2012)",
-    "families who can leave the district do; those who can't, stay",
-    "closures (nearly half of the schools in 2010)"
+    "Segregated schools, and white families moving to the suburbs",
+    "a federal court order to desegregate (1985–1999) poured money into special magnet schools, without the results people hoped for",
+    "enrollment kept dropping",
+    "the district lost accreditation (2000, 2012)",
+    "families who could leave the district did; those who couldn't, stayed",
+    "schools closed (nearly half of them in 2010)"
    ],
    "oneDay": "a family hears that their high school is on a closure list again, and a neighbor wonders whether to sell before the news hits house prices.",
    "contested": "Everything about why the desegregation era didn't produce better scores is argued.",
-   "who": "The state board grants or withdraws accreditation; the district decides closures; federal courts once decided funding. Families who could leave gained options; school-district lines kept wealthier suburbs' schools separate. Families who stayed paid in lost buildings and lost standing — and in what a school's reputation does to home values on the block.",
+   "who": "The state school board grants or takes away accreditation; the district decides closures; federal courts once decided the funding. Families who could leave gained choices; district lines kept wealthier suburbs' schools separate. Families who stayed paid with lost buildings and lost standing, and with what a school's reputation does to home values on the block.",
    "nlb": "Nature: none. Luck: which side of a district line you were born on. **People made it:** district lines, accreditation rules, funding, closures.",
    "doing": "Northeast High's alumni association (founded 1948) and families fought the 2022 closure list, and the school stayed open. ✅ (via Wikipedia.) The New Americans program; the Harmony Project (music for students from 51 schools) ✅ (*Northeast Narratives*); the Latinx Education Collaborative works to bring more Latino teachers into KC classrooms. ✅",
    "denver": "Denver families choose schools through DPS SchoolChoice, but choice depends on transportation, which mostly serves the home zone. — Denverite 2017. ⚠️ About half of Colorado graduates go to college, ten points below national; 28.6% of low-income graduates earn a credential within four years.",
@@ -487,7 +493,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
    "mirrorQ": "Who decided which school district your family lives in — and what did that decision cost, or buy?"
   },
   {
-   "title": "Papers — the deed in a dead parent's name, and what status decides",
+   "title": "Papers: the deed in a parent's name, and what immigration status decides",
    "numbers": [
     {
      "text": "What repair programs ask for: KCMO's repair program requires a deed as proof of single owner-occupants (and helps residents obtain deeds); KCMO's lead-safe program requires a birth certificate and a warranty deed; Rebuilding Together KC requires proof of ownership and income. **Jerusalem Farm** asks for no paperwork, only a signed statement; Front Porch Alliance and MARC Aging Services also don't require official documents.",
@@ -520,20 +526,20 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
      "note": "Old."
     }
    ],
-   "plain": "Most repair programs and every bank loan ask for paper: a deed in your name, an ID, sometimes a birth certificate. When an owner dies without a will, the house passes to all the heirs together, and the deed often stays in the dead owner's name. The person living there may have paid the taxes for years and still can't show the title a program asks for. For immigrant neighbors, immigration status decides which public help the family can ask for at all.",
+   "plain": "Most repair programs and every bank loan ask for papers: a deed in your name, an ID, sometimes a birth certificate. When an owner dies without a will, the house passes to all their children together, and the deed often stays in the name of the parent who died. The person living there may have paid the taxes for years and still can't show the deed a program asks for. For immigrant neighbors, immigration status decides which public help the family can even ask for.",
    "chain": [
-    "A parent dies without a will or a transfer plan",
-    "the house passes to several children as co-owners; the deed still names the parent",
+    "A parent dies without a will or a plan for the house",
+    "the house passes to several children as co-owners, but the deed still names the parent",
     "one child lives there and keeps it up",
     "the roof fails (Barrier 1)",
-    "the city program asks for a deed showing the applicant as owner; a bank wants clear title before it will lend (Barrier 10)",
-    "the repair waits; a code complaint follows (Barrier 2)",
-    "a cash buyer offers to buy out the siblings' shares, or the house sits empty (Barrier 5)"
+    "the city program asks for a deed in the applicant's name; a bank wants a clear title before it will lend (Barrier 10)",
+    "the repair waits, and a code complaint follows (Barrier 2)",
+    "a cash buyer offers to buy out the brothers' and sisters' shares, or the house sits empty (Barrier 5)"
    ],
    "oneDay": "a woman who has lived in her mother's house for twenty years is told the repair program needs a deed in her own name.",
-   "contested": "Why programs ask for a deed is not a mystery: public money should fix a house for its owner, not for whoever lives there. That rule also shuts out heirs who are the owners in every way but on paper. Hold both. How many Northeast homeowners are immigrants, and of what status, is not known and should not be asked.",
-   "who": "State law decides who inherits when there is no will, and how co-heirs can be bought out. Each program and lender decides what papers it requires; federal law decides who qualifies for Medicaid. Who gains from tangled title: a buyer who collects heirs' shares cheaply. Who pays: the heir in the house, and a neighborhood where repairs wait on paperwork.",
-   "nlb": "Nature: people die. Luck: whether your parent made a will, and which year your family arrived. **People made it:** inheritance rules, program document lists, lenders' title rules, federal eligibility rules.",
+   "contested": "Why programs ask for a deed isn't a mystery: public money should fix a house for its owner, not for whoever happens to live there. That same rule shuts out heirs who are the owners in every way except on paper. Hold both. How many Northeast homeowners are immigrants, and what their status is, isn't known and shouldn't be asked.",
+   "who": "State law decides who inherits when there is no will, and how co-owners can be bought out. Each program and lender decides what papers it requires; federal law decides who qualifies for Medicaid. Who gains from a tangled title: a buyer who collects the heirs' shares cheaply. Who pays: the heir living in the house, and a neighborhood where repairs wait on paperwork.",
+   "nlb": "Nature: people die. Luck: whether your parent made a will, and which year your family arrived. **People made it:** inheritance law, the lists of documents programs require, lenders' title rules, and federal rules about who qualifies.",
    "doing": "Jerusalem Farm's signed-statement application is the clearest local answer: it repairs the house of the person who lives in it. ✅ (LISC 2023.) KCMO's repair office helps residents obtain deeds. ✅ (LISC 2023.) Legal Aid of Western Missouri works with neighborhood associations on property cases. ✅ (KCUR 2024.) Della Lamb and Jewish Vocational Service resettle refugees and help with paperwork. ✅ (*Northeast Narratives*.) Cherith Brook's Wednesday café helps with ID and benefits. ✅ (catholicworker.org.)",
    "denver": "Immigration status decides which safety nets a Denver family has too: Medicaid, FAMLI, a Social Security number, a bank account. Denver's wage law protects workers regardless of status.",
    "denverKeys": [
@@ -544,7 +550,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
    "mirrorQ": "Whose name is on the deed of the house you live in, and what would happen to the house if that person died tomorrow?"
   },
   {
-   "title": "What a loan costs — fixing a house, starting a business",
+   "title": "What a loan costs: fixing a house, starting a business",
    "numbers": [
     {
      "text": "**Missouri payday law:** loans of $500 or less, for 14–31 days, renewable up to six times; interest and fees on the loan and all renewals may total up to **75% of the original loan**.",
@@ -589,18 +595,18 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
      "note": "Self-reported. In 2019 AltCap managed a loan pool lending up to $25,000 to small rehabbers working in low-income neighborhoods. — Flatland, Jun 2019. Old; check whether it still runs."
     }
    ],
-   "plain": "A family that needs $2,500 for a porch or $500 to start a small business has a few doors. A bank lends cheaply to people with good credit, equity and clear title, and its smallest repair loan may be $10,000. A payday lender asks for almost nothing and charges hundreds of percent a year. In between are nonprofit lenders and Jerusalem Farm, which charges no interest at all.",
+   "plain": "A family that needs $2,500 for a porch, or $500 to start a small business, has a few options. A bank lends cheaply to people with good credit, a house worth more than they owe, and a clear title, and its smallest repair loan may be $10,000. A payday lender asks for almost nothing and charges hundreds of percent a year. In between are nonprofit lenders, and Jerusalem Farm, which charges no interest at all.",
    "chain": [
-    "Low or irregular income (Barrier 7), a thin credit record, a house that appraises low on a side of town banks avoided (Barrier 4), sometimes a tangled title (Barrier 9)",
-    "the bank says no, or offers a loan bigger than the job and secured by the house",
+    "Low or on-and-off income (Barrier 7), not much credit history, a house that is valued low on a side of town banks avoided (Barrier 4), sometimes a tangled title (Barrier 9)",
+    "the bank says no, or offers a loan bigger than the job, backed by the house",
     "the payday lender says yes, today",
-    "a $300 loan renewed a few times costs more in fees than the first repair"
+    "a $300 loan renewed a few times costs more in fees than the repair did"
    ],
-   "oneDay": "an owner pays a payday lender every two weeks for a furnace part, while her name moves slowly up Jerusalem Farm's no-interest waitlist.",
-   "contested": "Whether payday loans mostly bridge a short gap or mostly lead to repeated renewals is argued. The 2023 state report shows small loans (about $300) renewed 2.5 times on average; it does not say how many borrowers were helped or harmed. Whether CDFIs reach Northeast homeowners (rather than businesses and developers) is not known.",
-   "who": "The Missouri legislature wrote the 75% rule; Colorado voters wrote the 36% cap. Banks set minimum loan sizes and title rules. Who gains: lenders, and borrowers who need cash in an hour. Who pays: the borrowers with the least safety net, at the highest price for the smallest loans.",
-   "nlb": "Nature: none. Luck: a relative who can lend. **People made it:** the payday rules, bank minimums, what counts as collateral, and whether a no-interest lender exists in your ZIP code.",
-   "doing": "Jerusalem Farm's no-interest materials loans; the city's grant-funded repair program; CHES, Inc. (HUD-approved counseling) leads **BankOn KC**, which connects people to certified low-cost accounts. ✅ (CHES release, Nov 2024 ⚠️ self-reported.) AltCap lends where banks don't. Neighbors trade labor instead of borrowing.",
+   "oneDay": "an owner pays a payday lender every two weeks for a furnace part, while her name moves slowly up Jerusalem Farm's no-interest waiting list.",
+   "contested": "Whether payday loans mostly help people over a short gap, or mostly lead to renewing again and again, is debated. The 2023 state report shows small loans (about $300) renewed 2.5 times on average; it doesn't say how many borrowers were helped or harmed. Whether community lenders reach Northeast homeowners (and not just businesses and developers) isn't known.",
+   "who": "The Missouri legislature wrote the rule capping payday fees at 75% of the loan; Colorado voters wrote the 36% cap. Banks set minimum loan sizes and title rules. Who gains: lenders, and borrowers who need cash in an hour. Who pays: borrowers with the smallest safety net, at the highest price for the smallest loans.",
+   "nlb": "Nature: none. Luck: a relative who can lend. **People made it:** the payday rules, banks' minimum loan sizes, what can back a loan, and whether a no-interest lender exists in your ZIP code.",
+   "doing": "Jerusalem Farm's no-interest loans for materials; the city's grant-funded repair program; CHES, Inc. (a federally approved housing counselor) leads **BankOn KC**, which connects people to low-cost bank accounts ✅ (CHES, Nov 2024 ⚠️ self-reported). AltCap lends where banks don't. Neighbors trade work instead of borrowing.",
    "denver": "Credit cards 21.19% APR (Q3 2026); 30-year mortgage 7.11% (12 Nov 2026); payday capped at 36% since 2019. — Federal Reserve G.19; Freddie Mac; Prop 111. ✅ 63% of U.S. adults could cover a $400 emergency in cash (2025). — Federal Reserve SHED. ✅",
    "denverKeys": [
     "D-BANK",
@@ -614,7 +620,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
   {
    "label": "What work pays",
    "there": {
-    "text": "Missouri minimum wage **$15.00/hr** (2026); HB 567 ended the yearly inflation increases set to begin in 2027. — Littler, Jul 2025. Median household income 64124 $46,241; 64123 $54,443 (ACS 2024 5-year via incomebyzipcode.com secondary). Indian Mound ~$28,000 (neighborhood association, 2021).",
+    "text": "Missouri's minimum wage is **$15.00 an hour** (2026); a 2025 law canceled the yearly increases that were set to start in 2027 (Littler, July 2025). Typical household income in the two Northeast ZIP codes: $46,241 (64124) and $54,443 (64123) (Census 2024 via incomebyzipcode.com, secondary). Indian Mound neighborhood: about $28,000 (neighborhood association, 2021).",
     "mark": "care",
     "keys": []
    },
@@ -628,7 +634,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
    }
   },
   {
-   "label": "Does the floor reach you?",
+   "label": "Does the minimum wage reach you?",
    "there": {
     "text": "",
     "mark": "",
@@ -645,7 +651,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
   {
    "label": "Health care",
    "there": {
-    "text": "Medicaid expansion: voters approved it in Aug 2020; the state began processing expansion applications on 1 Oct 2021 after a court order. Adults 19–64, citizens or qualified non-citizens. — Missouri DSS FAQ. Income limit 138% of the poverty line; 350,174 enrolled in expansion (Jun 2025). — healthinsurance.org. secondary.",
+    "text": "Medicaid expansion: voters approved it in August 2020, and the state started signing people up on October 1, 2021, after a court ordered it. It covers adults 19–64 who are citizens or have certain legal immigration statuses (Missouri social services department). Income limit: 138% of the poverty line; 350,174 people enrolled through expansion (June 2025, healthinsurance.org, secondary).",
     "mark": "care",
     "keys": [
      "D-HEALTH"
@@ -661,9 +667,9 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
    }
   },
   {
-   "label": "Paid leave — sick, injured, new baby",
+   "label": "Paid leave: sick, injured, new baby",
    "there": {
-    "text": "**No state paid sick leave**: Prop A's sick leave (from May 2025 ) was repealed by HB 567, signed 10 Jul 2025, effective 28 Aug 2025.",
+    "text": "**No state paid sick leave.** The sick leave voters approved (in effect from May 2025) was repealed by a law signed July 10, 2025, which took effect August 28, 2025.",
     "mark": "care",
     "keys": []
    },
@@ -693,7 +699,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
   {
    "label": "What borrowing costs",
    "there": {
-    "text": "**Payday:** up to 75% of the loan in fees and interest over the loan and up to six renewals (RSMo 408.505); average APR **365.07%** on an average $307 loan (2021–22). — Missouri Division of Finance. **Bank repair loans** 8–12% but $10,000 minimum, secured by the house (2023). — LISC. Northeast has some of the city's highest denial rates (KCMO 2022). **Jerusalem Farm:** no interest. — United Way 211; LISC. See Barrier 10.",
+    "text": "**Payday loans:** fees and interest can add up to 75% of the loan over the loan and up to six renewals (Missouri law); the average yearly rate was **365.07%** on an average $307 loan (2021–22, Missouri Division of Finance). **Bank repair loans:** 8–12%, but with a $10,000 minimum, backed by the house (2023, LISC). The Northeast has some of the city's highest loan denial rates (KCMO 2022). **Jerusalem Farm:** no interest (United Way 211; LISC). See Barrier 10.",
     "mark": "ok",
     "keys": []
    },
@@ -708,12 +714,12 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
   {
    "label": "Papers: title and status",
    "there": {
-    "text": "City repair programs require a deed (and for lead work a birth certificate); JF requires only a signed statement. Medicaid requires citizenship or qualified status. — Missouri DSS. See Barrier 9.",
+    "text": "City repair programs require a deed (and for lead work, a birth certificate); Jerusalem Farm only asks for a signed statement. Medicaid requires citizenship or certain legal statuses (Missouri social services department). See Barrier 9.",
     "mark": "ok",
     "keys": []
    },
    "denver": {
-    "text": "Status decides Medicaid, FAMLI, SSN-based benefits; the wage floor protects all workers.",
+    "text": "Immigration status decides Medicaid, paid family leave, and benefits that need a Social Security number; the minimum wage protects every worker.",
     "mark": "",
     "keys": [
      "D-IMMIGRATION"
@@ -736,7 +742,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
    }
   },
   {
-   "label": "If the earner dies",
+   "label": "If the main earner dies",
    "there": {
     "text": "U.S.: 52% of adults own life insurance (2026); 31% in households under $50k vs 71% at $150k+ (2024). — LIMRA / Life Happens. National.",
     "mark": "ok",
@@ -768,7 +774,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
   {
    "label": "Old age",
    "there": {
-    "text": "Social Security average retired-worker benefit $2,071/month (Jan 2026). — SSA. Senior assessment freeze in Jackson County from 2024 (homes under $550k; age 62 vs 65); circuit-breaker credit up to $1,100 for owners (2023 figure ). — Flatland 2023. About one-third of elderly KCMO owners are extremely low-income and cost-burdened. — KCMO 2022.",
+    "text": "Average Social Security retirement check: $2,071 a month (Jan 2026, SSA). Jackson County froze home values for seniors starting in 2024 (homes under $550,000; the age limit is 62 or 65, check which); the state's tax credit for older owners was up to $1,100 (2023 figure; Flatland 2023). About one-third of older Kansas City homeowners have extremely low incomes and spend too much of them on housing (KCMO 2022).",
     "mark": "care",
     "keys": []
    },
@@ -782,59 +788,59 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
    }
   }
  ],
- "cushionNotice": "Both cities are in the same country, under the same federal programs (Social Security, Medicare, SSDI, the 2025 Medicaid changes). Most of what differs is **state and city law**: the wage floor, paid sick leave (Colorado kept it; Missouri repealed it after four months), what a payday lender may charge (about 365% on average vs a 36% cap), how property is taxed and who gets a break. Stack the rows for one older Northeast homeowner and one Denver salaried family, and the same broken furnace is a nuisance in one house and a crisis in the other. RJ families are inside safety nets they did not build: an employer's sick days, a credit card at a fraction of a payday rate, homeowners' insurance on a newer roof. That insulation is the fence we can't see.",
+ "cushionNotice": "Kansas City and Denver are in the same country, under the same federal programs (Social Security, Medicare, disability benefits, the 2025 Medicaid changes). Most of what's different is **state and city law**: the minimum wage, paid sick leave (Colorado kept it; Missouri repealed it after four months), what a payday lender may charge (about 365% a year on average there vs a 36% cap here), and how property is taxed and who gets a break. Compare one older Northeast homeowner with one Denver family with a salaried parent, and the same broken furnace is an annoyance in one house and a crisis in the other. RJ families live inside safety nets they didn't build: sick days from work, a credit card at a fraction of a payday rate, home insurance on a newer roof. That is one of the fences that is hard to see from the inside.",
  "fences": [
   {
-   "h": "Insulation",
-   "text": "Our houses are newer, our parents' jobs come with sick days, and if a roof fails, insurance and savings absorb it. So a peeling porch looks like a choice."
+   "h": "Insulation: protected without noticing",
+   "text": "Our houses are newer, our parents' jobs come with sick days, and if a roof fails, insurance and savings cover it. So a peeling porch can look like someone's choice."
   },
   {
-   "h": "We fixed her house — the work as ours",
+   "h": "We fixed her house: making the work about us",
    "text": "The most specific fence on this trip. Students will do real, visible, satisfying work, and it is easy to tell it as the story: *we came, we fixed it.* But the homeowner has kept the house standing for decades, chose the repair, works beside the crew, and **repays the materials herself**. Our week of labor is one input to her project. Ask: whose work is this, and who will still be here next winter? The finished roof is not the point of the trip; the person under it is."
   },
   {
-   "h": "Physical",
-   "text": "Nobody from Denver goes to the Northeast on purpose. Kansas City, to us, is barbecue, the Chiefs, the Plaza, maybe the Royals — the side of the city visitors see. This trip is different: students sleep *in* the neighborhood, at Jerusalem Farm, and walk its streets. That is a gift. Notice where the van drives and where you walk, and which blocks you never see."
+   "h": "Physical: where we are and how long",
+   "text": "Nobody from Denver goes to the Northeast on purpose. To us, Kansas City is barbecue, the Chiefs, the Plaza, maybe the Royals: the side of the city visitors see. This trip is different. You sleep *in* the neighborhood, at Jerusalem Farm, and walk its streets. That's a gift. Notice where the van drives and where you walk, and which blocks you never see."
   },
   {
-   "h": "Cognitive",
-   "text": "We think the U.S. is the place where effort works: *this is America; they could get a better job, sell, move.* We don't arrive knowing about lending maps, covenants, reassessment rules, or that a state can create sick leave and repeal it within a year. Without that, a boarded house looks like neglect instead of a stack of decisions. We also read old as bad; these are some of the most beautiful houses in the city."
+   "h": "What we don’t know",
+   "text": "We think the U.S. is the place where hard work pays off: *this is America; they could get a better job, sell, move.* We don't arrive knowing about lending maps, deed rules, how homes get taxed, or that a state can create sick leave and repeal it within a year. Without that, a boarded-up house looks like neglect instead of a pile of decisions. We also think *old* means *bad*, but these are some of the most beautiful houses in the city."
   },
   {
-   "h": "Affective",
-   "text": "The pleasure of being helpful, which can need the neighbor to stay needy. Fear of the inner city, which RJ students may have absorbed without ever going there. Pity. And the opposite: romance — chickens, compost and simplicity can feel like a charming week of camping. For a family on $28,000 a year, simplicity is not a choice. Keep three things apart: what you saw, what you were told and by whom, and what you concluded."
+   "h": "What we feel",
+   "text": "The good feeling of helping, which can need the neighbor to stay needy. Fear of *the inner city*, which RJ students may have picked up without ever going there. Pity. And the opposite: romance, where chickens, compost and simple living feel like a charming week of camping. For a family living on $28,000 a year, a simple life is not a choice. Keep three things separate: what you saw, what you were told and by whom, and what you concluded."
   },
   {
-   "h": "Theological",
-   "text": "*Simplicity* is one of Jerusalem Farm's cornerstones. For us it is a chosen discipline for a week; for some neighbors it is imposed every week. Both can be holy, but they are not the same thing, and confusing them is a fence. Also: We're so blessed — reading our comfort as God's favor. And treating the Catholic Worker as charity only, when Dorothy Day also asked why the line at the soup kitchen existed."
+   "h": "What we believe",
+   "text": "*Simplicity* is one of Jerusalem Farm's cornerstones. For us it's a discipline we choose for a week; for some neighbors it's forced on them every week. Both can be holy, but they aren't the same, and mixing them up is a fence. Also: *we're so blessed* can turn our comfort into a sign of God's favor. And it's easy to treat the Catholic Worker as charity only, when Dorothy Day also asked why the line at the soup kitchen existed in the first place."
   },
   {
-   "h": "Destination snobbery",
-   "text": "A domestic trip read as second-best: a short flight, regret at not going abroad, Kansas City ranked last among immersion choices two years running. The fence: believing that encounter needs a passport. The barriers on these pages are a two-hour flight away, and several have Denver twins."
+   "h": "Thinking a trip close to home counts less",
+   "text": "Seeing a trip in the U.S. as second-best: a short flight, regret about not going abroad, Kansas City ranked last among immersion choices two years in a row. The fence is believing that encounter needs a passport. The barriers on these pages are a two-hour flight away, and several have twins in Denver."
   },
   {
    "h": "Comfort",
-   "text": "Before the trip, the class asked whether there would be meat, daily showers, fast food, and whether they would lose fall break. The first day without phones was the hardest part for several. Name these honestly before the trip; they are the week's first lesson in what a safety net is."
+   "text": "Before the trip, students asked whether there would be meat, daily showers and fast food, and whether they'd lose fall break. For several, the first day without phones was the hardest part. Name these honestly before you go; they are the week's first lesson in what a safety net is."
   },
   {
-   "h": "Cynicism about structure",
-   "text": "The prayer bell felt at first like being controlled, then like a structure that held the day. If you make that turn, ask the same question about the city: which structures hold people, and which hold them down?"
+   "h": "Distrusting structure",
+   "text": "At first the prayer bell felt like being controlled; then it felt like something that held the day together. If you make that turn, ask the same question about the city: which structures hold people up, and which hold them down?"
   },
   {
-   "h": "Only chores",
-   "text": "Work that doesn't look like helping — fence posts, compost, sweet potatoes, a basement — felt like it didn't count until someone said whom it was for. The fence: needing service to be visible and to have a recipient in the frame."
+   "h": "It’s just chores",
+   "text": "Work that doesn't look like helping (fence posts, compost, sweet potatoes, a basement) felt like it didn't count until someone said whom it was for. The fence is needing service to be visible, with someone being helped in the picture."
   },
   {
-   "h": "Group as refuge",
-   "text": "Both 2024 papers end with classmates and chaperones as the real outcome. Friendship is a gift of the week; it can also be the way a group stays together and never meets the neighborhood."
+   "h": "Hiding in the group",
+   "text": "Students' reflections from 2024 both ended with classmates and chaperones as the real takeaway. Friendship is a gift of the week, and it can also be the way a group sticks together and never meets the neighborhood."
   },
   {
-   "h": "Fear of extremes",
-   "text": "Students imagined sleeping outside or among bugs, and wanted to be back in a warm house while working outdoors in winter. Ask who in Kansas City, and in Denver, works outside all winter because the job requires it."
+   "h": "Fear of discomfort",
+   "text": "Students imagined sleeping outside or among bugs, and wanted to be back in a warm house while working outside in winter. Ask who in Kansas City, and in Denver, works outside all winter because the job requires it."
   },
   {
    "h": "Before the meal",
-   "text": "It is easy to arrive at the Catholic Worker house seeing unhoused people as statistics, or guessing at addiction, until a guest greets you. That guess is the fence; the greeting is the encounter."
+   "text": "It's easy to arrive at the Catholic Worker house thinking of people without homes as statistics, or guessing at addiction, until someone greets you. The guess is the fence; the greeting is the encounter."
   }
  ],
  "voices": [
@@ -876,20 +882,20 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
   {
    "h": "Handle with care (adults first)",
    "items": [
-    "**Homeowners' privacy.** No names, addresses, house photos with street numbers, or before and after photos that make a person's home into evidence of poverty. Ask the homeowner before photographing anything, and ask JF what its practice is.",
-    "**Never ask a neighbor about money, taxes, immigration status, code violations or whether they plan to sell. Structural questions go to Jerusalem Farm staff.",
-    "Immigration status is especially dangerous to ask about or record, for the family and for the partner."
+    "**Respect homeowners' privacy.** No names, no addresses, no house photos showing street numbers, and no before-and-after photos that turn someone's home into evidence of poverty. Ask the homeowner before photographing anything, and ask Jerusalem Farm about its rules.",
+    "**Never ask a neighbor about money, taxes, immigration status, code violations, or whether they plan to sell.** Questions about causes go to Jerusalem Farm staff.",
+    "Asking about or writing down someone's immigration status is especially dangerous, for the family and for the partner."
    ]
   },
   {
-   "h": "Framings that would be disrespectful or turn the trip into poverty tourism",
+   "h": "Ways of talking that disrespect people or turn the trip into poverty tourism",
    "items": [
-    "We fixed their houses.",
-    "Blight, the hood, the inner city, sketchy — for neighborhoods where people have lived for fifty years.",
-    "Revitalization as simple good news, without asking who gets to stay.",
-    "Romanticizing simplicity as a lifestyle choice for people who did not choose it.",
-    "*Why don't they just sell / move / get a better job?*",
-    "The structure decides everything — it erases owners who have kept their houses, organizers who fought school closures, and neighbors who run the association meetings."
+    "Saying *we fixed their houses*.",
+    "Calling a neighborhood where people have lived for fifty years *blighted*, *the hood*, *the inner city* or *sketchy*.",
+    "Calling *revitalization* simple good news, without asking who gets to stay.",
+    "Making simple living sound like a lifestyle choice for people who didn't choose it.",
+    "Asking *why don't they just sell / move / get a better job?*",
+    "Saying the system decides everything. That erases owners who have kept their houses standing, organizers who fought school closures, and neighbors who run the association meetings."
    ]
   }
  ],
@@ -897,8 +903,8 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
   {
    "key": "A",
    "title": "The roof fails",
-   "question": "An older homeowner's roof starts leaking. What are her choices, and what does each one cost — in money, in time, and in whether she stays?",
-   "changes": "her monthly income (Social Security only vs. Social Security plus a part-time job); savings ($0 / $1,500 / $6,000); the repair route — (1) Jerusalem Farm waitlist, (2) city repair program, (3) borrow (bank, if approved; payday lender), (4) pay a contractor; whether a neighbor calls 311 (30-day deadline → Housing Court); whether her 2023 assessment rose; whether a cash buyer's offer arrives (50–70% of market value).",
+   "question": "An older homeowner's roof starts leaking. What are her choices, and what does each one cost, in money, in time, and in whether she gets to stay?",
+   "changes": "Her monthly income (Social Security only, or Social Security plus a part-time job); savings ($0, $1,500 or $6,000); how she tries to get it fixed: (1) Jerusalem Farm's waiting list, (2) the city repair program, (3) borrowing (a bank, if approved, or a payday lender), (4) paying a contractor; whether a neighbor calls 311 (30-day deadline, then Housing Court); whether her 2023 home value jumped; whether a cash buyer's offer arrives (50–70% of what the house is worth).",
    "data": "provider average costs (JF $5,500 with ~$2,500 billed; KCMO up to $14,000; Operation Rebuild up to $20,000); waitlists (JF ~70 people, ~1 year; KCMO 4–5× more eligible applicants than funds); 10/30-day code deadlines; 80% of complaints resolved without fines in JF's pilot; cash offers 50–70% of value (LISC 2023; KCUR 2021, 2026). Payday: up to 75% of the loan in fees over the loan and renewals; average APR 365%, average loan $307 (Missouri Division of Finance, 2023). Bank: $10,000 minimum at 8–12% against the house (LISC 2023).",
    "notice": "every route costs time she doesn't have; the cheapest option (JF) is the slowest; a 311 call can turn a repair into a fine; the cash offer arrives fastest.",
    "yourCall": "If you were on the City Council with one million dollars, would you spend it on fines enforcement, on repair grants, or on something else — and how many roofs is that?"
@@ -907,33 +913,33 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
    "key": "B",
    "title": "One bad week",
    "question": "The same thing happens to three families. Why does it cost them so differently?",
-   "changes": "paid sick leave yes/no (Missouri: none since Aug 2025; Colorado: 48 hours a year plus FAMLI); health coverage; savings in a bank; the cheapest loan available (credit card vs. payday — from 2c); homeowners' insurance; a repair program and its waitlist; who they can call; which language the paperwork is in.",
-   "notice": "the event is luck; the price is mostly built. Count each family's safety nets and who built each one: a state law, an employer, a city office, a neighbor, a church.",
+   "changes": "Paid sick leave or not (Missouri: none since August 2025; Colorado: 48 hours a year plus paid family leave); health coverage; savings in a bank; the cheapest loan available (credit card or payday loan); home insurance; a repair program and its waiting list; who they can call; what language the paperwork is in.",
+   "notice": "The event is bad luck; what it costs is mostly decided by people. Count each family's safety nets, and who built each one: a state law, an employer, a city office, a neighbor, a church.",
    "yourCall": "Which of your family's safety nets did you earn, and which were built around you? Which one would you build for the Northeast first?"
   },
   {
    "key": "C",
    "title": "The notice in the mail",
    "question": "Your house is worth more. Why might that be bad news?",
-   "changes": "the 2023 assessment increase (15% / 30% / 90%); whether the owner gets a notice in time; whether she appeals (phone wait, evidence, language); her age and home value (does the senior freeze apply? ⚠️ check the age rule); whether she qualifies for the circuit breaker; credits over 2026–2028 vs. a refund.",
+   "changes": "How much the 2023 value went up (15%, 30% or 90%); whether the owner got a notice in time; whether she appeals (phone wait, proof, language); her age and home value (does the senior freeze apply? ⚠️ check the age rule); whether she qualifies for the state's tax credit for low-income seniors; credits spread over 2026–2028 instead of a refund.",
    "data": "30% average, 200,000+ parcels over 15%, 54,000+ appeals, the 15% rollback, credits not refunds, the freeze (under $550k), circuit breaker (up to $1,100, 2023) — Beacon/KCUR 2023–25; Flatland 2023.",
-   "notice": "rising value helps sellers and hurts stayers; a notice rule decided who could appeal; refunds were promised in principle, then turned into credits years later.",
+   "notice": "Rising values help sellers and hurt people who want to stay. A notice rule decided who got to appeal. Refunds were promised, then turned into credits years later.",
    "yourCall": "Should a home's tax follow what it would sell for, or what its owner can pay? Who loses under each rule?"
   },
   {
    "key": "D",
    "title": "Who answers the complaint?",
-   "question": "A neighbor calls 311 about peeling paint and a broken window. What happens next — and what *should*?",
-   "changes": "who responds (city inspector vs. Jerusalem Farm-style neighborhood partner); the deadline (30 days); the owner's income and savings; whether the owner can read the notice; whether the owner can miss work for court; whether a repair program has room.",
+   "question": "A neighbor calls 311 about peeling paint and a broken window. What happens next, and what *should* happen?",
+   "changes": "Who responds (a city inspector, or a neighborhood partner like Jerusalem Farm); the deadline (30 days); the owner's income and savings; whether the owner can read the notice; whether the owner can miss work for court; whether a repair program has room.",
    "data": "complaint-driven 311 enforcement, 10/30-day deadlines, Housing Court as last resort (KCUR 2021); JF–Indian Mound pilot, 80% resolved without fines (2020); Housing Court's own alternatives list (KCMO); Indian Mound median income ~$28,000 ⚠️.",
-   "notice": "the same complaint leads to a fine or a repair depending on who answers the phone; the city already lists alternatives — the question is which comes first.",
+   "notice": "The same complaint leads to a fine or a repair, depending on who answers the phone. The city already lists other options; the question is which comes first.",
    "yourCall": "If you designed the system, what would happen in the first 30 days?"
   },
   {
    "key": "E",
    "title": "The deed and the loan",
    "question": "A porch is rotting and the repair costs $2,500. Two neighbors on the same block need the same job. Why can one get it done this month, and the other not this year?",
-   "changes": "whose name is on the deed (the owner's / a parent who died without a will / three siblings together); immigration status of the person living there (citizen / refugee / undocumented); bank account yes/no; credit score; home equity; which door she tries — (1) Jerusalem Farm (signed statement; no-interest loan; ~1-year wait), (2) city repair program (deed required; 4–5× oversubscribed), (3) bank (first lien 8.21–9.82%, $10,000 minimum), (4) payday lender ($500 max per loan; up to 75% in fees over renewals; 365% average APR), (5) a relative.",
+   "changes": "Whose name is on the deed (the owner's, a parent who died without a will, or three brothers and sisters together); the immigration status of the person living there (citizen, refugee, undocumented); a bank account or not; credit score; how much the house is worth beyond what's owed; which door she tries: (1) Jerusalem Farm (a signed statement, a no-interest loan, about a one-year wait), (2) the city repair program (deed required; 4–5 times more applicants than it can serve), (3) a bank (8.21–9.82%, $10,000 minimum), (4) a payday lender.",
    "data": "LISC 2023 (document rules, bank rates, JF terms); Missouri Division of Finance 2023 (payday); FDIC 2023 (unbanked); KCMO 2022 (Northeast denial rates); Missouri DSS (Medicaid status rule).",
    "notice": "the same $2,500 costs nothing extra at Jerusalem Farm but takes a year; is cheap per dollar at a bank, but only if she has the papers and borrows $10,000 against the house; and can cost more than the repair at a payday lender, today. Paper decides which door opens; time decides which one she takes.",
    "yourCall": "If you ran a repair program, would you require a deed? What would you ask for instead, and what risk would you accept?",
@@ -942,9 +948,10 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
  ],
  "theology": {
   "readings": [
-   "The first speaks to Jerusalem Farm's cornerstone; the second keeps it honest: simplicity chosen for a week is not the same as limits imposed for a lifetime, and the Pope praises what the neighbors already do."
+   "**Pope Francis, *Laudato Si'* (2015), on simple living and on crowded neighborhoods.** Francis describes a way of life that can be happy with little, where less turns out to be more (§§222–223). He also praises the creativity and generosity of people who make a home and a neighborhood livable in crowded, hard conditions (§§148–149).",
+   "The first speaks to Jerusalem Farm's cornerstone of simplicity. The second keeps it honest: simple living chosen for a week is not the same as limits forced on someone for a lifetime, and the Pope praises what the neighbors already do."
   ],
-  "question": "The homeowner I work beside has kept this house — and this neighborhood — standing for longer than I have been alive. What has she had to know and do that I have never had to learn, and will I let her teach me while we work?"
+  "question": "The homeowner I work beside has kept this house, and this neighborhood, standing for longer than I've been alive. What has she had to know and do that I've never had to learn, and will I let her teach me while we work?"
  },
  "sources": [
   {
