@@ -55,7 +55,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dc"]={
  "web": "These barriers land on the same person at once. Picture one man at the McKenna Center door. He grew up east of the river (2), and the apartment his family rented near North Capitol Street was torn down for towers (3). He came home from a federal prison hundreds of miles away with a record that a landlord's screening flags (5). He works some days, but rent needs a wage more than twice the minimum (1). He has no voting member in the Congress that reviews his city's budget (4). The people who do get meetings in that Congress are not usually him (6). Every door asks for an ID and an address he is still assembling (7). When he needs $400, the cheap lenders want a bank account and a credit history he does not have (8). No one barrier decided his life. Together they set the price.",
  "barriers": [
   {
-   "title": "What a room costs — rent, wages and the shelter door",
+   "title": "What a room costs: rent, wages and the shelter door",
    "numbers": [
     {
      "text": "Two-bedroom fair market rent in D.C.: $2,246/month. Housing wage (what you must earn to pay no more than 30% of income in rent): **$43.19/hour**. Minimum wage used: **$18.40**, so it takes **94 hours/week at minimum wage** for a two-bedroom and 84 for a one-bedroom. The estimated mean renter wage is $41.65. 58% of households rent.",
@@ -112,21 +112,21 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dc"]={
      "note": "The second figure is the White House's own claim."
     }
    ],
-   "plain": "D.C. has one of the highest minimum wages in the country, but a modest two-bedroom apartment at fair market rent needs more than twice that wage. The gap is filled by doubling up, shelters and vouchers, and the vouchers are rationed by a budget decided each year.",
+   "plain": "D.C. has one of the highest minimum wages in the country, but a modest two-bedroom apartment at a typical rent needs more than twice that wage. People fill the gap by moving in with others, by going to shelters, and with housing vouchers (government help paying rent). The number of vouchers is limited by a budget decided every year.",
    "chain": [
-    "Federal-city job growth and land scarcity push rents up",
-    "D.C. sets a high wage floor, but rent rises faster",
-    "fair market rent for a two-bedroom is $2,246",
-    "a full-time minimum-wage worker would need 94 hours a week to afford it",
-    "people double up, then lose the couch",
-    "shelter, then a voucher if one is available",
+    "Federal government jobs keep growing and land is scarce, so rents go up",
+    "D.C. sets a high minimum wage, but rent rises faster",
+    "the government's standard rent for a two-bedroom is $2,246",
+    "a full-time worker earning the minimum wage would need to work 94 hours a week to afford it",
+    "people move in with others, then lose the couch",
+    "then a shelter, then a voucher if one is available",
     "the city decides each year how many vouchers there are"
    ],
    "oneDay": "a man who worked a shift yesterday is in line at 7 a.m. for breakfast and a shower in a church basement.",
-   "contested": "Whether the 2026 rise in family homelessness is bad news or a sign more families are being reached. D.C.'s Department of Human Services argues the second. Whether encampment clearings move people into housing or simply move them: contested, with no published D.C. outcome data found.",
-   "who": "Landowners and developers gain from scarcity. So do existing homeowners, quietly, whose homes appreciate. The D.C. Council and mayor decide how many vouchers exist; HUD decides federal shelter and housing grants. Renters at the bottom, overwhelmingly Black, pay. Nobody chose 94 hours. It is what happens when a wage floor and a rent market are set by different people.",
-   "nlb": "Nature: winter (D.C. delayed its 2026 count for cold). Luck: an illness, a landlord selling, a relative with a spare room. **People made it:** the rent market, the wage floor, the voucher count, shelter rules. *Mostly built.*",
-   "doing": "The **Father McKenna Center** runs a day program, winter overnight shelter, pantry and financial-stability work. **SOME**, founded by McKenna in 1970, serves meals and works on housing. Several McKenna staff have been homeless themselves (2009 ⚠️). Advocates won 336 vouchers back in the 2025 budget fight.",
+   "contested": "Whether the rise in homeless families in 2026 is bad news or a sign that more families are being found and helped; D.C.'s human services department says the second. Whether clearing tent camps moves people into housing or just moves them: debated, and we found no D.C. data on what happens to people afterward.",
+   "who": "Landowners and developers gain when housing is scarce. So do current homeowners, quietly, as their homes go up in value. The D.C. Council and the mayor decide how many vouchers exist; the federal housing department (HUD) decides federal shelter and housing grants. Renters at the bottom, overwhelmingly Black, pay. Nobody chose 94 hours a week. It's what happens when the minimum wage and the rent market are set by different people.",
+   "nlb": "Nature: winter (D.C. delayed its 2026 count of people without homes because of the cold). Luck: an illness, a landlord selling, a relative with a spare room. **People made it:** the rent market, the minimum wage, the number of vouchers, the shelter rules. *Mostly made by people.*",
+   "doing": "The **Father McKenna Center** runs a day program, a winter overnight shelter, a food pantry, and help with money and jobs. **SOME** (So Others Might Eat), started by Father McKenna in 1970, serves meals and works on housing. Several McKenna staff were once homeless themselves (2009 ⚠️). Advocates won back 336 vouchers in the 2025 budget fight.",
    "denver": "The same gap between the wage floor and rent. Denver's minimum wage, **$19.29** (2026), is *higher* than D.C.'s $18.40.; NLIHC ✅. But metro rent ran about $1,874/month, 31.9% of renter income, and 49% of Colorado renters are cost-burdened. Denver's 2026 Point-in-Time count found **6,411** people (518 unsheltered), against D.C.'s 5,363. — (MDHI) ✅. Both counts miss doubled-up families (Lab D).",
    "denverKeys": [
     "D-HOUSING",
@@ -135,7 +135,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dc"]={
    "mirrorQ": "How many hours a week would someone earning Denver's minimum have to work to rent the place your family lives in?"
   },
   {
-   "title": "East of the River — eight wards, two cities",
+   "title": "East of the River: one city, two worlds",
    "numbers": [
     {
      "text": "Full-service grocery stores: **Ward 3 has 17; Ward 7 has 3; Ward 8 has 4**. The citywide total rose from 76 to 80 in 2025.",
@@ -156,21 +156,27 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dc"]={
      "note": ""
     }
    ],
-   "plain": "Wards 7 and 8, across the Anacostia River, are about 82% Black. Their median household incomes are a third to a half of Ward 3's, unemployment is three times as high, and they have a fraction of the grocery stores. The life-expectancy gap between Ward 8 and Ward 3 is about fifteen years.",
-   "chain": [],
-   "contested": "How much of the gap is history (where housing was put) and how much is current (where stores and clinics choose to go). Both, in proportions nobody has measured.",
-   "who": "People west of the river gain lower competition for services and higher property values. Residents east of the river pay in travel time, prices, health and years.",
-   "nlb": "Nature: a river. Luck: which side you were born on. **People made it:** the crossings, the housing sites, the store locations, the clinics.",
+   "plain": "Wards 7 and 8, across the Anacostia River, are about 82% Black. Their typical household incomes are a third to a half of Ward 3's, unemployment is three times as high, and they have only a few of the city's grocery stores. People in Ward 8 can expect to live about fifteen years less than people in Ward 3.",
+   "chain": [
+    "Decisions about where public housing went, where highways ran and which neighborhoods were torn down concentrated Black families with low incomes east of the river ⚠️",
+    "grocery chains, clinics and employers chose to locate west of the river",
+    "the river, and only a few bridges, separate the east side from downtown jobs",
+    "so incomes, health and services sort out by ward"
+   ],
+   "contested": "How much of the gap is history (where housing was put) and how much is today (where stores and clinics choose to open). Both, in amounts nobody has measured.",
+   "who": "People west of the river get less competition for services and higher home values. People east of the river pay with travel time, prices, their health, and years of life.",
+   "nlb": "Nature: a river. Luck: which side you were born on. **People made it:** the bridges, where housing was built, where stores open, and where clinics are.",
    "doing": "D.C. Hunger Solutions publishes the grocery count every few years so the gap cannot be forgotten.",
    "denver": "Denver also sorts by neighborhood. Highway and industrial siting (I-70 through Globeville and Elyria-Swansea), grocery access and health differ sharply across the city.",
    "denverKeys": [
     "D-HEALTH",
     "D-WAGE"
    ],
-   "mirrorQ": "Which Denver neighborhood is your east of the river: the one you have driven past but never stopped in?"
+   "mirrorQ": "Which Denver neighborhood is your east of the river: the one you have driven past but never stopped in?",
+   "oneDay": "a grandmother in Ward 8 takes two buses to a full grocery store, and she can expect to live about fifteen years less than a woman in Ward 3."
   },
   {
-   "title": "Moving the neighborhood — gentrification at the shelter's door",
+   "title": "Moving the neighborhood: gentrification at the shelter's door",
    "numbers": [
     {
      "text": "2000–2013: about 40% of D.C.'s lower-income neighborhoods gentrified, and more than 20,000 Black residents were displaced, the highest intensity in the country.",
@@ -185,20 +191,25 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dc"]={
      "note": "Secondary."
     }
    ],
-   "plain": "When land in a neighborhood becomes valuable, the people who rent there are priced out or redeveloped out. D.C. had the most intense gentrification of any U.S. city in 2000–2013, and the neighborhood around the McKenna Center is one of the clearest examples.",
+   "plain": "When land in a neighborhood becomes valuable, the people who rent there get priced out, or their buildings get torn down for new ones. This is called *gentrification*. From 2000 to 2013, D.C. gentrified faster than any other U.S. city, and the neighborhood around the McKenna Center is one of the clearest examples.",
    "chain": [
-    "1960s redevelopment around North Capitol Street",
-    "Fr."
+    "In the 1960s, the city redeveloped the area around North Capitol Street",
+    "Father McKenna and friends built **Sursum Corda**, a housing cooperative for families with low incomes (mid-1960s)",
+    "decades later the area becomes *NoMa*, a hot neighborhood near Union Station and the Capitol",
+    "in 2008 nearby public-housing complexes (Temple Courts, Golden Rule) are torn down and residents scattered to other public housing",
+    "in 2015 the co-op partners with developers",
+    "in November 2018 a big developer, Toll Brothers, starts tearing it down to build about 1,100 apartments"
    ],
-   "contested": "Whether gentrification mostly *displaces* people or mostly *replaces* those who leave for other reasons is genuinely debated by researchers.",
-   "who": "The city, the housing authority and developers decided the redevelopment, often with promises of mixed-income replacement. Developers, new residents and the tax base gain. Low-income renters pay. So does the social fabric of churches, schools and corner stores that served them. St. Aloysius and Gonzaga stayed. Ask who their neighbors are now.",
-   "nlb": "Nature: none. Luck: whether your building sits near a new Metro station. **People made it:** all of it, including what mixed income means in a contract.",
+   "contested": "Researchers really do disagree about whether gentrification mostly *pushes people out*, or mostly *replaces* people who were leaving anyway for other reasons.",
+   "who": "The city, the housing authority and developers decided the redevelopment, often promising that some new units would go to families with low incomes. Developers, new residents and the city's tax revenue gain. Renters with low incomes pay. So do the churches, schools and corner stores that served them. St. Aloysius Church and Gonzaga High School stayed; ask who their neighbors are now.",
+   "nlb": "Nature: none. Luck: whether your building sits near a new Metro station. **People made it: all of it**, including what *mixed-income* means in a contract.",
    "doing": "Sursum Corda residents chose to stay out of the 2008 redevelopment and later negotiated their own deal.",
    "denver": "Rising rents push longtime residents out of neighborhoods near downtown.",
    "denverKeys": [
     "D-HOUSING"
    ],
-   "mirrorQ": "Who lived in your neighborhood before it looked the way it does now, and where did they go?"
+   "mirrorQ": "Who lived in your neighborhood before it looked the way it does now, and where did they go?",
+   "oneDay": "a man who grew up on these blocks eats breakfast in the church basement next to the towers built where his building used to stand."
   },
   {
    "title": "No vote in Congress",
@@ -234,17 +245,17 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dc"]={
      "note": "Encampment clearings. — Washington Times, May 2026."
     }
    ],
-   "plain": "About 670,000 people live in D.C. They pay federal taxes and elect a mayor and council, but they have no senators and no voting member of the House. Congress can review and overturn D.C.'s laws and must approve its budget.",
+   "plain": "About 670,000 people live in D.C. They pay federal taxes and elect a mayor and city council, but they have no senators and no voting member of the House. Congress can review and overturn D.C.'s laws, and must approve its budget.",
    "chain": [
-    "Constitution gives Congress authority over the federal district",
-    "1973 Home Rule Act creates an elected local government and keeps congressional review",
-    "D.C. elects one House delegate, who can vote in committee but cannot vote in the House itself",
-    "Congress keeps authority over D.C.'s budget and can block local laws during a review period"
+    "The Constitution gives Congress power over the federal district",
+    "a 1973 law (the Home Rule Act) creates an elected local government but keeps Congress's power to review it",
+    "D.C. elects one House delegate, who can vote in committees but not in the full House",
+    "Congress keeps power over D.C.'s budget and can block local laws during a review period"
    ],
    "oneDay": "a D.C. resident at McKenna breakfast is affected by a decision made down the street by members of Congress, none of whom he voted for. The Colorado students touring the Capitol meet two members who represent *them*.",
-   "contested": "What should change, if anything: statehood, retrocession to Maryland, a House vote, or the current arrangement. **This is a partisan question.",
-   "who": "The framers and Congress, in writing (Constitution; Home Rule Act). Who gains from the arrangement is argued along partisan lines; leave that to students and say so. Who pays is factual: D.C. residents, who live under laws and budgets set partly by people they cannot vote for or against.",
-   "nlb": "Nature: none. Luck: none. **People made it: all, by statute and constitution.**",
+   "contested": "What should change, if anything: making D.C. a state, giving it back to Maryland, giving it a vote in the House, or keeping things as they are. **This is a question people disagree about along party lines.**",
+   "who": "The writers of the Constitution, and Congress, in writing (the Constitution; the Home Rule Act). Who gains from this setup is argued along party lines; leave that to students to discuss, and say so. Who pays is a fact: D.C. residents, who live under laws and budgets set partly by people they can't vote for or against.",
+   "nlb": "Nature: none. Luck: none. **People made it: all of it, by law and the Constitution.**",
    "doing": "D.C. residents elect a council and mayor and vote for President.",
    "denver": "Who gets heard at the Colorado Capitol? **The mirror is in the room:** most students on this trip are under 18 and cannot vote either. Members of Congress met them anyway.",
    "denverKeys": [
@@ -253,7 +264,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dc"]={
    "mirrorQ": "Which decisions about your life are made by people you didn't get to vote for, and how do you get heard anyway?"
   },
   {
-   "title": "Coming home — reentry from a prison far away",
+   "title": "Coming home: returning from a prison far away",
    "numbers": [
     {
      "text": "Lorton: Congress ordered the transfer in 1997 and set a closing deadline of 31 Dec 2001; the last prison closed more than a month early (Nov 2001).",
@@ -280,20 +291,20 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dc"]={
      "note": "The report also gives 2,465 case plans and an 86.93% employment rate that do not reconcile; use the intake count only."
     }
    ],
-   "plain": "D.C. has no state prison. People sentenced for felonies in D.C. serve their time in federal prisons anywhere in the country, often hundreds of miles from family. When they come home, a criminal record follows them into every housing and job application.",
+   "plain": "D.C. has no state prison. People sentenced for serious crimes in D.C. serve their time in federal prisons anywhere in the country, often hundreds of miles from their families. When they come home, a criminal record follows them into every housing and job application.",
    "chain": [
-    "In 1997 Congress ordered D.C.'s sentenced felons transferred to the Federal Bureau of Prisons (the Revitalization Act) and set a deadline to close the Lorton prison complex; the last facility closed in November 2001",
-    "people are placed wherever the BOP has a bed, often hundreds of miles away",
-    "visits are rare, so family ties and job contacts thin",
-    "release back to D.C.",
-    "record checks for housing and jobs",
-    "shelter, day programs, a halfway house"
+    "In 1997 Congress ordered D.C.'s prisoners moved to the federal prison system and set a deadline to close D.C.'s Lorton prison; the last part closed in November 2001",
+    "people are sent wherever the federal system has a bed, often hundreds of miles away",
+    "visits are rare, so family ties and job contacts fade",
+    "they are released back to D.C.",
+    "landlords and employers check their records",
+    "shelters, day programs, a halfway house"
    ],
    "oneDay": "a man home after years away needs an ID, a phone, an address and a job, and each one asks for the others first.",
    "contested": "How many people come home each year, and how many of them end up at a day shelter.",
-   "who": "Congress, in writing (1997 ✅). The federal system gained control and the city shed a troubled prison and its cost; nobody gains from the distance itself. A budget that never had to grow, with consequences anyway. Families pay in travel and lost contact; returning citizens pay in the years after release.",
-   "nlb": "Nature: none. Luck: which facility has a bed. **People made it:** where D.C. prisoners go, what landlords may check, what IDs require.",
-   "doing": "MORCA (case plans, vital-records waivers, job referrals ✅), the CIC, a D.C. office that publishes where D.C. residents are held and reports on individual federal prisons (e.g., USP McCreary, 2023) ✅, reentry nonprofits, and day programs like McKenna's, which offer an address, a shower, a locker, clothing for interviews and bus fare (2009 ⚠️).",
+   "who": "Congress, in writing (1997 ✅). The federal system gained control, and the city got rid of a troubled prison and its cost; nobody gains from the distance itself. It's a budget that never had to grow, with consequences anyway. Families pay with travel and lost contact; people coming home pay in the years after release.",
+   "nlb": "Nature: none. Luck: which prison has a bed. **People made it:** where D.C. prisoners are sent, what landlords may check, and what an ID requires.",
+   "doing": "D.C.'s office for people coming home from prison (MORCA) helps with plans, waives fees for birth certificates and other records, and refers people to jobs ✅. A D.C. watchdog office (the CIC) publishes where D.C. residents are held and reports on individual federal prisons ✅. Reentry nonprofits, and day programs like McKenna's, offer an address, a shower, a locker, clothes for interviews and bus fare (2009 ⚠️).",
    "denver": "What a record costs after release runs through (finding a room) and (work off the books when a record blocks a W-2 job). Neither key gives a reentry figure yet.",
    "denverKeys": [
     "D-HOUSING",
@@ -318,18 +329,18 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dc"]={
      "note": ""
     }
    ],
-   "plain": "Students learn how a bill becomes law: committee, floor vote, the other chamber, the President. What decides which bills move is often who gets a meeting with a member or staffer, and that depends on being a constituent, being organized, having time to show up, and sometimes money.",
+   "plain": "In school you learn how a bill becomes a law: committee, floor vote, the other chamber, the President. What often decides which bills actually move is who gets a meeting with a member of Congress or their staff. That depends on being a constituent (someone the member represents), being organized, having time to show up, and sometimes money.",
    "chain": [
     "Members of Congress represent districts and states",
-    "their time is scarce",
-    "meetings go to constituents, to organized groups, to people whom staff know, and to paid lobbyists who do it full-time",
-    "JRS and other advocacy groups organize people to call, write and visit"
+    "their time is limited",
+    "meetings go to constituents, to organized groups, to people the staff already know, and to paid lobbyists who do this full time",
+    "Jesuit Refugee Service (JRS) and other advocacy groups organize people to call, write and visit"
    ],
    "oneDay": "a group of Colorado high schoolers gets a Capitol tour from one member and a meeting with another, while a D.C. resident three blocks away has no member whose job is to meet him (Barrier 4).",
    "contested": "How much lobbying changes outcomes, as opposed to access. Research disagrees. The meeting is measurable; its effect is not.",
-   "who": "No one decided access goes to the organized. Those with time, money and staff gain. People working two jobs, people without an address, and D.C. residents with no voting member pay in silence.",
-   "nlb": "Nature: there are only so many hours in a member's day. Luck: being from a member's district. **People made it:** the rules on lobbying, what counts as a constituent, D.C.'s status, and the schedule of who can take a weekday off to visit.",
-   "doing": "JRS, the Ignatian Solidarity Network (IFTJ advocacy day) and Street Sense's writers all make unheard people audible. Street Sense lets people who are homeless speak in print, under their own bylines.",
+   "who": "Nobody decided that access goes to the organized. People with time, money and staff gain. People working two jobs, people without an address, and D.C. residents with no voting member pay by not being heard.",
+   "nlb": "Nature: a member of Congress only has so many hours. Luck: being from that member's district. **People made it:** the rules on lobbying, who counts as a constituent, D.C.'s status, and who can take a weekday off to visit.",
+   "doing": "Jesuit Refugee Service, the Ignatian Solidarity Network (its advocacy day at the Ignatian Family Teach-In) and Street Sense's writers all help people who aren't heard get heard. Street Sense lets people who have experienced homelessness speak in print, under their own names.",
    "denver": "The same mechanism runs at the Colorado Capitol on Colfax: who can testify at a weekday committee hearing. One example of a count someone fought for: Colorado Fiscal Institute estimates about 440,000 Colorado workers lose more than $728 million a year to wage theft, and Denver Labor recovered a record $2.31 million for about 7,200 workers in 2025. (estimate) / ✅.",
    "denverKeys": [
     "D-COMMON",
@@ -338,7 +349,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dc"]={
    "mirrorQ": "Your group got two members of Congress in one week. Who in Denver has never had a meeting with anyone who represents them?"
   },
   {
-   "title": "Papers — ID, records and the renewal form",
+   "title": "Papers: ID, records and the renewal form",
    "numbers": [
     {
      "text": "MORCA gave **445** clients vital-records waivers or referrals (birth certificates and similar) in FY2025.",
@@ -359,12 +370,18 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dc"]={
      "note": "The Alliance covered about **27,000** people when the cut was proposed. — *The 51st*, 2025. Count at proposal time."
     }
    ],
-   "plain": "People who lose their housing lose their papers too, and people leaving a federal prison come home without some of them. The safety net exists; the paper decides who reaches it.",
-   "chain": [],
+   "plain": "People who lose their homes often lose their papers too, and people leaving a federal prison come home without some of theirs. The safety net exists, but the paper decides who can reach it.",
+   "chain": [
+    "A man loses his apartment, or comes home from a federal prison hundreds of miles away (Barriers 1 and 5)",
+    "his documents are lost, left behind or never issued",
+    "an ID needs a birth certificate and proof of address, and a job, a lease and health coverage all need the ID",
+    "D.C.'s health programs re-check where you live and what you earn every 12 months",
+    "a missed renewal letter, sent to an address he doesn't live at anymore, ends his coverage"
+   ],
    "contested": "",
-   "who": "The D.C. Council and DHCF set renewal rules and the Alliance cut (FY2026 budget). The federal government sets who may get Medicaid. Nobody gains from a lapse itself; a budget is smaller when fewer people stay enrolled. The person without a fixed address pays in lapses. Nobody decided the homeless lose coverage. It follows from a form mailed to an address.",
-   "nlb": "Nature: none. Luck: whether your papers were in the bag you kept. **People made it:** what an ID requires, renewal intervals, where notices are sent, which programs check status.",
-   "doing": "McKenna offers an address, lockers and help applying (2009 ⚠️); MORCA waives vital-records fees ✅; legal-aid groups publish know your rights sheets on the Alliance changes.",
+   "who": "The D.C. Council and D.C.'s health care agency set the renewal rules and cut the city's own health plan (the Alliance) in the 2026 budget. The federal government decides who can get Medicaid. Nobody gains from someone losing coverage, but the budget is smaller when fewer people stay enrolled. The person without a fixed address pays with gaps in coverage. Nobody decided that people without homes lose coverage; it follows from a form mailed to an address.",
+   "nlb": "Nature: none. Luck: whether your papers were in the bag you kept. **People made it:** what an ID requires, how often you must renew, where notices are mailed, and which programs check immigration status.",
+   "doing": "McKenna offers a mailing address, lockers and help applying (2009 ⚠️); MORCA waives fees for birth certificates and other records ✅; legal-aid groups publish *know your rights* sheets on the health plan changes.",
    "denver": "Colorado's safety nets have the same paper doors: from 1 Jan 2027 Medicaid expansion adults face **six-month renewals** and work-reporting rules, and from 1 Oct 2026 many lawfully present immigrants lose Health First Colorado.",
    "denverKeys": [
     "D-BANK",
@@ -372,10 +389,11 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dc"]={
     "D-IMMIGRATION",
     "D-PAPERS"
    ],
-   "mirrorQ": "Which of your family's safety nets would stop working if your wallet and your mailing address disappeared on the same day?"
+   "mirrorQ": "Which of your family's safety nets would stop working if your wallet and your mailing address disappeared on the same day?",
+   "oneDay": "he spends a morning at the McKenna Center using its address and phone to restart a chain of forms, each one asking for the one before it."
   },
   {
-   "title": "What a loan costs — the 24% cap and the way around it",
+   "title": "What a loan costs: the 24% cap and the way around it",
    "numbers": [
     {
      "text": "D.C.",
@@ -408,13 +426,18 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dc"]={
      "note": ""
     }
    ],
-   "plain": "D.C. caps most loan interest at **24% a year**, which ended storefront payday lending. Some online lenders partnered with out-of-state banks to charge far more, until D.C.'s Attorney General sued. Meanwhile 7% of D.C. households have no bank account at all, and a man with no account and no credit history cannot reach the cheap loans the cap protects.",
+   "plain": "D.C. limits most loan interest to **24% a year**, which ended storefront payday lending. Some online lenders teamed up with banks in other states to charge far more, until D.C.'s Attorney General sued. Meanwhile, 7% of D.C. households have no bank account at all, and a man with no account and no credit history can't reach the cheap loans the cap protects.",
    "chain": [
-    "Ask MORCA or the McKenna Financial Stability Network."
+    "D.C. sets a 24% limit",
+    "storefront payday lenders close",
+    "online lenders team up with banks in states with no limit, so they can charge higher rates (a *rent-a-bank* scheme)",
+    "the Attorney General sues, and settlements stop three lenders from charging more than 24%",
+    "newer products (paycheck-advance apps that charge *tips* and fees) test whether they count as loans",
+    "people with no bank account or credit history are left with cash, pawnshops, friends or apps"
    ],
-   "contested": "Whether a 24% cap protects borrowers or pushes them toward unregulated credit is argued both ways; the AG says large banks and credit unions still lend in D.C.",
-   "who": "The D.C. Council set the cap; federal banking law lets banks export their home-state rates unless a jurisdiction opts out. Lenders that found the way around gained until enforcement; borrowers with the least safety net paid triple-digit rates. Lenders with low losses (banks, credit unions) gain the customers with accounts and credit files.",
-   "nlb": "Nature: none. Luck: a relative with $400. **People made it:** the cap, the exportation loophole, what counts as interest, and what a bank needs before it lends.",
+   "contested": "Whether a 24% limit protects borrowers or pushes them toward lenders no one regulates is argued both ways; the Attorney General says big banks and credit unions still lend in D.C.",
+   "who": "The D.C. Council set the limit; federal banking law lets banks use their home state's rates unless a place opts out. Lenders that found the way around gained until they were stopped; borrowers with the smallest safety net paid rates in the hundreds of percent. Banks and credit unions, which rarely lose money, get the customers with accounts and credit histories.",
+   "nlb": "Nature: none. Luck: a relative with $400. **People made it:** the limit, the loophole, what counts as interest, and what a bank needs before it will lend.",
    "doing": "",
    "denver": "Colorado capped payday loans at **36% APR** by voter initiative (Prop 111, 2018, 77% yes), above D.C.'s 24%. A family with good credit pays a card's **21.19%** or a mortgage's **7.11%**. 63% of U.S. adults could cover $400 in cash. — ✅.",
    "denverKeys": [
@@ -422,7 +445,8 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dc"]={
     "D-CREDIT",
     "D-SAVINGS"
    ],
-   "mirrorQ": "If your family needed $400 tomorrow, where would it come from, and what would it cost a man with no bank account and no credit history to get the same $400?"
+   "mirrorQ": "If your family needed $400 tomorrow, where would it come from, and what would it cost a man with no bank account and no credit history to get the same $400?",
+   "oneDay": "a man three weeks out of prison needs $400 for a security deposit. No bank will lend to someone with no account and no credit history, so his choices are a relative, an app, or no room."
   }
  ],
  "cushion": [
@@ -615,24 +639,24 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dc"]={
  "cushionNotice": "A safety net can also shrink: the D.C. Council shortened two kinds of paid leave in its FY2027 budget while keeping the payroll tax, and Congress then had its review period (Barrier 4). Yet the table by ward shows the same city delivering very different lives. A safety net on paper is not a safety net that reaches you: it must be known about, applied for, renewed, and located near where you live. Count the safety nets, then ask who can actually reach each one. That is the fence we cannot see from inside.",
  "fences": [
   {
-   "h": "Insulation",
-   "text": "Most RJ families meet a lost job, an eviction notice or an arrest with a lawyer, savings, a relative's spare room, or a parent's paid leave. From inside those safety nets, a man in a breakfast line looks like he made a choice."
+   "h": "Insulation: protected without noticing",
+   "text": "Most RJ families face a lost job, an eviction notice or an arrest with a lawyer, savings, a relative's spare room, or a parent's paid leave. From inside those safety nets, a man in a breakfast line can look like he made a choice."
   },
   {
-   "h": "Physical: the monument city vs. the hometown city",
+   "h": "Physical: the monument city vs the hometown city",
    "text": "The group sleeps eight blocks from the Capitol and spends days at the Mall's museums and on the House floor. Washington is built to be seen from the Mall, and the Metro carries visitors past the neighborhoods where most residents live. A week can pass without crossing the Anacostia. The shelter, the museums and the Capitol are a few blocks apart, so it is easy to feel you have seen D.C. when you have seen the part built for visitors."
   },
   {
-   "h": "Cognitive",
-   "text": "D.C. means the government. Students arrive knowing the D.C. of civics class (three branches, how a bill becomes law) and almost nothing of the city's own history: Chocolate City, Home Rule, the 1968 corridors, the river. We also bring a picture of homelessness as addiction or bad choices. The data say most homeless people in D.C. are sheltered, many work, and nearly all are Black in a city that is 43% Black (Barrier 1). That is a structural pattern, not a moral one. Statehood arrives as a partisan slogan. Under it is a mechanism students can describe without taking a side (Barrier 4)."
+   "h": "What we don’t know",
+   "text": "*D.C. means the government.* Students arrive knowing the D.C. of civics class (three branches, how a bill becomes law) and almost nothing of the city's own history: its nickname *Chocolate City*, the fight for local self-government (Home Rule), the neighborhoods burned in 1968, the river. We also bring a picture of homelessness as addiction or bad choices. The data say most homeless people in D.C. are sheltered, many work, and nearly all are Black in a city that is 43% Black (Barrier 1). That is a structural pattern, not a moral one. Statehood arrives as a partisan slogan. Under it is a mechanism students can describe without taking a side (Barrier 4)."
   },
   {
-   "h": "Affective",
+   "h": "What we feel",
    "text": "A short, warm conversation over breakfast can feel like the whole encounter; it is a beginning. Fear of men on the street, sharpened by news of crime operations, can decide what students notice. The museums' power (the Emmett Till exhibit, the Holocaust Museum) can make injustice feel like history, safely behind glass, a few blocks from a breakfast line that is not. Feeling good about serving can crowd out the harder question of why the line exists. Keep three things apart: what you saw, what you were told and by whom, and what you concluded."
   },
   {
-   "h": "Theological",
-   "text": "We're so blessed reads our comfort as God's favor. Seeing Jesus in every person, McKenna's own advice, can be misheard as turning a guest into a symbol for *our* spiritual experience, when he meant the opposite: the person is the point. Charity without justice, the bowl of oatmeal without the question of the rent, was exactly what McKenna refused. He fed people *and* built housing *and* argued with the powerful."
+   "h": "What we believe",
+   "text": "*We're so blessed* can turn our comfort into a sign of God's favor. *Seeing Jesus in every person*, Father McKenna's own advice, can be misheard as turning a guest into a symbol for *our* spiritual experience, when he meant the opposite: the person is the point. Charity without justice (the bowl of oatmeal without the question of the rent) was exactly what McKenna refused. He fed people *and* built housing *and* argued with the powerful."
   }
  ],
  "voices": [
@@ -682,7 +706,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dc"]={
    ]
   },
   {
-   "h": "Framings that would be disrespectful or turn the trip into poverty tourism",
+   "h": "Ways of talking that disrespect people or turn the trip into poverty tourism",
    "items": [
     "*These men are just like us, only unlucky* (erases the structure) and *they need to get their lives together* (erases the price). Both are lazy conclusions.",
     "Treating Ward 8 as a danger zone or a deficit map. It has its own museum, press, churches and organizers. Name them.",
@@ -697,7 +721,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dc"]={
    "key": "A",
    "title": "One bad week",
    "question": "The same thing happens to three families. Why does it cost them so differently?",
-   "changes": "paid leave yes/no and from which program (D.C. PFL: 10 weeks own illness, 6 caring for family, 12 parental, max $1,100 ✅ / Colorado FAMLI 12 weeks, max $1,448.02 ✅); employer type (federal and D.C. government workers are outside D.C. PFL ✅); health coverage (Medicaid to 138% FPL / Healthy DC to 200% / Alliance closed to new adults 26+ ✅ / employer plan); savings in a bank (D.C. unbanked 7.2%, Colorado 1.1% ✅); loan rate (D.C. 24% cap ✅ / Colorado 36% payday cap ✅); an ID and a fixed address yes/no (Barrier 7); renter vs owner; a car vs two buses to the grocery (Ward 8 has 4 stores ✅); who they can call.",
+   "changes": "paid leave yes/no and from which program (D.C. paid family leave: 10 weeks own illness, 6 caring for family, 12 parental, max $1,100 ✅ / Colorado FAMLI 12 weeks, max $1,448.02 ✅); employer type (federal and D.C. government workers are outside D.C. paid family leave ✅); health coverage (Medicaid to 138% of the poverty line / Healthy DC to 200% of the poverty line / D.C.'s own Alliance plan closed to new adults 26 and older ✅ / employer plan); savings in a bank (D.C. unbanked 7.2%, Colorado 1.1% ✅); loan rate (D.C. 24% cap ✅ / Colorado 36% payday cap ✅); an ID and a fixed address yes/no (Barrier 7); renter vs owner; a car vs two buses to the grocery (Ward 8 has 4 stores ✅); who they can call.",
    "data": "every row of 2c, plus Ward 8 median income $50,931 and unemployment 13.9% ✅, NLIHC 94 hours ✅, Denver minimum wage $19.29 ✅, FAMLI max $1,448.02 ✅.",
    "yourCall": "Which of your family's safety nets did you earn, and which were built around you? Which D.C. safety net would you bring to Denver, and which Denver one to Ward 8?",
    "denverRun": "built in (families 2 and 3)."
@@ -714,8 +738,8 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dc"]={
   {
    "key": "C",
    "title": "How many hours is a room?",
-   "question": "How many hours a week would you have to work to rent a modest apartment, and what does that leave for sleep, school, kids?",
-   "changes": "city (D.C. / Denver); wage ($18.40 D.C. minimum; $19.29 Denver; the D.C. mean renter wage of $41.65); unit (1BR / 2BR); share of income you will spend on rent (30% rule vs 50%); number of earners; a voucher yes/no.",
+   "question": "How many hours a week would you have to work to rent a modest apartment, and what would that leave for sleep, school and kids?",
+   "changes": "City (D.C. or Denver); wage ($18.40 D.C. minimum; $19.29 Denver; $41.65, the average D.C. renter's wage); size (1 or 2 bedrooms); share of income spent on rent (the 30% rule, or 50%); number of earners; a housing voucher or not.",
    "notice": "both cities set a high wage floor and still leave a full-time worker short. A voucher changes the answer more than any wage you can type in, and the number of vouchers is a budget line (Barrier 1).",
    "yourCall": "If the city had money for either 336 more vouchers or a $1 raise in the minimum wage, which would you fund, and whom would each choice leave out?"
   },
@@ -723,7 +747,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dc"]={
    "key": "D",
    "title": "Two ways to count a homeless child",
    "question": "How many children in D.C. are homeless, and who decides?",
-   "changes": "the definition (HUD: in a shelter, transitional housing or on the street on one night; schools: also doubled up with another family or in a motel); the night of the count (cold week postponed); street count conducted or estimated.",
+   "changes": "The definition (the federal housing department counts people in a shelter, temporary housing or on the street on one night; schools also count kids doubled up with another family or living in a motel); the night of the count (postponed in a cold week); whether the street count was done or estimated.",
    "data": "1,034 children in the 2024 PIT count vs 8,458 homeless students in D.C. schools in 2023–24 — Street Sense 2025 ✅; 2026: 1,574 people in families, unsheltered estimate 718 because the count was canceled ✅.",
    "notice": "the same city produces two numbers eight times apart. Funding, headlines and political claims (up 4%! down 16%!) depend on which one you use. The doubled-up child is invisible to one count and visible to the other.",
    "yourCall": "If you were writing a grant, a campaign speech or a news story, which number would you use, and is choosing it honest?"
