@@ -580,7 +580,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["quito"]={
    "who": "Ecuador's financial regulators set the interest caps; banks decide whom they'll lend to. Street lenders gain, and some are tied to organized crime. Small borrowers, often women running businesses, pay the most for the smallest loans.",
    "nlb": "Nature: none. Luck: a relative who can lend. **People made it:** what counts as a guarantee, which documents a loan needs, the interest caps, and how hard it is to report a lender.",
    "doing": "Savings circles and savings groups (*cajas de ahorro*); credit unions; the *minga* instead of a loan (Barrier 3); the Center's lessons on saving. Neighbors in north Quito have organized alarms and cameras against extortion ✅ (*Expreso*).",
-   "denver": "Colorado caps payday loans at 36% a year (Prop 111, 2018, in force 2019 ✅). Credit cards average 21.19% a year (Q3 2026, Federal Reserve ✅ national). 63% of U.S. adults could cover a $400 emergency in cash (2025); the rest would borrow, sell something or not pay (Federal Reserve survey ✅).",
+   "denver": "Colorado caps payday loans at 36% a year (Prop 111, 2018, in force 2019 ✅). Credit cards average 21.19% a year (July–Sept 2026, Federal Reserve ✅ national). 63% of U.S. adults could cover a $400 emergency in cash (2025); the rest would borrow, sell something or not pay (Federal Reserve survey ✅).",
    "denverKeys": [
     "D-CREDIT",
     "D-SAVINGS"
@@ -688,7 +688,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["quito"]={
     "keys": []
    },
    "denver": {
-    "text": "Credit cards 21.19% APR (Q3 2026); 30-year mortgage 7.11% (Nov 2026); payday loans capped at 36% since 2019. — Fed G.19; Freddie Mac; Prop 111. 63% could pay a $400 emergency in cash (2025).",
+    "text": "Credit cards 21.19% a year (July–Sept 2026); 30-year mortgage 7.11% (Nov 2026); payday loans capped at 36% since 2019. — Fed G.19; Freddie Mac; Prop 111. 63% could pay a $400 emergency in cash (2025).",
     "mark": "ok",
     "keys": [
      "D-CREDIT",
@@ -1271,7 +1271,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["quito"]={
      "leaveNote": "Colorado's paid family leave (FAMLI): up to 12 paid weeks, at about 70% of pay at this salary.",
      "health": "Insured through work. Colorado's uninsured rate is 5.9% (2025).",
      "loanRate": 0.2119,
-     "loanNote": "Average credit-card rate, 21.19% a year (Federal Reserve, Q3 2026).",
+     "loanNote": "Average credit-card rate, 21.19% a year (Federal Reserve, July–Sept 2026).",
      "lifeInsNote": "71% of U.S. households earning $150,000+ own life insurance (LIMRA 2024).",
      "lifeInsLikely": true,
      "savings": 8,

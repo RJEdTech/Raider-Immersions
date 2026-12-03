@@ -596,7 +596,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-teg"]={
    "who": "Banks decide whom to lend to, at what rate, and what can back a loan; the government's development bank decided its small-business loans would require a registered business; the government decides how hard it is to report a lender who charges sky-high interest. Street lenders gain, and some are tied to organized crime. The smallest borrowers pay the highest price, often women running a stall or a corner store.",
    "nlb": "Nature: none. Luck: a relative who can lend, or money from abroad that arrives the week the roof leaks. **People made it:** what can back a loan, the rule that a business must be registered, how high rates are, and how safe it is to report a lender.",
    "doing": "",
-   "denver": "The same emergency costs one family a mortgage rate (7.11% for a 30-year fixed, week of 12 Nov 2026, Freddie Mac ✅) and another a credit-card rate (21.19%, Q3 2026, Federal Reserve G.19 ✅). Colorado capped payday loans at 36% APR in 2019 (Proposition 111), down from an average of about 129% in 2016 (CPR ✅). 63% of U.S. adults could cover a $400 emergency in cash (Federal Reserve SHED 2025 ✅, national).",
+   "denver": "The same emergency costs one family a mortgage rate (7.11% for a 30-year fixed, week of 12 Nov 2026, Freddie Mac ✅) and another a credit-card rate (21.19%, July–Sept 2026, Federal Reserve G.19 ✅). Colorado capped payday loans at 36% a year in 2019 (Proposition 111), down from an average of about 129% in 2016 (CPR ✅). 63% of U.S. adults could cover a $400 emergency in cash (Federal Reserve SHED 2025 ✅, national).",
    "denverKeys": [
     "D-CREDIT",
     "D-SAVINGS"
@@ -689,7 +689,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-teg"]={
     "keys": []
    },
    "denver": {
-    "text": "Credit cards 21.19% APR (Q3 2026); 30-year mortgage 7.11% (12 Nov 2026); payday loans capped at 36% APR since 2019. — Fed G.19; Freddie Mac; Prop 111.",
+    "text": "Credit cards 21.19% a year (July–Sept 2026); 30-year mortgage 7.11% (12 Nov 2026); payday loans capped at 36% a year since 2019. — Fed G.19; Freddie Mac; Prop 111.",
     "mark": "ok",
     "keys": [
      "D-CREDIT"
@@ -870,7 +870,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-teg"]={
    "title": "One bad week",
    "question": "The same thing happens to three families. Why does it cost them so differently?",
    "changes": "paid leave yes/no; health coverage; a bank account and savings; the loan rate available (bank 20%/yr, state micro line 22%/yr if registered, street lender ~20%/month); life insurance; whether a remittance arrives; whether the family holds a DNI and a title; who they can call.",
-   "data": "every row of 2c — dump prices (2022 ⚠️), average labor income L10,356, informality 74.8%, IHSS ≈22% (66% of wage from day 4 for those covered), Findex 42% with an account, Hospital Escuela families buying their own supplies (2026); Denver $19.29 minimum wage, FAMLI 12 weeks at up to 90%, HFWA 48 hours, uninsured 5.9%, unbanked 4.2% / 12.3%, card APR 21.19% vs payday cap 36%, life insurance 31% vs 71%; day-laborer wage theft 62%.",
+   "data": "every row of 2c — dump prices (2022 ⚠️), average labor income L10,356, informality 74.8%, IHSS ≈22% (66% of wage from day 4 for those covered), Findex 42% with an account, Hospital Escuela families buying their own supplies (2026); Denver $19.29 minimum wage, FAMLI 12 weeks at up to 90%, HFWA 48 hours, uninsured 5.9%, unbanked 4.2% / 12.3%, card interest 21.19% vs payday cap 36%, life insurance 31% vs 71%; day-laborer wage theft 62%.",
    "notice": "The event is bad luck; what it costs is mostly decided by people. The Denver day-labor family is closer to the Buen Samaritano family than to the salaried family. And the shock of a deported uncle shows up in only one column here, but in Denver it can hit the day-labor family too.",
    "yourCall": "Which of your family's safety nets did you earn, and which were built around you? Which one could be built in Buen Samaritano, and who is already working on it?"
   },
@@ -1339,7 +1339,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-teg"]={
      "leaveNote": "Colorado's paid family leave (FAMLI): up to 12 paid weeks, at about 70% of pay at this salary.",
      "health": "Insured through work. Colorado's uninsured rate is 5.9% (2025).",
      "loanRate": 0.2119,
-     "loanNote": "Average credit-card rate, 21.19% a year (Federal Reserve, Q3 2026).",
+     "loanNote": "Average credit-card rate, 21.19% a year (Federal Reserve, July–Sept 2026).",
      "lifeInsNote": "71% of U.S. households earning $150,000+ own life insurance (LIMRA 2024).",
      "lifeInsLikely": true,
      "savings": 8,

@@ -475,7 +475,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["kentucky"]={
      "note": "A payday loan needs a checking account, so the unbanked can't use one. They go to pawn shops or relatives. Our reading of the rule."
     },
     {
-     "text": "Credit-card APR 21.19% (Q3 2026); 30-year mortgage 7.11% (12 Nov 2026).",
+     "text": "Credit-card interest 21.19% (July–Sept 2026); 30-year mortgage 7.11% (12 Nov 2026).",
      "src": "Fed G.19; Freddie Mac",
      "mark": "ok",
      "note": "National"
@@ -500,7 +500,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["kentucky"]={
    "who": "The Kentucky legislature wrote the fee limit and raised the loan limit in 2026; banks decide whom to lend to; the SBA sets its rules for disaster loans. Lenders earn fees on the smallest loans. Homeowners with the smallest safety net pay the highest price per dollar, or pay by waiting.",
    "nlb": "Nature: rot and weather. Luck: a relative who can lend, or a church crew that comes this year. **People made it:** the fee limits, what can back a loan, and which houses gain value and which lose it.",
    "doing": "Relatives lend to relatives and build for each other; churches take up collections; Hand in Hand, the Christian Appalachian Project and the Appalachia Service Project do the work for free ✅. In a way, a volunteer week takes the place of a loan.",
-   "denver": "Colorado caps payday loans at 36% APR (Prop 111, 77.25% of the vote, 2018); a family with good credit borrows to repair a house on a credit card at about 21%, or against home equity at mortgage rates. 63% of U.S. adults could pay a $400 surprise in cash (2025). — Fed SHED. ✅ National.",
+   "denver": "Colorado caps payday loans at 36% a year (Prop 111, 77.25% of the vote, 2018); a family with good credit borrows to repair a house on a credit card at about 21%, or against home equity at mortgage rates. 63% of U.S. adults could pay a $400 surprise in cash (2025). — Fed SHED. ✅ National.",
    "denverKeys": [
     "D-CREDIT",
     "D-SAVINGS"
@@ -609,7 +609,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["kentucky"]={
     "keys": []
    },
    "denver": {
-    "text": "Payday capped at **36% APR** since 2019 (Prop 111). Credit cards 21.19% APR; 30-yr mortgage 7.11% (Nov 2026). — Ballotpedia; Fed G.19; Freddie Mac.",
+    "text": "Payday capped at **36% a year** since 2019 (Prop 111). Credit cards 21.19% a year; 30-yr mortgage 7.11% (Nov 2026). — Ballotpedia; Fed G.19; Freddie Mac.",
     "mark": "ok",
     "keys": [
      "D-CREDIT"
@@ -836,7 +836,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["kentucky"]={
  ],
  "theology": {
   "readings": [
-   "**The Catholic Bishops of Appalachia, *This Land Is Home to Me* (1975).** ⚠️ A pastoral letter from the bishops of the Appalachian region, written in the voice of the mountains — part prose, part poem — about coal, absentee ownership, powerlessness and the dignity of mountain people, and asking the Church to listen to the poor and learn from them. It stands without the course: read the opening section aloud before the first work day.",
+   "**The Catholic Bishops of Appalachia, *This Land Is Home to Me* (1975).** ⚠️ A pastoral letter from the bishops of the Appalachian region, written in the voice of the mountains — part prose, part poem — about coal, absentee ownership, powerlessness and the dignity of mountain people, and asking the Church to listen to the poor and learn from them. Read the opening section aloud before the first work day.",
    "**The Catholic Bishops of Appalachia, *At Home in the Web of Life* (1995).** ⚠️ The twentieth-anniversary letter: sustainable communities, care for the land and the people together. Pair with the flood (Barrier 2) and the land (Barrier 3)."
   ],
   "question": "The people on this porch have been told for sixty years — by presidents, photographers and bestsellers — who they are. This week, can I build the ramp and let them tell me instead?"
@@ -1085,7 +1085,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["kentucky"]={
      "fixedIncome": true,
      "incomeNote": "Her check keeps coming, so time off costs her no pay. The extra costs are what hurt.",
      "leaveNote": "Kentucky has no state paid sick or family leave (KFF 2025).",
-     "health": "Medicaid is the main coverage for 38.1%; uninsured 5.2% (2024). Drive times to care: not yet sourced.",
+     "health": "Medicaid is the main coverage for 38.1% of people; 5.2% have no insurance (2024). We don't have a source yet for how far people drive to get care.",
      "loanOptions": [
       {
        "label": "A licensed installment loan",
@@ -1100,7 +1100,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["kentucky"]={
       {
        "label": "A credit card, if her credit allows",
        "monthly": 0.017658333333333335,
-       "note": "Average card rate: 21.19% (Federal Reserve, Q3 2026)."
+       "note": "Average card rate: 21.19% (Federal Reserve, July–Sept 2026)."
       }
      ],
      "lifeInsLikely": false,
@@ -1115,7 +1115,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["kentucky"]={
      "leaveNote": "Colorado's paid family leave (FAMLI): up to 12 paid weeks, at about 70% of pay at this salary.",
      "health": "Insured through work. Colorado's uninsured rate is 5.9% (2025).",
      "loanRate": 0.2119,
-     "loanNote": "Average credit-card rate, 21.19% a year (Federal Reserve, Q3 2026).",
+     "loanNote": "Average credit-card rate, 21.19% a year (Federal Reserve, July–Sept 2026).",
      "lifeInsNote": "71% of U.S. households earning $150,000+ own life insurance (LIMRA 2024).",
      "lifeInsLikely": true,
      "savings": 8,

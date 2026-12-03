@@ -25,7 +25,7 @@ window.DMIRROR={
    "https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-executive-summary.htm"
   ],
   "plain": "What the middle Denver household brings in, and how many can cover a small emergency.",
-  "how": "No one sets household income, but rules set its floor, what is taxed and what reaches workers who are paid off the books The Census Bureau's American Community Survey (ACS) is the standard count.",
+  "how": "No one sets household income, but rules set its minimum, what is taxed and what reaches workers who are paid off the books The Census Bureau's American Community Survey (ACS) is the standard count.",
   "mirrorQ": "What does the middle Denver family have that the middle family on this trip doesn't, and how much of it did either one choose?"
  },
  "D-MINWAGE": {
@@ -38,11 +38,11 @@ window.DMIRROR={
    }
   ],
   "misses": [
-   "It covers employees working within Denver. It does not reach work done for cash where no one files a complaint, or **independent contractors** (a real contractor is not an employee; a misclassified one should be but often isn't counted until someone investigates, see). A floor is only as strong as its enforcement."
+   "It covers employees working within Denver. It does not reach work done for cash where no one files a complaint, or **independent contractors** (a real contractor is not an employee; a misclassified one should be but often isn't counted until someone investigates, see). A minimum wage is only as strong as its enforcement."
   ],
   "sources": [],
   "plain": "The lowest an employer may legally pay for an hour of work, in the city and the state.",
-  "how": "Denver sets its own minimum wage by city ordinance, above the state's, and adjusts it each year. Colorado sets the statewide floor through the Colorado Department of Labor and Employment (CDLE). The Denver Auditor's **Denver Labor** office enforces the city wage.",
+  "how": "Denver sets its own minimum wage by city ordinance, above the state's, and adjusts it each year. Colorado sets the statewide minimum wage through the Colorado Department of Labor and Employment (CDLE). The Denver Auditor's **Denver Labor** office enforces the city wage.",
   "mirrorQ": "The law says the floor holds whatever your papers say. What would a worker need in order to use that protection, and who has those things?"
  },
  "D-INFORMAL": {
@@ -70,7 +70,7 @@ window.DMIRROR={
    "https://www.denver7.com/news/local-news/denver-says-it-has-recovered-a-record-2-31m-in-unpaid-wages-for-7-200-workers",
    "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Auditors-Office/Denver-Labor/2023-Annual-Wage-Theft-Report"
   ],
-  "plain": "Work that happens outside the system that counts hours, withholds taxes and builds a record. Without the record, most cushions in this doc don't apply.",
+  "plain": "Work that happens outside the system that counts hours, withholds taxes and builds a record. Without the record, most safety nets on this page don't apply.",
   "how": "Most cushions here are tied to **W-2 employment**: FAMLI, unemployment insurance and Social Security all run on reported wages. Day labor is often cash. App-based work is usually classified as independent contracting, which is legal when real and wage theft when it isn't. Denver chose to investigate, through a civil wage-theft ordinance enforced by Denver Labor, which publishes yearly results.",
   "mirrorQ": "Who built the house you live in, and was their work counted?"
  },
@@ -173,7 +173,7 @@ window.DMIRROR={
   ],
   "sources": [],
   "plain": "A safe place to keep money, get paid and build a record. Without one, every check costs a fee and every dollar is cash in a drawer.",
-  "how": "Banks set account rules (minimum balances, overdraft fees, ID requirements). The FDIC counts who is left out. Federally insured deposits are protected up to the FDIC limit, a cushion people rarely notice.",
+  "how": "Banks set account rules (minimum balances, overdraft fees, ID requirements). The FDIC counts who is left out. Federally insured deposits are protected up to the FDIC limit, a safety net people rarely notice.",
   "mirrorQ": "Where does your family's money sit overnight, and what would it cost to keep it in a jar?"
  },
  "D-SAVINGS": {
@@ -218,7 +218,7 @@ window.DMIRROR={
    "https://cpr.org/2018/10/15/proposition-111-new-limitations-on-payday-lenders-explained"
   ],
   "plain": "The price of money when you need it now.",
-  "how": "The Federal Reserve sets the short-term rate that lenders build on. Lenders price each borrower by credit score, so the people with the least cushion pay the most. Colorado capped one corner: **Proposition 111** (2018, effective 1 Feb 2019) limits payday loans to **36% APR** and eliminated the other fees and finance charges on them.",
+  "how": "The Federal Reserve sets the short-term rate that lenders build on. Lenders price each borrower by credit score, so the people with the smallest safety net pay the most. Colorado capped one corner: **Proposition 111** (2018, effective 1 Feb 2019) limits payday loans to **36% APR** and eliminated the other fees and finance charges on them.",
   "mirrorQ": "The same emergency costs one family 7% and another 22%, or more. What decided which family got which rate?"
  },
  "D-LIFEINS": {
@@ -264,7 +264,7 @@ window.DMIRROR={
   ],
   "sources": [],
   "plain": "Whether a fire, a hailstorm or a burst pipe means a claim or a catastrophe.",
-  "how": "No law requires homeowners insurance, but **mortgage lenders require it**, so the loan builds the cushion in. Families who own outright, often older or lower-income owners, are the ones who go without. Renters insurance is optional and not required by law (some landlords require it in the lease).",
+  "how": "No law requires homeowners insurance, but **mortgage lenders require it**, so the loan builds the safety net in. Families who own outright, often older or lower-income owners, are the ones who go without. Renters insurance is optional and not required by law (some landlords require it in the lease).",
   "mirrorQ": "Your family's bank made sure your house was insured. Who makes sure of that for a family that owns its house outright and has little cash?"
  },
  "D-DISABILITY": {

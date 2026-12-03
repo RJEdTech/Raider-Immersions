@@ -381,7 +381,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
    "who": "Banks decide what counts as proof of income and what can back a loan. The comarca law decided that its land would never be sold (Barrier 7). Farm owners decide how and when pickers are paid. Lenders who ask for no paperwork set their own terms. The borrower with the fewest papers pays the highest price, or borrows from people who can't afford to lend.",
    "nlb": "Nature: storms and harvests decide when the money is needed. Luck: a relative with a salary. **People made it:** what can back a loan, which documents a loan needs, the rules on interest, and when pay is handed out.",
    "doing": "Families borrow from each other and pool work.",
-   "denver": "The same emergency costs different families very different prices here too. A card APR is 21.19%, a 30-year mortgage 7.11%, and Colorado has capped payday loans at 36% APR since 2019. ✅ 63% of U.S. adults could cover a $400 emergency in cash (2025). —. ✅ 77% of U.S. adults earning under $25,000 have a bank account. —. ✅ National.",
+   "denver": "The same emergency costs different families very different prices here too. A card interest is 21.19%, a 30-year mortgage 7.11%, and Colorado has capped payday loans at 36% a year since 2019. ✅ 63% of U.S. adults could cover a $400 emergency in cash (2025). —. ✅ 77% of U.S. adults earning under $25,000 have a bank account. —. ✅ National.",
    "denverKeys": [
     "D-BANK",
     "D-CREDIT",
@@ -444,7 +444,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
     "keys": []
    },
    "denver": {
-    "text": "Colorado uninsured 5.9% (2025). — CHI CHAS. Medicaid to 133% FPL; Hospital Discounted Care caps payment plans at 4% of income.",
+    "text": "Colorado uninsured 5.9% (2025). — CHI CHAS. Medicaid to 133% of the poverty line; Hospital Discounted Care caps payment plans at 4% of income.",
     "mark": "ok",
     "keys": [
      "D-HEALTH"
@@ -519,7 +519,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
     "keys": []
    },
    "denver": {
-    "text": "Card APR 21.19% (Q3 2026); 30-yr mortgage 7.11% (12 Nov 2026); payday capped at 36% APR since 2019 (Prop 111). — Fed G.19; Freddie Mac; Ballotpedia.",
+    "text": "Card yearly rate 21.19% (July–Sept 2026); 30-yr mortgage 7.11% (12 Nov 2026); payday capped at 36% a year since 2019 (Prop 111). — Fed G.19; Freddie Mac; Ballotpedia.",
     "mark": "ok",
     "keys": [
      "D-CREDIT"
@@ -937,7 +937,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
       {
        "label": "Whoever will lend",
        "rate": null,
-       "note": "Only 15.9% of Panamanian adults borrowed from a formal lender (Findex 2025). Loan rates: not yet sourced."
+       "note": "Only 15.9% of Panamanian adults borrowed from a bank or other official lender (World Bank Findex 2025). We don't have a source yet for loan rates."
       }
      ],
      "lifeInsLikely": false,
@@ -952,7 +952,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
      "leaveNote": "Colorado's paid family leave (FAMLI): up to 12 paid weeks, at about 70% of pay at this salary.",
      "health": "Insured through work. Colorado's uninsured rate is 5.9% (2025).",
      "loanRate": 0.2119,
-     "loanNote": "Average credit-card rate, 21.19% a year (Federal Reserve, Q3 2026).",
+     "loanNote": "Average credit-card rate, 21.19% a year (Federal Reserve, July–Sept 2026).",
      "lifeInsNote": "71% of U.S. households earning $150,000+ own life insurance (LIMRA 2024).",
      "lifeInsLikely": true,
      "savings": 8,

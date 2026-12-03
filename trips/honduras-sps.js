@@ -553,7 +553,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-sps"]={
    "who": "Daily lenders make the most from the smallest borrowers. The borrower pays with interest, with fear, and sometimes with the business itself.",
    "nlb": "Nature: the storm or fire that makes the loan necessary. Luck: a relative abroad who can send the money instead. **People made it:** what a lender can demand as a guarantee, land titles (Barrier 8), what a bank account costs, and how hard it is to report a lender.",
    "doing": "Credit unions and savings groups; money from relatives abroad instead of a loan (about a quarter of households receive it; INE 2024 ⚠️ the report gives 23.2% and 24.6%); IS house repair instead of a loan; neighbors lending to neighbors.",
-   "denver": "Colorado capped payday loans at **36% APR** in 2019 (Prop 111, 77% of the vote); before that they averaged about 129%. Credit cards average **21.19%** (Q3 2026); a 30-year mortgage **7.11%** (12 Nov 2026). **63%** of U.S. adults could cover a $400 emergency with cash (2025). — Fed G.19; Freddie Mac; CPR; Ballotpedia; Fed SHED. ✅",
+   "denver": "Colorado capped payday loans at **36% a year** in 2019 (Prop 111, 77% of the vote); before that they averaged about 129%. Credit cards average **21.19%** (July–Sept 2026); a 30-year mortgage **7.11%** (12 Nov 2026). **63%** of U.S. adults could cover a $400 emergency with cash (2025). — Fed G.19; Freddie Mac; CPR; Ballotpedia; Fed SHED. ✅",
    "denverKeys": [
     "D-BANK",
     "D-CREDIT",
@@ -647,7 +647,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-sps"]={
     "keys": []
    },
    "denver": {
-    "text": "Credit cards 21.19% APR (Q3 2026); 30-year mortgage 7.11% (Nov 2026); payday loans capped at 36% APR since 2019. — Fed G.19; Freddie Mac; Prop 111. 63% could cover $400 in cash (2025). — SHED.",
+    "text": "Credit cards 21.19% a year (July–Sept 2026); 30-year mortgage 7.11% (Nov 2026); payday loans capped at 36% a year since 2019. — Fed G.19; Freddie Mac; Prop 111. 63% could cover $400 in cash (2025). — SHED.",
     "mark": "ok",
     "keys": [
      "D-CREDIT",
@@ -842,7 +842,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-sps"]={
    "key": "A",
    "title": "One bad week",
    "question": "The same thing happens to three families. Why does it cost them so differently?",
-   "changes": "contract yes/no; IHSS or FAMLI; a bank account; the loan rate available (bank 12.33% / microcredit 34% a year / daily lender ~20% a month vs. Denver card 21.19%, payday cap 36% APR); title to the house yes/no; insurance; a relative abroad sending money; who they can call.",
+   "changes": "contract yes/no; IHSS or FAMLI; a bank account; the loan rate available (bank 12.33% / microcredit 34% a year / daily lender ~20% a month vs. Denver card 21.19%, payday cap 36% a year); title to the house yes/no; insurance; a relative abroad sending money; who they can call.",
    "data": "every row of 2c.",
    "notice": "The event is bad luck; what it costs is mostly decided by people. The El Ocotillo family's best safety net is often a person in the U.S., and one deportation removes it.",
    "yourCall": "Which of your family's safety nets did you earn, and which were built around you? Which one would you build first in El Ocotillo?",
@@ -884,7 +884,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-sps"]={
    "data": "bank loans up to L500,000 average 20.11% a year (BCH, June 2026 ✅); microcredit to individuals 34.0% a year (CNBS 2024 ✅); daily lenders about 20% a month (2015 ⚠️), one 2017 SPS case about 26% for one month (⚠️ our arithmetic); 9% of recent borrowers used informal lenders or pawnshops (INE 2024 ✅); 39.7% of adults have an account (INE 2024 ✅).",
    "notice": "The same L10,000 costs a family with a title and a pay stub a little, and a store owner with neither a lot, and the lender comes to her counter every day. Borrowers with the least money pay the highest price.",
    "yourCall": "Which would change this family's price most: title to the lot, an account, or a cooperative within walking distance? Whose decision is each one?",
-   "denverRun": "the same need (about $400) in Denver: a credit card at 21.19%, a payday loan capped at 36% APR, a family member, or cash (63% of U.S. adults could pay $400 in cash)."
+   "denverRun": "the same need (about $400) in Denver: a credit card at 21.19%, a payday loan capped at 36% a year, a family member, or cash (63% of U.S. adults could pay $400 in cash)."
   }
  ],
  "theology": {
@@ -1223,7 +1223,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-sps"]={
      "leaveNote": "Colorado's paid family leave (FAMLI): up to 12 paid weeks, at about 70% of pay at this salary.",
      "health": "Insured through work. Colorado's uninsured rate is 5.9% (2025).",
      "loanRate": 0.2119,
-     "loanNote": "Average credit-card rate, 21.19% a year (Federal Reserve, Q3 2026).",
+     "loanNote": "Average credit-card rate, 21.19% a year (Federal Reserve, July–Sept 2026).",
      "lifeInsNote": "71% of U.S. households earning $150,000+ own life insurance (LIMRA 2024).",
      "lifeInsLikely": true,
      "savings": 8,

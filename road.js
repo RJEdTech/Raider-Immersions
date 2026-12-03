@@ -170,7 +170,7 @@ C.cuba={home:'E_deportMex',who:'third',name:'A Cuban deported to Mexico',sub:'De
 
 // ---------- endings (none is a win) ----------
 var E={
- E_stay:{title:'Stayed home, in the informal economy',text:'No debt for a trip, no one gone. Also no floor under a bad week.',facts:['remit'],link:['#rules','Try Different rules to live twelve weeks of it']},
+ E_stay:{title:'Stayed home, in the informal economy',text:'No debt for a trip, no one gone. Also no safety net for a bad week.',facts:['remit'],link:['#rules','Try Different rules to live twelve weeks of it']},
  E_returnedChild:{title:'Returned home',text:'Sent back to Honduras. The trip did not happen, but the family still owes whatever it borrowed.',facts:['returned','afterReturn','again']},
  E_hurt:{title:'Hurt on the road',text:'You are alive and in a migrant shelter in Mexico, learning to walk again. You cannot do the work you left to do. The debt at home is still there.',facts:['bestia','mx1100']},
  E_missing:{title:'Missing',text:'Your family stops hearing from you. They call the shelters, the consulate, the hospitals. Months later, they still do not know. This ending is told from your family’s side because that is how it happens.',facts:['ptd','azDeaths','trailer','deadliest']},
@@ -186,7 +186,7 @@ var E={
  E_south:{title:'Started over in the south',text:'Back in South America, in a country where politicians have campaigned on blaming people like you, looking for papers that may or may not come.',facts:['colombia','ecuador','chile']},
  E_deportVen:{title:'Deported to Venezuela',text:'Detained at the U.S. border and flown back to the country you left six years ago.',facts:['procl','ice']},
  E_venHome:{title:'Home to Venezuela',text:'Home after six years away, to the country you left.',facts:['boat']},
- E_tijuana:{title:'Living in Tijuana',text:'Safer than home, poorer than before, working with no floor.',facts:['tjShel'],link:['#tijuana-toe/labs/FLOOR','Try the Tijuana work-with-no-floor lab']},
+ E_tijuana:{title:'Living in Tijuana',text:'Safer than home, poorer than before, working with no safety net.',facts:['tjShel'],link:['#tijuana-toe/labs/FLOOR','Try the Tijuana work-with-no-floor lab']},
  E_backHome:{title:'Went back to Michoacán',text:'Back where the violence was. Some families do, because there is nowhere else.',facts:['tjShel']},
  E_tijuanaDeported:{title:'Returned to Tijuana',text:'Apprehended and returned to Mexico within days, to the same city you left.',facts:['abraza','mexicans']}
 };

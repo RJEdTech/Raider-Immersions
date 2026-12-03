@@ -247,13 +247,13 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
    "title": "Work with no safety net",
    "numbers": [
     {
-     "text": "**54.1%** of the employed were informal, Q1 2026 (5,236,178 employed; 2,403,395 formal). Of net new jobs over the year, **82.7% were informal**. The rate has averaged 56.7% since 2014.",
+     "text": "**54.1%** of the employed were informal, Jan–Mar 2026 (5,236,178 employed; 2,403,395 formal). Of net new jobs over the year, **82.7% were informal**. The rate has averaged 56.7% since 2014.",
      "src": "Banco Central, ENCFT, via *Revista Mercado*, May 2026",
      "mark": "ok",
      "note": "National."
     },
     {
-     "text": "54.6% in Q3 2025.",
+     "text": "54.6% in July–Sept 2025.",
      "src": "ENCFT via CREES in *Diario Libre*, Jan 2026",
      "mark": "ok",
      "note": ""
@@ -455,7 +455,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
    "who": "Congress and the regulators decide what lenders must ask for and whether sky-high interest is punished; banks decide whom to lend to; the government decided to make farm loans cheaper. Moneylenders profit, and they also risk not being paid back. Borrowers with the least money pay the highest price for the smallest loans.",
    "nlb": "Nature: none, though a storm (Barrier 3) is often what sends a family to the moneylender. Luck: a relative abroad who can send the money instead (Barrier 6). **People made it:** what a lender can demand as a guarantee, which documents a loan needs, the law on sky-high interest, and where the government's cheap farm loans go.",
    "doing": "Savings circles (*san*); buying on credit at the village shop (*fiao*); neighbors trading work days instead of hiring help (*convites*); money from relatives abroad that pays for the room instead of a loan; farmers' associations and the government farm bank.",
-   "denver": "Credit cards averaged **21.19%** interest a year (Q3 2026); a 30-year home loan was **7.11%** (Nov 12, 2026); Colorado caps payday loans at **36%** a year (Prop 111, 2018). Federal Reserve; Freddie Mac; Ballotpedia ✅. **63%** of U.S. adults could cover a surprise $400 bill with cash (2025, Federal Reserve survey ✅).",
+   "denver": "Credit cards averaged **21.19%** interest a year (July–Sept 2026); a 30-year home loan was **7.11%** (Nov 12, 2026); Colorado caps payday loans at **36%** a year (Prop 111, 2018). Federal Reserve; Freddie Mac; Ballotpedia ✅. **63%** of U.S. adults could cover a surprise $400 bill with cash (2025, Federal Reserve survey ✅).",
    "denverKeys": [
     "D-CREDIT",
     "D-SAVINGS"
@@ -564,7 +564,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
     "keys": []
    },
    "denver": {
-    "text": "Credit cards 21.19% a year (Q3 2026); 30-year home loan 7.11% (Nov 12, 2026); payday loans capped at 36% a year since 2019 (Federal Reserve; Freddie Mac; Prop 111). 63% of adults could cover a surprise $400 bill in cash (2025, Federal Reserve survey).",
+    "text": "Credit cards 21.19% a year (July–Sept 2026); 30-year home loan 7.11% (Nov 12, 2026); payday loans capped at 36% a year since 2019 (Federal Reserve; Freddie Mac; Prop 111). 63% of adults could cover a surprise $400 bill in cash (2025, Federal Reserve survey).",
     "mark": "ok",
     "keys": [
      "D-CREDIT",
@@ -733,7 +733,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
    "key": "D",
    "title": "One bad week",
    "question": "The same thing happens to three families. Why does it cost them so differently?",
-   "changes": "paid leave yes/no; health coverage and distance to care; a bank account; the loan rate available (Banco Agrícola 8% if reachable, 35.8% microcredit, 57.8% credit card, about 20% a month from a *prestamista* there; 21.19% card APR, 7.11% mortgage, 36% payday cap here —); title to borrow against (Barrier 8); a *san* turn coming up; crop or car insurance; life insurance; a relative abroad who can send money; who they can call (the cooperador, the junta, a neighbor).",
+   "changes": "paid leave yes/no; health coverage and distance to care; a bank account; the loan rate available (Banco Agrícola 8% if reachable, 35.8% microcredit, 57.8% credit card, about 20% a month from a *prestamista* there; 21.19% card interest, 7.11% mortgage, 36% payday cap here —); title to borrow against (Barrier 8); a *san* turn coming up; crop or car insurance; life insurance; a relative abroad who can send money; who they can call (the cooperador, the junta, a neighbor).",
    "data": "every row of 2c.",
    "notice": "The event is bad luck; what it costs a family is mostly decided by people. Count the safety nets each family had, and who built each one. And notice what the campo family has that the Denver families may not: a health leader who knows them, and a village that digs together.",
    "yourCall": "Which of your family's safety nets did you earn, and which were built around you? What would it take to build one there?"
@@ -888,11 +888,11 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
    "h": "Work, wages, money",
    "items": [
     {
-     "t": "BCRD ENCFT Q1 2026 via Revista Mercado",
+     "t": "BCRD ENCFT Jan–Mar 2026 via Revista Mercado",
      "url": "https://revistamercado.do/money-invest/republica-dominicana/record-y-realidad-rd-alcanza-5-2-millones-de-trabajadores-pero-la-informalidad-no-da-tregua/"
     },
     {
-     "t": "ENCFT Q3 2025 via Diario Libre",
+     "t": "ENCFT July–Sept 2025 via Diario Libre",
      "url": "https://diariolibre.com/economia/finanzas/2026/01/21/reduccion-en-la-informalidad-laboral/3410789"
     },
     {
@@ -1045,7 +1045,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
      "leaveNote": "Colorado's paid family leave (FAMLI): up to 12 paid weeks, at about 70% of pay at this salary.",
      "health": "Insured through work. Colorado's uninsured rate is 5.9% (2025).",
      "loanRate": 0.2119,
-     "loanNote": "Average credit-card rate, 21.19% a year (Federal Reserve, Q3 2026).",
+     "loanNote": "Average credit-card rate, 21.19% a year (Federal Reserve, July–Sept 2026).",
      "lifeInsNote": "71% of U.S. households earning $150,000+ own life insurance (LIMRA 2024).",
      "lifeInsLikely": true,
      "savings": 8,

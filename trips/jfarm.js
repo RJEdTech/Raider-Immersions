@@ -277,7 +277,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
    "who": "In the past, openly and in writing: the developers who wrote the deed rules, the federal agencies that drew the maps, and the banks that followed them. The deed rules can't be enforced anymore (Supreme Court, 1948), and redlining has been illegal since the Fair Housing Act (1968). Who gained: people who could buy where home values were protected, and their heirs, including, for some RJ families, our own grandparents' houses. Who pays now: owners who still can't get a loan on this side of the map.",
    "nlb": "Nature: none. Luck: which side of a street your family arrived on. **People made it: all of it — and the original decisions are on paper.**",
    "doing": "Jerusalem Farm's no-interest loans for materials work like a bank where the banks don't lend. The city's federally funded repair program, Westside Housing and the Urban League's Operation Rebuild do the same.",
-   "denver": "What a loan costs today: a 30-year home loan at 7.11% (Nov 12, 2026) and credit cards at 21.19% (Q3 2026), priced by credit score.",
+   "denver": "What a loan costs today: a 30-year home loan at 7.11% (Nov 12, 2026) and credit cards at 21.19% (July–Sept 2026), priced by credit score.",
    "denverKeys": [
     "D-CREDIT"
    ],
@@ -558,10 +558,10 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
      "note": ""
     },
     {
-     "text": "Compare: Colorado caps payday loans at **36% APR**.",
+     "text": "Compare: Colorado caps payday loans at **36% a year**.",
      "src": "Prop 111 (2018)",
      "mark": "care",
-     "note": "Missouri's average payday APR is about ten times Colorado's cap *(our arithmetic: 365 ÷ 36)*."
+     "note": "Missouri's average payday yearly rate is about ten times Colorado's cap *(our arithmetic: 365 ÷ 36)*."
     },
     {
      "text": "**What a bank repair loan looked like in 2023:** Commerce Bank first lien 8.21%–9.82% and second lien 10.16%–11.82%, **$10,000 minimum**; a 36-month personal loan from KC Unidos at 10.75%–18%; home-equity lines of $5,000–$100,000.",
@@ -606,7 +606,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
    "who": "The Missouri legislature wrote the rule capping payday fees at 75% of the loan; Colorado voters wrote the 36% cap. Banks set minimum loan sizes and title rules. Who gains: lenders, and borrowers who need cash in an hour. Who pays: borrowers with the smallest safety net, at the highest price for the smallest loans.",
    "nlb": "Nature: none. Luck: a relative who can lend. **People made it:** the payday rules, banks' minimum loan sizes, what can back a loan, and whether a no-interest lender exists in your ZIP code.",
    "doing": "Jerusalem Farm's no-interest loans for materials; the city's grant-funded repair program; CHES, Inc. (a federally approved housing counselor) leads **BankOn KC**, which connects people to low-cost bank accounts ✅ (CHES, Nov 2024 ⚠️ self-reported). AltCap lends where banks don't. Neighbors trade work instead of borrowing.",
-   "denver": "Credit cards 21.19% APR (Q3 2026); 30-year mortgage 7.11% (12 Nov 2026); payday capped at 36% since 2019. — Federal Reserve G.19; Freddie Mac; Prop 111. ✅ 63% of U.S. adults could cover a $400 emergency in cash (2025). — Federal Reserve SHED. ✅",
+   "denver": "Credit cards 21.19% a year (July–Sept 2026); 30-year mortgage 7.11% (12 Nov 2026); payday capped at 36% since 2019. — Federal Reserve G.19; Freddie Mac; Prop 111. ✅ 63% of U.S. adults could cover a $400 emergency in cash (2025). — Federal Reserve SHED. ✅",
    "denverKeys": [
     "D-BANK",
     "D-CREDIT",
@@ -657,7 +657,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
     ]
    },
    "denver": {
-    "text": "Colorado uninsured 5.9% (2025). Medicaid to 133% FPL (138% with the federal disregard); Hospital Discounted Care caps hospital payment plans at 4% of income for patients at or below 250% FPL; **Cover All Coloradans** covers children and pregnancy regardless of status. — CHI; HCPF.",
+    "text": "Colorado uninsured 5.9% (2025). Medicaid to 133% of the poverty line (138% with the federal disregard); Hospital Discounted Care caps hospital payment plans at 4% of income for patients at or below 250% of the poverty line; **Cover All Coloradans** covers children and pregnancy regardless of status. — CHI; HCPF.",
     "mark": "ok",
     "keys": [
      "D-HEALTH",
@@ -703,7 +703,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
     "keys": []
    },
    "denver": {
-    "text": "Payday capped at **36% APR** since 2019 (Prop 111). Credit cards 21.19% (Q3 2026); 30-yr mortgage 7.11% (12 Nov 2026). — Fed G.19; Freddie Mac. National.",
+    "text": "Payday capped at **36% a year** since 2019 (Prop 111). Credit cards 21.19% (July–Sept 2026); 30-yr mortgage 7.11% (12 Nov 2026). — Fed G.19; Freddie Mac. National.",
     "mark": "ok",
     "keys": [
      "D-CREDIT"
@@ -904,7 +904,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
    "title": "The roof fails",
    "question": "An older homeowner's roof starts leaking. What are her choices, and what does each one cost, in money, in time, and in whether she gets to stay?",
    "changes": "Her monthly income (Social Security only, or Social Security plus a part-time job); savings ($0, $1,500 or $6,000); how she tries to get it fixed: (1) Jerusalem Farm's waiting list, (2) the city repair program, (3) borrowing (a bank, if approved, or a payday lender), (4) paying a contractor; whether a neighbor calls 311 (30-day deadline, then Housing Court); whether her 2023 home value jumped; whether a cash buyer's offer arrives (50–70% of what the house is worth).",
-   "data": "provider average costs (JF $5,500 with ~$2,500 billed; KCMO up to $14,000; Operation Rebuild up to $20,000); waitlists (JF ~70 people, ~1 year; KCMO 4–5× more eligible applicants than funds); 10/30-day code deadlines; 80% of complaints resolved without fines in JF's pilot; cash offers 50–70% of value (LISC 2023; KCUR 2021, 2026). Payday: up to 75% of the loan in fees over the loan and renewals; average APR 365%, average loan $307 (Missouri Division of Finance, 2023). Bank: $10,000 minimum at 8–12% against the house (LISC 2023).",
+   "data": "provider average costs (JF $5,500 with ~$2,500 billed; KCMO up to $14,000; Operation Rebuild up to $20,000); waitlists (JF ~70 people, ~1 year; KCMO 4–5× more eligible applicants than funds); 10/30-day code deadlines; 80% of complaints resolved without fines in JF's pilot; cash offers 50–70% of value (LISC 2023; KCUR 2021, 2026). Payday: up to 75% of the loan in fees over the loan and renewals; average yearly rate 365%, average loan $307 (Missouri Division of Finance, 2023). Bank: $10,000 minimum at 8–12% against the house (LISC 2023).",
    "notice": "every route costs time she doesn't have; the cheapest option (JF) is the slowest; a 311 call can turn a repair into a fine; the cash offer arrives fastest.",
    "yourCall": "If you were on the City Council with one million dollars, would you spend it on fines enforcement, on repair grants, or on something else — and how many roofs is that?"
   },
@@ -920,7 +920,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
    "key": "C",
    "title": "The notice in the mail",
    "question": "Your house is worth more. Why might that be bad news?",
-   "changes": "How much the 2023 value went up (15%, 30% or 90%); whether the owner got a notice in time; whether she appeals (phone wait, proof, language); her age and home value (does the senior freeze apply? ⚠️ check the age rule); whether she qualifies for the state's tax credit for low-income seniors; credits spread over 2026–2028 instead of a refund.",
+   "changes": "How much the 2023 value went up (15%, 30% or 90%); whether the owner got a notice in time; whether she appeals (phone wait, proof, language); her age and home value (does the senior freeze apply?); whether she qualifies for the state's tax credit for low-income seniors; credits spread over 2026–2028 instead of a refund.",
    "data": "30% average, 200,000+ parcels over 15%, 54,000+ appeals, the 15% rollback, credits not refunds, the freeze (under $550k), circuit breaker (up to $1,100, 2023) — Beacon/KCUR 2023–25; Flatland 2023.",
    "notice": "Rising values help sellers and hurt people who want to stay. A notice rule decided who got to appeal. Refunds were promised, then turned into credits years later.",
    "yourCall": "Should a home's tax follow what it would sell for, or what its owner can pay? Who loses under each rule?"
@@ -1217,7 +1217,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
       {
        "label": "A payday lender",
        "monthly": 0.304225,
-       "note": "Payday: average APR 365% on an average $307 loan (Missouri Division of Finance, 2021–22)."
+       "note": "Payday: average yearly rate 365% on an average $307 loan (Missouri Division of Finance, 2021–22)."
       },
       {
        "label": "Jerusalem Farm's no-interest loan",
@@ -1237,7 +1237,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
      "leaveNote": "Colorado's paid family leave (FAMLI): up to 12 paid weeks, at about 70% of pay at this salary.",
      "health": "Insured through work. Colorado's uninsured rate is 5.9% (2025).",
      "loanRate": 0.2119,
-     "loanNote": "Average credit-card rate, 21.19% a year (Federal Reserve, Q3 2026).",
+     "loanNote": "Average credit-card rate, 21.19% a year (Federal Reserve, July–Sept 2026).",
      "lifeInsNote": "71% of U.S. households earning $150,000+ own life insurance (LIMRA 2024).",
      "lifeInsLikely": true,
      "savings": 8,

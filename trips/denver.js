@@ -454,13 +454,13 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["denver"]={
    "title": "What a loan costs: when a child arrives with nothing",
    "numbers": [
     {
-     "text": "Payday loans capped at **36% APR**, with other finance charges and fees eliminated, since 1 Feb 2019 (Proposition 111, passed with 77.25% of the vote); the average Colorado payday APR was about **129%** in 2016.",
+     "text": "Payday loans capped at **36% a year**, with other finance charges and fees eliminated, since 1 Feb 2019 (Proposition 111, passed with 77.25% of the vote); the average Colorado payday yearly rate was about **129%** in 2016.",
      "src": "CPR, Oct 2018; Ballotpedia",
      "mark": "ok",
      "note": ""
     },
     {
-     "text": "Credit cards: **21.19%** APR on all accounts, **22.36%** on accounts charged interest (Q3 2026).",
+     "text": "Credit cards: **21.19%** yearly rate on all accounts, **22.36%** on accounts charged interest (July–Sept 2026).",
      "src": "Federal Reserve G.19",
      "mark": "ok",
      "note": "National."
@@ -599,7 +599,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["denver"]={
   {
    "label": "What borrowing costs",
    "there": {
-    "text": "Payday loans capped at 36% APR since 2019 (Prop 111); credit cards 21–22% APR (Q3 2026, national)., Barrier 9",
+    "text": "Payday loans capped at 36% a year since 2019 (Prop 111); credit cards 21–22% a year (July–Sept 2026, national)., Barrier 9",
     "mark": "ok",
     "keys": [
      "D-CREDIT"
@@ -800,7 +800,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["denver"]={
  ],
  "theology": {
   "readings": [
-   "**Mark 10:13–16.** The disciples turn children away; Jesus is indignant, takes them in his arms, and says the kingdom belongs to such as these. It stands on its own: the children others send away are the ones Jesus holds first. Read it before the first day at Tennyson.",
+   "**Mark 10:13–16.** The disciples turn children away; Jesus is indignant, takes them in his arms, and says the kingdom belongs to such as these. The children others send away are the ones Jesus holds first. Read it before the first day at Tennyson.",
    "**St. Frances Xavier Cabrini** (feast 13 Nov), patron of immigrants. In 1904 she opened an orphanage in North Denver for children whose parents had died in mines and mills — the same year and the same city where Tennyson began. Her shrine in Golden is the orphanage's old summer camp. ✅ (NPS). A Denver saint who spent her life on exactly these children; she did not ask how they came to need her."
   ],
   "question": "These children have learned to survive adults who left. What would it mean for me to be one week of an adult who is steady — and what will I owe them after I go home to a county where the same thing is happening behind other doors?"
@@ -1004,7 +1004,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["denver"]={
      "leaveNote": "Colorado's paid family leave (FAMLI): up to 12 paid weeks, at about 70% of pay at this salary.",
      "health": "Insured through work. Colorado's uninsured rate is 5.9% (2025).",
      "loanRate": 0.2119,
-     "loanNote": "Average credit-card rate, 21.19% a year (Federal Reserve, Q3 2026).",
+     "loanNote": "Average credit-card rate, 21.19% a year (Federal Reserve, July–Sept 2026).",
      "lifeInsNote": "71% of U.S. households earning $150,000+ own life insurance (LIMRA 2024).",
      "lifeInsLikely": true,
      "savings": 8,

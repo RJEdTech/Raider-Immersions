@@ -401,7 +401,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dc"]={
      "note": ""
     },
     {
-     "text": "Rent-a-bank lenders the AG sued charged up to **251%** (Elevate Credit), up to **160%** (Opportunity Financial) and an average **163%** (EasyPay). Settlements returned money and barred them from lending above 24% APR.",
+     "text": "Rent-a-bank lenders the AG sued charged up to **251%** (Elevate Credit), up to **160%** (Opportunity Financial) and an average **163%** (EasyPay). Settlements returned money and barred them from lending above 24% a year.",
      "src": "OAG testimony, 2024",
      "mark": "ok",
      "note": ""
@@ -432,7 +432,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dc"]={
    "who": "The D.C. Council set the limit; federal banking law lets banks use their home state's rates unless a place opts out. Lenders that found the way around gained until they were stopped; borrowers with the smallest safety net paid rates in the hundreds of percent. Banks and credit unions, which rarely lose money, get the customers with accounts and credit histories.",
    "nlb": "Nature: none. Luck: a relative with $400. **People made it:** the limit, the loophole, what counts as interest, and what a bank needs before it will lend.",
    "doing": "",
-   "denver": "Colorado capped payday loans at **36% APR** by voter initiative (Prop 111, 2018, 77% yes), above D.C.'s 24%. A family with good credit pays a card's **21.19%** or a mortgage's **7.11%**. 63% of U.S. adults could cover $400 in cash. — ✅.",
+   "denver": "Colorado capped payday loans at **36% a year** by voter initiative (Prop 111, 2018, 77% yes), above D.C.'s 24%. A family with good credit pays a card's **21.19%** or a mortgage's **7.11%**. 63% of U.S. adults could cover $400 in cash. — ✅.",
    "denverKeys": [
     "D-BANK",
     "D-CREDIT",
@@ -476,12 +476,12 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dc"]={
   {
    "label": "Health care",
    "there": {
-    "text": "**Medicaid:** from 1 Jan 2026 the adult income limit fell from about 215% to **138%** of the poverty level; adults above it moved automatically to **Healthy DC** (a basic health plan through the D.C. exchange, up to 200% FPL, no premium). — DHCF FAQ, Aug 2025. **DC Healthcare Alliance:** from 1 Oct 2025, no new enrollees 26+; adults 21+ capped at 138% FPL (from 215%). — DHCF. About 27,000 covered when the cut was proposed. — *The 51st*. East of the river, residents 40+ are ~4× as likely to face barriers to care (AARP 2022).",
+    "text": "**Medicaid:** from 1 Jan 2026 the adult income limit fell from about 215% to **138%** of the poverty level; adults above it moved automatically to **Healthy DC** (a basic health plan through the D.C. exchange, up to 200% of the poverty line, no premium). — DHCF FAQ, Aug 2025. **DC Healthcare Alliance:** from 1 Oct 2025, no new enrollees 26+; adults 21+ capped at 138% of the poverty line (from 215%). — DHCF. About 27,000 covered when the cut was proposed. — *The 51st*. East of the river, residents 40+ are ~4× as likely to face barriers to care (AARP 2022).",
     "mark": "care",
     "keys": []
    },
    "denver": {
-    "text": "Colorado uninsured 5.9% (2025); Medicaid to 133% FPL; Hospital Discounted Care caps payment plans at 4% of income. From 1 Oct 2026 many lawfully present immigrants lose Medicaid; children and pregnancy stay covered (Cover All Coloradans).,.",
+    "text": "Colorado uninsured 5.9% (2025); Medicaid to 133% of the poverty line; Hospital Discounted Care caps payment plans at 4% of income. From 1 Oct 2026 many lawfully present immigrants lose Medicaid; children and pregnancy stay covered (Cover All Coloradans).,.",
     "mark": "ok",
     "keys": [
      "D-HEALTH",
@@ -542,7 +542,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dc"]={
     "keys": []
    },
    "denver": {
-    "text": "Payday loans capped at 36% APR (Prop 111, 2019); card APR 21.19% (Q3 2026); 30-yr mortgage 7.11%..",
+    "text": "Payday loans capped at 36% a year (Prop 111, 2019); card interest 21.19% (July–Sept 2026); 30-yr mortgage 7.11%..",
     "mark": "ok",
     "keys": [
      "D-CREDIT"
@@ -1055,7 +1055,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dc"]={
      "leaveNote": "Colorado's paid family leave (FAMLI): up to 12 paid weeks, at about 70% of pay at this salary.",
      "health": "Insured through work. Colorado's uninsured rate is 5.9% (2025).",
      "loanRate": 0.2119,
-     "loanNote": "Average credit-card rate, 21.19% a year (Federal Reserve, Q3 2026).",
+     "loanNote": "Average credit-card rate, 21.19% a year (Federal Reserve, July–Sept 2026).",
      "lifeInsNote": "71% of U.S. households earning $150,000+ own life insurance (LIMRA 2024).",
      "lifeInsLikely": true,
      "savings": 8,

@@ -19,7 +19,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-toe"]={
    "items": [
     "**Before the border:** Kumeyaay (Kumiai) land on both sides of today's line.",
     "**1829:** the Mexican government grants Rancho Tía Juana to Santiago Argüello.",
-    "**1848:** the Treaty of Guadalupe Hidalgo ends the U.S.–Mexican War. Mexico cedes roughly half its territory and a new line is drawn just north of the rancho. San Diego is now in another country. ⚠️ The date is certain; check the line's survey details before adding any.",
+    "**1848:** the Treaty of Guadalupe Hidalgo ends the U.S.–Mexican War. Mexico cedes roughly half its territory and a new line is drawn just north of the rancho. San Diego is now in another country.",
     "**1889:** Tijuana's official founding date is **11 July 1889**, the date of the town plan agreed to settle the Argüello heirs' land dispute.",
     "**1920–1933:** U.S. Prohibition sends Americans south for drinking, gambling and horse racing (Agua Caliente; Avenida Revolución).",
     "**1942–1964:** the **Bracero Program**, a U.S.–Mexico agreement for temporary farm and rail workers, sends millions of contracts north. When it ends, many workers are left in border cities without the jobs they came for. ⚠️ Dates certain; check contract counts before using any number.",
@@ -182,7 +182,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-toe"]={
    "title": "A real job that doesn't cover the rent",
    "numbers": [
     {
-     "text": "**43.4%** of Baja California's employed population earned up to one minimum wage (Q2 2026).",
+     "text": "**43.4%** of Baja California's employed population earned up to one minimum wage (Apr–June 2026).",
      "src": "INEGI, ENOE Baja California bulletin, 25 Aug 2026",
      "mark": "ok",
      "note": ""
@@ -478,7 +478,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-toe"]={
    "who": "Mexico's central bank and its consumer-finance agency publish rates so borrowers can compare. Lenders set the prices. Who pays: the person borrowing the smallest amount, often a woman running a stall.",
    "nlb": "Nature: none. Luck: a relative with savings. **People made it:** what can back a loan (a deed, a bank account for your paycheck), which documents a loan needs, and whether rates are capped or only published.",
    "doing": "",
-   "denver": "Colorado caps payday loans at **36% APR** (Proposition 111, 2018, effective 1 Feb 2019); credit cards average **21.19%** (Q3 2026); a 30-year mortgage is **7.11%** (12 Nov 2026). **63%** of U.S. adults could cover a $400 emergency in cash (2025).",
+   "denver": "Colorado caps payday loans at **36% a year** (Proposition 111, 2018, effective 1 Feb 2019); credit cards average **21.19%** (July–Sept 2026); a 30-year mortgage is **7.11%** (12 Nov 2026). **63%** of U.S. adults could cover a $400 emergency in cash (2025).",
    "denverKeys": [
     "D-CREDIT",
     "D-SAVINGS"
@@ -572,7 +572,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-toe"]={
     "keys": []
    },
    "denver": {
-    "text": "Credit-card APR 21.19% (Q3 2026); 30-year mortgage 7.11% (12 Nov 2026); payday loans capped at 36% APR since 2019. — Fed G.19; Freddie Mac; Prop 111.",
+    "text": "Credit-card interest 21.19% (July–Sept 2026); 30-year mortgage 7.11% (12 Nov 2026); payday loans capped at 36% a year since 2019. — Fed G.19; Freddie Mac; Prop 111.",
     "mark": "ok",
     "keys": [
      "D-CREDIT"
@@ -765,7 +765,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-toe"]={
  ],
  "theology": {
   "readings": [
-   "*Optional, newer:* Pope Leo XIV's letter on love for the poor (*Dilexi te*, October 2025) was cited by Mexican bishops at the October 2025 Way of the Cross at the border (*Zeta* ⚠️). Read it before assigning."
+   "*Optional, newer:* Pope Leo XIV's letter on love for the poor (*Dilexi te*, October 2025) was cited by Mexican bishops at the October 2025 Way of the Cross at the border (*Zeta* ⚠️)."
   ],
   "question": "I crossed this border twice in a week without thinking about it. The people I met have organized their whole lives around it: shelters, kitchens, a Mass at the wall. What do they know about this border, and about God, that I have never had to learn?"
  },
@@ -903,11 +903,11 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-toe"]={
      "url": "https://idconline.mx/laboral/2025/12/09/ya-es-oficial-el-monto-de-los-salarios-minimos-del-2026"
     },
     {
-     "t": "INEGI, *ENOE: resultados por ciudad*, Q1 2026 (Tijuana informality 36.6%, unemployment 2.2%)",
+     "t": "INEGI, *ENOE: resultados por ciudad*, Jan–Mar 2026 (Tijuana informality 36.6%, unemployment 2.2%)",
      "url": "https://www.inegi.org.mx/contenidos/programas/enoe/15ymas/doc/resultados_ciudades_enoe_2026_trim1.pdf"
     },
     {
-     "t": "INEGI, ENOE Baja California bulletin, Q2 2026 (25 Aug 2026)",
+     "t": "INEGI, ENOE Baja California bulletin, Apr–June 2026 (25 Aug 2026)",
      "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/enoe/enoe2026_08_BC.pdf"
     },
     {
@@ -1062,7 +1062,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-toe"]={
        0,
        "No contract, no claim: informal work comes with no pay while you look for new work.",
        {
-        "t": "INEGI, ENOE results by city, Q1 2026",
+        "t": "INEGI, ENOE results by city, Jan–Mar 2026",
         "u": "https://www.inegi.org.mx/contenidos/programas/enoe/15ymas/doc/resultados_ciudades_enoe_2026_trim1.pdf",
         "mark": "ok"
        }
@@ -1077,7 +1077,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-toe"]={
      "leaveNote": "Colorado's paid family leave (FAMLI): up to 12 paid weeks, at about 70% of pay at this salary.",
      "health": "Insured through work. Colorado's uninsured rate is 5.9% (2025).",
      "loanRate": 0.2119,
-     "loanNote": "Average credit-card rate, 21.19% a year (Federal Reserve, Q3 2026).",
+     "loanNote": "Average credit-card rate, 21.19% a year (Federal Reserve, July–Sept 2026).",
      "lifeInsNote": "71% of U.S. households earning $150,000+ own life insurance (LIMRA 2024).",
      "lifeInsLikely": true,
      "savings": 8,
@@ -1321,7 +1321,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-toe"]={
        "min": 1000,
        "max": 30000,
        "step": 250,
-       "note": "In Baja California, 31.5% of workers earned up to one minimum wage and 30.4% did not report their pay (Q2 2025). No source gives what a vendor earns; this starts at half the minimum. Set your own and say so.",
+       "note": "In Baja California, 31.5% of workers earned up to one minimum wage and 30.4% did not report their pay (Apr–June 2025). No source gives what a vendor earns; this starts at half the minimum. Set your own and say so.",
        "household": false
       }
      ],
@@ -1688,7 +1688,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-toe"]={
      "max": 30000,
      "step": 250,
      "mark": "care",
-     "text": "In Baja California 31.5% of workers earned up to one minimum wage and 30.4% did not report their pay (Q2 2025). This starts at half the minimum; set your own.",
+     "text": "In Baja California 31.5% of workers earned up to one minimum wage and 30.4% did not report their pay (Apr–June 2025). This starts at half the minimum; set your own.",
      "src": "INEGI ENOE, Baja California",
      "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/enoe/enoe2025_08_BC.pdf"
     },

@@ -86,7 +86,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-doc"]={
      "note": "INEGI's line is per person; a straight ×4 is the newspaper's method."
     },
     {
-     "text": "Baja California, Q2 2025: **31.5%** of employed people earned up to one minimum wage; 32.5% earned more than one and up to two; only 4.8% earned more than two. **30.4% did not report.** Average week: 42.7 hours.",
+     "text": "Baja California, Apr–June 2025: **31.5%** of employed people earned up to one minimum wage; 32.5% earned more than one and up to two; only 4.8% earned more than two. **30.4% did not report.** Average week: 42.7 hours.",
      "src": "INEGI, ENOE boletín BC, 2025 Q2, Cuadro 3",
      "mark": "care",
      "note": "With nearly a third unreported, teach the shape, not the decimals."
@@ -129,19 +129,19 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-doc"]={
    "title": "Work with no safety net — vendors, markets and working for yourself",
    "numbers": [
     {
-     "text": "Tijuana labor informality: **36.6%** (Q1 2026); 37.9% (Q3 2025). The 39-city average is 43.4%.",
+     "text": "Tijuana labor informality: **36.6%** (Jan–Mar 2026); 37.9% (July–Sept 2025). The 39-city average is 43.4%.",
      "src": "INEGI, ENOE *Resultados por ciudad*, 2026 Q1 and 2025 Q3",
      "mark": "ok",
      "note": "**Tijuana is less informal than urban Mexico. Say so.**"
     },
     {
-     "text": "Working in the informal sector itself (unregistered businesses): 19.7% in Tijuana vs 26.6% for the 39 cities (Q1 2026).",
+     "text": "Working in the informal sector itself (unregistered businesses): 19.7% in Tijuana vs 26.6% for the 39 cities (Jan–Mar 2026).",
      "src": "Same",
      "mark": "ok",
      "note": ""
     },
     {
-     "text": "Baja California: **674,982 people** working informally (Q3 2025), the most in the state's history; up 28,983 in a year.",
+     "text": "Baja California: **674,982 people** working informally (July–Sept 2025), the most in the state's history; up 28,983 in a year.",
      "src": "INEGI via *Zeta*, Dec 2025",
      "mark": "ok",
      "note": ""
@@ -159,7 +159,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-doc"]={
      "note": "Fees are allegations."
     },
     {
-     "text": "Tijuana's tasa crítica laboral (unemployed, underemployed, or in critical conditions such as 35+ hours at up to one minimum wage): **33.7%** (Q3 2025) → **43.0%** (Q1 2026).",
+     "text": "Tijuana's tasa crítica laboral (unemployed, underemployed, or in critical conditions such as 35+ hours at up to one minimum wage): **33.7%** (July–Sept 2025) → **43.0%** (Jan–Mar 2026).",
      "src": "INEGI ENOE by city",
      "mark": "care",
      "note": "The jump is large. One possible reason is that each minimum-wage rise moves more people into the bands of up to one or two minimum wages. That is our reading, not INEGI's; teach it as a question."
@@ -644,7 +644,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-doc"]={
    "who": "Banks decide what counts as a guarantee and as proof of income. The city chose to lend at 3% and chose which documents to ask for. Lenders gain from high-rate small loans; the smallest borrowers, often women, pay the most for each peso.",
    "nlb": "Nature: none (a broken stove is luck). Luck: a relative whose pay goes into a bank account, or a *tanda* that pays out in the right month. **People made it:** what can back a loan, the document requirements, the lack of a cap on rates, and how the city program was designed.",
    "doing": "*Tandas*: each member pays in every week and one takes the pot, credit with no interest and no bank. Group loans, where neighbors cover for each other. Building in stages, so the house grows when there's cash (Barrier 3). And, when papers allow, applying for the city's 3% loan and its training course.",
-   "denver": "Colorado capped payday loans at **36% APR** in 2019 (they averaged about 129% in 2016); voters approved the cap with 77.25%. — CPR; Ballotpedia ✅ Credit cards average **21.19%** (Q3 2026); a 30-year mortgage **7.11%** (12 Nov 2026). — Federal Reserve G.19; Freddie Mac ✅ National. 63% of U.S. adults could cover a $400 emergency in cash (2025).",
+   "denver": "Colorado capped payday loans at **36% a year** in 2019 (they averaged about 129% in 2016); voters approved the cap with 77.25%. — CPR; Ballotpedia ✅ Credit cards average **21.19%** (July–Sept 2026); a 30-year mortgage **7.11%** (12 Nov 2026). — Federal Reserve G.19; Freddie Mac ✅ National. 63% of U.S. adults could cover a $400 emergency in cash (2025).",
    "denverKeys": [
     "D-CREDIT",
     "D-SAVINGS"
@@ -752,7 +752,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-doc"]={
     "keys": []
    },
    "denver": {
-    "text": "Card APR 21.19% (Q3 2026); 30-yr mortgage 7.11% (12 Nov 2026); payday loans capped at 36% APR since 2019. — Fed G.19; Freddie Mac; Prop 111. 63% could pay a $400 emergency in cash (2025). — Fed SHED. National.",
+    "text": "Card yearly rate 21.19% (July–Sept 2026); 30-yr mortgage 7.11% (12 Nov 2026); payday loans capped at 36% a year since 2019. — Fed G.19; Freddie Mac; Prop 111. 63% could pay a $400 emergency in cash (2025). — Fed SHED. National.",
     "mark": "ok",
     "keys": [
      "D-CREDIT",
@@ -919,7 +919,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-doc"]={
    "key": "C",
    "title": "The paycheck and the cost of living",
    "question": "Why does a good factory job in Tijuana still need a second income?",
-   "data": "440.87 pesos/day (2026); 4,951.66 pesos/person/month poverty line, 2,590.61 food only (Sept 2026); BC Q2 2025 income bands (31.5% ≤1 MW; 32.5% 1–2); the 40-hour reform schedule.",
+   "data": "440.87 pesos/day (2026); 4,951.66 pesos/person/month poverty line, 2,590.61 food only (Sept 2026); BC Apr–June 2025 income bands (31.5% ≤1 MW; 32.5% 1–2); the 40-hour reform schedule.",
    "notice": "One minimum wage covers about 2.7 people at the poverty line, before rent. The industry's claim (2.7 times the minimum) and the national finding (1 to 2 times) describe very different lives. The 2027 workweek law changes the hours without changing the pay.",
    "yourCall": "If you ran the plant, would you support the 40-hour week? If you were the worker, would you rather have the hours back or the overtime pay?",
    "denverRun": "Denver's minimum wage is $19.29 an hour; typical Denver-area rent is $1,874 a month, almost a third of a renter's income. How many earners does a Denver household at the minimum wage need?"
@@ -1041,7 +1041,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-doc"]={
      "url": "https://zetatijuana.com/2026/06/crece-10-3-poblacion-con-condiciones-criticas-de-ocupacion-en-bc/"
     },
     {
-     "t": "*Zeta*, BC employment Q4 2025 (Mar 2026): https://zetatijuana.com/2026/03/empleo-en-bc-al-alza-informalidad-desocupacion-y-condiciones-criticas/",
+     "t": "*Zeta*, BC employment Oct–Dec 2025 (Mar 2026): https://zetatijuana.com/2026/03/empleo-en-bc-al-alza-informalidad-desocupacion-y-condiciones-criticas/",
      "url": "https://zetatijuana.com/2026/03/empleo-en-bc-al-alza-informalidad-desocupacion-y-condiciones-criticas/"
     }
    ]
@@ -1331,7 +1331,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-doc"]={
        0,
        "No contract, no claim: informal work comes with no pay while you look for new work.",
        {
-        "t": "INEGI, ENOE results by city, Q1 2026",
+        "t": "INEGI, ENOE results by city, Jan–Mar 2026",
         "u": "https://www.inegi.org.mx/contenidos/programas/enoe/15ymas/doc/resultados_ciudades_enoe_2026_trim1.pdf",
         "mark": "ok"
        }
@@ -1346,7 +1346,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-doc"]={
      "leaveNote": "Colorado's paid family leave (FAMLI): up to 12 paid weeks, at about 70% of pay at this salary.",
      "health": "Insured through work. Colorado's uninsured rate is 5.9% (2025).",
      "loanRate": 0.2119,
-     "loanNote": "Average credit-card rate, 21.19% a year (Federal Reserve, Q3 2026).",
+     "loanNote": "Average credit-card rate, 21.19% a year (Federal Reserve, July–Sept 2026).",
      "lifeInsNote": "71% of U.S. households earning $150,000+ own life insurance (LIMRA 2024).",
      "lifeInsLikely": true,
      "savings": 8,
@@ -1623,7 +1623,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-doc"]={
        "min": 1000,
        "max": 30000,
        "step": 250,
-       "note": "In Baja California, 31.5% of workers earned up to one minimum wage and 30.4% did not report their pay (Q2 2025). No source gives what a vendor earns; this starts at half the minimum. Set your own and say so.",
+       "note": "In Baja California, 31.5% of workers earned up to one minimum wage and 30.4% did not report their pay (Apr–June 2025). No source gives what a vendor earns; this starts at half the minimum. Set your own and say so.",
        "household": false
       }
      ],
@@ -1990,7 +1990,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-doc"]={
      "max": 30000,
      "step": 250,
      "mark": "care",
-     "text": "In Baja California 31.5% of workers earned up to one minimum wage and 30.4% did not report their pay (Q2 2025). This starts at half the minimum; set your own.",
+     "text": "In Baja California 31.5% of workers earned up to one minimum wage and 30.4% did not report their pay (Apr–June 2025). This starts at half the minimum; set your own.",
      "src": "INEGI ENOE, Baja California",
      "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/enoe/enoe2025_08_BC.pdf"
     },

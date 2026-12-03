@@ -533,7 +533,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
      "note": "A $30 fee on a two-week $200 loan works out to about **391% a year** *(our arithmetic: 15% × 365 ÷ 14)*."
     },
     {
-     "text": "**Bank credit, for comparison:** credit cards 21.19% APR; 30-year mortgage 7.11% (Nov 2026).",
+     "text": "**Bank credit, for comparison:** credit cards 21.19% a year; 30-year mortgage 7.11% (Nov 2026).",
      "src": "Federal Reserve G.19; Freddie Mac",
      "mark": "ok",
      "note": "National — the same in both states."
@@ -663,7 +663,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
     "keys": []
    },
    "denver": {
-    "text": "Payday capped at **36% APR** since 2019 (Prop 111), down from ~129% average in 2016. Cards 21.19%; 30-yr mortgage 7.11% (national, Nov 2026).",
+    "text": "Payday capped at **36% a year** since 2019 (Prop 111), down from ~129% average in 2016. Cards 21.19%; 30-yr mortgage 7.11% (national, Nov 2026).",
     "mark": "ok",
     "keys": [
      "D-CREDIT"
@@ -1293,12 +1293,12 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
       {
        "label": "A flex loan",
        "monthly": 0.23291666666666666,
-       "note": "Flex loans: up to 279.5% APR on lines to $4,000 (ProPublica)."
+       "note": "Flex loans: up to 279.5% a year on lines to $4,000 (ProPublica)."
       },
       {
        "label": "A credit card, if the credit file allows",
        "monthly": 0.017658333333333335,
-       "note": "Average card rate: 21.19% (Federal Reserve, Q3 2026)."
+       "note": "Average card rate: 21.19% (Federal Reserve, July–Sept 2026)."
       }
      ],
      "lifeInsLikely": false,
@@ -1313,7 +1313,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
      "leaveNote": "Colorado's paid family leave (FAMLI): up to 12 paid weeks, at about 70% of pay at this salary.",
      "health": "Insured through work. Colorado's uninsured rate is 5.9% (2025).",
      "loanRate": 0.2119,
-     "loanNote": "Average credit-card rate, 21.19% a year (Federal Reserve, Q3 2026).",
+     "loanNote": "Average credit-card rate, 21.19% a year (Federal Reserve, July–Sept 2026).",
      "lifeInsNote": "71% of U.S. households earning $150,000+ own life insurance (LIMRA 2024).",
      "lifeInsLikely": true,
      "savings": 8,
