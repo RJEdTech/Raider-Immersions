@@ -62,7 +62,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["denver"]={
  "web": "These barriers land on the same child at once. One pattern: a mother working hourly loses her child-care subsidy in a county enrollment freeze (Barrier 6); a report is made and the finding is neglect (Barrier 3); the child goes to a grandmother whose support was cut (Barrier 5), who arrives at the school office without the paper that lets her sign for him (Barrier 8) and puts his first bed and winter coat on a credit card (Barrier 9); the child's trauma shows up as behavior his school cannot hold, and the wait for a facility-school seat is months (Barrier 2); a residential bed would help, but the nearest is out of state (Barrier 1); the adults who could help him most leave the field because the pay is low (Barrier 4). No one barrier decided his life. Together they set the price.",
  "barriers": [
   {
-   "title": "The bed that isn't there — residential treatment paid below its cost",
+   "title": "The bed that isn't there: live-in treatment paid less than it costs",
    "numbers": [
     {
      "text": "Tennyson (2021): care cost about **$400 per child per day**; reimbursement was **$238**; the residential program lost almost $40,000 per child per year. Colorado was about 100 residential beds short for the most traumatized foster youth, and 43 residential programs for foster youth had closed in 15 years.",
@@ -101,19 +101,19 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["denver"]={
      "note": ""
     }
    ],
-   "plain": "Some children need round-the-clock therapeutic care for a while. Colorado has been losing the places that provide it for fifteen years, mostly because what the state and Medicaid pay does not cover what the care costs. When there is no bed, a child waits — in a hospital, a county office, a hotel room with a caseworker — or is sent out of state.",
+   "plain": "Some children need care and therapy around the clock for a while. For fifteen years Colorado has been losing the places that provide it, mostly because what the state and Medicaid pay doesn't cover what the care costs. When there's no bed, a child waits (in a hospital, a county office, or a hotel room with a caseworker) or gets sent out of state.",
    "chain": [
-    "Residential care was built when orphanages became treatment centers (Tennyson, 1966–78)",
-    "payment rates set by the state and Medicaid lag behind the cost of staff",
-    "programs run at a loss, cut back or close",
-    "the 2018 federal Family First Prevention Services Act limits federal money for group care and caps centers at 16 children",
-    "beds disappear faster than family-based alternatives appear"
+    "Live-in treatment centers grew out of old orphanages (Tennyson changed over between 1966 and 1978)",
+    "the rates the state and Medicaid pay fall behind what staff cost",
+    "programs lose money, cut back or close",
+    "a 2018 federal law (the Family First Prevention Services Act) limits federal money for group homes and caps treatment centers at 16 children",
+    "beds disappear faster than family-based options appear"
    ],
-   "oneDay": "a twelve-year-old who is ready to leave the hospital stays there for weeks, because there is nowhere to discharge him to.",
-   "contested": "Whether fewer residential beds is a failure or a goal. Family First was written to move children out of institutions and into families; survivor-led groups (e.g., the Unsilenced Project's archive of congregate-care facilities, which includes Tennyson) document harm in group care.",
-   "who": "The legislature and the state Medicaid agency (Health Care Policy and Financing) set rates; Congress set the Family First rules. **No one gains from an empty bed.** The state budget saves money in the short run — *a budget that never had to grow.* Children pay in waiting and distance; counties pay in caseworker hours; hospitals absorb children they cannot discharge.",
-   "nlb": "Nature: some children's needs are severe. Luck: whether a bed opens the week you need it. **People made it:** the rate, the cap of 16, how many programs exist, where they are.",
-   "doing": "County caseworkers spend hours a day calling facilities across the country (Denver7, 2021 ✅). Hundreds of child-welfare leaders wrote to the governor in 2023 asking for long-term funding instead of one-time money (CBS ✅). Tennyson kept its school, day treatment and in-home therapy open when residential closed — choosing to serve about 1,000 families at home.",
+   "oneDay": "a twelve-year-old who is ready to leave the hospital stays there for weeks, because there's nowhere to send him.",
+   "contested": "Whether fewer live-in beds is a failure or the goal. The federal law was written to move children out of institutions and into families, and groups led by people who grew up in group care (like the Unsilenced Project, whose list includes Tennyson) document harm done there.",
+   "who": "The legislature and the state's Medicaid agency set the rates; Congress set the federal rules. **No one gains from an empty bed.** The state budget saves money in the short run: *a budget that never had to grow.* Children pay with waiting and distance; counties pay in caseworker hours; hospitals keep children they can't send home.",
+   "nlb": "Nature: some children's needs are severe. Luck: whether a bed opens the week you need it. **People made it:** the rate, the limit of 16, how many programs exist, and where they are.",
+   "doing": "County caseworkers spend hours a day calling treatment centers across the country (Denver7, 2021 ✅). Hundreds of child-welfare leaders wrote to the governor in 2023 asking for steady, long-term funding instead of one-time money (CBS ✅). When Tennyson closed its live-in program, it kept its school, day treatment and in-home therapy open, choosing to serve about 1,000 families at home.",
    "denver": "The shortage does not check income. Tennyson serves Douglas and Arapahoe county families ✅, and in 2021 the sponsor of Colorado's behavioral-health bill, Rep. Dafna Michaelson Jenet, said she had sent her own son out of state for care. ✅ (CBS Colorado, Jun 2021). What differs is the safety net: in the CPR facility-school story, a family's **private insurance** covered a placement ✅ (CPR, 2023); paid leave to travel to an out-of-state program is FAMLI **Coverage differs inside the suburbs too.** The 2025 Colorado Health Access Survey found too few uninsured people in its Douglas County region to report a rate. ✅ (CHI, CHAS 2025 Region 3 profile). Census estimates put the uninsured share at about **3.9% in Douglas, 9.3% in Arapahoe and 9.0% in Denver** (all ages, 2024). ⚠️. Census QuickFacts gives Arapahoe **9.8%** uninsured under age 65. ✅.",
    "denverKeys": [
     "D-LEAVE"
@@ -121,7 +121,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["denver"]={
    "mirrorQ": "If someone in your family needed a bed tonight, who would make the calls — and what would they have that a county caseworker doesn't?"
   },
   {
-   "title": "The school of last resort — facility schools",
+   "title": "The school of last resort: facility schools",
    "numbers": [
     {
      "text": "Colorado facility schools: **80 in 2004 → about 30 in 2023**, serving an estimated 4,000–5,000 children a year. Students on the 1 Dec count fell from **1,266 (2017) to 769 (2022)**, down 40%.",
@@ -148,19 +148,19 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["denver"]={
      "note": ""
     }
    ],
-   "plain": "When a public school cannot meet a child's needs, the child can go to a **facility school** — a small, private, state-approved school inside a treatment program. Colorado calls them placements of last resort. ✅ (CPR). Tennyson is one. They have been closing for twenty years.",
+   "plain": "When a public school can't meet a child's needs, the child can go to a **facility school**: a small, private, state-approved school inside a treatment program. Colorado calls them the placement of last resort ✅ (CPR). Tennyson runs one. They have been closing for twenty years.",
    "chain": [
-    "A child's trauma shows up as behavior a regular classroom cannot hold",
-    "suspension, expulsion, or a district referral",
-    "facility schools are paid a daily rate per enrolled child, while teachers' salaries are fixed",
-    "enrollment rises and falls, the budget swings, staff are hard to keep",
-    "schools close; waitlists lengthen"
+    "A child's trauma shows up as behavior a regular classroom can't handle",
+    "suspension, expulsion, or a referral from the district",
+    "facility schools get paid a set amount per child per day, but teachers' salaries don't change",
+    "when enrollment rises and falls, the budget swings, and it's hard to keep staff",
+    "schools close, and waiting lists get longer"
    ],
    "oneDay": "a child who has been expelled waits months at home for a seat in a school built for children like him.",
    "contested": "Whether fewer placements means districts are serving more children well in their own buildings, or children are going without.",
-   "who": "The legislature set the per-day rate and let it sit for eight years. No one gains — a budget that never had to grow. Children and families pay in waiting; districts pay tuition; facility schools fundraise (one administrator reported raising $1 million a year — CPR ✅).",
-   "nlb": "Nature: trauma's effects on a child's brain and behavior are real. Luck: which district you live in, and whether a seat is open. **People made it:** the daily rate, the approval rules, the number of schools.",
-   "doing": "Facility-school teachers hold behavior that would get a student removed elsewhere (CPR on Tennyson ✅); the goal is to send children back to their home schools, and some go. A 2021 work group of educators and providers wrote what became SB 23-219.",
+   "who": "The legislature set the daily rate and didn't raise it for eight years. No one gains; it's a budget that never had to grow. Children and families pay with waiting; districts pay tuition; facility schools raise money (one director said they raised $1 million a year; CPR ✅).",
+   "nlb": "Nature: trauma really does affect a child's brain and behavior. Luck: which district you live in, and whether a seat is open. **People made it:** the daily rate, the approval rules, and how many schools there are.",
+   "doing": "Facility-school teachers work with behavior that would get a student removed anywhere else (CPR on Tennyson ✅). The goal is to send children back to their home schools, and some do go back. In 2021 a group of teachers and providers wrote the plan that became a 2023 state law (SB 23-219).",
    "denver": "Districts pay the tuition, so a facility-school seat is also a line in a suburban district's budget. **School funding, what was found. Denver Public Schools spent **$18,235 per pupil** in 2023–24 ($12,096 at the school level plus $6,139 in the school's share of central spending), against a state average of **$15,805**. ✅ (CDE Financial Transparency, Denver County 1). Colorado's average formula funding (Total Program) was **$11,876 per pupil** in 2025–26. ✅ (Legislative Council, *School Finance in Colorado*, 2026). Pull them from the same CDE page, one district at a time.",
    "denverKeys": [],
    "mirrorQ": "When a student at your school can't be held by a regular classroom, where do they go — and who pays?"
@@ -211,19 +211,19 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["denver"]={
      "note": ""
     }
    ],
-   "plain": "Most child-maltreatment findings in Colorado are **neglect**, not abuse. Neglect means a child's basic needs were not met — and a family with no money, no car, no child care and no stable housing can fail to meet them while trying very hard.",
+   "plain": "Most cases where Colorado finds that a child was mistreated are **neglect**, not abuse. Neglect means a child's basic needs weren't met. A family with no money, no car, no childcare and no stable home can fail to meet those needs while trying very hard.",
    "chain": [
-    "Low wages, high rent and gaps in child care (Barrier 6)",
-    "a parent leaves a child alone to keep a shift, or cannot keep the heat on, or loses an apartment",
-    "a report is made; a caseworker assesses",
-    "the finding is neglect, often alongside parental substance use",
-    "a child may be removed; to reunify, the parent must show stable housing in a market where cheap rentals have vanished"
+    "Low pay, high rent and gaps in childcare (Barrier 6)",
+    "a parent leaves a child alone to keep a shift, can't keep the heat on, or loses an apartment",
+    "someone makes a report, and a caseworker checks",
+    "the finding is neglect, often along with a parent's drug or alcohol use",
+    "a child may be removed; to get the child back, the parent has to show a stable home, in a market where cheap rentals have disappeared"
    ],
    "oneDay": "a mother who has done everything the court asked waits for her children because she cannot find an apartment she can afford.",
-   "contested": "How much of neglect is poverty. Parents' attorneys and some researchers argue a great deal; state officials stress that removals involve safety concerns beyond poverty. The data cannot settle it because poverty is not a removal reason. It is not accurate to say children are taken for being poor.",
-   "who": "State statute defines neglect; counties assess. No one gains from a removal. But a housing market that rewards scarcity, and a system that pays for foster care more readily than for rent, decide which help is easier to get. Parents and children pay; so do foster families.",
-   "nlb": "Nature: illness, addiction's grip. Luck: a landlord who waits a month. **People made it:** the definition of neglect, what help is offered before a report, rent.",
-   "doing": "Colorado created an Office of Respondent Parents' Counsel so parents have lawyers who know this system ✅ (its 2023 report is the source above). Tennyson's in-home therapy works with the whole family, 2–30 hours a week, in Spanish where needed ✅ — help brought to the house instead of a child taken from it. Grandparents and relatives take children in (Barrier 5).",
+   "contested": "How much of neglect is really poverty. Parents' lawyers and some researchers say a lot; state officials stress that removals involve safety concerns beyond poverty. The data can't settle it, because poverty isn't listed as a reason for removal. It isn't accurate to say children are taken *for being poor*.",
+   "who": "State law defines neglect; counties check reports. No one gains from removing a child. But a housing market that rewards scarcity, and a system that pays for foster care more easily than for rent, decide which help is easier to get. Parents and children pay, and so do foster families.",
+   "nlb": "Nature: illness, and the grip of addiction. Luck: a landlord who's willing to wait a month. **People made it:** how neglect is defined, what help is offered before a report, and rent.",
+   "doing": "Colorado created an office that gives parents lawyers who know this system ✅ (its 2023 report is the source above). Tennyson's in-home therapy works with the whole family, 2–30 hours a week, in Spanish when needed ✅: help brought to the house instead of a child taken from it. Grandparents and other relatives take children in (Barrier 5).",
    "denver": "The same night looks different with a safety net. *Sources:* income and all-ages poverty — Data USA from Census ACS. Cross-checks: Census QuickFacts, Arapahoe median **$97,215** (2019–23, in 2023 dollars) ✅; Census Reporter, Douglas **$151,659** (ACS 2024 one-year) ✅. Child poverty — Census Small Area Income and Poverty Estimates (SAIPE) 2024, via FRED (St. Louis Fed). ✅ **Read the row, then the child:** in Douglas County about 1 child in 28 lives below the poverty line; in Arapahoe about 1 in 10, close to the state rate. *(Our arithmetic.)* Some of Tennyson's children come from both counties ✅.",
    "denverKeys": [
     "D-LEAVE"
@@ -231,7 +231,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["denver"]={
    "mirrorQ": "Think of a hard week in your house — a sick parent, a car that died. What kept anyone from calling it neglect?"
   },
   {
-   "title": "Who does the caring — care work paid like coffee-shop work",
+   "title": "Who does the caring: care work paid like coffee-shop work",
    "numbers": [
     {
      "text": "Tennyson, 2026: typical staff pay about **$25/hour**; to fill shifts it offered $40 weekdays and $50 weekends; leadership reportedly said more than half of staff had been injured.",
@@ -266,23 +266,23 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["denver"]={
    ],
    "plain": "The adults who hold children through their hardest days — youth counselors, aides, therapists — are paid about what retail work pays, are often injured, and leave. Every departure is one more lost adult for a child who has already lost many.",
    "chain": [
-    "Care paid by public rates (Barrier 1)",
-    "wages near retail and food service",
-    "hard, sometimes dangerous shifts",
-    "turnover and vacancies",
-    "programs shrink or close for lack of staff, not lack of space"
+    "Care is paid for by government rates (Barrier 1)",
+    "so the pay is close to what retail and fast food pay",
+    "the shifts are hard and sometimes dangerous",
+    "people quit, and jobs go unfilled",
+    "programs shrink or close because they can't find staff, not because they lack space"
    ],
    "oneDay": "a child who had begun to trust one counselor arrives to find a new face — again.",
-   "contested": "Whether low staffing caused the safety problems at Colorado centers. Tennyson says it met or exceeded state ratios; former staff said it was understaffed; the 2025 state inspection found no ratio violations. ✅ (*Colorado Sun*). Hold all three.",
-   "who": "Rates set in the state budget decide wages. No one gains; the state saves in the short run. Workers pay in injuries and burnout; children pay in turnover.",
-   "nlb": "Nature: caring for traumatized children is hard. Luck: which adult is on shift. **People made it:** the wage, the rate behind it, training, ratios.",
+   "contested": "Whether low staffing caused the safety problems at Colorado centers. Tennyson says it met or beat state staffing rules; former staff said it was understaffed; the 2025 state inspection found no staffing violations ✅ (*Colorado Sun*). Hold all three.",
+   "who": "The rates in the state budget decide the pay. No one gains; the state saves money in the short run. Workers pay with injuries and burnout; children pay when the adults they trust keep leaving.",
+   "nlb": "Nature: caring for children who have been through trauma is hard. Luck: which adult is working that shift. **People made it:** the pay, the rate behind it, training, and how many staff there are for each child.",
    "doing": "Staff stay anyway; some former staff have tried to organize. The 2024 legislature put $26 million toward provider pay and training. ✅",
    "denver": "",
    "denverKeys": [],
    "mirrorQ": "Name an adult who cared for you when you were small. What were they paid, and did your family know?"
   },
   {
-   "title": "The family that steps in — kinship and adoption support",
+   "title": "The family that steps in: relatives and adoption support",
    "numbers": [
     {
      "text": "Colorado children in relative foster homes, 2023: **1,160 (27%)**; non-relative foster homes 2,064 (48.1%); group homes or institutions 471 (11%).",
@@ -315,18 +315,18 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["denver"]={
      "note": "Note: broken adoptions is one of the traumas Tennyson treats (CBS, 2024)."
     }
    ],
-   "plain": "When children cannot live with their parents, the best outcome is usually a relative or someone they know. Colorado made it easier to support those families in 2024, then cut the funding in the 2025–26 budget crisis. Adoptive families get help too — now capped.",
+   "plain": "When children can't live with their parents, the best outcome is usually a relative or someone they already know (called *kinship care*). In 2024 Colorado made it easier to support those families, then cut the money in the 2025–26 budget crisis. Adoptive families get help too, now with a cap.",
    "chain": [
-    "A child is removed (Barrier 3)",
-    "a grandmother, aunt or neighbor takes the child, often overnight",
-    "full foster certification takes training and time she doesn't have",
-    "a 2024 law let non-certified kin receive support without full training; kinship placements rose quickly",
-    "the 2025–26 budget eliminated that funding and capped adoption assistance"
+    "A child is removed from home (Barrier 3)",
+    "a grandmother, aunt or neighbor takes the child, often that same night",
+    "becoming a fully licensed foster parent takes training and time she doesn't have",
+    "a 2024 law let relatives without a license get support anyway, and the number of children placed with relatives rose fast",
+    "the 2025–26 budget cut that money and capped support for adoptive families"
    ],
    "oneDay": "a grandmother on a fixed income feeds two more children with no check.",
    "contested": "Whether the cuts will reduce kinship placements; the state says it is too early to tell. ✅",
-   "who": "The legislature and governor, in a budget shortfall, in writing. The state saves $5.5M. Relatives and children pay; some children who could have gone to kin go to strangers or wait.",
-   "nlb": "Nature: none. Luck: whether you have a relative who can say yes. **People made it:** the certification rules and whether support follows the child.",
+   "who": "The legislature and the governor, during a budget shortfall, in writing. The state saves $5.5 million. Relatives and children pay; some children who could have gone to family go to strangers or wait.",
+   "nlb": "Nature: none. Luck: whether you have a relative who can say yes. **People made it:** the licensing rules, and whether support follows the child.",
    "doing": "Grandparents raise grandchildren without being asked twice. Host homes take in children. Denver holds an annual Adoption Day. ✅",
    "denver": "When something happens to a parent in an RJ family, the safety net is often a relative with room — and life insurance: 71% of households earning $150k+ have it, vs 31% under $50k (2024). — LIMRA/Life Happens, national. ✅ ⚠️ National.",
    "denverKeys": [
@@ -344,18 +344,18 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["denver"]={
      "note": ""
     }
    ],
-   "plain": "A parent working hourly needs child care to keep the job; child care costs more than many such jobs pay. Colorado's subsidy (CCCAP) helps — when a county has funding. In 2025 many counties froze enrollment.",
+   "plain": "A parent who works an hourly job needs childcare to keep the job, and childcare costs more than many of those jobs pay. Colorado's childcare assistance program (CCCAP) helps, when a county has the money. In 2025 many counties stopped taking new families.",
    "chain": [
-    "Child care priced near rent",
-    "subsidy funded by federal block grant plus state and county",
-    "rule and funding changes, 2024–25",
-    "counties freeze new enrollment and start waitlists",
-    "providers serving low-income families lose revenue and close classrooms"
+    "Childcare costs almost as much as rent",
+    "assistance is paid for by federal grants plus state and county money",
+    "rules and funding changed in 2024–25",
+    "counties stop signing up new families and start waiting lists",
+    "childcare centers that serve families with low incomes lose money and close classrooms"
    ],
-   "oneDay": "a parent chooses between leaving a child with someone unsafe and losing a job — the choice that can become a neglect report (Barrier 3).",
-   "contested": "How much the freeze stems from federal rule changes vs state funding. KUNC attributes it to Biden-era federal changes.",
-   "who": "Federal and state rules; county budgets. No one gains. Low-income parents and providers pay.",
-   "nlb": "Nature: babies need care. Luck: which county you live in. **People made it:** subsidy funding, county by county.",
+   "oneDay": "a parent has to choose between leaving a child with someone unsafe and losing a job, the choice that can turn into a neglect report (Barrier 3).",
+   "contested": "How much of the freeze comes from federal rule changes and how much from state funding. KUNC says it came from federal changes made under President Biden.",
+   "who": "Federal and state rules, and county budgets. No one gains. Parents with low incomes and childcare providers pay.",
+   "nlb": "Nature: babies need care. Luck: which county you live in. **People made it:** childcare assistance funding, county by county.",
    "doing": "Grandparents, neighbors and older siblings fill gaps; nonprofit centers such as Mile High Early Learning absorb losses until they can't.",
    "denver": "Colorado FAMLI gives up to 12 weeks of paid leave for a new child",
    "denverKeys": [
@@ -364,7 +364,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["denver"]={
    "mirrorQ": "Who watched you when you were too young to be alone, and who paid for it?"
   },
   {
-   "title": "Between two systems — disability and behavioral health",
+   "title": "Caught between two systems: disability and mental health",
    "numbers": [
     {
      "text": "Aug 2023: 14 Colorado children with complex behavioral needs sent out of state; 25 more waiting, 4 with intellectual/developmental disabilities; the state could not say how many of the 14 had them.",
@@ -379,17 +379,17 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["denver"]={
      "note": ""
     }
    ],
-   "plain": "A child with both a developmental disability and serious behavioral needs falls between two funding systems, each built for one need. Few places in Colorado take such children. Families wait months or years.",
+   "plain": "A child who has both a developmental disability and serious behavior or mental-health needs falls between two systems, each paid for and built for one need. Few places in Colorado take these children. Families wait months or years.",
    "chain": [
-    "Disability services and behavioral-health services funded and licensed separately",
-    "few programs licensed and staffed for both",
-    "children with both needs are turned away from each"
+    "Disability services and mental-health services are paid for and licensed separately",
+    "few programs are licensed and staffed for both",
+    "so children with both needs get turned away from each"
    ],
    "oneDay": "a family waits nearly a year for a bed while a teenager's needs escalate at home.",
-   "contested": "How Colorado's Behavioral Health Administration (created 2022) has changed this.",
-   "who": "Two agencies, two funding streams, each written for one need. Nobody gains from the gap. Families pay.",
-   "nlb": "Nature: the condition. Luck: little. **People made it:** separate systems. *Nature gives the condition; structure decides what it costs.*",
-   "doing": "Parents become experts in two bureaucracies; programs like TREE build toward work.",
+   "contested": "How Colorado's Behavioral Health Administration (created in 2022) has changed this.",
+   "who": "Two agencies, two streams of money, each written for one need. Nobody gains from the gap. Families pay.",
+   "nlb": "Nature: the condition. Luck: little. **People made it:** two separate systems. *Nature gives the condition; people decide what it costs a family.*",
+   "doing": "Parents become experts in two sets of rules; programs like TREE build toward jobs for young people.",
    "denver": "Test the mechanism: do services follow the need or the paperwork?",
    "denverKeys": [],
    "mirrorQ": "What does a diagnosis cost in time and money where you live, and who can skip the line?"
@@ -434,17 +434,16 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["denver"]={
      "note": ""
     }
    ],
-   "plain": "A parent signs for a child by default: school enrollment, a therapy consent, a Medicaid application, a copy of a birth certificate. Anyone else — a grandmother, an aunt, a foster family — needs paper that says they may: a county placement, a court order, a guardianship, or a power of attorney signed by the parent. Without it, help waits. Every time a child moves, the papers have to catch up.",
+   "plain": "A parent can sign for a child automatically: school enrollment, permission for therapy, a Medicaid application, a copy of a birth certificate. Anyone else (a grandmother, an aunt, a foster family) needs a paper saying they're allowed to: a county placement, a court order, a guardianship, or a power of attorney signed by the parent. Without it, help waits. Every time a child moves, the papers have to catch up.",
    "chain": [
-    "A child cannot stay with a parent (Barrier 3)",
-    "if the county has custody, the county holds legal authority and the child is covered by Medicaid as a child in foster care ⚠️",
-    "if a relative takes the child without a county case, she has no paper unless the parent signs a power of attorney or a court grants guardianship or allocation of parental responsibilities (Colorado's term for custody) ⚠️",
-    "the birth certificate, immunization record, school file and Medicaid number stay with the parent or the last placement",
-    "each move restarts the paperwork"
+    "A child can't stay with a parent (Barrier 3)",
+    "if the county has custody, the county has legal authority, and the child is covered by Medicaid as a child in foster care ⚠️",
+    "if a relative takes the child without a county case, she has no paper unless the parent signs a power of attorney or a court gives her guardianship or custody (Colorado calls it *allocation of parental responsibilities*) ⚠️",
+    "the birth certificate, shot records and school file have to follow the child, one office at a time"
    ],
    "oneDay": "a grandmother brings a child to his first therapy appointment and cannot sign the consent form, so the appointment waits.",
    "contested": "",
-   "who": "The legislature and courts decide who holds parental authority; Medicaid and school rules decide which paper counts. The strictness has a reason: it protects parents from losing a child without due process. No one gains from the delay. Relatives pay in court time, fees and missed work; children pay in waiting for school and care.",
+   "who": "The legislature and the courts decide who has a parent's legal authority; Medicaid and school rules decide which paper counts. The strict rules have a reason: they protect parents from losing a child without a fair process. No one gains from the delay. Relatives pay in court time, fees and missed work; children pay by waiting for school and care.",
    "nlb": "Nature: none. Luck: whether the parent can be reached to sign. **People made it:** which papers count, what they cost, how long a court takes, and whether records follow a child automatically.",
    "doing": "Relatives learn court procedure on the fly and keep folders of every document.",
    "denver": "In an RJ family, a parent signs the school forms, the medical forms, the immersion permission slip; the paper is easy because the parent is there and no one disputes it. When parents travel, many families leave a signed medical authorization for whoever is watching the children. ⚠️ (Practice, not data.)",
@@ -479,20 +478,20 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["denver"]={
      "note": "(Barrier 5.)"
     }
    ],
-   "plain": "A relative who takes in a child often gets the call that day. The child may arrive with one bag or nothing. A bed, clothes, a coat, a car seat, school supplies, sometimes a bigger apartment: all needed at once. Certified foster families receive a daily rate; Colorado eliminated support for non-certified relatives in the 2025–26 budget. A family with savings pays from savings. A family on the edge borrows.",
+   "plain": "A relative who takes in a child often gets the call that same day. The child may arrive with one bag, or nothing. A bed, clothes, a coat, a car seat, school supplies, sometimes a bigger apartment: all needed at once. Licensed foster families get a daily payment; Colorado cut support for unlicensed relatives in the 2025–26 budget. A family with savings pays from savings. A family on the edge borrows.",
    "chain": [
-    "A removal, often at night (Barrier 3)",
+    "A child is removed, often at night (Barrier 3)",
     "a relative says yes (Barrier 5)",
-    "support follows certification, which takes training and time",
-    "non-certified kinship funding was cut",
-    "the relative pays up front",
-    "cash, family, church, a credit card, or a small loan",
-    "Colorado capped payday loans at 36% a year in 2019; credit cards are not under that cap"
+    "support goes to licensed foster families, and getting licensed takes training and time",
+    "money for unlicensed relatives was cut",
+    "so the relative pays up front",
+    "with cash, family, church, a credit card, or a small loan",
+    "Colorado capped payday loans at 36% a year in 2019, but credit cards aren't under that cap"
    ],
    "oneDay": "a grandmother puts $600 for a bed and clothes on a card charging about 22% a year — about $134 in interest over a year if she can't pay it down *(our arithmetic: 600 × 22.36%)*.",
    "contested": "",
-   "who": "Voters capped payday loans; the legislature cut kinship support to close a budget gap; card issuers price by credit score. The state saves $5.5M; lenders earn the interest. Relatives pay, and the people with the lowest scores pay the most.",
-   "nlb": "Nature: none. Luck: whether the call comes the week after payday. **People made it:** support tied to certification rather than to the child; the rate cap and what it leaves out; credit scoring.",
+   "who": "Voters capped payday loans; the legislature cut support for relatives to close a budget gap; credit card companies set rates by credit score. The state saves $5.5 million; lenders earn the interest. Relatives pay, and people with the lowest credit scores pay the most.",
+   "nlb": "Nature: none. Luck: whether the call comes the week after payday. **People made it:** support tied to a license instead of to the child; the cap on interest and what it leaves out; credit scores.",
    "doing": "Relatives, neighbors and parishes collect beds, clothes and car seats; some Denver nonprofits pass on children's gear. Colorado voters chose the 36% cap by more than three to one ✅.",
    "denver": "A salaried family taking in a relative's child pays from savings or a card it pays off each month, or borrows against a house at mortgage-like rates (30-year fixed 7.11%, Nov 2026 ✅ national ). The same $600 costs it almost nothing.",
    "denverKeys": [
@@ -678,28 +677,28 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["denver"]={
  "cushionNotice": "Stack the rows. A Denver parent raising a child with intensive needs meets a job loss, a lapse in Medicaid or a closed child-care center with almost no safety net — and each of those can turn into a child-welfare case (Barrier 3). A Douglas County parent meets the same child's crisis with a salary, private insurance, paid leave, a second car, a relative with room. **The child's need can be the same. The cost is not.** And the suburbs are not one place: Arapahoe's child poverty (10.4%) is close to the state's, and its uninsured rate is about Denver's, while Douglas's are less than half of Arapahoe's. Some RJ families live on the thin side of that line.",
  "fences": [
   {
-   "h": "Insulation",
-   "text": "Private insurance, paid leave, a parent who can leave work for a meeting, a lawyer if one is needed — these safety nets decide whether a family's crisis becomes a case file. Inside them, another family's case looks like a choice."
+   "h": "Insulation: protected without noticing",
+   "text": "Private insurance, paid leave, a parent who can leave work for a meeting, a lawyer if one is needed: these safety nets decide whether a family's crisis turns into a case file. When you live inside them, another family's case can look like their choice."
   },
   {
-   "h": "Physical — *I drive past this every day.*",
-   "text": "I-25, C-470 and E-470 carry suburban families to downtown games, concerts and the airport without crossing a neighborhood. Tennyson sits on a trendy street of shops and restaurants that looks like home; nothing marks it. **The fence here is not distance. It is that a child's crisis is invisible from the street — in Berkeley and in Highlands Ranch.** Tennyson serves children from Douglas and Arapahoe too. ✅"
+   "h": "Physical: I drive past this every day",
+   "text": "Highways (I-25, C-470 and E-470) carry suburban families to downtown games, concerts and the airport without passing through a neighborhood. Tennyson sits on a trendy street of shops and restaurants that looks like home, and nothing marks it. **The fence here isn't distance. It's that a child's crisis is invisible from the street, in Berkeley and in Highlands Ranch.** Tennyson serves children from Douglas and Arapahoe counties too ✅."
   },
   {
-   "h": "Cognitive",
-   "text": "Bad kids. Behavior is a child's way of saying what happened. We also arrive thinking foster care means abuse; most findings are neglect, and nearly all involve poverty (Barrier 3). We assume the system has a place for every child; it doesn't (Barrier 1). **Babying or excusing children**, then learning from staff that holding a child to high standards is a form of respect."
+   "h": "What we don’t know",
+   "text": "*Bad kids.* But behavior is a child's way of saying what happened. We also think foster care means abuse; most findings are neglect, and nearly all of them involve poverty (Barrier 3). We assume the system has a place for every child; it doesn't (Barrier 1). And we may **baby or make excuses for children**, then learn from staff that holding a child to high standards is a way of respecting them."
   },
   {
    "h": "Affective",
    "text": "Fear beforehand (you may expect the week to be awful). Then helplessness after one week — the wish to have made a difference. Many of these children have already lost seven or eight placements' worth of adults (Barrier 4); a week-long visitor who leaves is one more goodbye. The honest goal is the one a leader gave the group: show up, be steady, and let a child have a good week with adults who are kind. Keep three things apart: what you saw, what staff told you, and what you concluded. **Shyness and waiting to be approached** — the assumption that a child who wants to be seen will come to you; many of these children have learned not to. **Turning inward:** answering a question about the people at the site with your own stress or loneliness. That is honest, and it can also crowd the children out. **Guilt about privilege** — feeling conspicuous in clean clothes — which is about us, not them. **Comparison to home** (our own childhood, our own parents at pickup), useful when it opens a question, a fence when it closes one."
   },
   {
-   "h": "Convenience",
-   "text": "For juniors, a Denver site can be chosen because it is close to home, or treated as hours to finish; students say so honestly. The fence is not laziness; it is that service near home can feel like a break from life rather than a look at it."
+   "h": "Close to home",
+   "text": "For juniors, a Denver site can be picked because it's close, or treated as service hours to get done; students say so honestly. The fence isn't laziness. It's that service near home can feel like a break from life instead of a closer look at it."
   },
   {
-   "h": "Theological",
-   "text": "We're so blessed — reading our family's stability as God's favor and a child's trauma as its absence. Everything happens for a reason — a sentence that, said to a child in care, explains away what adults did. Saving children — Tennyson does not need rescuers; it needs adults who stay."
+   "h": "What we believe",
+   "text": "*We're so blessed* can turn our family's stability into a sign of God's favor, and a child's trauma into a sign of its absence. *Everything happens for a reason*, said to a child in care, explains away what adults did. And *saving children*: Tennyson doesn't need rescuers. It needs adults who stay."
   }
  ],
  "voices": [
@@ -744,13 +743,13 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["denver"]={
    ]
   },
   {
-   "h": "Framings that would be disrespectful or turn the trip into poverty tourism",
+   "h": "Ways of talking that disrespect people or turn the trip into poverty tourism",
    "items": [
-    "Children as damaged, dangerous or pitiable.",
-    "*We came to give these kids hope* as the headline. The children and staff are the ones doing the work.",
-    "Social-media posts about the kids I met. No identifying details, ever.",
-    "The structure decides everything — it erases the children, parents and staff working on the door.",
-    "*Some kids make it out, so…* — forgets the price."
+    "Seeing children as damaged, dangerous or pitiful.",
+    "Making *we came to give these kids hope* the headline. The children and staff are the ones doing the work.",
+    "Posting on social media about *the kids I met*. No identifying details, ever.",
+    "Saying the system decides everything. That erases the children, parents and staff working to change it.",
+    "Saying *some kids make it out, so…*, which forgets what it cost them."
    ]
   }
  ],
@@ -759,16 +758,16 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["denver"]={
    "key": "A",
    "title": "Find a bed",
    "question": "A county caseworker has a 12-year-old ready to leave the hospital. Where can he go?",
-   "changes": "the daily rate the state pays ($238 in 2021 → raise it); what care actually costs (~$400/day); staff wage ($25/hr → $40); the 16-bed cap; number of programs open; how far out of state you'll send him.",
+   "changes": "The daily rate the state pays ($238 in 2021; try raising it); what care really costs (about $400 a day); staff pay ($25 an hour; try $40); the limit of 16 beds per center; how many programs are open; how far out of state you're willing to send him.",
    "data": "$400 vs $238 (Tennyson, 2021); 68 out-of-state, 41 hospital waits, 7 in offices/hotels (CDHS, 2023); 2% rate cut (2026); $26M for 30+ beds (2024).",
-   "notice": "raising the wage opens more beds than building rooms; every option has a cost someone pays; no bed is a budget line.",
+   "notice": "Raising staff pay opens more beds than building rooms does. Every option has a cost someone pays. And *no bed* is a line in a budget.",
    "yourCall": "Family First moved money away from group care for good reasons. What would you fund instead — and who waits while it's built?"
   },
   {
    "key": "B",
    "title": "One bad week",
    "question": "The same thing happens to three households. Why does it cost them so differently?",
-   "changes": "paid leave yes/no and whether the job is old enough for FAMLI protection (180 days); health coverage (Medicaid / private / none); savings; English; a relative nearby; whether a missed day becomes a report.",
+   "changes": "Paid leave or not, and whether the parent has had the job long enough for their job to be protected during leave (180 days); health coverage (Medicaid, private, or none); savings; whether the parent speaks English; a relative nearby; whether a missed day turns into a report.",
    "notice": "the event is luck; the price is mostly built. Count each household's safety nets and who built each one. Notice which shock turns into a child-welfare file in which house.",
    "yourCall": "Which of your family's safety nets did you earn, and which were built around you?"
   },
@@ -776,18 +775,18 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["denver"]={
    "key": "C",
    "title": "Neglect, or a hard month?",
    "question": "Same night, two houses: a 9-year-old is home alone until 9 p.m. because a parent's shift ran late. Who calls, and what happens next?",
-   "changes": "neighborhood; whether a neighbor can help; car or bus; parent's job (hourly / salaried); child-care subsidy (frozen / not); whether the school has noticed anything before.",
+   "changes": "The neighborhood; whether a neighbor can help; car or bus; the parent's job (hourly or salaried); childcare assistance (frozen or not); whether the school has noticed anything before.",
    "data": "81.1% neglect (2024); 90% poverty (ORPC 2023); housing a factor in 13% of placements; officials' very rare statement; 24-hour mandatory reporting.",
-   "notice": "the definition is the same in both houses; the safety net decides whether anyone sees it.",
+   "notice": "The definition is the same in both houses. The safety net decides whether anyone notices.",
    "yourCall": "What help, given before the call, would make the call unnecessary — and whose job is that?"
   },
   {
    "key": "D",
    "title": "Run a facility school",
    "question": "You run a school for 50 children no other school can hold. Can you make payroll?",
-   "changes": "enrollment (it swings week to week); the state rate ($55.05/day); district tuition ($75–$348); staff count and wages; fundraising.",
+   "changes": "Enrollment (it changes week to week); the state's daily rate ($55.05); what districts pay ($75–$348 a day); how many staff and what they're paid; fundraising.",
    "data": "CPR 2023: 80 → ~30 schools; 1,266 → 769 students; $55.05 unchanged for eight years; 2–6 month waitlists; SB 23-219 baseline funding.",
-   "notice": "a per-day rate with fixed salaries makes a school fragile in exactly the way its students are.",
+   "notice": "Paying per child per day, while salaries stay the same, makes the school unstable in exactly the way its students are.",
    "yourCall": "If you were a legislator, would you pay per child per day, or per seat whether filled or not? Why does it matter?"
   },
   {
