@@ -58,7 +58,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["quito"]={
  "web": "These barriers land on one household at once. Take a pattern, not a person. A mother in north Quito sews piecework at home because the formal job she trained for starts at 7 a.m. and the child-development center takes only children aged 1–3. No contract means no IESS, and no IESS means no paid sick days and no pension. The house has two finished rooms and a third wall waiting for the next minga. In October 2024 her machine sat idle up to 14 hours a day. The corner shop where she buys thread pays someone every week. Her brother left for the US in 2023. No one barrier decided her life. Together they set the price.",
  "barriers": [
   {
-   "title": "Work with no floor: informal work",
+   "title": "Work with no safety net: informal work",
    "numbers": [
     {
      "text": "National informal-sector rate: **52.8%** of employed people (May 2026), down from 55.8% in April 2026. Informal means working in a unit with no RUC.",
@@ -113,7 +113,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["quito"]={
    "oneDay": "a father who sells in a market gets sick for a week; he earns nothing, has no sick pay, and the rent is still due.",
    "contested": "Whether informality is a trap or a choice. For a mother with small children it is often both: flexible hours, no protection. Quito's informality rate is 25% (city report) or 27.1% (*El Comercio*, 2025), depending on the source. Use the city's own report.",
    "who": "The tax and social-security rules were written around a salaried employee with a boss who files the paperwork. Buyers of informal goods and labor gain lower prices. The state gains nothing it can count: fewer contributors make the IESS weaker, so it does not lose from this, but it does not gain either. Workers and their children carry the risk.",
-   "nlb": "Nature: none. Luck: a relative with a formal job and an IESS card. **Built:** the RUC line, the contribution cost, labor inspection, and who the minimum wage reaches.",
+   "nlb": "Nature: none. Luck: a relative with a formal job and an IESS card. **People made it:** ** the RUC line, the contribution cost, labor inspection, and who the minimum wage reaches.",
    "doing": "The Center's own workshops (carpentry, sewing, metal mechanics) employ former students and mothers inside a formal structure. ✅ (2020 file). It teaches savings and enterprise, and community members run storefront businesses on its block. Families pool income across several earners and trades.",
    "denver": "Denver's minimum wage is $19.29/hr (2026) and protects workers regardless of immigration status. — Denver Labor. ✅ Even so, 62% of 411 surveyed Denver-area day laborers had experienced wage theft, and fewer than 40% asked for help. — Galemba, University of Denver, 2016–17. ⚠️ Not recent. Denver Labor recovered a record $2.31 million for about 7,200 workers in its 2025 reporting year. — Denver Auditor via Denver7. ✅ Off-the-books work also misses FAMLI, unemployment insurance and Social Security credits.",
    "denverKeys": [
@@ -173,7 +173,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["quito"]={
    "oneDay": "a mother who trained in cosmetology or sewing turns down a formal shift because no one can collect her four-year-old.",
    "contested": "",
    "who": "Employers decide what a diploma is worth, and the diploma is a cheap way to sort applicants. The state decided what age range public childcare covers. Nobody gains from a mother staying home against her will. The cost is a household income that stays informal.",
-   "nlb": "Nature: children need care. Luck: a grandmother nearby. **Built:** the diploma requirement, the age limits of public childcare, work hours, and who is expected to do care.",
+   "nlb": "Nature: children need care. Luck: a grandmother nearby. **People made it:** ** the diploma requirement, the age limits of public childcare, work hours, and who is expected to do care.",
    "doing": "This barrier is the Center's founding design. In 1968 boys studied half the day so they could still work the other half. Today it offers childcare from age 1, adult education, a technical diploma, and parents' literacy classes tied to their children's graduation. ⚠️ (Literacy rule is from 2009.) Older siblings carry younger ones; grandmothers take shifts.",
    "denver": "Colorado FAMLI pays up to 12 weeks of leave for a new baby, at 90% of wages for lower earners, with job protection after 180 days. — CDLE FAMLI. ✅ After those 12 weeks, unsubsidized center care for an infant in Colorado costs about $20,978 a year (2024). — Child Care Aware via *Colorado Sun*. ✅ Statewide. Free public preschool (UPK) covers up to 15 hours a week, and only in the year before kindergarten. — CDEC. ✅ The same gap as Quito's age 1–3 CDIs, at a different age.; for diplomas and the college ladder.",
    "denverKeys": [
@@ -229,9 +229,9 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["quito"]={
    "oneDay": "a family of five moves into two finished rooms of a three-room house, with rebar sticking out of the roof for the floor they hope to add.",
    "contested": "",
    "who": "Banks lend on documented income. That rule is reasonable for the bank, and it is the barrier for the family. The family pays twice: first in rent, then in years of building.",
-   "nlb": "Nature: the steep slopes of the valley. Luck: a cheap lot that later gets water and a bus line. **Built:** who gets a mortgage, how fast a neighborhood is legalized, where the city runs water and buses.",
+   "nlb": "Nature: the steep slopes of the valley. Luck: a cheap lot that later gets water and a bus line. **People made it:** ** who gets a mortgage, how fast a neighborhood is legalized, where the city runs water and buses.",
    "doing": "The **minga** is the answer, and it belongs to them, not to visitors. Families save for land; the Center teaches savings; neighbors build each other's houses. The Center's metal and carpentry shops make doors, windows and frames. ✅ (2020 file).",
-   "denver": "Nearly 34% of Colorado households are cost-burdened (49% of renters). — Colorado statewide housing needs assessment, Nov 2026 (*Colorado Newsline*). ✅ Denver metro median rent was about $1,874/month, 31.9% of renter income. — ACS 2020–2024. ✅ A family with documented income borrows for a house at about 7.11% (30-year fixed, Nov 2026). — Freddie Mac. ✅ National. The mortgage lender also requires homeowners insurance, so the loan builds in a cushion.",
+   "denver": "Nearly 34% of Colorado households are cost-burdened (49% of renters). — Colorado statewide housing needs assessment, Nov 2026 (*Colorado Newsline*). ✅ Denver metro median rent was about $1,874/month, 31.9% of renter income. — ACS 2020–2024. ✅ A family with documented income borrows for a house at about 7.11% (30-year fixed, Nov 2026). — Freddie Mac. ✅ National. The mortgage lender also requires homeowners insurance, so the loan builds in a safety net.",
    "denverKeys": [
     "D-CREDIT",
     "D-HOMEINS",
@@ -291,7 +291,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["quito"]={
    "oneDay": "a 13-year-old helps in a family stall after school and on weekends; whether that counts as child labor depends on the hours, the place and the law.",
    "contested": "This is the most honestly contested barrier on the trip. Halligan said in 2009 that child laborers have always existed and always will (NCR). His model fed, schooled and protected working children instead of forbidding their work. After 2015 the Center began replacing work-based programming because of the government's enforcement. ✅ (c4wf.org). Whether the earlier model or the later law served children better is a real question. Students should hold it, not settle it. Put both truths on the page at once: some families in the Center's community need a child's income in some weeks, and a child who works is more likely to leave school. A rule that bans the work without replacing the income moves the problem; it doesn't solve it.",
    "who": "Lawmakers set the minimum age; nobody voted on the family budget that makes a child's income necessary. Buyers of cheap street goods gain a little. Children pay in school years, and their parents pay in fear of being reported.",
-   "nlb": "Nature: none. Luck: an earner who stays healthy. **Built:** school hours, the minimum wage and who it reaches, child-labor law, and the Center's own design.",
+   "nlb": "Nature: none. Luck: an earner who stays healthy. **People made it:** ** school hours, the minimum wage and who it reaches, child-labor law, and the Center's own design.",
    "doing": "The Center's half-day school (1968–2015), after-school programs to eradicate child labor with MIES, three meals a day, and savings accounts in the children's own names: in 2009, graduates often left with $400–500 of their own money saved. ✅/⚠️ The Center never took a share of what children earned; its founders, a Jesuit and a Sister of Charity of the BVM, set out to help poor children. Families move children's work from the street into family businesses.",
    "denver": "The MY Denver Card gives every Denver youth aged 5–18 free access to rec centers, pools and libraries. That is a public answer to the question of where children go after school. ✅ Colorado's universal school meals (1,803 schools, no application) are the public version of the Center's three meals a day. — Chalkbeat Colorado. ✅",
    "denverKeys": [
@@ -357,7 +357,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["quito"]={
    "oneDay": "the owner of a corner shop pays a set amount every week, does not report it, and raises the price of bread by a few cents.",
    "contested": "Whether the military deployment reduced violence is contested: Crisis Group calls the effects patchy and short-lived. The partner's FAQ says Quito's risk is no greater than any large city's. Both can be true for visitors while not being true for a shopkeeper.",
    "who": "Gangs gain directly. Buyers of cocaine abroad, including in the US, fund the business. Decades of weak prisons and courts were budgets that never had to grow. Small shopkeepers, bus drivers and the young men killed pay the most.",
-   "nlb": "Nature: none. Luck: which street your shop is on. **Built: all of it.** The drug market, the prison system, the decree, and who is protected.",
+   "nlb": "Nature: none. Luck: which street your shop is on. **People made it:** all of it.** The drug market, the prison system, the decree, and who is protected.",
    "doing": "People report confidentially by QR code and use Police and ECU 911 lines (✅, *Primicias*). The Center keeps children inside programs during the hours they would otherwise be on the street, and runs violence prevention. ✅ (2020 file).",
    "denver": "The mechanism to look for: who cannot safely call the police, so that whoever threatens them gains power. Workers afraid of immigration questions are one example. Denver's minimum wage, at least, protects workers regardless of status. ✅ Colorado charged 267 trafficking cases from 2006 to 2022, all but 10 of them sex trafficking: labor exploitation is rarely charged because someone has to recognize and report it. — Laboratory to Combat Human Trafficking. ✅",
    "denverKeys": [
@@ -404,9 +404,9 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["quito"]={
    "chain": [],
    "contested": "Whether cuts could return. In Dec 2024 the press called the end a truce. In the 2026 dry season the Mazar reservoir fell again. From the week of 21 Sept 2026, about 145–150 large industries got one scheduled cut a week, and households were explicitly excluded. — *El Comercio*, Sept 2026. ✅ By 5 Oct 2026 more than 9,000 high- and medium-voltage companies were being disconnected in 48-hour blocks; the President said there would be no household cuts. — *Primicias*, 5 Oct 2026. ✅ The grid is still short in the dry season. Say there were no household cuts as of Oct 2026, not the crisis is over.",
    "who": "Successive governments decided what to build and maintain (the plants were built 2007–2017; new investment fell afterward). Coca Codo Sinclair, the largest plant, has been under constant repair for factory faults. Generator sellers gained. Households and businesses without a generator paid, and commerce paid most.",
-   "nlb": "Nature: the drought, and it was real. Luck: whether your feeder line was on the short or long schedule. **Built:** a grid with little backup, plants left to age, and the decision of whom to cut first.",
+   "nlb": "Nature: the drought, and it was real. Luck: whether your feeder line was on the short or long schedule. **People made it:** ** a grid with little backup, plants left to age, and the decision of whom to cut first.",
    "doing": "Not sourced here. Generators and solar panels were offered on credit through the public bank BanEcuador. ⚠️",
-   "denver": "Common goods are budgets someone decided had to grow. Denver Water is replacing lead service lines at no direct cost to customers. It has replaced more than 36,000 since 2020, in a roughly $670 million program. — Denver Water Year in Review 2025 ✅; Inside Climate News ⚠️. Colorado's paid sick leave law (HFWA) also lets workers use sick hours when a workplace closes for loss of power or water. — CDLE. ✅ That is a cushion for exactly this shock.",
+   "denver": "Common goods are budgets someone decided had to grow. Denver Water is replacing lead service lines at no direct cost to customers. It has replaced more than 36,000 since 2020, in a roughly $670 million program. — Denver Water Year in Review 2025 ✅; Inside Climate News ⚠️. Colorado's paid sick leave law (HFWA) also lets workers use sick hours when a workplace closes for loss of power or water. — CDLE. ✅ That is a safety net for exactly this shock.",
    "denverKeys": [
     "D-COMMON",
     "D-LEAVE",
@@ -453,7 +453,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["quito"]={
    "oneDay": "a girl in a north-Quito classroom has a father in New Jersey; the girl beside her has a mother from Maracaibo who cannot get a contract.",
    "contested": "Whether Center families have members abroad, and how many members are Venezuelan or Colombian. Quito's census self-identification is 5.3% Indigenous (city report ✅), and no Afro-Ecuadorian figure was obtained. The south-Quito and Esmeraldas characters students met before the trip are **fictional** course vignettes, not the Center's families. **Internal displacement does reach this partner by another route:** in 2025, mothers on home visits told students they had fled gang violence on the coast (Guayaquil and the Esmeraldas area).",
    "who": "US employers who hire undocumented workers gain, and so do smugglers. Ecuador's economy gains remittances. Ecuador's visa and regularization rules decide what Venezuelans can earn. Children pay in absent parents. Newcomers pay in work without protection.",
-   "nlb": "Nature: none. Luck: a relative already abroad. **Built:** borders, visas, regularization rules, and the conditions that push people out.",
+   "nlb": "Nature: none. Luck: a relative already abroad. **People made it:** ** borders, visas, regularization rules, and the conditions that push people out.",
    "doing": "Grandparents raise grandchildren. Families send remittances. Migrant women run home businesses. The Center accepts families by vulnerability, not nationality (its criteria list no nationality rule ✅). The UN's R4V platform coordinates services for Venezuelans.",
    "denver": "Denver's minimum wage protects workers regardless of immigration status. ✅ (Denver Labor). Mixed-status families can have a citizen child covered, a parent not, and a grandparent under a third rule.",
    "denverKeys": [
@@ -519,14 +519,14 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["quito"]={
    "oneDay": "a mother sells arepas from a cart with cash only, because no bank or cooperative will open an account for her, and she pays a street lender to restock (Barrier 9).",
    "contested": "How many Venezuelans live in Ecuador now (estimates range from about 300,000 to 440,000) and how many are irregular.",
    "who": "The government decides when windows open and close. Employers who pay cash below the minimum wage gain, and so do street lenders. Newcomers pay in unprotected work, and their children pay in everything that requires a document.",
-   "nlb": "Nature: none. Luck: which month you arrived, and whether your passport had expired. **Built:** visa rules, fees and deadlines; bank account rules; who can join the IESS.",
+   "nlb": "Nature: none. Luck: which month you arrived, and whether your passport had expired. **People made it:** ** visa rules, fees and deadlines; bank account rules; who can join the IESS.",
    "doing": "Venezuelan migrants run their own savings-and-credit groups (*cajas de ahorro*); cooperatives such as Cooperativa Mujeres Unidas lend to refugees with repayment rates that match or beat locals' (UNHCR); the Asociación Venezuela en Ecuador presses for new regularization. The Center admits families by need, not nationality.",
-   "denver": "Immigration status decides access to the cushions here too: who can get a Social Security number, FAMLI, Medicaid, a bank account or a mortgage. From 1 Oct 2026, 6,000–7,000 lawfully present immigrants in Colorado are expected to lose Medicaid under the 2025 federal budget law. — HCPF. ✅ Denver's wage laws protect all workers regardless of status (Denver Labor ✅).",
+   "denver": "Immigration status decides access to the safety nets here too: who can get a Social Security number, FAMLI, Medicaid, a bank account or a mortgage. From 1 Oct 2026, 6,000–7,000 lawfully present immigrants in Colorado are expected to lose Medicaid under the 2025 federal budget law. — HCPF. ✅ Denver's wage laws protect all workers regardless of status (Denver Labor ✅).",
    "denverKeys": [
     "D-BANK",
     "D-IMMIGRATION"
    ],
-   "mirrorQ": "Which of your family's cushions would you lose if you lost one document?"
+   "mirrorQ": "Which of your family's safety nets would you lose if you lost one document?"
   },
   {
    "title": "What a loan costs: fixing the house or starting a business",
@@ -578,7 +578,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["quito"]={
    "oneDay": "a shopkeeper borrows $300 to restock before Christmas and pays it back at $10 a day, collected at her counter by a man on a motorcycle.",
    "contested": "",
    "who": "The Junta sets the caps; banks decide whom they will lend to. Street lenders gain, and some are tied to organized crime. Small borrowers pay the most for the smallest loans, often women running businesses.",
-   "nlb": "Nature: none. Luck: a relative who can lend. **Built:** what counts as collateral, which documents a loan needs, the rate caps, and how hard it is to report a lender.",
+   "nlb": "Nature: none. Luck: a relative who can lend. **People made it:** ** what counts as collateral, which documents a loan needs, the rate caps, and how hard it is to report a lender.",
    "doing": "Rotating savings groups and *cajas de ahorro*; cooperatives; the minga instead of a loan (Barrier 3); the Center's savings teaching. Neighbors in north Quito have organized with alarms and cameras against extortion. ✅ (*Expreso*)",
    "denver": "Colorado caps payday loans at 36% APR (Prop 111, 2018, in force 2019). — CPR; Ballotpedia. ✅ Credit cards average 21.19% APR (Q3 2026). — Federal Reserve G.19. ✅ National. 63% of U.S. adults could cover a $400 emergency in cash (2025); the rest would borrow, sell something or not pay. — Federal Reserve SHED. ✅ National.",
    "denverKeys": [
@@ -757,7 +757,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["quito"]={
    }
   },
   {
-   "label": "A cash floor for the poorest",
+   "label": "A cash floor for the lowest-income",
    "there": {
     "text": "**Bono de Desarrollo Humano: $55 a month** for families in poverty on the Registro Social, preferably paid to women heads of household; **$55–150** with the variable component for families in extreme poverty with children under 18, depending on household size and on keeping up children's health and school requirements. — *Vistazo*, May 2026.",
     "mark": "ok",
@@ -772,7 +772,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["quito"]={
    }
   }
  ],
- "cushionNotice": "No single row is the story. Stack them. Ecuador's cushions are often written down (free public health care in the Constitution, a disability transfer, a pension for the poorest old) and thin in practice: a hospital at 40% of its medicines, $100 a month at 65. Colorado's are often thick and behind a door: a W-2, $2,500 in reported wages, a mortgage. A Center family meets a broken arm, a 14-hour blackout or a death with almost nothing underneath: no contract, no IESS, no paid leave, no insurance, a house that is also the savings account. Most RJ families meet the same events with five or six cushions they did not build and rarely see. Quito is not a place without cushions: its adequate-employment rate is half again the national rate. The cushion exists. The question is who it reaches.",
+ "cushionNotice": "No single row is the story. Stack them. Ecuador's safety nets are often written down (free public health care in the Constitution, a disability transfer, a pension for the lowest-income old) and thin in practice: a hospital at 40% of its medicines, $100 a month at 65. Colorado's are often thick and behind a door: a W-2, $2,500 in reported wages, a mortgage. A Center family meets a broken arm, a 14-hour blackout or a death with almost nothing underneath: no contract, no IESS, no paid leave, no insurance, a house that is also the savings account. Most RJ families meet the same events with five or six safety nets they did not build and rarely see. Quito is not a place without safety nets: its adequate-employment rate is half again the national rate. The safety net exists. The question is who it reaches.",
  "fences": [
   {
    "h": "Insulation",
@@ -800,7 +800,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["quito"]={
   },
   {
    "h": "Theological",
-   "text": "We're so blessed, reading our cushions as God's favor. And the subtler fence this partner sets up: the Center's language of personal responsibility (rules, savings, not a charity) can let us conclude that poverty is a moral failure the poor must fix. Its own founder built a structure of meals, school, clinic and minga *because* effort alone wasn't enough. Both are true. Hold them together. Students more often made the opposite move and told the Center as a **rescue** that saved a family, leaving out the families' own savings, membership and work, which are part of the Center's model."
+   "text": "We're so blessed, reading our safety nets as God's favor. And the subtler fence this partner sets up: the Center's language of personal responsibility (rules, savings, not a charity) can let us conclude that poverty is a moral failure the poor must fix. Its own founder built a structure of meals, school, clinic and minga *because* effort alone wasn't enough. Both are true. Hold them together. Students more often made the opposite move and told the Center as a **rescue** that saved a family, leaving out the families' own savings, membership and work, which are part of the Center's model."
   }
  ],
  "voices": [
@@ -863,8 +863,8 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["quito"]={
    "question": "The same thing happens to three families. Why does it cost them so differently?",
    "changes": "paid leave yes/no; health coverage and distance to care; savings; whether any lender will lend and at what rate; life insurance; who they can call (relatives, the Center, the police, an employer).",
    "data": "every row of 2c. Quito: $482 minimum wage; 51.9% of employed with no social security; Center family income ~$360; 14-hour cuts; $763 million lost by commerce in 2024. Denver: FAMLI 12 weeks at 90%; 5.9% uninsured; 52% / 31% life insurance; 4.2% unbanked.",
-   "notice": "the event is luck; the price is mostly built. Count the cushions each family had, and who built each one. Notice where the Quito family's only cushion is the Center and its neighbors.",
-   "yourCall": "Which of your family's cushions did you earn, and which were built around you? Which one would you build first for the Quito family, and who would have to pay for it?"
+   "notice": "The event is bad luck; what it costs a family is mostly decided by people. Count the safety nets each family had, and who built each one. Notice where the Quito family's only safety net is the Center and its neighbors.",
+   "yourCall": "Which of your family's safety nets did you earn, and which were built around you? Which one would you build first for the Quito family, and who would have to pay for it?"
   },
   {
    "key": "B",
@@ -901,7 +901,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["quito"]={
    "question": "A family needs $400 this month — to fix the roof before the rains, or to stock a stall before Christmas. Where can it get the money, and what will it cost?",
    "changes": "papers (visa or not); documented income (RUC, IESS) or not; title to the house or not; a relative who can lend; membership in a savings group or cooperative.",
    "data": "microcredit max 28.23% and average 19.20% (2026); street lending about 20% a month; social housing 4.99% with title; only 3.5% of migrants in one survey had ever obtained credit (2020).",
-   "notice": "the same $400 costs a documented, titled family a little and an undocumented vendor a lot. The poorest borrower pays the highest price, and the lender comes to her counter every day.",
+   "notice": "the same $400 costs a documented, titled family a little and an undocumented vendor a lot. The lowest-income borrower pays the highest price, and the lender comes to her counter every day.",
    "yourCall": "What would it take for this family to borrow at the bank's rate, and whose rule is it to change?",
    "denverRun": "the same $400 in Denver with a credit card (21.19% APR), a payday loan capped at 36%, or a family member; 63% of U.S. adults could pay it in cash."
   },
@@ -922,7 +922,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["quito"]={
    "**A family of families.** The partner's own name is a theology. The Center chose it in 2021 because it learned that breaking poverty takes whole families, held together by other families (c4wf.org ✅). Read beside Halligan's not a charity program: the work is accompaniment and shared structure, not alms.",
    "*(Optional)* **Leonidas Proaño** (1910–1988), bishop of Riobamba, known as the bishop of the Indians for his work with Indigenous Chimborazo communities. Many highland families who moved to Quito came out of the world he served."
   ],
-  "question": "The families here built houses, workshops and a school by working together for sixty years, without the cushions I was born inside. When they tell me how they did it, will I hear a story about effort, a story about structure, or the truth that is both?"
+  "question": "The families here built houses, workshops and a school by working together for sixty years, without the safety nets I was born inside. When they tell me how they did it, will I hear a story about effort, a story about structure, or the truth that is both?"
  },
  "sources": [
   {
@@ -1120,7 +1120,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["quito"]={
    ]
   },
   {
-   "h": "Health care, the cushion and housing (second pass, 19 Nov 2026)",
+   "h": "Health care, the safety net and housing (second pass, 19 Nov 2026)",
    "items": [
     {
      "t": "Constitution of Ecuador 2008, Arts. 32, 362, 369 (Georgetown PDBA text)",
@@ -1268,7 +1268,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["quito"]={
      "label": "A Denver family with a salaried parent",
      "leaveWeeks": 12,
      "leaveShare": 0.7,
-     "leaveNote": "Colorado FAMLI: up to 12 paid weeks; about 70% of pay at this salary (90% up to half the state average wage, 50% above).",
+     "leaveNote": "Colorado's paid family leave (FAMLI): up to 12 paid weeks, at about 70% of pay at this salary.",
      "health": "Insured through work. Colorado's uninsured rate is 5.9% (2025).",
      "loanRate": 0.2119,
      "loanNote": "Average credit-card rate, 21.19% a year (Federal Reserve, Q3 2026).",
@@ -1310,8 +1310,8 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["quito"]={
      "label": "A Denver family whose father does day labor for cash",
      "leaveWeeks": 0,
      "leaveShare": 0,
-     "leaveNote": "FAMLI needs $2,500 in reported Colorado wages; cash day labor often has none.",
-     "health": "Coverage is uncertain; Denver Health is the city's safety net.",
+     "leaveNote": "Colorado's paid family leave needs $2,500 in reported wages; cash day labor often has none on record.",
+     "health": "Coverage is uncertain; Denver Health is the city hospital that treats people who can't pay.",
      "loanRate": 0.36,
      "loanNote": "Colorado caps small loans at 36% a year (Prop 111, 2018).",
      "lifeInsNote": "31% of U.S. households earning under $50,000 own life insurance (LIMRA 2024).",
@@ -1613,10 +1613,10 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["quito"]={
   },
   "FLOOR": {
    "kind": "NoFloor",
-   "title": "Work with no floor: Quito and Denver",
+   "title": "Work with no safety net: Quito and Denver",
    "question": "Most families the Center serves work informally. What does that take away, and what does piecework pay by the hour?",
    "hereLabel": "Informal work in Quito",
-   "guessIntro": "For each item, guess whether the work comes with it. Then check, and compare with two Denver workers: one with a payslip and one paid in cash.",
+   "guessIntro": "For each item, guess whether the work comes with it. Then check, and compare with two Denver workers: one with a regular paycheck and one paid in cash.",
    "rates": [
     {
      "big": "51.9%",
@@ -1686,13 +1686,13 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["quito"]={
       },
       "w2": {
        "v": true,
-       "text": "FAMLI: up to 12 weeks at about 90% of pay for lower earners, once you have $2,500 in reported Colorado wages.",
+       "text": "Colorado's paid family leave (FAMLI): up to 12 weeks at about 90% of pay for lower earners, once you have $2,500 in reported wages.",
        "src": "Colorado FAMLI",
        "url": "https://famli.colorado.gov/individuals-and-families/individuals-and-families-faqs"
       },
       "cash": {
        "v": false,
-       "text": "FAMLI runs on reported wages. Cash pay doesn't count.",
+       "text": "Paid family leave depends on reported wages. Cash pay doesn't count.",
        "src": "Colorado FAMLI",
        "url": "https://famli.colorado.gov/individuals-and-families/individuals-and-families-faqs"
       }
@@ -1722,7 +1722,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["quito"]={
       "q": "Credit toward a pension in old age",
       "here": {
        "v": false,
-       "text": "No IESS pension. A $100 pension reaches only the poorest people over 65.",
+       "text": "No IESS pension. A $100 pension reaches only the lowest-income people over 65.",
        "src": "This trip’s “What catches you” page"
       },
       "w2": {
@@ -1748,7 +1748,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["quito"]={
       },
       "w2": {
        "v": "Depends on the job",
-       "text": "Many low-wage jobs offer none. Health First Colorado covers adults up to 133% of the poverty level whatever their job.",
+       "text": "Many low-wage jobs offer none. Colorado's Medicaid plan covers adults earning up to about 133% of the poverty line, whatever their job.",
        "src": "Denver mirror"
       },
       "cash": {
@@ -1761,13 +1761,13 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["quito"]={
       "q": "A pay record a bank or landlord will accept",
       "here": {
        "v": false,
-       "text": "No payslip, so no bank loan or formal lease on that income.",
+       "text": "No pay stub, so no bank loan or official lease based on that income.",
        "src": "Quito Instituto de Investigaciones de la Ciudad, Mercado Laboral 2025",
        "url": "https://investigaciones.quito.gob.ec/wp-content/uploads/2026/04/Mercado-Laboral-Anual-2025.pdf"
       },
       "w2": {
        "v": true,
-       "text": "A payslip and a tax record.",
+       "text": "A pay stub and a tax record.",
        "src": "our reading of the eligibility rules (Denver mirror)",
        "mark": "care"
       },
@@ -1801,7 +1801,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["quito"]={
       }
      }
     ],
-    "after": "Informal doesn't mean illegal or lazy. It means work that the protections were never built to reach: social insurance, paid sick days, paid leave. Denver has informal work too. The difference is how much of all the work it is.",
+    "after": "Informal doesn't mean illegal or lazy. It means work that the protections were never built to reach: retirement, paid sick days, paid leave. Denver has informal work too. The difference is how much of all the work it is.",
     "def": {
      "src": "ILO (ILOSTAT), definition of informal employment",
      "url": "https://ilostat.ilo.org/blog/decent-work-reality-check-informality-is-everywhere/"
@@ -1836,7 +1836,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["quito"]={
      "label": "Pieces finished in an hour (your estimate)",
      "note": "Count the hours around a child's day: sewing stops when the child needs her."
     },
-    "after": "Work paid by the piece is counted in pieces and prices, never in hours. The hours disappear, and so does the comparison with a wage."
+    "after": "When work is paid by the piece, nobody counts the hours. The hours disappear, and so does any comparison with a wage."
    },
    "month": {
     "days": 26,
@@ -1844,7 +1844,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["quito"]={
      "src": "CDLE, Healthy Families and Workplaces Act",
      "url": "https://cdle.colorado.gov/sites/cdle/files/info_%236b_rights_and_obligations_under_hfwa_2.27.2026.pdf"
     },
-    "denNote": "Paid sick leave (48 hours a year) covers your own illness, a child's, and weather closures. FAMLI covers a longer illness or injury once you have $2,500 in reported wages. Both need a payslip; cash work gets neither in practice.",
+    "denNote": "Paid sick leave (48 hours a year) covers your own illness, a sick child and weather closures. Colorado's paid family leave covers a longer illness or injury once you have $2,500 in reported wages. Both need a regular paycheck; cash work gets neither in practice.",
     "cur": "$",
     "pay": {
      "monthly": 360,
@@ -1883,7 +1883,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["quito"]={
     {
      "label": "Slow week: half the usual sales (3 days)",
      "days": 3,
-     "w2": "a payslip job can cut hours too, so this is unpaid"
+     "w2": "a job with a regular paycheck can cut hours too, so this is unpaid"
     },
     {
      "label": "A buyer or boss doesn't pay (1 day)",
@@ -1895,7 +1895,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["quito"]={
     "text": "Families pool income across several earners and trades. The Center's own workshops employ former students and mothers in formal jobs.",
     "src": "This trip’s Barriers page, Barrier 1"
    },
-   "notice": "In Quito about a quarter of workers are in the informal sector, though half have no social security at all; among the Center's families, informal work is the norm. Part 3 shows why a sick child is a money problem here and a scheduling problem for a Denver worker with a payslip.",
+   "notice": "In Quito about a quarter of workers are in the informal sector, though half have no social security at all; among the Center's families, informal work is the norm. Part 3 shows why a sick child is a money problem here and a scheduling problem for a Denver worker with a pay stub.",
    "yourCall": "What would the Center's families need first: a higher price per piece, or a floor under the bad weeks? Why?"
   }
  }

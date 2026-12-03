@@ -109,9 +109,9 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-toe"]={
    "oneDay": "a family in a Tijuana shelter that had a CBP One appointment for February 2025 saw it cancelled at noon on inauguration day, and now has no appointment to wait for.",
    "contested": "Whether the proclamation is lawful is the question now before the Supreme Court. How many people are waiting in Tijuana to ask for protection is not known.",
    "who": "Written decisions, by name: Congress (the 1980 Act); CBP (metering); HHS and CDC (Title 42); DHS (CBP One, 2023); the President (Proclamation 10888, Jan 2025); federal courts (2025–26). Supporters say the suspension restores order and deters dangerous crossings. Opponents say it removes a protection Congress wrote into law. The site describes both and endorses neither. Who pays: people who reached Tijuana under one set of rules and are living under another, and the shelters that house them.",
-   "nlb": "Nature: none. Luck: **the date you arrived**, enormously. A family arriving in Dec 2024 with an appointment and one arriving in Feb 2025 faced different laws. **Built: all of it**, and every piece has a date and a signature.",
+   "nlb": "Nature: none. Luck: **the date you arrived**, enormously. A family arriving in Dec 2024 with an appointment and one arriving in Feb 2025 faced different laws. **People made it:** all of it**, and every piece has a date and a signature.",
    "doing": "Legal-aid groups in Tijuana, such as **Al Otro Lado**, the plaintiff in the Supreme Court's metering case ✅, give orientation on the current rules. Some people apply for refugee status in Mexico through COMAR and build a life in Tijuana: COMAR received **more than 1,000** applications in Baja California in the first half of 2026, and about **14,000** from 2019 to 2025; Haitians are the largest group. — UNHCR's Baja California head, via *El Imparcial*, 26 Jun 2026. ✅ (Barrier 9)",
-   "denver": "The rules here also change by date. From **1 Oct 2026**, people granted **withholding of removal**, asylees, refugees and humanitarian parolees lost Health First Colorado (Medicaid) eligibility under the 2025 federal budget law; 6,000–7,000 Coloradans were expected to lose coverage. — HCPF Withholding is the one protection still open at the border (above), so the person who wins it in court then finds a cushion gone in Colorado.",
+   "denver": "The rules here also change by date. From **1 Oct 2026**, people granted **withholding of removal**, asylees, refugees and humanitarian parolees lost Health First Colorado (Medicaid) eligibility under the 2025 federal budget law; 6,000–7,000 Coloradans were expected to lose coverage. — HCPF Withholding is the one protection still open at the border (above), so the person who wins it in court then finds a safety net gone in Colorado.",
    "denverKeys": [
     "D-IMMIGRATION"
    ],
@@ -150,9 +150,9 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-toe"]={
    "oneDay": "a man who grew up in Los Angeles sleeps in Tijuana's river canal, a few hundred yards from the country where his children are in school.",
    "contested": "How many deported people stay in Tijuana rather than travel on. Whether voluntary departures (the U.S. CBP Home / Project Homecoming program, set up in May 2025; about 132,000 departures by 16 Jul 2026 per Axios via Wikipedia ⚠️) send people through Tijuana.",
    "who": "Where people are handed over is decided by U.S.–Mexico repatriation arrangements, and the port is chosen for logistics, not for where the person is from. Mexico decides what reception looks like. Who pays: the person, their U.S.-citizen children, and Tijuana's shelters and kitchens.",
-   "nlb": "Nature: none. Luck: which port you were bused to. **Built:** removal policy, the drop-off point, and the ID system a newly arrived person cannot use without papers they left behind.",
+   "nlb": "Nature: none. Luck: which port you were bused to. **People made it:** ** removal policy, the drop-off point, and the ID system a newly arrived person cannot use without papers they left behind.",
    "doing": "",
-   "denver": "The **Aurora ICE Processing Center**, a privately operated detention center 20 minutes from RJ, holds people awaiting removal. Consider the other side of removal: how many of a family's Denver cushions depend on one person's status, and which ones a citizen child keeps (Cover All Coloradans; see ✅).",
+   "denver": "The **Aurora ICE Processing Center**, a privately operated detention center 20 minutes from RJ, holds people awaiting removal. Consider the other side of removal: how many of a family's Denver safety nets depend on one person's status, and which ones a citizen child keeps (Cover All Coloradans; see ✅).",
    "denverKeys": [
     "D-IMMIGRATION"
    ],
@@ -170,7 +170,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-toe"]={
    "oneDay": "a child lives at the home on weekdays and is visited by a parent on Sundays, or is not visited at all.",
    "contested": "Short-term volunteer visits to homes for children are debated internationally. Child-welfare groups warn that a cycle of visitors who bond and leave can harm children, and that donations from visitors can keep homes open that might otherwise reunite families.",
    "who": "Nobody decides that a child goes into care because his mother works nights. But the wage (Barrier 4), the shift schedules plants set, deportation policy (Barrier 2) and the small size of foster-care programs are each decided by someone. Homes run by religious groups and charities fill the gap the state has not. Children pay most, and so do parents who love them and cannot keep them home.",
-   "nlb": "Nature: illness and death. Luck: a grandmother nearby, or not. **Built:** wages, shifts, deportation, whether foster care is funded, whether childcare for night-shift parents exists.",
+   "nlb": "Nature: illness and death. Luck: a grandmother nearby, or not. **People made it:** ** wages, shifts, deportation, whether foster care is funded, whether childcare for night-shift parents exists.",
    "doing": "Parents visit on their days off; relatives take children when they can; the people who run and staff the homes cook, teach and keep schedules year after year. Students cooking and cleaning there are joining an existing routine, not starting one.",
    "denver": "Colorado also prefers family care and places children with relatives (kinship care) or foster families before group homes. Consider the gap that sends children into care in Tijuana: **who watches the kids while a parent works**. Colorado infant care costs about **$20,978 a year**; free universal preschool covers **15 hours a week** for four-year-olds; about two dozen counties stopped taking new families for the childcare subsidy. (statewide).",
    "denverKeys": [
@@ -199,7 +199,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-toe"]={
    "oneDay": "a line worker spends two hours on the bus each way, works a shift with mandatory overtime, and still cannot rent near the plant.",
    "contested": "Whether maquiladora work is a ladder or a ceiling is genuinely debated. It brought formal jobs, IMSS and training to millions, and it also kept wages low as the selling point.",
    "who": "Mexico's federal government (the 1965 program; the minimum-wage commission each December); U.S. trade law and companies that locate plants by labor cost; consumers on both sides, including us, who buy what is assembled here. Workers pay in hours and commute.",
-   "nlb": "Nature: none. Luck: which side of the line you were born on, and nothing about Tijuana's location is luck for the companies; it is the point. **Built:** wage rules, trade rules, where plants and housing are permitted.",
+   "nlb": "Nature: none. Luck: which side of the line you were born on, and nothing about Tijuana's location is luck for the companies; it is the point. **People made it:** ** wage rules, trade rules, where plants and housing are permitted.",
    "doing": "Formal workers use IMSS clinics, INFONAVIT housing credit and plant transport. Some build their own houses over years (Barrier 5). Many households combine a plant job with a side business or cross-border work.",
    "denver": "Denver's minimum wage is **$19.29/hr (2026)**; Colorado's is $15.16; Denver's protects workers regardless of immigration status. — Denver Labor; CDLE, via ✅. Full-time at that wage is about $40,120 a year, about 42% of Denver's median household income (our arithmetic). The question is the same here: does the floor cover rent near the job? Denver metro median rent is about $1,874/month and 49% of Colorado renters are cost-burdened A floor is only as strong as its enforcement: Denver recovered $2.31M in unpaid wages for about 7,200 workers in 2025",
    "denverKeys": [
@@ -249,9 +249,9 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-toe"]={
    "oneDay": "a winter storm cuts the road and cracks the wall; the family stays, because the house is all they own.",
    "contested": "How many families live in risk zones now. The 2024 Atlas de Riesgos (IMPLAN) is the source to read. Whether relocation or upgrading in place is better is debated, and residents often oppose relocation that would move them far from work.",
    "who": "City land-use and permit decisions; developers who build formal housing far from the center; land sellers on informal lots. The city gains a workforce housed at no public cost. The family pays in risk and in years of building.",
-   "nlb": "**Nature: real.** Steep, erodible soils and El Niño-year rains. Luck: which slope, which winter. **Built:** where formal land is priced, where services reach, who is allowed to build where.",
+   "nlb": "**Nature: real.** Steep, erodible soils and El Niño-year rains. Luck: which slope, which winter. **People made it:** ** where formal land is priced, where services reach, who is allowed to build where.",
    "doing": "Self-construction (*autoconstrucción*): houses grow room by room, then a second floor. Neighbors organize to petition for water, electricity and title; TECHO and local groups work with settlements.",
-   "denver": "About **34% of Colorado households are cost-burdened (49% of renters)**. — Colorado statewide housing needs assessment, Nov 2026 (*Colorado Newsline*). ✅ Denver metro median rent is about $1,874/month, 31.9% of renter income (ACS 2020–2024). ✅ And the cushion behind a Denver house: **6%** of U.S. homeowners have no homeowners insurance, rising to **13%** of those who own free and clear, because a mortgage lender is what usually requires it. — Federal Reserve SHED 2025, via ✅ (national).",
+   "denver": "About **34% of Colorado households are cost-burdened (49% of renters)**. — Colorado statewide housing needs assessment, Nov 2026 (*Colorado Newsline*). ✅ Denver metro median rent is about $1,874/month, 31.9% of renter income (ACS 2020–2024). ✅ And the safety net behind a Denver house: **6%** of U.S. homeowners have no homeowners insurance, rising to **13%** of those who own free and clear, because a mortgage lender is what usually requires it. — Federal Reserve SHED 2025, via ✅ (national).",
    "denverKeys": [
     "D-HOMEINS",
     "D-HOUSING"
@@ -314,7 +314,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-toe"]={
    "oneDay": "families in a canyon colonia live beside an open channel of wastewater, and the beach where Mass is said smells of sewage.",
    "contested": "Who is responsible is politically charged. Coastkeeper itself attributes the crisis to years of neglect and underfunding **in both the U.S. and Mexico**. ✅ Public attention and monitoring are far greater on the U.S. side. That gap is a fact students can examine.",
    "who": "Both national governments, through the International Boundary and Water Commission (IBWC/CILA); Tijuana's utility; Congress's appropriations. Nobody profits from sewage. **A budget that never had to grow, on both sides, until beaches in a U.S. city closed.** Who pays: canyon residents in Tijuana first, then Imperial Beach and its schoolchildren, Navy trainees and surfers.",
-   "nlb": "Nature: rivers flow downhill and north here; winter storms. Luck: living downstream. **Built:** plant capacity, maintenance budgets, which side's beaches get sampled and closed.",
+   "nlb": "Nature: rivers flow downhill and north here; winter storms. Luck: living downstream. **People made it:** ** plant capacity, maintenance budgets, which side's beaches get sampled and closed.",
    "doing": "IBWC section in Aug 2026 ✅; both governments signed new commitments in Dec 2025 ✅.",
    "denver": "Denver decided a water budget had to grow: Denver Water has replaced **36,000+ lead service lines** since 2020 at no direct cost to customers (estimate now 60,000–64,000 lines).",
    "denverKeys": [
@@ -361,7 +361,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-toe"]={
    "oneDay": "a grandmother in Tijuana who cannot get a visa (Barrier 8) can no longer see her U.S.-citizen grandchildren at the fence, because they cannot get to it.",
    "contested": "When or whether the U.S. side will reopen. CBP has cited security and construction; advocates (Friends of Friendship Park) seek regular access. Report both, dated.",
    "who": "CBP and the Border Patrol's San Diego Sector decide access; Congress and successive administrations funded the walls. The stated gain is control of a heavily crossed section of border. Families pay in contact; so do the Posada and Border Church, now held mostly from the Mexican side.",
-   "nlb": "Nature: the ocean. Luck: which side your relatives are on. **Built: all.**",
+   "nlb": "Nature: the ocean. Luck: which side your relatives are on. **People made it:** all.**",
    "doing": "The Posada sin Fronteras has gone on for 32 years ✅. Families and churches gather on the Mexican side. Friends of Friendship Park keeps a binational garden and advocacy going. Artists painted murals on the new wall's Mexican face. — Wikipedia. ⚠️",
    "denver": "Families in Denver whose members cannot travel, because a parent's status means leaving the country could mean not returning, live with an invisible version of this wall.",
    "denverKeys": [
@@ -389,9 +389,9 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-toe"]={
    "oneDay": "a mother pays a large share of a month's wage to apply, waits months for an interview, and is refused in three minutes.",
    "contested": "Refusal decisions are not explained in detail, so applicants rarely know why.",
    "who": "U.S. border-city businesses gain from approved Mexican shoppers; families pay for every refused application.",
-   "nlb": "Nature: none. **Luck: your birthplace, the largest piece of luck on this trip.** Built: everything about what that luck costs.",
+   "nlb": "Nature: none. **Luck: your birthplace, the largest piece of luck on this trip.** People made it: everything about what that luck costs.",
    "doing": "Families plan reunions where the person with papers travels; churches hold binational events on the Mexican side; cross-border commuters keep jobs on both sides.",
-   "denver": "Students who are U.S. citizens rarely think of a passport as a cushion. Its mirror question fits this barrier: count the cushions under your own family, and how many would still be there if one paper changed.",
+   "denver": "Students who are U.S. citizens rarely think of a passport as a safety net. Its mirror question fits this barrier: count the safety nets under your own family, and how many would still be there if one paper changed.",
    "denverKeys": [
     "D-IMMIGRATION"
    ],
@@ -433,10 +433,10 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-toe"]={
    ],
    "oneDay": "a man deported after twenty years in California is given a CURP and a birth certificate at the reception center, but the plant that would hire him asks for an INE card, and the INE office asks for proof of address he does not have yet.",
    "contested": "How many deported people stay in Tijuana without an INE card. Whether the 2026 drop in repatriations through Tijuana reflects fewer removals or removals routed elsewhere (Barrier 2). How fast land regularization actually moves; residents in at least one Tijuana colonia reported delays in 2026 (*El Imparcial*, 8 Apr 2026, headline only ⚠️).",
-   "who": "Mexico's registry (RENAPO) and electoral institute (INE) set what each document requires; COMAR and the INM decide protection cases; INDIVI, INSUS and the city decide land regularization; U.S. consulates decide visas. Employers and banks decide which ID they accept. Who gains: nobody designed the gap, but informal employers and lenders who ask for nothing (Barrier 10) fill it. Who pays: the person without the paper, and their children, in every cushion that starts with a form.",
-   "nlb": "Nature: none. Luck: where you were born, and whether your documents came with you. **Built:** every requirement, fee and deadline.",
+   "who": "Mexico's registry (RENAPO) and electoral institute (INE) set what each document requires; COMAR and the INM decide protection cases; INDIVI, INSUS and the city decide land regularization; U.S. consulates decide visas. Employers and banks decide which ID they accept. Who gains: nobody designed the gap, but informal employers and lenders who ask for nothing (Barrier 10) fill it. Who pays: the person without the paper, and their children, in every safety net that starts with a form.",
+   "nlb": "Nature: none. Luck: where you were born, and whether your documents came with you. **People made it:** ** every requirement, fee and deadline.",
    "doing": "Mexico built document desks into its reception centers in 2025 ✅. Notaries in Baja California must give free guidance on regularizing a property ✅ (*El Imparcial*, 16 Jun 2026). Colonia committees petition for regularization for years (Barrier 5).",
-   "denver": "Papers decide the cushions here too. A Social Security number, a W-2 record and immigration status decide FAMLI, Medicaid, SNAP, Social Security and unemployment insurance; Denver's minimum wage and Colorado's coverage for children and pregnancy (Cover All Coloradans) do not depend on status. /⚠️.",
+   "denver": "Papers decide the safety nets here too. A Social Security number, a W-2 record and immigration status decide FAMLI, Medicaid, SNAP, Social Security and unemployment insurance; Denver's minimum wage and Colorado's coverage for children and pregnancy (Cover All Coloradans) do not depend on status. /⚠️.",
    "denverKeys": [
     "D-BANK",
     "D-IMMIGRATION"
@@ -476,7 +476,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-toe"]={
    "oneDay": "a vendor at the market needs MX$5,000 to restock before Holy Week. At the system's average rate for loans that small (56.5%), the interest alone over a year would be about MX$2,800 *(our arithmetic, simple interest, before fees and VAT)*, roughly a week of her sales.",
    "contested": "Whether high small-loan rates reflect real risk (the report shows these lenders also have the highest expected losses, about 6% ✅) or weak competition is debated. Teach both.",
    "who": "Banxico and CONDUSEF publish rates so borrowers can compare. Lenders set prices. Who pays: the borrower of the smallest loan, often a woman running a stall.",
-   "nlb": "Nature: none. Luck: a relative with savings. **Built:** what counts as collateral (a deed, a payroll account), which documents a loan needs, and whether rates are capped or only published.",
+   "nlb": "Nature: none. Luck: a relative with savings. **People made it:** ** what counts as collateral (a deed, a payroll account), which documents a loan needs, and whether rates are capped or only published.",
    "doing": "",
    "denver": "Colorado caps payday loans at **36% APR** (Proposition 111, 2018, effective 1 Feb 2019); credit cards average **21.19%** (Q3 2026); a 30-year mortgage is **7.11%** (12 Nov 2026). **63%** of U.S. adults could cover a $400 emergency in cash (2025).",
    "denverKeys": [
@@ -552,7 +552,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-toe"]={
   {
    "label": "A bank account",
    "there": {
-    "text": "**53.0%** of Mexican adults had an account (2024 survey; 49.0% in 2021); **39.6%** of the poorest 40%; only **11.8%** received a private-sector wage into an account. — World Bank, Global Findex 2025. National. ENIF 2024, a different survey (ages 18–70): 63.0% had a formal savings account. Opening an account needs ID (Barrier 9).",
+    "text": "**53.0%** of Mexican adults had an account (2024 survey; 49.0% in 2021); **39.6%** of the lowest-income 40%; only **11.8%** received a private-sector wage into an account. — World Bank, Global Findex 2025. National. ENIF 2024, a different survey (ages 18–70): 63.0% had a formal savings account. Opening an account needs ID (Barrier 9).",
     "mark": "ok",
     "keys": []
    },
@@ -640,7 +640,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-toe"]={
    }
   }
  ],
- "cushionNotice": "Stack the rows. About a third of Tijuana's workers are informal (36.6%, Q1 2026), so roughly two in three workers here have formal work. A formal maquila family in Tijuana has more cushions than a rural family in many places, including IMSS, a pension account and paid maternity leave. Two universal pensions now reach people regardless of work history, if they have the papers. The gap with Denver is the *size* of each cushion and what the wage buys. The informal Tijuana family has few. The person in transit has none, and every rule that decides their cushion has a date and a signature (Barrier 1). Most RJ families meet a broken leg or a death with five or six cushions they did not build and rarely see. That is the fence we can't see from inside.",
+ "cushionNotice": "Stack the rows. About a third of Tijuana's workers are informal (36.6%, Q1 2026), so roughly two in three workers here have formal work. A formal maquila family in Tijuana has more safety nets than a rural family in many places, including IMSS, a pension account and paid maternity leave. Two universal pensions now reach people regardless of work history, if they have the papers. The gap with Denver is the *size* of each safety net and what the wage buys. The informal Tijuana family has few. The person in transit has none, and every rule that decides their safety net has a date and a signature (Barrier 1). Most RJ families meet a broken leg or a death with five or six safety nets they did not build and rarely see. That is the fence we can't see from inside.",
  "fences": [
   {
    "h": "Insulation",
@@ -735,8 +735,8 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-toe"]={
    "title": "One bad week",
    "question": "The same thing happens to three families. Why does it cost them so differently?",
    "changes": "IMSS/insurance yes or no; paid leave; savings in a bank; the loan rate available; life insurance; title to the house; who they can call; for shock 4, whether anyone in the family has papers to visit.",
-   "notice": "in Tijuana, the *formal/informal* toggle changes the outcome more than anything else. In Denver, the *salaried/cash* toggle does the same. Shock 4 has no cushion anywhere. Count the cushions each family had, and who built each one.",
-   "yourCall": "Which of your family's cushions did you earn, and which were built around you? Which one, if built in Tijuana, would have kept the children in Barrier 3 at home?"
+   "notice": "in Tijuana, the *formal/informal* toggle changes the outcome more than anything else. In Denver, the *salaried/cash* toggle does the same. Shock 4 has no safety net anywhere. Count the safety nets each family had, and who built each one.",
+   "yourCall": "Which of your family's safety nets did you earn, and which were built around you? Which one, if built in Tijuana, would have kept the children in Barrier 3 at home?"
   },
   {
    "key": "C",
@@ -896,7 +896,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-toe"]={
    ]
   },
   {
-   "h": "Wages, work and the cushion (Mexico)",
+   "h": "Wages, work and the safety net (Mexico)",
    "items": [
     {
      "t": "IDC Online, CONASAMI 2026 minimum wages (9 Dec 2025)",
@@ -1074,7 +1074,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-toe"]={
      "label": "A Denver family with a salaried parent",
      "leaveWeeks": 12,
      "leaveShare": 0.7,
-     "leaveNote": "Colorado FAMLI: up to 12 paid weeks; about 70% of pay at this salary (90% up to half the state average wage, 50% above).",
+     "leaveNote": "Colorado's paid family leave (FAMLI): up to 12 paid weeks, at about 70% of pay at this salary.",
      "health": "Insured through work. Colorado's uninsured rate is 5.9% (2025).",
      "loanRate": 0.2119,
      "loanNote": "Average credit-card rate, 21.19% a year (Federal Reserve, Q3 2026).",
@@ -1116,8 +1116,8 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-toe"]={
      "label": "A Denver family whose father does day labor for cash",
      "leaveWeeks": 0,
      "leaveShare": 0,
-     "leaveNote": "FAMLI needs $2,500 in reported Colorado wages; cash day labor often has none.",
-     "health": "Coverage is uncertain; Denver Health is the city's safety net.",
+     "leaveNote": "Colorado's paid family leave needs $2,500 in reported wages; cash day labor often has none on record.",
+     "health": "Coverage is uncertain; Denver Health is the city hospital that treats people who can't pay.",
      "loanRate": 0.36,
      "loanNote": "Colorado caps small loans at 36% a year (Prop 111, 2018).",
      "lifeInsNote": "31% of U.S. households earning under $50,000 own life insurance (LIMRA 2024).",
@@ -1438,10 +1438,10 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-toe"]={
   },
   "FLOOR": {
    "kind": "NoFloor",
-   "title": "Work with no floor: Tijuana and Denver",
+   "title": "Work with no safety net: Tijuana and Denver",
    "question": "One in three Tijuana workers is informal. What does that take away, and what does selling from a cart pay by the hour?",
    "hereLabel": "Informal work in Tijuana",
-   "guessIntro": "For each item, guess whether the work comes with it. Then check, and compare with two Denver workers: one with a payslip and one paid in cash.",
+   "guessIntro": "For each item, guess whether the work comes with it. Then check, and compare with two Denver workers: one with a regular paycheck and one paid in cash.",
    "rates": [
     {
      "big": "36.6%",
@@ -1511,13 +1511,13 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-toe"]={
       },
       "w2": {
        "v": true,
-       "text": "FAMLI: up to 12 weeks at about 90% of pay for lower earners, once you have $2,500 in reported Colorado wages.",
+       "text": "Colorado's paid family leave (FAMLI): up to 12 weeks at about 90% of pay for lower earners, once you have $2,500 in reported wages.",
        "src": "Colorado FAMLI",
        "url": "https://famli.colorado.gov/individuals-and-families/individuals-and-families-faqs"
       },
       "cash": {
        "v": false,
-       "text": "FAMLI runs on reported wages. Cash pay doesn't count.",
+       "text": "Paid family leave depends on reported wages. Cash pay doesn't count.",
        "src": "Colorado FAMLI",
        "url": "https://famli.colorado.gov/individuals-and-families/individuals-and-families-faqs"
       }
@@ -1574,7 +1574,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-toe"]={
       },
       "w2": {
        "v": "Depends on the job",
-       "text": "Many low-wage jobs offer none. Health First Colorado covers adults up to 133% of the poverty level whatever their job.",
+       "text": "Many low-wage jobs offer none. Colorado's Medicaid plan covers adults earning up to about 133% of the poverty line, whatever their job.",
        "src": "Denver mirror"
       },
       "cash": {
@@ -1587,13 +1587,13 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-toe"]={
       "q": "A pay record a bank or landlord will accept",
       "here": {
        "v": false,
-       "text": "No payslip, so no bank loan or formal lease on that income.",
+       "text": "No pay stub, so no bank loan or official lease based on that income.",
        "src": "INEGI, ENOE results by city, Q1 2026",
        "url": "https://www.inegi.org.mx/contenidos/programas/enoe/15ymas/doc/resultados_ciudades_enoe_2026_trim1.pdf"
       },
       "w2": {
        "v": true,
-       "text": "A payslip and a tax record.",
+       "text": "A pay stub and a tax record.",
        "src": "our reading of the eligibility rules (Denver mirror)",
        "mark": "care"
       },
@@ -1627,7 +1627,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-toe"]={
       }
      }
     ],
-    "after": "Informal doesn't mean illegal or lazy. It means work that the protections were never built to reach: social insurance, paid sick days, paid leave. Denver has informal work too. The difference is how much of all the work it is.",
+    "after": "Informal doesn't mean illegal or lazy. It means work that the protections were never built to reach: retirement, paid sick days, paid leave. Denver has informal work too. The difference is how much of all the work it is.",
     "def": {
      "src": "ILO (ILOSTAT), definition of informal employment",
      "url": "https://ilostat.ilo.org/blog/decent-work-reality-check-informality-is-everywhere/"
@@ -1672,7 +1672,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-toe"]={
      "src": "Zeta Tijuana, Dec 2025",
      "url": "https://zetatijuana.com/2025/12/675-mil-personas-en-la-informalidad-sobreruedas-sin-permisos/"
     },
-    "after": "Work paid by the piece is counted in pieces and prices, never in hours. The hours disappear, and so does the comparison with a wage."
+    "after": "When work is paid by the piece, nobody counts the hours. The hours disappear, and so does any comparison with a wage."
    },
    "month": {
     "days": 26,
@@ -1680,7 +1680,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-toe"]={
      "src": "CDLE, Healthy Families and Workplaces Act",
      "url": "https://cdle.colorado.gov/sites/cdle/files/info_%236b_rights_and_obligations_under_hfwa_2.27.2026.pdf"
     },
-    "denNote": "Paid sick leave (48 hours a year) covers your own illness, a child's, and weather closures. FAMLI covers a longer illness or injury once you have $2,500 in reported wages. Both need a payslip; cash work gets neither in practice.",
+    "denNote": "Paid sick leave (48 hours a year) covers your own illness, a sick child and weather closures. Colorado's paid family leave covers a longer illness or injury once you have $2,500 in reported wages. Both need a regular paycheck; cash work gets neither in practice.",
     "cur": "MX$",
     "pay": {
      "monthly": 6700,
@@ -1719,7 +1719,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-toe"]={
     {
      "label": "Slow week: half the usual sales (3 days)",
      "days": 3,
-     "w2": "a payslip job can cut hours too, so this is unpaid"
+     "w2": "a job with a regular paycheck can cut hours too, so this is unpaid"
     },
     {
      "label": "A buyer or boss doesn't pay (1 day)",

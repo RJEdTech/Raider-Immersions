@@ -122,7 +122,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
    "oneDay": "a widow who paid off her house decades ago watches a stain spread across the bedroom ceiling, with her name on a waiting list that will take a year to reach her.",
    "contested": "Whether repair prevents displacement is widely argued by providers and plausible, but the study does not measure it.",
    "who": "Nobody decided that roofs fail; physics did. What was decided is how much public money goes to repair (mostly federal block grants passed through the city), and that it is far less than the need. Repair rarely makes a ribbon-cutting. Who gains when an older owner can't repair: a cash buyer who gets the house at a discount, and an investor who rents or flips it. The homeowner and the block pay.",
-   "nlb": "Nature: weather, age, wear. Luck: whether the roof fails the year after you retire or the year before. **Built:** program budgets, waitlists, income limits, and the lack of a county-wide count.",
+   "nlb": "Nature: weather, age, wear. Luck: whether the roof fails the year after you retire or the year before. **People made it:** ** program budgets, waitlists, income limits, and the lack of a county-wide count.",
    "doing": "Jerusalem Farm's model: the homeowner works alongside the crew and repays materials without interest, so the house is still theirs, by their own labor. Westside Housing, Rebuilding Together KC, Habitat, Children's Mercy's healthy-homes work, MARC Aging Services and Front Porch Alliance run repair programs. LISC's 2023 study recommends a shared intake for all providers, a multilingual resource list and more contractor training. ✅ (LISC 2023.) In 2026 the Urban League's **Operation Rebuild** began giving up to $20,000 per home to 43 homeowners in the Santa Fe neighborhood, using leftover federal pandemic money. ✅ (KCUR, Sep 2026; not the Northeast, but the same idea.)",
    "denver": "About 34% of Colorado households are cost-burdened (49% of renters). — Colorado statewide housing needs assessment, Nov 2026, via *Colorado Newsline*. ✅ Owners who own outright, as many older owners do, are the ones most likely to have no homeowners insurance: 13% of free-and-clear owners vs 3% with a mortgage (U.S., 2025).",
    "denverKeys": [
@@ -167,7 +167,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
    "oneDay": "an owner who needed $1,500 for paint and a window now owes a fine too, and still has the peeling paint.",
    "contested": "Whether complaint-driven enforcement falls harder on poorer neighborhoods. Jerusalem Farm and Legal Aid say it does; the article gives no numbers. The city's stated goal is to catch problems early and keep neighborhoods well kept — also true. Hold both.",
    "who": "The City Council wrote the code and chose complaint-driven enforcement. That is cheaper than inspecting every block, and it sends inspectors where someone is bothered. The neighbor who complains gains a tidier block; a developer gains when an owner gives up. The owner pays twice — in fines and in hourly wages lost to court, as Jordan Schiele pointed out (KCUR 2021). ✅",
-   "nlb": "Nature: paint peels, weeds grow. Luck: whether your neighbor calls 311. **Built:** the deadlines, the fines, the court, and whether the city sends help or a penalty first.",
+   "nlb": "Nature: paint peels, weeds grow. Luck: whether your neighbor calls 311. **People made it:** ** the deadlines, the fines, the court, and whether the city sends help or a penalty first.",
    "doing": "Jerusalem Farm's restorative approach: treat the complaint as a repair request, not a penalty, and work with the owner. Neighborhood associations (Indian Mound, Pendleton Heights) and Housing Court's Neighborhood Accountability Board for the Northeast; Legal Aid of Western Missouri works with associations on abandoned properties. The city ran a similar partnership with Northland Neighborhoods, Inc. ✅ (KCUR 2021; LISC 2023.)",
    "denver": "",
    "denverKeys": [
@@ -240,7 +240,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
    "oneDay": "a retired homeowner's tax bill rises again, a cash buyer's offer arrives the same week, and the higher value of her house is money she can see only by leaving it.",
    "contested": "Whether the senior freeze helps the people who need it most (no income cap, so it also helps wealthy seniors — the county executive's objection at the time). Whether the rollback just pushes bigger increases into the next cycle.",
    "who": "State law requires market-value assessment; the county ran the process; schools, libraries, cities and fire districts depend on the money. The State Tax Commission found the county had broken the notice rules. Who gains from rising values: sellers, and investors who buy before prices rise. Who pays: owners who mean to stay — especially those on fixed incomes, whose house is worth more on paper while their income stays the same.",
-   "nlb": "Nature: none. Luck: whether your block got hot. **Built:** the two-year cycle, market-value assessment, the notice rules, the freeze's age and value limits, and credits instead of refunds.",
+   "nlb": "Nature: none. Luck: whether your block got hot. **People made it:** ** the two-year cycle, market-value assessment, the notice rules, the freeze's age and value limits, and credits instead of refunds.",
    "doing": "Neighbors and realtors helped seniors file appeals; residents packed county meetings; the County Legislature voted (5–4) to comply with the rollback; the state passed the freeze.",
    "denver": "",
    "denverKeys": [
@@ -271,7 +271,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
    ],
    "contested": "How much of today's lending gap is the old maps vs. today's incomes, credit scores and old houses that appraise low. Economists argue this. Students should hold the documented history and the current number together without forcing one to explain the other completely.",
    "who": "Historically, explicitly and in writing: developers who wrote covenants, federal agencies that drew maps, and banks that followed them. The covenants are no longer enforceable (Supreme Court, 1948), and redlining has been illegal since the Fair Housing Act (1968). Who gained: people who could buy where values were protected, and their heirs — including, for some RJ families, our own grandparents' houses. Who pays now: owners who still can't get a loan on this side of the map.",
-   "nlb": "Nature: none. Luck: which side of a street your family arrived on. **Built: all of it — and the original decisions are on paper.**",
+   "nlb": "Nature: none. Luck: which side of a street your family arrived on. **People made it:** all of it — and the original decisions are on paper.**",
    "doing": "Jerusalem Farm's no-interest materials loans work, in effect, as a bank where the banks don't lend. CDBG-funded city repair, Westside Housing and the Urban League's Operation Rebuild do the same.",
    "denver": "What a loan costs today is in a 30-year mortgage at 7.11% (12 Nov 2026) and credit cards at 21.19% (Q3 2026), priced by credit score.",
    "denverKeys": [
@@ -323,7 +323,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
    "oneDay": "an older homeowner gets her third postcard offering cash as is, and the house across the street has been empty since its owner died.",
    "contested": "Whether investor buying saves vacant houses or pushes out the people who were there — both happen, sometimes on one block. Blight and revitalization are both words outsiders use for the same street. Who owns each empty house in the Northeast is knowable, parcel by parcel, but nobody has published it.",
    "who": "No single decision; many small ones. Cash buyers and investors gain discounted houses. The city gains tax revenue when a flipped house sells high, and pays for demolitions when one falls down. Neighbors who stay carry the risk: fire, lost value, or values that rise until they can't pay the taxes.",
-   "nlb": "Nature: houses decay when empty. Luck: who owns the house beside yours. **Built:** what the land bank does with what it holds, how fast the city acts on dangerous buildings, whether a land trust exists, and the rules (or lack of them) on cash-buyer offers.",
+   "nlb": "Nature: houses decay when empty. Luck: who owns the house beside yours. **People made it:** ** what the land bank does with what it holds, how fast the city acts on dangerous buildings, whether a land trust exists, and the rules (or lack of them) on cash-buyer offers.",
    "doing": "Jerusalem Farm and partners renovated the St. Francis building so it would not be demolished. ✅ (Flatland 2022.) JF's land trust takes a house off the investor market for good. ✅ (Northeast News 2023.) Legal Aid of Western Missouri's **property donation** program lets an owner donate a house to a neighborhood group, which sells it to a contractor who must repair it. ✅ (Housing Court page.) Neighborhood associations track vacant houses. Jerusalem Farm's community research report goes to residents *and developers*, so newcomers hear what the neighborhood wants. ✅ (*Northeast Narratives*.)",
    "denver": "Denver-metro median rent is about $1,874/month, 31.9% of renter income; 49% of Colorado renters are cost-burdened.",
    "denverKeys": [
@@ -375,7 +375,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
    "oneDay": "a 14-year-old reads her father a Housing Court notice and has to explain abatement.",
    "contested": "How many Northeast homeowners are immigrants, as opposed to renters.",
    "who": "Every office that never had to translate. One language is cheaper to print, staff and answer. Nobody gains when a family misses a deadline, but the cost of translation stays off the city's books and lands on the family — often on a child.",
-   "nlb": "Nature: none. Luck: whether your neighbor speaks your language. **Built:** which languages a notice is printed in, and whether an interpreter is offered.",
+   "nlb": "Nature: none. Luck: whether your neighbor speaks your language. **People made it:** ** which languages a notice is printed in, and whether an interpreter is offered.",
    "doing": "Della Lamb Community Services (founded 1897) and Jewish Vocational Service resettle refugees; Mattie Rhodes Center (since 1894) has offered bilingual counseling since the late 1980s, plus ESL and workforce programs; RISE at the North-East Branch Library; the Latinx Education Collaborative; Northeast News publishes in Spanish. Jerusalem Farm offers interpreters at its listening sessions. ✅ (*Northeast Narratives*; KCUR 2024.) Bilingual children and multilingual neighbors are a resource this neighborhood has and most of Denver's suburbs do not.",
    "denver": "40.8% of DPS students speak another language at home; 25.8% of multilingual learners currently receive services; 200+ languages. — DPS Thrives Roadmap, 2024. ✅ The mirror's warning fits the Northeast too: offices that work in English and Spanish leave speakers of other languages with a second language at best.",
    "denverKeys": [
@@ -384,7 +384,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
    "mirrorQ": "If a letter came today that could cost your family its house, and it was in a language you couldn't read, whom would you call?"
   },
   {
-   "title": "Work with no floor — the wage, the sick day, and the court date",
+   "title": "Work with no safety net — the wage, the sick day, and the court date",
    "numbers": [
     {
      "text": "**Missouri minimum wage, 2026: $15.00/hour**, after $13.75 in 2025, under Proposition A (Nov 2024). **HB 567** (2025) kept the $15 rate but eliminated the inflation-based yearly increases that voters had set to begin in 2027.",
@@ -421,7 +421,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
    "oneDay": "a homeowner must choose between showing up for a Housing Court date and showing up for a shift.",
    "contested": "Whether voters will be asked again about sick leave or yearly wage increases. How much informal work there is in the Northeast — no one counts it.",
    "who": "Voters decided (2024); the legislature and governor decided again (2025). Both are on the record. Employers save on sick leave; workers carry the risk of every illness and appointment. It is also a time barrier: the system assumes you can take a weekday morning off.",
-   "nlb": "Nature: people get sick. Luck: an employer who lets you swap a shift. **Built:** the wage floor, the leave law, and courts and offices that are open only during working hours.",
+   "nlb": "Nature: people get sick. Luck: an employer who lets you swap a shift. **People made it:** ** the wage floor, the leave law, and courts and offices that are open only during working hours.",
    "doing": "",
    "denver": "Denver's minimum wage is $19.29/hour in 2026 (Colorado $15.16), protected regardless of immigration status. — Denver Labor; CDLE. ✅ Colorado's sick-leave law (HFWA, 2020) still stands: 1 hour per 30 worked, up to 48 hours a year, at employers of every size. — CDLE, Feb 2026. ✅ Denver Labor recovered $2.31 million for about 7,200 workers in 2025. — Denver Auditor via Denver7. ✅",
    "denverKeys": [
@@ -477,7 +477,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
    "oneDay": "a family hears that their high school is on a closure list again, and a neighbor wonders whether to sell before the news hits house prices.",
    "contested": "Everything about why the desegregation era didn't produce better scores is argued.",
    "who": "The state board grants or withdraws accreditation; the district decides closures; federal courts once decided funding. Families who could leave gained options; school-district lines kept wealthier suburbs' schools separate. Families who stayed paid in lost buildings and lost standing — and in what a school's reputation does to home values on the block.",
-   "nlb": "Nature: none. Luck: which side of a district line you were born on. **Built:** district lines, accreditation rules, funding, closures.",
+   "nlb": "Nature: none. Luck: which side of a district line you were born on. **People made it:** ** district lines, accreditation rules, funding, closures.",
    "doing": "Northeast High's alumni association (founded 1948) and families fought the 2022 closure list, and the school stayed open. ✅ (via Wikipedia.) The New Americans program; the Harmony Project (music for students from 51 schools) ✅ (*Northeast Narratives*); the Latinx Education Collaborative works to bring more Latino teachers into KC classrooms. ✅",
    "denver": "Denver families choose schools through DPS SchoolChoice, but choice depends on transportation, which mostly serves the home zone. — Denverite 2017. ⚠️ About half of Colorado graduates go to college, ten points below national; 28.6% of low-income graduates earn a credential within four years.",
    "denverKeys": [
@@ -533,9 +533,9 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
    "oneDay": "a woman who has lived in her mother's house for twenty years is told the repair program needs a deed in her own name.",
    "contested": "Why programs ask for a deed is not a mystery: public money should fix a house for its owner, not for whoever lives there. That rule also shuts out heirs who are the owners in every way but on paper. Hold both. How many Northeast homeowners are immigrants, and of what status, is not known and should not be asked.",
    "who": "State law decides who inherits when there is no will, and how co-heirs can be bought out. Each program and lender decides what papers it requires; federal law decides who qualifies for Medicaid. Who gains from tangled title: a buyer who collects heirs' shares cheaply. Who pays: the heir in the house, and a neighborhood where repairs wait on paperwork.",
-   "nlb": "Nature: people die. Luck: whether your parent made a will, and which year your family arrived. **Built:** inheritance rules, program document lists, lenders' title rules, federal eligibility rules.",
+   "nlb": "Nature: people die. Luck: whether your parent made a will, and which year your family arrived. **People made it:** ** inheritance rules, program document lists, lenders' title rules, federal eligibility rules.",
    "doing": "Jerusalem Farm's signed-statement application is the clearest local answer: it repairs the house of the person who lives in it. ✅ (LISC 2023.) KCMO's repair office helps residents obtain deeds. ✅ (LISC 2023.) Legal Aid of Western Missouri works with neighborhood associations on property cases. ✅ (KCUR 2024.) Della Lamb and Jewish Vocational Service resettle refugees and help with paperwork. ✅ (*Northeast Narratives*.) Cherith Brook's Wednesday café helps with ID and benefits. ✅ (catholicworker.org.)",
-   "denver": "Immigration status decides which cushions a Denver family has too: Medicaid, FAMLI, a Social Security number, a bank account. Denver's wage law protects workers regardless of status.",
+   "denver": "Immigration status decides which safety nets a Denver family has too: Medicaid, FAMLI, a Social Security number, a bank account. Denver's wage law protects workers regardless of status.",
    "denverKeys": [
     "D-BANK",
     "D-IMMIGRATION",
@@ -598,8 +598,8 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
    ],
    "oneDay": "an owner pays a payday lender every two weeks for a furnace part, while her name moves slowly up Jerusalem Farm's no-interest waitlist.",
    "contested": "Whether payday loans mostly bridge a short gap or mostly lead to repeated renewals is argued. The 2023 state report shows small loans (about $300) renewed 2.5 times on average; it does not say how many borrowers were helped or harmed. Whether CDFIs reach Northeast homeowners (rather than businesses and developers) is not known.",
-   "who": "The Missouri legislature wrote the 75% rule; Colorado voters wrote the 36% cap. Banks set minimum loan sizes and title rules. Who gains: lenders, and borrowers who need cash in an hour. Who pays: the borrowers with the least cushion, at the highest price for the smallest loans.",
-   "nlb": "Nature: none. Luck: a relative who can lend. **Built:** the payday rules, bank minimums, what counts as collateral, and whether a no-interest lender exists in your ZIP code.",
+   "who": "The Missouri legislature wrote the 75% rule; Colorado voters wrote the 36% cap. Banks set minimum loan sizes and title rules. Who gains: lenders, and borrowers who need cash in an hour. Who pays: the borrowers with the least safety net, at the highest price for the smallest loans.",
+   "nlb": "Nature: none. Luck: a relative who can lend. **People made it:** ** the payday rules, bank minimums, what counts as collateral, and whether a no-interest lender exists in your ZIP code.",
    "doing": "Jerusalem Farm's no-interest materials loans; the city's grant-funded repair program; CHES, Inc. (HUD-approved counseling) leads **BankOn KC**, which connects people to certified low-cost accounts. ✅ (CHES release, Nov 2024 ⚠️ self-reported.) AltCap lends where banks don't. Neighbors trade labor instead of borrowing.",
    "denver": "Credit cards 21.19% APR (Q3 2026); 30-year mortgage 7.11% (12 Nov 2026); payday capped at 36% since 2019. — Federal Reserve G.19; Freddie Mac; Prop 111. ✅ 63% of U.S. adults could cover a $400 emergency in cash (2025). — Federal Reserve SHED. ✅",
    "denverKeys": [
@@ -728,7 +728,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
     "keys": []
    },
    "denver": {
-    "text": "Same national figures (6% of all owners uninsured). Mortgage lenders require insurance, so the loan builds the cushion in.",
+    "text": "Same national figures (6% of all owners uninsured). Mortgage lenders require insurance, so the loan builds the safety net in.",
     "mark": "ok",
     "keys": [
      "D-HOMEINS"
@@ -782,7 +782,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
    }
   }
  ],
- "cushionNotice": "Both cities are in the same country, under the same federal programs (Social Security, Medicare, SSDI, the 2025 Medicaid changes). Most of what differs is **state and city law**: the wage floor, paid sick leave (Colorado kept it; Missouri repealed it after four months), what a payday lender may charge (about 365% on average vs a 36% cap), how property is taxed and who gets a break. Stack the rows for one older Northeast homeowner and one Denver salaried family, and the same broken furnace is a nuisance in one house and a crisis in the other. RJ families are inside cushions they did not build: an employer's sick days, a credit card at a fraction of a payday rate, homeowners' insurance on a newer roof. That insulation is the fence we can't see.",
+ "cushionNotice": "Both cities are in the same country, under the same federal programs (Social Security, Medicare, SSDI, the 2025 Medicaid changes). Most of what differs is **state and city law**: the wage floor, paid sick leave (Colorado kept it; Missouri repealed it after four months), what a payday lender may charge (about 365% on average vs a 36% cap), how property is taxed and who gets a break. Stack the rows for one older Northeast homeowner and one Denver salaried family, and the same broken furnace is a nuisance in one house and a crisis in the other. RJ families are inside safety nets they did not build: an employer's sick days, a credit card at a fraction of a payday rate, homeowners' insurance on a newer roof. That insulation is the fence we can't see.",
  "fences": [
   {
    "h": "Insulation",
@@ -814,7 +814,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
   },
   {
    "h": "Comfort",
-   "text": "Before the trip, the class asked whether there would be meat, daily showers, fast food, and whether they would lose fall break. The first day without phones was the hardest part for several. Name these honestly before the trip; they are the week's first lesson in what a cushion is."
+   "text": "Before the trip, the class asked whether there would be meat, daily showers, fast food, and whether they would lose fall break. The first day without phones was the hardest part for several. Name these honestly before the trip; they are the week's first lesson in what a safety net is."
   },
   {
    "h": "Cynicism about structure",
@@ -908,8 +908,8 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
    "title": "One bad week",
    "question": "The same thing happens to three families. Why does it cost them so differently?",
    "changes": "paid sick leave yes/no (Missouri: none since Aug 2025; Colorado: 48 hours a year plus FAMLI); health coverage; savings in a bank; the cheapest loan available (credit card vs. payday — from 2c); homeowners' insurance; a repair program and its waitlist; who they can call; which language the paperwork is in.",
-   "notice": "the event is luck; the price is mostly built. Count each family's cushions and who built each one: a state law, an employer, a city office, a neighbor, a church.",
-   "yourCall": "Which of your family's cushions did you earn, and which were built around you? Which one would you build for the Northeast first?"
+   "notice": "the event is luck; the price is mostly built. Count each family's safety nets and who built each one: a state law, an employer, a city office, a neighbor, a church.",
+   "yourCall": "Which of your family's safety nets did you earn, and which were built around you? Which one would you build for the Northeast first?"
   },
   {
    "key": "C",
@@ -1228,7 +1228,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
      "label": "A Denver family with a salaried parent",
      "leaveWeeks": 12,
      "leaveShare": 0.7,
-     "leaveNote": "Colorado FAMLI: up to 12 paid weeks; about 70% of pay at this salary (90% up to half the state average wage, 50% above).",
+     "leaveNote": "Colorado's paid family leave (FAMLI): up to 12 paid weeks, at about 70% of pay at this salary.",
      "health": "Insured through work. Colorado's uninsured rate is 5.9% (2025).",
      "loanRate": 0.2119,
      "loanNote": "Average credit-card rate, 21.19% a year (Federal Reserve, Q3 2026).",
@@ -1258,8 +1258,8 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
      "label": "A Denver family whose father does day labor for cash",
      "leaveWeeks": 0,
      "leaveShare": 0,
-     "leaveNote": "FAMLI needs $2,500 in reported Colorado wages; cash day labor often has none.",
-     "health": "Coverage is uncertain; Denver Health is the city's safety net.",
+     "leaveNote": "Colorado's paid family leave needs $2,500 in reported wages; cash day labor often has none on record.",
+     "health": "Coverage is uncertain; Denver Health is the city hospital that treats people who can't pay.",
      "loanRate": 0.36,
      "loanNote": "Colorado caps small loans at 36% a year (Prop 111, 2018).",
      "lifeInsNote": "31% of U.S. households earning under $50,000 own life insurance (LIMRA 2024).",

@@ -103,7 +103,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
    "oneDay": "a mother is a week late after a cut in hours; by the end of the month her name is on a court docket, and the next landlord who screens her will see it.",
    "contested": "How many filings end in an actual move-out — a filing is not an eviction, and a trade-press post claims one in three ends without the landlord getting possession (⚠️ unvetted). Landlords' side: high late-payment rates and thin margins in older stock are real; ask Serve901 or a housing speaker how small local landlords see it.",
    "who": "Filing is cheap and legal; repeat filing lets a landlord collect late fees and court costs. Owners and their investors gain predictable collections. The county's PILOT board decided which complexes get tax breaks — and, until MLK50 compared the lists, no one had to look at the overlap. Tenants pay in fees, in records, and in moves.",
-   "nlb": "Nature: none. Luck: a cut in hours, a sick child, a car repair. **Built:** how cheap filing is, what screening companies report, which properties get tax breaks, and whether anyone tracks the overlap.",
+   "nlb": "Nature: none. Luck: a cut in hours, a sick child, a car repair. **People made it:** ** how cheap filing is, what screening companies report, which properties get tax breaks, and whether anyone tracks the overlap.",
    "doing": "MLK50: Justice Through Journalism publishes the filers' names and the data; Memphis Area Legal Services represents tenants; a Shelby County judge runs an eviction-education program. Families double up with relatives to avoid the record.",
    "denver": "About 49% of Colorado renter households are cost-burdened, and Denver-metro median rent was about $1,874/month, 31.9% of renter income.",
    "denverKeys": [
@@ -144,7 +144,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
    "oneDay": "a man who sleeps in a park is told to move; if he is charged, the record follows him to every job application.",
    "contested": "Whether camping bans move people into shelter or just out of sight; supporters argue they push people toward services and keep public space usable. Both claims need data that has not been published for Memphis.",
    "who": "The Tennessee General Assembly, by statute. Neighbors and businesses who want parks and underpasses cleared gain a tool. People without housing pay — and so do the congregations that end up running the beds.",
-   "nlb": "Nature: Memphis summers and winters make sleeping outside dangerous. Luck: whether a bed is open tonight. **Built:** the law, the shelter count, and the choice to fund shelter through volunteers.",
+   "nlb": "Nature: Memphis summers and winters make sleeping outside dangerous. Luck: whether a bed is open tonight. **People made it:** ** the law, the shelter count, and the choice to fund shelter through volunteers.",
    "doing": "Manna House offers showers, coffee and clothes; Room in the Inn congregations host guests overnight; the Urban Bicycle Food Ministry has delivered meals by bicycle twice a week for years. CAFTH runs a housing-first model and reported that 96% of people placed in permanent supportive housing stayed (*Memphis Flyer*, 2020 ✅ ⚠️ old).",
    "denver": "The Jan 2026 Point-in-Time count found 6,411 people without housing in Denver, 518 of them unsheltered; MDHI's full-year data counted 35,601 across the metro, more than three times the one-night count. — MDHI via Denver7 and *Colorado Politics*, May 2026. ✅ / ⚠️ (reporting year). Denver also bans urban camping by city ordinance rather than state felony.",
    "denverKeys": [
@@ -198,7 +198,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
      "note": ""
     }
    ],
-   "plain": "In 2013 the Memphis city schools merged with the county schools. Within a year, six suburbs — mostly white and more affluent — left to form their own districts, as Tennessee law allowed. The Memphis district kept the oldest buildings, the poorest students and the repair bill.",
+   "plain": "In 2013 the Memphis city schools merged with the county schools. Within a year, six suburbs — mostly white and more affluent — left to form their own districts, as Tennessee law allowed. The Memphis district kept the oldest buildings, the lowest-income students and the repair bill.",
    "chain": [
     "Memphis City Schools gives up its charter (2010–11) and merges with Shelby County Schools (2013)",
     "the legislature changes state law so towns can form their own districts",
@@ -210,7 +210,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
    "oneDay": "a South Memphis elementary absorbs another school's students after a library ceiling collapses; two years later, a closure list is drawn up.",
    "contested": "Supporters of the municipal districts argue for local control and smaller districts; EdBuild argues secession concentrates poverty. Supporters of state oversight cite results; opponents cite local democracy. Describe both; take neither.",
    "who": "The Tennessee General Assembly wrote the rule that lets towns leave. Families in the six towns gained districts drawn around their tax base. MSCS families pay in buildings, closures and longer rides. *Nobody — a budget that never had to grow* fits the repair bill: no one decided to let the roofs fail.",
-   "nlb": "Nature: none. Luck: which side of a municipal line your house is on. **Built:** the secession law, county capital budgets, state formulas tied to enrollment.",
+   "nlb": "Nature: none. Luck: which side of a municipal line your house is on. **People made it:** ** the secession law, county capital budgets, state formulas tied to enrollment.",
    "doing": "Parents organize to keep community schools open; MSCS teachers stay in priority schools with retention bonuses; churches and nonprofits run tutoring and after-school programs; Junior Achievement BizTown brings MSCS fifth-graders to run a simulated economy (RJ students help).",
    "denver": "Denver families may choose schools outside their zone, but transport limits who can use the choice; RTD youth fares are free. ⚠️ Denver had its own fight over a district line: after the Supreme Court's *Keyes v. School District No. 1* (1973) ordered Denver to desegregate, Colorado voters passed the Poundstone Amendment (1974), which made it far harder for Denver to annex suburban land.",
    "denverKeys": [
@@ -268,7 +268,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
    "oneDay": "a child at a school near the corridor breathes air under a Code Orange alert the day after the turbines' permit is approved; her family's tap water comes from a wellfield a pipeline was routed through.",
    "contested": "Whether Colossus's jobs and tax revenue outweigh its air and water costs is a live public argument in Memphis. Present it as one: the Chamber, the mayor and xAI on one side; MCAP, Young, Gifted & Green, the NAACP and SELC on the other; residents on both. What the aquifer can sustain long-term (recharge is poorly understood, per CAESER).",
    "who": "Permits are decided by the Shelby County Health Department and the Memphis and Shelby County Air Pollution Control Board, under EPA rules; siting follows zoning decided decades ago. The company and the region's economic-development leaders gain a marquee project; MLGW and TVA gain a large customer. Neighbors in South and Southwest Memphis carry the air.",
-   "nlb": "Nature: the aquifer itself — a gift. Luck: where the clay happens to be thin. **Built:** where industry is zoned, where pipelines may run, what a temporary turbine needs, and whose objections are expected.",
+   "nlb": "Nature: the aquifer itself — a gift. Luck: where the clay happens to be thin. **People made it:** ** where industry is zoned, where pipelines may run, what a temporary turbine needs, and whose objections are expected.",
    "doing": "**Memphis Community Against the Pipeline** (founded Oct 2020 in Boxtown, led by Justin J. Pearson, now a state representative) stopped Byhalia; it continues as **Memphis Community Against Pollution** (KeShaun Pearson, director). **Protect Our Aquifer** won wellhead and setback rules; **Young, Gifted & Green** organizes youth on air quality; **CAESER** at the University of Memphis maps the breaches. Students meet Protect Our Aquifer.",
    "denver": "Denver's lead service lines are the water mirror: an estimated 60,000–64,000 remain, more than 36,000 replaced since 2020 at no direct cost to customers, in a roughly $670 million program. — Denver Water, *Year in Review* 2025 ✅; Inside Climate News ⚠️. The air mirror is the industrial corridor along I-70 — Globeville, Elyria-Swansea and the Suncor refinery in Commerce City.",
    "denverKeys": [
@@ -302,7 +302,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
    "chain": [],
    "contested": "Economic historians (e.g., Fishback and co-authors, NBER 2020 / *Journal of Economic History* 2023) argue HOLC maps mostly **recorded** existing segregation and lending patterns rather than creating them; others argue the maps entrenched them. Both views agree the patterns were built. Teach the debate honestly: the map may be a symptom, but the lending was a decision.",
    "who": "Lenders, appraisers and federal agencies decided where credit went; white suburban buyers gained subsidized mortgages and rising home values. Black homeowners paid twice — in credit they couldn't get, and in value their homes never gained.",
-   "nlb": "Nature: none. Luck: none. **Built: all of it — and well documented.**",
+   "nlb": "Nature: none. Luck: none. **People made it:** all of it — and well documented.**",
    "doing": "Orange Mound residents and alumni keep Melrose High's identity alive across cities; the city is pursuing National Register status and an **ABODE** affordable-house demonstration project with Self+Tucker Architects, a Black-owned Memphis firm (✅ survey; ⚠️ firm ownership). The Stax Museum and Stax Music Academy anchor Soulsville (⚠️). The Four Way has fed Soulsville for decades (⚠️).",
    "denver": "Denver was mapped by HOLC too, and the neighborhoods graded worst — including parts of Five Points, Globeville and Elyria-Swansea — are among those later cut by I-70 and I-25.",
    "denverKeys": [
@@ -366,7 +366,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
    "plain": "Tennessee has no state minimum wage, so the federal $7.25 is the floor. The state did not expand Medicaid, so many working adults earn too much for TennCare and too little to buy insurance. There is no state paid sick or family leave. A job here can be full-time and still leave a family one illness from losing housing.",
    "chain": [
     "State decisions in Nashville (no state minimum, no Medicaid expansion, no paid-leave law)",
-    "a warehouse, retail or care job pays above $7.25 but carries few cushions",
+    "a warehouse, retail or care job pays above $7.25 but carries few safety nets",
     "a sick day is an unpaid day; an ER visit is a bill",
     "late rent",
     "a filing (Barrier 1)"
@@ -374,7 +374,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
    "oneDay": "a worker who did everything right is a week behind because she stayed home with a feverish child.",
    "contested": "Supporters of Tennessee's choices argue low costs and no state income tax attract employers (FedEx, logistics); opponents argue the cost moves to families and hospitals. Present the trade, not a verdict.",
    "who": "The General Assembly and the governor, in writing. Employers gain lower labor costs; taxpayers avoid the state share of expansion. Workers pay in unpaid sick days and medical debt; hospitals absorb uncompensated care.",
-   "nlb": "Nature: illness. Luck: which employer hires you. **Built:** the wage floor, the coverage rules, the leave rules.",
+   "nlb": "Nature: illness. Luck: which employer hires you. **People made it:** ** the wage floor, the coverage rules, the leave rules.",
    "doing": "Job-training programs; construction-trade pipelines such as We Build 901 (Chamber, 2019 ✅ ⚠️); church-based clinics; families pooling care. **Junior Achievement BizTown** teaches MSCS children budgeting and paychecks — RJ students help run it. Ask them: what wage did the simulation use?",
    "denver": "Denver's minimum wage is $19.29/hour (2026), Colorado's $15.16, protected regardless of immigration status (Denver Labor; CDLE ✅). Denver median household income $94,718, poverty 11.2% (2024, Data USA ⚠️). FAMLI pays up to 12 weeks; HFWA gives up to 48 hours of paid sick leave a year at every employer. ✅ Colorado's uninsured rate is 5.9% (2025 ✅); Health First Colorado covers adults 19–64, with or without children, up to 133% of the poverty level. ✅ the floor holds only where it is enforced.",
    "denverKeys": [
@@ -419,7 +419,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
    "oneDay": "a grandmother takes two buses for fresh vegetables, or buys what the corner store has.",
    "contested": "Whether food desert describes distance or price; whether new stores change diets. Research is mixed.",
    "who": "Grocery chains decide where to build; the city and county decide incentives; Congress decides SNAP. Food banks absorb what is left. Families pay in time and health.",
-   "nlb": "Nature: none. Luck: a car. **Built:** store siting, incentives, SNAP rules.",
+   "nlb": "Nature: none. Luck: a car. **People made it:** ** store siting, incentives, SNAP rules.",
    "doing": "",
    "denver": "About 612,700 Coloradans received SNAP each month in FY2025 (10.2% of the population, vs.",
    "denverKeys": [
@@ -459,7 +459,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
    "oneDay": "a father with professional training takes a night warehouse shift because the first job offered must be accepted.",
    "contested": "The right number of admissions is a political question.",
    "who": "The President, by determination; Congress, by appropriation; the state, by its laws on charities. Employers gain workers; congregations and volunteers fill gaps. Refugee families carry the risk of the short runway.",
-   "nlb": "Nature: none. Luck: enormous — which camp, which year, which ceiling. **Built:** the ceiling, the runway, the funding.",
+   "nlb": "Nature: none. Luck: enormous — which camp, which year, which ceiling. **People made it:** ** the ceiling, the runway, the funding.",
    "doing": "",
    "denver": "From 1 Oct 2026, refugees, asylees and other lawfully present immigrants lose Health First Colorado eligibility; 6,000–7,000 Coloradans are expected to lose coverage. Colorado keeps children and pregnant people covered regardless of status (Cover All Coloradans). ✅ 40.8% of DPS students speak another language at home. ✅",
    "denverKeys": [
@@ -508,9 +508,9 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
    "oneDay": "a man with a ten-year-old conviction applies for a warehouse job and an apartment in the same week, and both applications ask the same question.",
    "contested": "Employers and landlords say screening protects other workers and tenants and limits their liability; reentry advocates say old or minor records shut out people who have done their time. Both can be true at once; present the trade.",
    "who": "The Tennessee General Assembly decides what is a felony and what can be expunged; court clerks set the process; private screening companies decide what appears on a report and for how long; employers and landlords decide what to do with it. Congress and the President decide refugees' status and benefits. Landlords and employers gain a quick filter. People with records pay in jobs and apartments they never hear back from — and so do their families.",
-   "nlb": "Nature: none. Luck: whether a charge was filed, whether a landlord files or calls, which year a refugee arrived. **Built:** what counts as a felony, what can be cleared and at what cost, what screening companies report, and which benefits depend on status.",
+   "nlb": "Nature: none. Luck: whether a charge was filed, whether a landlord files or calls, which year a refugee arrived. **People made it:** ** what counts as a felony, what can be cleared and at what cost, what screening companies report, and which benefits depend on status.",
    "doing": "Free expungement clinics run by the county clerk, held in churches; legal-aid lawyers; shelter caseworkers who help with IDs and applications; former refugees who become caseworkers and interpreters.",
-   "denver": "Count the cushions under a family and ask which would vanish if one paper changed.",
+   "denver": "Count the safety nets under a family and ask which would vanish if one paper changed.",
    "denverKeys": [
     "D-IMMIGRATION",
     "D-RECORD"
@@ -549,8 +549,8 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
    ],
    "oneDay": "a mother borrows $500 against her car title to fix the car she drives to work. Every 30 days she can owe $110 just to renew, and she still owes the $500 *(our arithmetic: 2% interest + 20% fee on $500)*.",
    "contested": "Lenders argue that high-cost credit serves people banks will not, and that small loans to risky borrowers cost more to make; critics argue that repeat renewals are the business model. Present the trade, not a verdict.",
-   "who": "The Tennessee General Assembly wrote each ceiling; flex loans became legal in 2015 under a bill signed by Gov. Bill Haslam (ProPublica ✅). Banks decide whom they lend to. Licensed lenders and their investors gain. Borrowers with the least cushion pay the highest rates for the smallest loans. The history is older than the statutes: the lending map drawn in the 1930s (Barrier 5) decided whose families built equity to borrow against.",
-   "nlb": "Nature: the breakdown, the storm. Luck: a relative who can lend. **Built:** the rate ceilings, what counts as collateral, what a credit file holds, and where banks and lenders open branches.",
+   "who": "The Tennessee General Assembly wrote each ceiling; flex loans became legal in 2015 under a bill signed by Gov. Bill Haslam (ProPublica ✅). Banks decide whom they lend to. Licensed lenders and their investors gain. Borrowers with the least safety net pay the highest rates for the smallest loans. The history is older than the statutes: the lending map drawn in the 1930s (Barrier 5) decided whose families built equity to borrow against.",
+   "nlb": "Nature: the breakdown, the storm. Luck: a relative who can lend. **People made it:** ** the rate ceilings, what counts as collateral, what a credit file holds, and where banks and lenders open branches.",
    "doing": "CDFIs and HOPE Credit Union; River City Capital's loans with coaching on cash flow and paperwork; church benevolence funds; families pooling money. **Junior Achievement BizTown** teaches MSCS fifth-graders budgets and paychecks — ask the staff whether it teaches borrowing.",
    "denver": "",
    "denverKeys": [
@@ -795,7 +795,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
  "fences": [
   {
    "h": "Insulation",
-   "text": "Our families' cushions — employer insurance, paid leave, a landlord who calls instead of filing, a Colorado wage floor — feel like normal life, not like decisions. So a Memphis family's fall looks like a choice."
+   "text": "Our families' safety nets — employer insurance, paid leave, a landlord who calls instead of filing, a Colorado wage floor — feel like normal life, not like decisions. So a Memphis family's fall looks like a choice."
   },
   {
    "h": "Physical",
@@ -947,7 +947,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
    "question": "The same thing happens to three families. Why does it cost them so differently?",
    "changes": "paid leave yes/no; health coverage (employer / TennCare / Health First Colorado / none); household income against TennCare's parent line ($2,277/month for three) and Colorado's 133%; savings in a bank; the loan rate available (title ≈264%, flex 279.5%, Colorado payday 36%, card 21.19%); renters insurance; who they can call; whether a filing or a record is on their file.",
    "notice": "the event is luck; the price is mostly built — and much of it was built by a state legislature, not by the family or the city.",
-   "yourCall": "Which of your family's cushions did you earn, and which were voted in around you? Which one would you build in Tennessee first?"
+   "yourCall": "Which of your family's safety nets did you earn, and which were voted in around you? Which one would you build in Tennessee first?"
   },
   {
    "key": "E",
@@ -1310,7 +1310,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
      "label": "A Denver family with a salaried parent",
      "leaveWeeks": 12,
      "leaveShare": 0.7,
-     "leaveNote": "Colorado FAMLI: up to 12 paid weeks; about 70% of pay at this salary (90% up to half the state average wage, 50% above).",
+     "leaveNote": "Colorado's paid family leave (FAMLI): up to 12 paid weeks, at about 70% of pay at this salary.",
      "health": "Insured through work. Colorado's uninsured rate is 5.9% (2025).",
      "loanRate": 0.2119,
      "loanNote": "Average credit-card rate, 21.19% a year (Federal Reserve, Q3 2026).",
@@ -1340,8 +1340,8 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
      "label": "A Denver family whose father does day labor for cash",
      "leaveWeeks": 0,
      "leaveShare": 0,
-     "leaveNote": "FAMLI needs $2,500 in reported Colorado wages; cash day labor often has none.",
-     "health": "Coverage is uncertain; Denver Health is the city's safety net.",
+     "leaveNote": "Colorado's paid family leave needs $2,500 in reported wages; cash day labor often has none on record.",
+     "health": "Coverage is uncertain; Denver Health is the city hospital that treats people who can't pay.",
      "loanRate": 0.36,
      "loanNote": "Colorado caps small loans at 36% a year (Prop 111, 2018).",
      "lifeInsNote": "31% of U.S. households earning under $50,000 own life insurance (LIMRA 2024).",

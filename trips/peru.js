@@ -41,10 +41,10 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
    ]
   }
  ],
- "web": "These barriers land on the same people at once. One child: anemic at two because the iron program reached her district and not her village; starts school in a language nobody speaks at home; her father took a job down the Interoceánica and sends money some months and not others; she sleeps with her mother and siblings in the room where the cooking fire is; she eats lunch at school and, on weekends, at the mothers' common pot. No one barrier decided her life. Together they set the price.",
+ "web": "All of these barriers land on the same people at once. Picture one child: she has anemia at two, because the iron program reached her district but not her village. She starts school in a language nobody speaks at home. Her father took a job down the highway and sends money some months and not others. She sleeps with her mother and brothers and sisters in the room with the cooking fire. She eats lunch at school, and on weekends at the mothers' common kitchen. No single barrier decided her life. All of them together did.",
  "barriers": [
   {
-   "title": "Land — owned in common, too small to live on",
+   "title": "Land: shared by the community, split into plots too small to live on",
    "numbers": [
     {
      "text": "Cusco region: 175,801 farms; 141,719 (~4 in 5) under 5 hectares; average family works 2.3 ha of cropland.",
@@ -71,25 +71,25 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
      "note": ""
     }
    ],
-   "plain": "Families farm several small plots, scattered across the mountain, mostly held through the community rather than as private property, and often without registered title.",
+   "plain": "Families farm several small plots spread across the mountain. Most of the land belongs to the community as a whole, not to one family, and much of it has no official deed (title).",
    "chain": [
-    "*Reducción* moves families into a planned town (1570s)",
-    "haciendas take the good land; *pongaje* binds labor",
-    "1969 reform breaks up estates into small plots held by communities",
-    "inheritance divides them further",
-    "today a family works ~2.3 hectares in three scattered pieces it cannot easily sell, fence, consolidate or borrow against"
+    "In the 1570s, Spanish rulers forced families out of their scattered homes into planned towns (*reducciones*)",
+    "large estates (*haciendas*) took the best land, and families had to work for the estate owner for free (*pongaje*)",
+    "a 1969 land reform broke up the estates into small plots held by the communities",
+    "each generation splits the plots again among its children",
+    "today a family works about 2.3 hectares (under 6 acres) in three scattered pieces it cannot easily sell, fence, combine or borrow against"
    ],
-   "oneDay": "a mother walks between three fields at three altitudes; a bank will not lend against any of them.",
-   "contested": "Everything here is from 2012; nobody knows what has changed. The 1969 reform is genuinely contested — it broke the estates and also produced the fragmentation.",
-   "who": "Historically, explicitly: hacienda owners, written into law. Now no one profits from missing titles — a national registry was never finished — but untitled land cannot be borrowed against, so those who *can* borrow and wait end up with more land. Families carry the cost.",
-   "nlb": "Nature: altitude, frost, hail. Luck: which slope your parcels sit on. **Built:** the town's existence, plot size, title, a cash-based poverty measure. *Mostly built, and we know the dates.*",
-   "doing": "Scattered parcels are **insurance**: a frost at 3,400 m may spare the field at 3,100 m. *Ayni* (you work my field, I work yours) and *minka* (everyone works on what the village needs) outlasted the Spanish, the haciendas and the reform.",
-   "denver": "What can a family borrow against?",
+   "oneDay": "a mother walks between three fields at three different heights on the mountain; a bank will not lend her money against any of them.",
+   "contested": "All the land figures here are from 2012; nobody knows what has changed since. People still argue about the 1969 reform: it broke up the estates, and it also left land in tiny pieces.",
+   "who": "In the past, openly: estate owners, with the law on their side. Today no one profits from missing titles (the national land registry was never finished). But land without a title cannot back a loan, so people who *can* borrow and wait end up with more land. Families carry the cost.",
+   "nlb": "Nature: altitude, frost, hail. Luck: which slope your plots are on. **People made it:** the planned towns, the size of the plots, who has a title, and a way of measuring poverty that only counts cash. *Mostly made by people, and we know the dates.*",
+   "doing": "Scattered plots work like **insurance**: a frost high up at 3,400 m may spare the field lower down at 3,100 m. *Ayni* (you work my field, I work yours) and *minka* (everyone works on what the village needs) outlasted Spanish rule, the estates and the reform.",
+   "denver": "What can a family borrow against? In Denver it is usually a house with a deed.",
    "denverKeys": [
     "D-CREDIT",
     "D-HOUSING"
    ],
-   "mirrorQ": "What does owning the land under you make possible for your family that renting would not?"
+   "mirrorQ": "What does owning the ground under you make possible for your family that renting would not?"
   },
   {
    "title": "The price of what you grow",
@@ -113,25 +113,25 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
      "note": ""
     }
    ],
-   "plain": "Farmers here are price-takers: they sell perishable crops to a buyer who knows the city price when they do not.",
+   "plain": "Farmers here can't set their own prices. They sell crops that spoil quickly to a buyer with a truck, and the buyer knows what the crop sells for in the city. The farmer does not.",
    "chain": [
-    "Small scattered plots + no storage + harvests all at once + few roads a truck will drive",
-    "the buyer with the truck sets the price",
-    "real-time wholesale and retail prices are published; farm-gate prices are not"
+    "Small scattered plots, no place to store a harvest, everyone harvesting at the same time, and few roads a truck can drive",
+    "so the buyer with the truck sets the price",
+    "city market prices are published every day; what farmers are paid is not"
    ],
-   "oneDay": "a family sells potatoes at whatever the *acopiador* states, because the potatoes will not keep and there is no other buyer.",
-   "contested": "What a sale actually looks like — one buyer or four, whether you can walk away. No dataset exists.",
-   "who": "The buyer gains **information**, not just margin — and he also carries a perishable load down a bad road at his own risk. Nobody chose to withhold farm-gate prices; nobody chose to publish them either. Farmers pay.",
-   "nlb": "Nature: potatoes rot; harvests coincide. Luck: distance to a road. **Built:** trucks, markets, storage, and which prices get published.",
-   "doing": "Hold back seed; keep native varieties no industrial farm can grow; make ***chuño*** (freeze-dried potato, made with the night frost, keeps for years) — a technology for refusing to sell into a bad market. Households run a portfolio: crops, animals, weaving, remittances.",
-   "denver": "Who sets your price when you can't see the market?",
+   "oneDay": "a family sells its potatoes for whatever the buyer (*acopiador*) says, because the potatoes won't keep and no other buyer is coming.",
+   "contested": "What a sale really looks like: one buyer or four, and whether a family can say no and wait. No one has collected this information.",
+   "who": "The buyer's real advantage is **information**, not just profit. He also takes a risk, hauling a crop that spoils down a bad road. Nobody decided to hide what farmers are paid, but nobody decided to publish it either. Farmers pay the difference.",
+   "nlb": "Nature: potatoes rot, and everyone's harvest comes in at once. Luck: how far you live from a road. **People made it:** trucks, markets, storage, and which prices get published.",
+   "doing": "Families keep back seed; grow native potato varieties no big farm can grow; and make ***chuño***, potatoes freeze-dried by the night frost that keep for years. *Chuño* is a way of refusing to sell when the price is bad. Families spread their income across crops, animals, weaving and money sent home by relatives.",
+   "denver": "Who sets your pay when you can't see the whole market?",
    "denverKeys": [
     "D-INFORMAL"
    ],
-   "mirrorQ": "Name one thing you buy whose maker's price you have never seen."
+   "mirrorQ": "Name one thing you buy without ever seeing what the person who made it was paid."
   },
   {
-   "title": "What the maker is paid",
+   "title": "What the weaver is paid",
    "numbers": [
     {
      "text": "No published data on South Valley artisan earnings or shop margins.",
@@ -152,26 +152,26 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
      "note": "**Replaces the S/1,130 on the Sept Encounter Cards.** Most artisans are not employees and never touch it."
     }
    ],
-   "plain": "Weavers and silversmiths make goods tourists buy, but nobody records what the maker receives.",
+   "plain": "Weavers and silversmiths make the things tourists buy, but nobody keeps track of what the maker actually receives.",
    "chain": [
-    "Tourism economy centered on Cusco city",
-    "shops and agencies sit between visitor and maker",
-    "the state surveys tourist spending, never artisan earnings"
+    "Tourist money centers on Cusco city",
+    "shops and tour agencies stand between the visitor and the maker",
+    "the government surveys what tourists spend, but never what artisans earn"
    ],
-   "oneDay": "a weaver spends two days on a piece that sells in Cusco for what a tourist thinks is cheap; no one writes down what she got.",
-   "contested": "CCAIJO presented *Emprendimiento Femenino en la provincia de Quispicanchi* (June 2026) — not obtained. Possibly the most relevant document in existence for this barrier.",
-   "who": "The shop that takes the margin; the agency that decides where the bus stops. Sharper: **what the state chooses to count.** Ministries measure what they are judged on, and no one is judged on what a weaver earns. A budget that never had to grow — with a consequence anyway.",
-   "nlb": "Nature: none. Luck: whether a tour bus stops in your town. **Built:** all of it.",
-   "doing": "Weaving associations sell direct (Acopampa through Sempa); cooperatives set shared prices. Nilda Callañaupa built the Centro de Textiles Tradicionales del Cusco by finding elders who remembered pre-synthetic techniques. A technique held in a family for generations is inheritance, not a poverty indicator.",
-   "denver": "Who counts what a worker is paid? Denver chose to: the city auditor's Denver Labor office enforces wages and publishes an annual wage-theft report. The Colorado Fiscal Institute estimates about 440,000 Colorado workers lose more than $728 million a year to wage theft. — Denver Labor, 2023 Annual Wage Theft Report. ⚠️ Estimate, statewide.",
+   "oneDay": "a weaver spends two days on a piece that sells in Cusco for a price a tourist thinks is cheap; no one writes down what she was paid.",
+   "contested": "A local development group, CCAIJO, presented a study of women's businesses in Quispicanchi in June 2026. We could not get it; it may be the most useful document there is on this barrier.",
+   "who": "The shop that takes its cut, and the agency that decides where the tour bus stops. Even more: **what the government chooses to count.** Agencies measure what they are judged on, and no one is judged on what a weaver earns.",
+   "nlb": "Nature: none. Luck: whether a tour bus stops in your town. **People made it:** all of it.",
+   "doing": "Weaving associations sell directly to buyers (Acopampa, through Sempa), and cooperatives agree on fair prices together. Nilda Callañaupa built the Center for Traditional Textiles of Cusco by finding elders who still remembered the old techniques. A technique a family has kept for generations is an inheritance, not a sign of poverty.",
+   "denver": "Who keeps track of what a worker is paid? Denver decided to: the city's labor office enforces wages and publishes a yearly report on wage theft (employers not paying what they owe). The Colorado Fiscal Institute estimates about 440,000 Colorado workers lose more than $728 million a year to it (Denver Labor, 2023 report ⚠️; a statewide estimate).",
    "denverKeys": [
     "D-INFORMAL",
     "D-MINWAGE"
    ],
-   "mirrorQ": "Denver built an office to count this; Peru never counted the weaver. What did it take for Denver to decide it mattered?"
+   "mirrorQ": "Denver built an office to count this; Peru never counted the weaver. What made Denver decide it mattered?"
   },
   {
-   "title": "Tourism — where the money stops",
+   "title": "Tourism: where the money stops",
    "numbers": [
     {
      "text": "Cusco tourist ticket (*boleto turístico*) for a foreign adult: S/130. Split by law: 40% district municipalities, 30% Ministry of Culture, 20% provincial municipalities, 10% regional tourism office.",
@@ -192,21 +192,21 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
      "note": "National, pre-pandemic."
     }
    ],
-   "plain": "Cusco earns enormous tourism revenue; districts like these sit beside the corridor, not on it, and the share that is legally theirs is decided elsewhere.",
+   "plain": "Cusco makes huge amounts of money from tourists. The towns of Quispicanchi sit next to the tourist route, not on it, and their share of ticket money is decided by officials far away.",
    "chain": [
-    "Machu Picchu and the Sacred Valley draw visitors",
-    "spending lands in Cusco city hotels, agencies, restaurants",
-    "ticket revenue is split by law, administered from Cusco",
-    "municipalities with heritage money and no clean water choose water"
+    "Machu Picchu and the Sacred Valley bring in visitors",
+    "the money is spent in Cusco city: hotels, tour agencies, restaurants",
+    "the law splits ticket money, and Cusco manages it",
+    "towns that have ticket money but no clean water spend it on water anyway, even when the rules say they can't"
    ],
-   "oneDay": "buses pass through a district on the way somewhere famous; the town's water project depends on money it was not technically allowed to spend.",
+   "oneDay": "tour buses drive through a town on the way somewhere famous; the town's water project depends on money it was not technically allowed to spend.",
    "contested": "⚠️ **Correction to the Sept card:** Ley 32586 *keeps* Machu Picchu and the Inca Trail outside the ticket system — they had their own regime before. Do not say the 2026 law newly exempted Machu Picchu. The law's regulations were still open for public comment in Oct 2026. PROMPERÚ's 54% (2024) vs 37% (2025) of tourists visiting Cusco is a sampling change, not a collapse.",
-   "who": "Cusco city businesses capture spending first — where the beds are, which was also built, permit by permit. Who gains from Machu Picchu's separate regime is a real research question.",
-   "nlb": "Nature: where the ruins are. **Luck: enormous — say it first.** Built: where ticket money goes, who is licensed to sell to visitors, which routes are promoted.",
-   "doing": "Community-run tourism (homestays, weaving demonstrations, guided walks) keeps money in the village. Porters organized and won Peru's Porters' Law (2001).",
+   "who": "Businesses in Cusco city get tourists' money first, because that is where the hotels are, and that too was decided, one permit at a time. Who benefits from Machu Picchu's separate money system is a real open question.",
+   "nlb": "Nature: where the ruins happen to be. **Luck plays a huge part here, so say it first.** People made it: where ticket money goes, who is licensed to sell to visitors, and which routes are advertised.",
+   "doing": "Community-run tourism (staying with families, weaving demonstrations, guided walks) keeps money in the village. Porters who carry gear on the Inca Trail organized and won a national Porters' Law in 2001.",
    "denver": "",
    "denverKeys": [],
-   "mirrorQ": "Which Denver neighborhoods do tourists pass through on the way to somewhere else?"
+   "mirrorQ": "Which Denver neighborhoods do tourists drive through on their way to somewhere else?"
   },
   {
    "title": "Water and the mountain",
@@ -236,23 +236,23 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
      "note": "**Urban is higher — do not write rural Cusco.**"
     }
    ],
-   "plain": "Almost everyone has a pipe; very few rural families have safe water; and the glaciers that feed the rivers are disappearing.",
+   "plain": "Almost every home has a water pipe, but very few rural families have water that is safe to drink. And the glaciers that feed the rivers are melting away.",
    "chain": [
-    "Emissions mostly from elsewhere warm the Andes",
-    "Cordillera Vilcanota loses over half its ice since 1975",
-    "dry-season flow becomes unreliable",
-    "rural systems run without treatment or monitoring"
+    "Pollution, mostly from other countries, is warming the Andes",
+    "the Cordillera Vilcanota glacier has lost more than half its ice since 1975",
+    "in the dry season, river water becomes hard to count on",
+    "country water systems run with no treatment and no one testing the water"
    ],
-   "oneDay": "there is a tap; whether its water will make a two-year-old sick is a question nobody answers.",
-   "contested": "CEPLAN counts 22% of glacier area lost in 30 years, INAIGEM 56% since 1960 — both right, different windows. 60 m a year is **one outlet glacier (Qori Kalis)**, not the ice cap.",
-   "who": "Glacier: those who burned the carbon gained; none live here. Chlorine: **nobody gains** — a budget that never had to grow, and children who got sick anyway. Say the second as plainly as the first.",
-   "nlb": "Nature: ice melts, rain falls when it falls. Luck: whether a spring rises above your village or below. **Built:** chlorination and monitoring; and the warming — physics with an author is still built.",
-   "doing": "Canals kept by ***faenas*** (communal work days). Families build *qochas* (earth reservoirs) to sow water. People know which spring is good. Peru has a national anemia program; iron supplementation rose to 38.7% of children 6–35 months in 2025 (ENDES 2025, national).",
-   "denver": "Lead service lines. Denver Water estimated 64,000–84,000 customer-owned lead lines (now 60,000–64,000) and has replaced over 36,000 since 2020 at no direct cost to the owner, handing out filters in the meantime. — Denver Water, Lead Reduction Program Year in Review 2025. ✅ A roughly $670 million program (Inside Climate News). ⚠️",
+   "oneDay": "there is a tap. Whether its water will make a two-year-old sick is a question nobody answers.",
+   "contested": "One government agency says 22% of the glacier area was lost in 30 years; another says 56% since 1960. Both are right; they measure different stretches of time. The 60 meters a year you may read about is **one glacier tongue (Qori Kalis)**, not the whole ice cap.",
+   "who": "The glacier: the people who burned the fuel gained, and none of them live here. The chlorine: **nobody gains**. It is a budget that never had to grow, and children who got sick anyway. Say the second as plainly as the first.",
+   "nlb": "Nature: ice melts, and rain falls when it falls. Luck: whether a spring rises above your village or below it. **People made it:** adding chlorine and testing the water; and the warming, which is physics, but physics people caused.",
+   "doing": "Communities keep their canals clean on ***faenas*** (shared work days). Families build *qochas*, earth ponds that store rainwater. People know which spring is good. Peru has a national program against anemia (a lack of iron in the blood); the share of young children getting iron rose to 38.7% in 2025 (national survey).",
+   "denver": "Lead pipes. Denver Water once estimated 64,000–84,000 lead pipes (now 60,000–64,000) and has replaced more than 36,000 since 2020 at no direct cost to homeowners, handing out water filters in the meantime (Denver Water, 2025 ✅). A program of about $670 million (Inside Climate News ⚠️).",
    "denverKeys": [
     "D-WATER"
    ],
-   "mirrorQ": "Denver decided a budget had to grow so children wouldn't drink lead. Who decides that for a rural chlorinator in Quispicanchi?"
+   "mirrorQ": "Denver decided a budget had to grow so children wouldn't drink lead. Who makes that decision for a village water system in Quispicanchi?"
   },
   {
    "title": "School in Spanish, home in Quechua",
@@ -270,26 +270,26 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
      "note": "Registered ≠ teaching in Quechua."
     }
    ],
-   "plain": "Children arrive fluent in Quechua and are tested in Spanish; bilingual education is law, but whether it arrives in a given classroom is another matter.",
+   "plain": "Children start school speaking Quechua fluently, then get tested in Spanish. The law says schools should teach in both languages, but whether that actually happens in a given classroom is another story.",
    "chain": [
-    "Spanish-only schooling as deliberate policy for generations",
-    "bilingual education law (2002, 2003, 2011)",
-    "schools registered as bilingual, unevenly staffed and funded"
+    "For generations, schools taught only in Spanish, on purpose",
+    "laws in 2002, 2003 and 2011 called for teaching in both languages",
+    "many schools are listed as bilingual but don't have the teachers or money to do it"
    ],
-   "oneDay": "a quick, funny, fluent girl is recorded as a slow reader.",
-   "contested": "How many children in UGEL Quispicanchi actually receive bilingual teaching is not published.",
-   "who": "No one gains from a child failing a test. Spanish-only schooling's beneficiary was a cheaper state — one language to print, train, staff and test. Passing the law is free; delivering it is not.",
-   "nlb": "Nature: none. Luck: whether your village's teacher speaks Quechua. **Built: all of it — the purest structure on the list, with a designed answer beside it.**",
-   "doing": "Fe y Alegría's bilingual schools since 1995; teachers like the one in the IDL-Reporteros piece who teach child by child; Cusco students dubbing films into Quechua. Bilingualism is an achievement the test measures as a deficit.",
-   "denver": "40.8% of DPS students speak another language at home; 25.8% of multilingual learners currently receive services. — DPS Thrives Roadmap Report, 2024. ✅ Over 200 languages are spoken by DPS families.",
+   "oneDay": "a quick, funny girl who speaks Quechua perfectly is labeled a slow reader.",
+   "contested": "How many children in Quispicanchi's schools actually get bilingual teaching is not published.",
+   "who": "No one gains when a child fails a test. Spanish-only schooling saved the government money: one language to print, train, staff and test in. Passing the bilingual law cost nothing; carrying it out costs a lot.",
+   "nlb": "Nature: none. Luck: whether your village's teacher speaks Quechua. **People made it: all of it.** This is the clearest example on the list, and there is already a plan (bilingual schooling) that would fix it.",
+   "doing": "Fe y Alegría (a Jesuit school network) has run bilingual schools since 1995. Some teachers teach child by child in both languages. Cusco students dub movies into Quechua. Speaking two languages is an achievement that the test counts as a weakness.",
+   "denver": "40.8% of Denver Public Schools students speak another language at home; 25.8% of students learning English are getting language services (DPS, 2024 ✅). Families in DPS speak more than 200 languages.",
    "denverKeys": [
     "D-LANGUAGE",
     "D-SCHOOL"
    ],
-   "mirrorQ": "In which language is a Denver child tested, and what does the score say about what she knows?"
+   "mirrorQ": "What language is a Denver child tested in, and what does her score say about what she really knows?"
   },
   {
-   "title": "Disability — counted, or not counted",
+   "title": "Disability: counted or not counted",
    "numbers": [
     {
      "text": "Peru 2017 census: 3,209,261 people with a disability (10.3%); **Cusco region 4.5%** in the same book.",
@@ -304,22 +304,22 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
      "note": ""
     }
    ],
-   "plain": "Services follow a state register, not the number of people with a disability, and there are two special-education schools in the province.",
+   "plain": "Help for people with disabilities goes to people on a government list, not to everyone who has a disability. The whole province has two special-education schools.",
    "chain": [
-    "Register-based system",
-    "certificate requires diagnosis, travel, Spanish paperwork",
-    "diagnosis expires before registration finishes"
+    "Help depends on being on the government list",
+    "getting on the list takes a doctor's diagnosis, travel to the city and Spanish paperwork",
+    "sometimes the diagnosis expires before the paperwork is finished"
    ],
-   "oneDay": "a family raises a child at home without services, not by choice but by calendar.",
-   "contested": "Why 10.3% vs 4.5%. Where the children not in those two schools are.",
-   "who": "Nobody profits. A register-based system costs less because every unregistered person is a service never delivered — an advantage nobody is trying to take.",
-   "nlb": "Nature: the condition. Luck: none. **Built:** how many schools, where, and the certificate. *Nature gives the condition; structure decides what it costs.*",
-   "doing": "Decades of skilled, unpaid family care. CEBE San Antonio exists because someone decided it should; the group visits it.",
-   "denver": "The mechanism to test: do services follow a register or the need?",
+   "oneDay": "a family raises a child at home with no services, not by choice but because the paperwork ran out of time.",
+   "contested": "Why 10.3% of Peruvians but only 4.5% of people in Cusco are counted as having a disability. And where the children who aren't in those two schools are.",
+   "who": "Nobody profits. But a list-based system costs less, because every person not on the list is a service never paid for.",
+   "nlb": "Nature: the condition itself. Luck: none. **People made it:** how many schools there are, where they are, and the paperwork. *Nature gives the condition; people decide what it costs a family.*",
+   "doing": "Families have given decades of skilled care at home, unpaid. The special-education school San Antonio exists because someone decided it should; your group visits it.",
+   "denver": "The question to ask: in Denver, does help follow a list or the need?",
    "denverKeys": [
     "D-DISABILITY"
    ],
-   "mirrorQ": "What does a diagnosis cost in time and money in Denver, and who can skip the line?"
+   "mirrorQ": "What does getting a diagnosis cost in Denver, in time and money, and who gets to skip the line?"
   },
   {
    "title": "Who speaks",
@@ -349,27 +349,27 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
      "note": ""
     }
    ],
-   "plain": "Quechua is the language of most homes, but official only where it predominates, as decided by an office; clinics, courts and forms run in Spanish. The second meaning: which *people* get to speak — and that lands hardest on women.",
+   "plain": "Quechua is spoken in most homes. But it is an official language only in areas where an office decides most people speak it, and clinics, courts and forms run in Spanish. There's a second meaning too: which *people* get heard. That falls hardest on women.",
    "chain": [
-    "Colonial caste system",
-    "schools that punished Quechua",
-    "Constitution (1993) makes it official conditionally",
-    "institutions run in Spanish",
-    "the 1980–2000 conflict killed Quechua speakers disproportionately while the country looked away"
+    "Spanish colonial rule ranked people by race",
+    "schools punished children for speaking Quechua",
+    "the 1993 constitution made Quechua official, but only in some places",
+    "government offices run in Spanish",
+    "in the violence of 1980–2000, far more Quechua speakers were killed while the rest of the country looked away"
    ],
-   "oneDay": "you speak your family's language of centuries at home and switch to the other one to see a doctor or argue with an official.",
-   "contested": "Who draws the linguistic map. District-level election results by gender for Quispicanchi (likely on ONPE/JNE, not found).",
-   "who": "Every institution that never has to hire a Quechua speaker. In the conflict, nobody profited, but many were spared having to act.",
-   "nlb": "Nature: none. Luck: none. **Built: all.**",
-   "doing": "Quechua is still the language of the house after 450 years of pressure — chosen, generation after generation. *Willaq Pirqa*'s crew worked in Quechua; Lenin Tamayo sings Q-pop. Illiteracy fell three points in ten years — somebody did that work.",
-   "denver": "Language access is a decision. DPS will interpret any language on request; Denver 311 provides interpreters. — DPS; Denver Public Library resource guide. ✅ Compare with Quechua being official only where it predominates.",
+   "oneDay": "at home you speak the language your family has spoken for centuries; to see a doctor or argue with an official, you have to switch to another one.",
+   "contested": "Who draws the map of where Quechua is official. How many women won local elections in Quispicanchi (probably published by Peru's election office; we did not find it).",
+   "who": "Every office that never has to hire someone who speaks Quechua. In the years of violence, nobody profited, but many people were spared having to do anything.",
+   "nlb": "Nature: none. Luck: none. **People made it: all of it.**",
+   "doing": "After 450 years of pressure, Quechua is still the language of home, chosen by each new generation. The crew of the film *Willaq Pirqa* worked in Quechua; Lenin Tamayo sings Quechua pop music. The share of adults who can't read fell three points in ten years; someone did that work.",
+   "denver": "Offering help in other languages is a choice. Denver Public Schools will interpret any language on request, and the city's 311 line has interpreters (DPS; Denver Public Library ✅). Compare that with Quechua being official only in some places.",
    "denverKeys": [
     "D-LANGUAGE"
    ],
-   "mirrorQ": "Where in Denver would a person who doesn't speak English have to switch languages to get help?"
+   "mirrorQ": "Where in Denver would someone who doesn't speak English have to switch languages to get help?"
   },
   {
-   "title": "The road out — work offers, absent men, and the ones who don't come back",
+   "title": "Leaving to work: job offers, absent fathers, and those who don't come back",
    "numbers": [
     {
      "text": "Interoceánica Tramo 2, Urcos–Inambari: Urcos – Ocongate – Marcapata – Quincemil – Inambari, 205 km, through Quispicanchi.",
@@ -414,32 +414,28 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
      "note": "National; no Quispicanchi figure; missing ≠ trafficked."
     }
    ],
-   "plain": "Many men — and many young women — leave to work: construction in Cusco, and the gold camps of Madre de Dios at the far end of a highway that starts in this province. Most send money and come home. Some answer a job offer that turns into forced labor or sexual exploitation. Some are reported missing.",
+   "plain": "Many men, and many young women, leave to find work: construction jobs in Cusco, or the gold-mining camps of Madre de Dios at the far end of a highway that starts in this province. Most send money home and come back. Some take a job offer that turns into forced labor or sexual exploitation (trafficking). Some are reported missing.",
    "chain": [
-    "Small plots and a price-taker's income (Barriers 1–2)",
+    "Small plots and crops sold at whatever the buyer pays (Barriers 1 and 2)",
     "farm day labor pays about S/120–150 a week",
-    "the Interoceánica (built 2006–2011) runs Urcos",
-    "Ocongate",
-    "Marcapata",
-    "Quincemil",
-    "Madre de Dios",
-    "informal gold mining booms along the road",
-    "recruiters offer work in Cusco employment agencies, in towns along the road and online"
+    "the Interoceanic Highway, built 2006–2011, runs from here down to the Amazon",
+    "illegal gold mining has boomed along it",
+    "recruiters offer jobs through agencies in Cusco, in towns along the road and online"
    ],
-   "oneDay": "a mother runs the fields and the household alone; a son took a job in the selva and has not called in two months; nobody knows which office to ask.",
-   "contested": "Ojo Público's report naming Quispicanchi the main departure point for child trafficking to La Pampa is from **2014**; the camps have moved since.",
-   "who": "The road was a national and binational decision (Peru–Brazil) that brought trade and also made the gold reachable. Gold is sold to local intermediaries below market price and leaves the country; buyers and exporters gain; enforcement is weak and the gold price is set abroad. Families pay — in absent fathers and, sometimes, missing sons and daughters.",
-   "nlb": "Nature: gold in Amazon riverbeds. Luck: Quispicanchi sits on the road between the highlands and the gold. **Built:** the road, the unregulated job agencies, weak enforcement, the informal labor market and a farm income that makes the offer rational.",
-   "doing": "Mothers and grandmothers run farms; *ayni* covers missing hands; remittances keep households going. Cusco has a specialized trafficking prosecutor; the Defensoría publishes monthly missing-persons alerts; NGOs such as CHS Alternativo work on the route.",
-   "denver": "The job offer on a corner. In a survey of 411 day laborers at Denver-area hiring sites, 62% had experienced wage theft and fewer than 40% asked for help. — Galemba, University of Denver, 2016–17. ⚠️ Not recent. Colorado charged 267 trafficking cases from 2006–2022; all but 10 were sex trafficking. Labor trafficking is rarely charged here either. — Laboratory to Combat Human Trafficking, *Colorado Project 2023*, via *Colorado Sun*. ✅",
+   "oneDay": "a mother runs the farm and the house alone; her son took a job in the jungle and hasn't called in two months; nobody knows which office to ask.",
+   "contested": "The report naming Quispicanchi as the main starting point for child trafficking to the La Pampa mining area is from **2014** (Ojo Público); the camps have moved since then.",
+   "who": "Peru and Brazil decided to build the road. It brought trade, and it also made the gold easy to reach. Gold is sold to local middlemen below the world price and leaves the country; buyers and exporters gain; police and inspectors are few, and the gold price is set abroad. Families pay, with fathers gone and sometimes sons and daughters missing.",
+   "nlb": "Nature: gold in the Amazon riverbeds. Luck: Quispicanchi sits on the road between the mountains and the gold. **People made it:** the road, job agencies no one checks, weak enforcement, jobs with no contracts, and farm pay so low that a risky offer makes sense.",
+   "doing": "Mothers and grandmothers run the farms; neighbors trading work (*ayni*) cover missing hands; money sent home keeps households going. Cusco has a prosecutor who handles only trafficking cases; Peru's human rights office posts monthly alerts for missing people; groups like CHS Alternativo work along the route.",
+   "denver": "The job offer on a street corner: in a survey of 411 day laborers at Denver-area hiring spots, 62% had been cheated out of pay and fewer than 40% asked for help (Galemba, University of Denver, 2016–17 ⚠️ not recent). Colorado charged 267 trafficking cases from 2006 to 2022; all but 10 were sex trafficking. Forced-labor cases are rarely charged here either (Laboratory to Combat Human Trafficking, 2023, via *Colorado Sun* ✅).",
    "denverKeys": [
     "D-INFORMAL",
     "D-TRAFFICK"
    ],
-   "mirrorQ": "Who in Denver takes a job without knowing whether they'll be paid, and who builds the house you live in?"
+   "mirrorQ": "Who in Denver takes a job without knowing whether they'll get paid? Who built the house you live in?"
   },
   {
-   "title": "Violence at home — and one office for twelve districts",
+   "title": "Violence at home, and one office for twelve districts",
    "numbers": [
     {
      "text": "Peru: 52% of ever-partnered women aged 15–49 experienced partner violence at some point — 48.4% psychological, 25.5% physical, 5.6% sexual; 43.6% of victims did not seek help, believing it not necessary.",
@@ -478,26 +474,26 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
      "note": ""
     }
    ],
-   "plain": "Partner violence is common across Peru and Cusco ranks among the worst departments; the help that exists is far away, runs in Spanish, and works against a culture that tolerates the violence.",
+   "plain": "Violence by husbands and partners is common across Peru, and Cusco is among the worst regions. The help that exists is far away, runs in Spanish, and works against a culture that too often accepts the violence.",
    "chain": [
-    "Women hold less land, less titled land, less income and less schooling (Barriers 1 and 8)",
-    "economic dependence",
-    "wide social tolerance of violence",
-    "one Centro Emergencia Mujer in Urcos for all twelve districts"
+    "Women own less land, less titled land, and have less income and less schooling (Barriers 1 and 8)",
+    "so many depend on a partner for money",
+    "many people still accept the violence as normal",
+    "one women's emergency center (CEM), in Urcos, serves all twelve districts"
    ],
-   "oneDay": "a woman in a high community would need hours of travel, Spanish, and money she may not control to file a report.",
-   "contested": "Service counts measure who reaches help, not who is harmed.",
-   "who": "Nobody gains from a beating. Services were centralized in provincial towns. Women and children pay.",
-   "nlb": "Nature: none. Luck: none. **Built: all** — who holds title and cash, where the CEM is, which language it runs in, what a community tolerates.",
-   "doing": "Women's producer associations work as safety plans: CCAIJO's dairy chain is 80% women (CCAIJO, ✅ per dossier). Women run for office under the 2020 parity law; QP's Sullumayo program works with women on income and greenhouses; the state's Warmi Ñan program runs the CEMs.",
-   "denver": "Denver put help in one building: the Rose Andom Center (opened 2016, Colorado's first family justice center) gathers 20+ partner agencies under one roof, with culturally and linguistically responsive services through partners. It is not open 24 hours. — Rose Andom Center; WomensLaw.org. ✅ Compare: one CEM in Urcos for twelve districts.",
+   "oneDay": "to report abuse, a woman in a village high on the mountain would need hours of travel, Spanish, and money she may not control.",
+   "contested": "The numbers count who reached help, not everyone who was hurt.",
+   "who": "No one gains from a beating. Services were placed in the bigger towns. Women and children pay.",
+   "nlb": "Nature: none. Luck: none. **People made it: all of it.** Who holds the land title and the cash, where the emergency center is, what language it uses, and what a community tolerates.",
+   "doing": "Women's producer groups double as safety plans: 80% of CCAIJO's dairy cooperative members are women (CCAIJO ✅). Women run for local office under a 2020 law requiring equal numbers of men and women on ballots. QP's Sullumayo program works with women on income and greenhouses, and the national Warmi Ñan program runs the emergency centers.",
+   "denver": "Denver put help in one building: the Rose Andom Center (opened 2016, Colorado's first family justice center) brings more than 20 partner agencies under one roof, with help in many languages through partners. It is not open around the clock (Rose Andom Center; WomensLaw.org ✅). Compare: one center in Urcos for twelve districts.",
    "denverKeys": [
     "D-DV"
    ],
-   "mirrorQ": "How far, in hours and in language, is help from a woman in Sullumayo, and from a woman in Montbello?"
+   "mirrorQ": "How far is help, in hours and in language, for a woman in Sullumayo, and for a woman in Montbello?"
   },
   {
-   "title": "The house — one room, one fire",
+   "title": "The house: one room, one fire",
    "numbers": [
     {
      "text": "Cusco region: 639,942 private dwellings; 55.1% have adobe walls.",
@@ -512,27 +508,27 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
      "note": "Improved stoves with chimneys cut indoor smoke up to 70%. — Puno program via *Andina*. Puno."
     }
    ],
-   "plain": "Many rural homes are adobe with few rooms. Families cook on wood or dung indoors, sometimes in the room where they sleep, and raise guinea pigs in the kitchen's warmth. October nights at 10,500 ft approach freezing.",
+   "plain": "Many country homes are built of adobe (sun-dried mud brick) with only a few rooms. Families cook over a wood or dung fire indoors, sometimes in the same room where they sleep, and raise guinea pigs (*cuy*) in the warm kitchen. October nights at 10,500 feet get close to freezing.",
    "chain": [
-    "Cash-poor households build with what is local — adobe, which is warm and cheap",
-    "each added room, window or chimney costs cash",
-    "firewood is free, gas is not",
-    "smoke stays inside; people crowd into the warm room",
-    "respiratory illness and cold nights"
+    "Families short on cash build with what is nearby: adobe, which is warm and cheap",
+    "every extra room, window or chimney costs money",
+    "firewood is free; cooking gas is not",
+    "smoke stays inside, and everyone crowds into the warm room",
+    "the result is lung illness and cold nights"
    ],
-   "oneDay": "a family of five sleeps in one room beside the cooking fire.",
-   "contested": "You may see one-room houses; there is no published Quispicanchi count. Adobe itself is not a deficit — it insulates better than brick at altitude.",
-   "who": "Nobody gains. Housing subsidies, gas vouchers (FISE) and improved-stove programs exist; whether they reach a high community is a delivery question. Women and children, who spend the most time by the fire, carry the cost.",
-   "nlb": "Nature: cold, altitude (it matters here). Luck: little. **Built:** what housing programs fund, whether gas is affordable and delivered, whether a chimney is subsidized.",
-   "doing": "Families add rooms over years as money comes; *cuy* raised in the kitchen are food and income; the kitchen is the center of family life, not just a hazard. PUCP's *K'oñichuyawasi* (warm clean house) model adds a heat-storing wall and an improved stove.",
-   "denver": "Every room costs cash here too. Nearly 34% of Colorado households are cost-burdened (49% of renters). — Colorado statewide housing needs assessment, Nov 2026 (Colorado Newsline). ✅ Denver metro median rent was about $1,874/month, 31.9% of renter income (ACS 2020–2024). ✅ Hidden homelessness in Denver includes overcrowded apartments.",
+   "oneDay": "a family of five sleeps in one room next to the cooking fire.",
+   "contested": "You may see one-room houses, but no one has published a count for Quispicanchi. Adobe itself is not a problem: at high altitude it holds heat better than brick.",
+   "who": "Nobody gains. There are housing grants, gas vouchers and cleaner-stove programs; whether they reach a village high on the mountain is the real question. Women and children, who spend the most time by the fire, pay the cost.",
+   "nlb": "Nature: cold and altitude (they really matter here). Luck: little. **People made it:** what housing programs pay for, whether gas is affordable and delivered, and whether anyone helps pay for a chimney.",
+   "doing": "Families add rooms over the years as money comes in. Guinea pigs raised in the kitchen are food and income, and the kitchen is the heart of family life, not just a danger. A Peruvian university (PUCP) designed a *warm, clean house* (*K'oñichuyawasi*) with a heat-storing wall and a better stove.",
+   "denver": "Every room costs money here too. Nearly 34% of Colorado households spend too much of their income on housing (49% of renters) (state housing study, Nov 2026, via Colorado Newsline ✅). Typical Denver-area rent was about $1,874 a month, almost a third of a renter's income (Census 2020–2024 ✅). Some of Denver's homelessness is hidden in crowded apartments.",
    "denverKeys": [
     "D-HOUSING"
    ],
-   "mirrorQ": "Who in Denver shares a room because a second one costs too much, and do we see them?"
+   "mirrorQ": "Who in Denver shares a room because a second one costs too much? Do we notice them?"
   },
   {
-   "title": "What a town has to share — the common kitchen and other common goods",
+   "title": "What a town shares: the common kitchen and other shared goods",
    "numbers": [
     {
      "text": "Ley 31458 (2022) recognizes ollas comunes and creates a national registry, with food purchases through MIDIS.",
@@ -565,18 +561,18 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
      "note": ""
     }
    ],
-   "plain": "Much of what a household here needs is too costly for one family to own alone: a kitchen that can feed many, a canal, a hall, a tractor, a greenhouse. So people share. You may see a shared kitchen in the town where you stay. The barrier is not the kitchen — it is that **shared resources depend on rules, money and labor that are hard for a small town to secure.** Families grow food but are short on cash and variety; school meals cover school days only; with men away, women carry both the field and the stove. A common pot (*olla común*) or *comedor* pools food, fuel and work.",
+   "plain": "Many things a household needs cost too much for one family to own alone: a kitchen that can feed many people, a canal, a meeting hall, a tractor, a greenhouse. So people share. You may see a shared kitchen in the town where you stay. The barrier is not the kitchen. It is that **shared things depend on rules, money and work that are hard for a small town to get.** Families grow food but are short on cash and variety; school meals cover school days only; and with men away, women carry both the field work and the cooking. A common pot (*olla común*) or community kitchen (*comedor*) pools food, fuel and work.",
    "chain": [
-    "Cash-poor, price-taking households (Barriers 1–2) + men away (Barrier 9) + women doing about three times the unpaid domestic work",
+    "Families short on cash who sell at the buyer's price (Barriers 1 and 2), men working far away (Barrier 9), and women doing about three times as much unpaid housework as men",
     "cooking together saves food, fuel and hours",
-    "the state recognizes ollas comunes only once registered (Ley 31458, 2022), with rules written for Lima's pandemic-era pots"
+    "the government helps common pots only after they register (a 2022 law), and the rules were written for Lima's pandemic kitchens"
    ],
-   "oneDay": "mothers in a small community cook together for the children, with or without state help.",
-   "contested": "Whether the kitchen you may see is registered or state-supported; whom it feeds; who cooks.",
-   "who": "Registration and funding rules follow where the pots were counted (Lima). A rural community of a dozen families may never qualify. The simplest budget is the one that funds the pots it can see.",
-   "nlb": "Nature: what grows at altitude. Luck: little. **Built:** registration thresholds, funding channels, the school-day-only meal schedule.",
-   "doing": "This barrier's response is the barrier's name: communities apply *minka* and *faena* to food, water and buildings. Mothers' clubs, Vaso de Leche committees and women's gastronomy groups cook together; canals are cleaned by communal work days; land is held in common (Barrier 1). **The common kitchen is not a sign of failure. It is an institution** — the same habit of sharing that has kept these communities alive for centuries. Ask students: what do we in Denver refuse to share, and what does that cost us?",
-   "denver": "Denver chose a common good for children: the MY Denver Card gives every Denver youth 5–18 free access to all rec centers, outdoor pools and public libraries. — City and County of Denver. ✅",
+   "oneDay": "mothers in a small village cook together for the children, with or without government help.",
+   "contested": "Whether the kitchen you see is registered or gets government help; whom it feeds; who does the cooking.",
+   "who": "The registration and funding rules follow where the kitchens were first counted: Lima. A village of a dozen families may never qualify. The simplest budget pays for the kitchens it can see.",
+   "nlb": "Nature: what grows at high altitude. Luck: little. **People made it:** the rules for registering, how the money flows, and school meals that stop on weekends.",
+   "doing": "Here the response is in the name: communities use *minka* and *faena* (shared work) for food, water and buildings. Mothers' clubs, the Glass of Milk (*Vaso de Leche*) committees and women's cooking groups cook together; canals are cleaned on shared work days; land is held in common (Barrier 1). **The common kitchen is not a sign of failure. It is an institution**, the same habit of sharing that has kept these communities going for centuries. Ask yourself: what do we in Denver refuse to share, and what does that cost us?",
+   "denver": "Denver chose to share something with every child: the MY Denver Card gives every Denver young person aged 5–18 free entry to all rec centers, outdoor pools and public libraries (City and County of Denver ✅).",
    "denverKeys": [
     "D-COMMON",
     "D-FOOD"
@@ -584,7 +580,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
    "mirrorQ": "What does Denver share, and what does it leave each family to buy alone? (See Barrier 14.)"
   },
   {
-   "title": "The walk — distance, weather and lightning",
+   "title": "The walk to school: distance, weather and lightning",
    "numbers": [
     {
      "text": "13 lightning deaths in Cusco region by mid-April 2017, in remote areas of Canas, Espinar, Canchis, **Quispicanchi** and Chumbivilcas; a strike also hit a roof in Huaro.",
@@ -605,27 +601,27 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
      "note": ""
     }
    ],
-   "plain": "In high communities, school can be an hour or more on foot. In the rainy season, storms bring hail and lightning to open slopes above 3,800 m, so parents walk young children there and back — time taken from fields and paid work.",
+   "plain": "In villages high on the mountain, school can be an hour or more away on foot. In the rainy season, storms bring hail and lightning to the open slopes above 3,800 m (12,500 feet), so parents walk young children there and back. That time comes out of farm work and paid work.",
    "chain": [
-    "Schools are consolidated where enough students are",
-    "high communities are scattered",
-    "children walk on open ground",
-    "November–March storms are frequent and lightning kills people every season in Cusco's high provinces",
-    "parents walk them"
+    "Schools are grouped where there are enough students",
+    "high villages are spread far apart",
+    "children walk across open ground",
+    "from November to March storms are frequent, and lightning kills people every season in Cusco's high provinces",
+    "so parents walk with them"
    ],
-   "oneDay": "a mother loses half a day's work twice a day, all season, so her child can safely sit in a classroom.",
-   "contested": "How far Sullumayo children walk and how many families escort them. The Oct trip falls at the start of the rainy season; you will see the pattern before peak storms.",
-   "who": "Ministry rules on minimum enrollment decide where schools stay open; the budget for school transport or boarding (*residencias estudiantiles*) decides whether the walk is shortened. Parents pay in time; children pay in risk and fatigue.",
-   "nlb": "Nature: altitude, storms, lightning — real. Luck: where your house sits. **Built:** where the school is, whether there is transport, whether the route has a shelter.",
-   "doing": "Parents walk children in turns; children walk in groups; communities teach storm rules (get off ridges, put phones away, drop metal tools). Some districts run rural student residences.",
-   "denver": "In DPS, transportation has been called the barrier to real school choice. A shuttle (Success Express) serves some zones, and the district gives bus fare to high schoolers who leave their zone. — Denverite 2017; STN. ⚠️ Older; check current DPS policy.",
+   "oneDay": "a mother loses half a day's work, twice a day, all season, so her child can sit safely in a classroom.",
+   "contested": "How far children in Sullumayo walk, and how many families walk with them. Your October trip comes at the start of the rainy season, so you'll see this before the worst storms.",
+   "who": "Government rules on how many students a school needs decide which schools stay open; the budget for school buses or student dorms decides whether the walk gets shorter. Parents pay in time; children pay in risk and tiredness.",
+   "nlb": "Nature: altitude, storms and lightning are real. Luck: where your house is. **People made it:** where the school is, whether there is a bus, and whether the path has a shelter.",
+   "doing": "Parents take turns walking the children; children walk in groups; villages teach storm rules (get off the ridges, put phones away, drop metal tools). Some districts run dorms where country students can stay during the week.",
+   "denver": "In Denver Public Schools, transportation has been called the biggest barrier to real school choice. A shuttle serves some zones, and the district gives bus fare to high schoolers who go to school outside their zone (Denverite 2017; STN ⚠️ older; check current policy).",
    "denverKeys": [
     "D-SCHOOL"
    ],
    "mirrorQ": "Who drives you to school, and whose parent loses work hours to do it?"
   },
   {
-   "title": "The ladder that isn't there — talent, sport and college",
+   "title": "The missing ladder: talent, sports and college",
    "numbers": [
     {
      "text": "About 1 in 4 rural young people aged 17–24 reach higher education.",
@@ -646,27 +642,27 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
      "note": "No national sports track found."
     }
    ],
-   "plain": "A gifted child in Quispicanchi has few ways to turn talent into a future. Peru's large public scholarships reward academic grades; sports scholarships are rare, private and urban. So a gifted athlete plans on a practical trade instead, and parents leave home for years so a child can study.",
+   "plain": "A gifted kid in Quispicanchi has few ways to turn talent into a future. Peru's big public scholarships reward school grades; sports scholarships are rare, private and in the cities. So a gifted athlete plans on learning a trade instead, and parents leave home for years so a child can study.",
    "chain": [
-    "Rural schools that teach in a language children do not speak at home (Barrier 6)",
-    "lower test scores against urban applicants",
-    "state scholarships (Beca 18, Beca Perú) are academic and competitive",
-    "sports scholarships go only to athletes certified by the Instituto Peruano del Deporte, which requires federation competition, travel and coaching a rural family cannot pay for",
-    "university means rent in Cusco or beyond"
+    "Village schools that teach in a language kids don't speak at home (Barrier 6)",
+    "lower test scores than city students applying for the same spots",
+    "government scholarships (Beca 18, Beca Perú) go to students with top grades",
+    "sports scholarships go only to athletes certified by the national sports institute, which takes competitions, travel and coaching a farm family can't pay for",
+    "college means paying rent in Cusco or farther away"
    ],
-   "oneDay": "a family weighs a son's college against a father's absence, and chooses the absence (Barrier 9).",
-   "contested": "Whether any Cusco club, academy or university scouts in Quispicanchi.",
-   "who": "Scholarship rules reward what urban schools produce well. Clubs and academies scout where competitions are held — in cities. The family pays twice: in the child's narrowed dream and in a parent's years away.",
-   "nlb": "Nature: none — talent is everywhere. Luck: being born in Huaro instead of Miraflores. **Built:** what scholarships reward, where scouting happens, where universities are.",
-   "doing": "Fathers and mothers migrate for tuition; older siblings pay for younger ones; Fe y Alegría runs technical tracks so a diploma leads to a trade; Beca 18 has special tracks (e.g. Indigenous communities, VRAEM, armed forces); after-school groups keep children in school. A practical trade is a real job and a real choice; the barrier is the missing choice beside it.",
-   "denver": "The ladder costs money here. The average U.S. family spent $1,016 on a child's primary sport in 2024, up 46% from 2019. — Aspen Institute, Project Play. ✅ Soccer families averaged $910, up from $537 in 2019; travel teams can run $5,000–$10,000 a year. — Project Play via KJZZ; ConsumerAffairs. ⚠️ National. About half of Colorado graduates go to college, ten points below the national rate; only 28.6% of low-income graduates earned a credential within four years. — Keystone Policy Center via Chalkbeat, 2024. ✅",
+   "oneDay": "a family weighs a son's college against a father's years away, and chooses the years away (Barrier 9).",
+   "contested": "Whether any Cusco club, sports academy or university looks for talent in Quispicanchi.",
+   "who": "Scholarship rules reward what city schools do well. Clubs and academies look for players where competitions are held: in cities. The family pays twice, with a child's smaller dream and a parent's years away.",
+   "nlb": "Nature: none; talent is everywhere. Luck: being born in Huaro instead of a rich Lima neighborhood. **People made it:** what scholarships reward, where scouts look, and where universities are.",
+   "doing": "Fathers and mothers move away to pay tuition; older brothers and sisters pay for younger ones; Fe y Alegría runs job-training tracks so a diploma leads to a trade; Beca 18 has special tracks, for example for Indigenous communities; after-school groups help kids stay in school. A trade is a real job and a real choice. The barrier is the missing choice beside it.",
+   "denver": "The ladder costs money here too. The average U.S. family spent $1,016 on one child's main sport in 2024, up 46% from 2019 (Aspen Institute ✅). Soccer families averaged $910; travel teams can cost $5,000–$10,000 a year (national ⚠️). About half of Colorado graduates go to college, ten points below the national rate, and only 28.6% of graduates from low-income families finish a degree or certificate within four years (Keystone Policy Center via Chalkbeat, 2024 ✅).",
    "denverKeys": [
     "D-LADDER"
    ],
-   "mirrorQ": "Who paid for the ladder you're on, and who in Denver is as good as you but never got on it?"
+   "mirrorQ": "Who paid for the ladder you're climbing? Who in Denver is as good as you but never got on it?"
   },
   {
-   "title": "Formal and informal — work with no floor",
+   "title": "Work with no safety net",
    "numbers": [
     {
      "text": "Informal employment: 69.8% of employed people nationally (Apr 2025–Mar 2026); 94.5% rural vs 64.2% urban; 72.1% of women vs 68.0% of men; 84.8% of workers aged 14–24.",
@@ -675,36 +671,36 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
      "note": "National."
     }
    ],
-   "plain": "Most work in Peru is informal: no contract, no pension, no minimum wage that applies, no inspector who will come. In the countryside it is almost all work.",
+   "plain": "Most work in Peru is informal: no contract, no retirement savings, no minimum wage that applies, and no inspector who will come if you are cheated. In the countryside, almost all work is like this.",
    "chain": [
-    "Small farms and family businesses (Barriers 1–3)",
-    "registering, paying taxes and contributions costs more than a small producer earns",
-    "most work stays off the books",
-    "no contract means no floor, no record, no recourse"
+    "Small farms and family businesses (Barriers 1 to 3)",
+    "registering a business and paying taxes and benefits costs more than a small farmer or artisan earns",
+    "so most work stays off the books",
+    "and no contract means no minimum, no record, and no one to complain to"
    ],
-   "oneDay": "a person works all week, is paid less than promised, and has nowhere to file a claim.",
-   "contested": "Whether informality is a trap or a choice. For many families it is both: flexible, and unprotected.",
-   "who": "Formal rules were written for large employers in cities. Buyers of informal labor gain lower costs; workers carry the risk.",
-   "nlb": "Nature: none. Luck: a relative with a formal job. **Built:** the cost of formality, labor inspection, who the minimum wage reaches.",
-   "doing": "Associations, cooperatives and *ayni* create floors where the law doesn't.",
-   "denver": "Day labor, cash jobs, gig work and misclassification as independent contractors are Denver's informal economy. The same floor is missing: wage theft is most common among workers with the least protection (Barrier 9). Denver's answer was a wage-theft ordinance and an enforcement office (Barrier 3).",
+   "oneDay": "someone works all week, gets paid less than promised, and has nowhere to report it.",
+   "contested": "Whether informal work is a trap or a choice. For many families it is both: flexible, and unprotected.",
+   "who": "The job rules were written for big employers in cities. People who hire informal workers save money; the workers carry the risk.",
+   "nlb": "Nature: none. Luck: having a relative with a contract job. **People made it:** what it costs to go official, how many labor inspectors there are, and whom the minimum wage reaches.",
+   "doing": "Associations, cooperatives and *ayni* (trading work) build the protection the law doesn't provide.",
+   "denver": "Day labor, cash jobs, app-based gig work and workers wrongly treated as independent contractors make up Denver's informal economy. The same protections are missing: wage theft hits the least protected workers hardest (Barrier 9). Denver's answer was a wage-theft law and an office to enforce it (Barrier 3).",
    "denverKeys": [
     "D-INFORMAL",
     "D-LEAVE"
    ],
-   "mirrorQ": "Who cleaned, cooked or built something you used this week, and do you know whether they had a contract?"
+   "mirrorQ": "Who cleaned, cooked or built something you used this week? Do you know whether they had a contract?"
   }
  ],
  "cushion": [
   {
    "label": "What work pays",
    "there": {
-    "text": "Average monthly income from work, rural Peru: S/918.4 (Apr 2024–Mar 2025); national S/1,887 (2025). — INEI.",
+    "text": "Average monthly income from work in rural Peru: S/918.4 (Apr 2024–Mar 2025); nationwide S/1,887 (2025) (INEI, Peru's statistics office).",
     "mark": "ok",
     "keys": []
    },
    "denver": {
-    "text": "Denver minimum wage $19.29/hr (2026), protected regardless of immigration status; Colorado $15.16. — Denver Labor; CDLE. Full-time at Denver's minimum ≈ $3,340/month *(our arithmetic: 19.29 × 40 × 52 ÷ 12)*.",
+    "text": "Denver minimum wage: $19.29 an hour (2026), for every worker whatever their immigration status; Colorado's is $15.16 (Denver Labor; state labor department). Full time at Denver's minimum is about $3,340 a month *(our arithmetic: 19.29 × 40 × 52 ÷ 12)*.",
     "mark": "ok",
     "keys": [
      "D-WAGE",
@@ -715,12 +711,12 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
   {
    "label": "Does the minimum wage reach you?",
    "there": {
-    "text": "S/1,230/month — but 94.5% of rural work is informal, where it doesn't apply (Barrier 15).",
+    "text": "S/1,230 a month, but 94.5% of rural work is informal, so the minimum never applies (Barrier 15).",
     "mark": "ok",
     "keys": []
    },
    "denver": {
-    "text": "Applies to all workers; enforced by an office (Barrier 3). Wage theft still common among day laborers (Barrier 9).",
+    "text": "It covers every worker, and a city office enforces it (Barrier 3). Wage theft is still common for day laborers (Barrier 9).",
     "mark": "",
     "keys": [
      "D-MINWAGE",
@@ -731,7 +727,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
   {
    "label": "Health care",
    "there": {
-    "text": "91.1% report some health insurance (2025); in rural areas 86.9% of the insured have only SIS, the free public plan. — INEI. Coverage ≠ care: the hospital is a trip down the mountain.",
+    "text": "91.1% of Peruvians say they have some health insurance (2025); in the countryside, 86.9% of those insured have only the free public plan (SIS) (INEI). Having insurance is not the same as getting care: the hospital is a trip down the mountain.",
     "mark": "ok",
     "keys": []
    },
@@ -744,14 +740,14 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
    }
   },
   {
-   "label": "Paid leave — sick, injured, new baby",
+   "label": "Paid leave: sick, injured, new baby",
    "there": {
-    "text": "Informal workers: none.",
+    "text": "Workers with no contract: none.",
     "mark": "",
     "keys": []
    },
    "denver": {
-    "text": "Colorado FAMLI: up to 12 weeks paid (plus 4 for pregnancy complications, 12 for NICU), 90% of wages for lower earners, max $1,448.02/week from July 2026; job protected after 180 days. — CDLE/FAMLI via insurers.",
+    "text": "Colorado's paid family leave (FAMLI): up to 12 paid weeks (plus 4 for pregnancy complications and 12 for a newborn in intensive care), 90% of pay for lower earners, up to $1,448.02 a week from July 2026; your job is protected after 180 days (state labor department, via insurers).",
     "mark": "care",
     "keys": [
      "D-LEAVE"
@@ -776,7 +772,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
   {
    "label": "What borrowing costs",
    "there": {
-    "text": "Microenterprise loans (181–360 days), annual rates: about 53–64% at most municipal *cajas*, 58.78% at Mibanco, up to 95.67%; the lowest, a bank, 24.65%. — SBS via *Andina* / *Infomercado*, Sept 2026.",
+    "text": "Small-business loans (six months to a year), yearly interest: about 53–64% at most town-run lenders (*cajas*), 58.78% at Mibanco, up to 95.67%; the lowest, at a bank, 24.65% (Peru's bank regulator via *Andina* and *Infomercado*, Sept 2026).",
     "mark": "ok",
     "keys": []
    },
@@ -789,9 +785,9 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
    }
   },
   {
-   "label": "If the earner dies",
+   "label": "If the main earner dies",
    "there": {
-    "text": "Insurance premiums ≈ 2% of GDP, among the lowest in South America; only 2 of 7 families who suffered a loss had life insurance. — APESEG 2025 via *Caretas*. National.",
+    "text": "Peruvians spend about 2% of the whole economy on insurance, among the lowest in South America; only 2 of every 7 families who lost someone had life insurance (APESEG 2025 via *Caretas*; national).",
     "mark": "care",
     "keys": []
    },
@@ -806,7 +802,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
   {
    "label": "If the house burns or the hail comes",
    "there": {
-    "text": "4.5% of urban homes insured; rural lower.",
+    "text": "4.5% of city homes are insured; in the country, fewer.",
     "mark": "",
     "keys": []
    },
@@ -821,7 +817,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
   {
    "label": "Disability",
    "there": {
-    "text": "Contigo pays S/300 every two months to people with *severe* disability in poverty — with a certificate (Barrier 7).",
+    "text": "The Contigo program pays S/300 every two months to people with a *severe* disability living in poverty, if they have the certificate (Barrier 7).",
     "mark": "ok",
     "keys": []
    },
@@ -836,7 +832,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
   {
    "label": "Old age",
    "there": {
-    "text": "Pensión 65: S/350 every two months for those 65+ in extreme poverty.",
+    "text": "Pensión 65 pays S/350 every two months to people 65 and older in extreme poverty.",
     "mark": "care",
     "keys": []
    },
@@ -849,27 +845,27 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
    }
   }
  ],
- "cushionNotice": "No single row is the story. Stack them: a Quispicanchi family meets a broken leg, a hailstorm or a death with almost no cushion — no contract, no paid leave, no insurance, credit at 50–90% a year. Most RJ families meet the same events with five or six cushions they did not build and rarely see. That is what precarity means, and it is the fence we can't see from inside.",
+ "cushionNotice": "No one row tells the story. Put them together: when a broken leg, a hailstorm or a death hits a family in Quispicanchi, they have almost no safety net: no contract, no paid leave, no insurance, and loans at 50–90% a year. What holds them up is people: neighbors who trade work, the common kitchen, money from family far away. Most RJ families face the same events with five or six safety nets they didn't build and rarely notice. That is one of the fences that is hard to see from the inside.",
  "fences": [
   {
-   "h": "Insulation",
-   "text": "Paid leave, insurance, a bank that lends at single digits, a wage floor that is enforced — these cushions are invisible to those inside them, so another family's fall looks like a choice."
+   "h": "Insulation: protected without noticing",
+   "text": "Paid leave, insurance, a bank that lends at low rates, a minimum wage someone enforces. When you have always had these, they are invisible, so another family's fall can look like their own choice."
   },
   {
-   "h": "Physical",
-   "text": "Eight days, no host families, a retreat house apart, a day in the Sacred Valley. The tourist corridor routes visitors *through* Cusco and past these districts — exactly as it routes the money."
+   "h": "Physical: where we are and how long",
+   "text": "Eight days, no host families, a retreat house set apart, and a day in the Sacred Valley. The tourist route steers visitors *through* Cusco and past these districts, exactly the way it steers the money."
   },
   {
-   "h": "Cognitive",
-   "text": "We measure poverty in dollars and cash; much of life here does not convert into money. We arrive not knowing the *reducción*, the haciendas, 1969 or the conflict — so what we see looks like how it has always been."
+   "h": "What we don’t know",
+   "text": "We measure poverty in dollars, but much of life here doesn't turn into money. We arrive not knowing about the forced towns, the estates, the 1969 reform or the years of violence, so what we see looks like the way it has always been."
   },
   {
-   "h": "Affective",
-   "text": "Pity — needing people to be sad so the trip means something; or telling ourselves they have so little but are so happy, which erases the structure. Discomfort at not speaking the language, which can turn into avoidance. Hearing about abuse and missing men produces fear, and fear writes conclusions about women students never spoke with (they don't know it's wrong, they have no way out). Keep three things apart: what you saw, what you were told and by whom, and what you concluded."
+   "h": "What we feel",
+   "text": "Pity, which can mean needing people to be sad so the trip feels meaningful. Or telling ourselves *they have so little but are so happy*, which hides the reasons they have so little. Not speaking the language can feel uncomfortable and make us pull back. Hearing about abuse and missing men can make us afraid, and fear jumps to conclusions about women we never even talked to. Keep three things separate: what you saw, what you were told and by whom, and what you concluded."
   },
   {
-   "h": "Theological",
-   "text": "We're so blessed — reading our comfort as God's favor and their hardship as its absence. Treating Andean faith (*Apu*, Pachamama, Qoyllur Rit'i) as folklore in the past tense rather than living Catholic practice in the present."
+   "h": "What we believe",
+   "text": "*We're so blessed* can turn our comfort into a sign of God's favor, and their hardship into a sign of its absence. It is also easy to treat Andean faith (the mountain spirits called *Apu*, Mother Earth called Pachamama, the Qoyllur Rit'i pilgrimage) as old folklore instead of living Catholic practice today."
   }
  ],
  "voices": [
@@ -916,20 +912,20 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
   {
    "h": "Handle with care (adults first)",
    "items": [
-    "Trafficking, missing relatives and partner violence are present in families students meet. **Never ask a family about them.** These questions go to QP staff.",
-    "Do not use stories of abuse or disappearance to make the trip feel serious. They belong to the people who lived them."
+    "Trafficking, missing relatives and violence at home are part of life for some families you will meet. **Never ask a family about them.** Take those questions to QP staff.",
+    "Don't use stories of abuse or disappearance to make the trip feel serious. Those stories belong to the people who lived them."
    ]
   },
   {
-   "h": "Framings that would be disrespectful or turn the trip into poverty tourism",
+   "h": "Ways of talking that disrespect people or turn the trip into poverty tourism",
    "items": [
-    "Children as suffering. The partner's and teachers' experience: students meet children *more free than they are*.",
-    "Asking families to explain their poverty. Structural questions go to QP staff, never to the families.",
-    "Photographing people as scenery; photographing inside homes or at religious practice without asking.",
-    "Calling people poor but happy (romanticizing) and why don't they just… (demonizing).",
-    "Treating Pachamama or Apu offerings as superstition, or as a threat to Catholic faith, in student or parent material.",
-    "Using QP's donor language (impact, transform) as if it were the community's own description.",
-    "The structure decides everything — it erases the people working on the door."
+    "Seeing children only as suffering. QP staff and RJ teachers say students meet children *more free than they are*.",
+    "Asking families to explain why they are poor. Questions about causes go to QP staff, never to families.",
+    "Taking photos of people as if they were scenery, or photos inside homes or of prayer without asking.",
+    "Calling people *poor but happy* (making poverty pretty) or asking *why don't they just…* (blaming them).",
+    "Treating offerings to Pachamama or the Apus as superstition, or as a threat to Catholic faith.",
+    "Using QP's fundraising words (*impact*, *transform*) as if they were how the community describes itself.",
+    "Saying the system decides everything. That erases the people already working to change it."
    ]
   }
  ],
@@ -937,40 +933,40 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
   {
    "key": "A",
    "title": "Two ways to count a child",
-   "question": "How many young children in Peru have anemia — and who decides?",
-   "changes": "the method (MINSA 2022 rule vs WHO 2024 guideline); altitude; urban/rural; year (2023 Cusco vs 2025 national).",
+   "question": "How many young children in Peru have anemia (too little iron in the blood)? It depends on who is counting.",
+   "changes": "Which rule you use (Peru's 2022 rule or the World Health Organization's 2024 guideline), altitude, city or country, and which year (2023 Cusco or 2025 nationwide).",
    "data": "ENDES 2025 national 43.4% vs 34.9% (rural 50.4% vs 43.2%); ENDES 2023 Cusco 49.9% (urban 50.3, rural 49.5); iron supplementation 38.7% (2025).",
-   "notice": "the same children produce two prevalence rates; at 10,500 ft the altitude adjustment is a decision with consequences; urban Cusco was not better.",
-   "yourCall": "If you were writing a grant, a news story, or a report card for the government, which number would you use — and is choosing it honest?",
-   "denverRun": "lead lines — 60,000–64,000 estimated, 36,000+ replaced. Which neighborhoods get replaced first, and who decides?"
+   "notice": "The same children give two different rates. At 10,500 feet, adjusting for altitude is a choice with real consequences. And city kids in Cusco were not better off.",
+   "yourCall": "If you were writing a grant, a news story or a government report card, which number would you use? Is choosing one honest?",
+   "denverRun": "lead pipes: 60,000–64,000 estimated, more than 36,000 replaced. Which neighborhoods get theirs replaced first, and who decides?"
   },
   {
    "key": "B",
    "title": "Sell now or wait?",
-   "question": "Why does growing more potatoes not mean earning more?",
-   "changes": "days to wait before selling (spoilage); whether you make *chuño*; distance to a road; whether you can see the Lima price; number of buyers who show up.",
+   "question": "Why doesn't growing more potatoes mean earning more?",
+   "changes": "How many days you wait before selling (while the potatoes spoil); whether you make *chuño* (freeze-dried potatoes); how far you are from a road; whether you can see the price in Lima; how many buyers show up.",
    "data": "S/2.01 → 3.36 → 4.63 chain (Jan 2023, ratio only); S/1.37/kg national 2022 average; verified absence of real-time farm-gate prices.",
-   "notice": "information and time are what the farmer lacks, not skill; *chuño* changes the game; the 2023 levels are a crisis month.",
-   "yourCall": "If publishing farm-gate prices in real time would cost almost nothing, why hasn't it happened — and whose job is it?"
+   "notice": "What the farmer lacks is information and time, not skill. *Chuño* changes the math. And the 2023 prices come from a crisis month.",
+   "yourCall": "If publishing what farmers are paid, in real time, would cost almost nothing, why hasn't it happened? Whose job is it?"
   },
   {
    "key": "C",
    "title": "Three fields or one?",
-   "question": "Is a family with scattered plots worse off, or smarter?",
-   "changes": "one 2.3 ha plot vs three ~0.8 ha plots at different altitudes; frost and hail events by altitude band; title / no title; borrowing.",
+   "question": "Is a family with plots scattered over the mountain worse off, or smarter?",
+   "changes": "One 2.3-hectare plot vs three plots of about 0.8 hectares at different heights; frost and hail at each height; with or without a title; borrowing.",
    "data": "CENAGRO 2012 — 2.7 parcels, 0.8 ha each, 2.3 ha cropland, 52% of owners untitled; *ayni* labor exchange as a variable.",
-   "notice": "fragmentation is crop insurance; the same scattering that protects the harvest blocks credit; *ayni* lets a family harvest fields it could not work alone.",
-   "yourCall": "If someone offered to consolidate this family's land into one titled plot, what would they gain and what would they lose?"
+   "notice": "Scattered plots are crop insurance. The same scattering that protects the harvest makes it impossible to borrow. And *ayni* (trading work) lets a family harvest fields it couldn't work alone.",
+   "yourCall": "If someone offered to swap this family's plots for one titled field, what would they gain and what would they lose?"
   },
   {
    "key": "D",
    "title": "The job offer",
    "question": "Why would a careful, loving father say yes to a job he knows little about?",
-   "changes": "the wage offered; the job (miner, cook, general work); who made the offer (relative, agency in Cusco, stranger on the road); whether there's a contract; bus fare paid up front or not; how many weeks the farm can run without him.",
+   "changes": "The pay offered; the job (miner, cook, general labor); who made the offer (a relative, an agency in Cusco, a stranger on the road); whether there is a contract; whether the bus fare is paid up front; how many weeks the farm can run without him.",
    "data": "farm day labor S/120–150/week vs S/1,200–3,600/month in a mining unit (Basombrío 2021); minimum wage S/1,230 (Oct 2026); recruitment by job offer 71–78% of trafficking cases; the Urcos–Inambari road, 205 km.",
-   "notice": "the offer is rational; the risk sits in what the family *cannot know* — who the recruiter is, whether the job exists, whom to call if he disappears.",
-   "yourCall": "What would a family need to know before saying yes — and whose job is it to make that knowable?",
-   "denverRun": "the same offer at a Denver hiring corner — 62% of surveyed day laborers had been cheated of wages (DU, 2016–17). What can a worker here check that a worker on the Interoceánica can't?"
+   "notice": "Saying yes makes sense. The danger is in what the family *cannot find out*: who the recruiter is, whether the job exists, whom to call if he disappears.",
+   "yourCall": "What would a family need to know before saying yes, and whose job is it to make that possible to find out?",
+   "denverRun": "the same offer at a Denver hiring corner, where 62% of surveyed day laborers had been cheated of pay (DU, 2016–17). What can a worker here check that a worker on the highway in Peru can't?"
   },
   {
    "key": "E",
@@ -978,17 +974,17 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
    "question": "The same thing happens to three families. Why does it cost them so differently?",
    "changes": "paid leave yes/no; health coverage and distance to care; savings in a bank; the loan rate available (from 2c); life insurance; who they can call.",
    "data": "every row of 2c.",
-   "notice": "the event is luck; the price is mostly built. Count the cushions each family had, and who built each one.",
-   "yourCall": "Which of your family's cushions did you earn, and which were built around you? What would it take to build one there?"
+   "notice": "The event is bad luck; what it costs a family is mostly decided by people. Count the safety nets each family had, and who built each one.",
+   "yourCall": "Which of your family's safety nets did you earn, and which were built around you? What would it take to build one there?"
   }
  ],
  "theology": {
   "readings": [
-   "**Gustavo Gutiérrez, *We Drink from Our Own Wells* (1983).** Peru's own theologian (d. 2024): the spirituality of the poor is a well, not a lack; the visitor comes to drink, not to dig. Pair with QP's *riysisaq*.",
-   "The Vilcanota glaciers are that paragraph with a name.",
-   "**St. Josephine Bakhita** (feast 8 Feb, World Day of Prayer against Human Trafficking) — enslaved as a child, freed, canonized. For Barrier 9: the Church names trafficked people as saints-in-waiting, not as statistics."
+   "**Gustavo Gutiérrez, *We Drink from Our Own Wells* (1983).** Peru's own great theologian (died 2024) wrote that the faith of people living in poverty is a well to drink from, not an emptiness to fill. The visitor comes to drink, not to dig. Read it alongside QP's idea of *riysisaq* (getting to know one another).",
+   "The Vilcanota glaciers are that idea with a name and a place.",
+   "**St. Josephine Bakhita** (feast day February 8, the World Day of Prayer against Human Trafficking): enslaved as a child, later freed, now a saint. For Barrier 9: the Church sees trafficked people as saints in the making, not statistics."
   ],
-  "question": "The people here have kept their language, their land arrangements and their faith through 450 years of being told they were wrong. What do they know that I have never had to learn — and will I let them teach me?"
+  "question": "The people here have kept their language, their way of sharing land and their faith through 450 years of being told they were wrong. What do they know that I have never had to learn, and will I let them teach me?"
  },
  "sources": [
   {
@@ -1180,10 +1176,10 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
      "label": "A farm family in Quispicanchi",
      "leaveWeeks": 0,
      "leaveShare": 0,
-     "leaveNote": "No paid leave: 94.5% of rural work in Peru is informal (INEI 2025).",
-     "health": "Covered by SIS, the free public plan, but the hospital is a trip down the mountain.",
+     "leaveNote": "No paid leave: 94.5% of rural work in Peru has no contract (INEI 2025).",
+     "health": "On SIS, the free public health plan, but the hospital is a trip down the mountain.",
      "loanRate": 0.5878,
-     "loanNote": "Mibanco microenterprise loan, 58.78% a year (SBS, Sept 2026).",
+     "loanNote": "Mibanco small-business loan, 58.78% a year (Peru's bank regulator, Sept 2026).",
      "lifeInsNote": "Only about 2 in 7 Peruvian families who suffered a loss had life insurance (APESEG 2025).",
      "lifeInsLikely": false,
      "savings": 1
@@ -1193,7 +1189,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
      "label": "A Denver family with a salaried parent",
      "leaveWeeks": 12,
      "leaveShare": 0.7,
-     "leaveNote": "Colorado FAMLI: up to 12 paid weeks; about 70% of pay at this salary (90% up to half the state average wage, 50% above).",
+     "leaveNote": "Colorado's paid family leave (FAMLI): up to 12 paid weeks, at about 70% of pay at this salary.",
      "health": "Insured through work. Colorado's uninsured rate is 5.9% (2025).",
      "loanRate": 0.2119,
      "loanNote": "Average credit-card rate, 21.19% a year (Federal Reserve, Q3 2026).",
@@ -1223,8 +1219,8 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
      "label": "A Denver family whose father does day labor for cash",
      "leaveWeeks": 0,
      "leaveShare": 0,
-     "leaveNote": "FAMLI needs $2,500 in reported Colorado wages; cash day labor often has none.",
-     "health": "Coverage is uncertain; Denver Health is the city's safety net.",
+     "leaveNote": "Colorado's paid family leave needs $2,500 in reported wages; cash day labor often has none on record.",
+     "health": "Coverage is uncertain; Denver Health is the city hospital that treats people who can't pay.",
      "loanRate": 0.36,
      "loanNote": "Colorado caps small loans at 36% a year (Prop 111, 2018).",
      "lifeInsNote": "31% of U.S. households earning under $50,000 own life insurance (LIMRA 2024).",
@@ -1284,29 +1280,29 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
   },
   "A": {
    "kind": "TwoWays",
-   "unit": "of children aged 6–35 months have anemia",
+   "unit": "of children 6 months to 3 years old have anemia",
    "views": [
     {
      "id": "nat-minsa",
-     "label": "Peru, 2025, Ministry of Health rule (MINSA 2022)",
+     "label": "Peru, 2025, Peru's own rule (2022)",
      "value": 43.4,
      "src": "INEI, ENDES 2025"
     },
     {
      "id": "nat-who",
-     "label": "Peru, 2025, WHO 2024 guideline",
+     "label": "Peru, 2025, World Health Organization rule (2024)",
      "value": 34.9,
      "src": "INEI, ENDES 2025"
     },
     {
      "id": "rur-minsa",
-     "label": "Rural Peru, 2025, MINSA rule",
+     "label": "Rural Peru, 2025, Peru's rule",
      "value": 50.4,
      "src": "INEI, ENDES 2025"
     },
     {
      "id": "rur-who",
-     "label": "Rural Peru, 2025, WHO guideline",
+     "label": "Rural Peru, 2025, World Health Organization rule",
      "value": 43.2,
      "src": "INEI, ENDES 2025"
     },
@@ -1364,7 +1360,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
      "src": "SBS, Sept 2026"
     },
     {
-     "label": "A municipal caja",
+     "label": "A town-run lender (municipal caja)",
      "rate": 0.5346,
      "needs": [
       "papers"
@@ -1372,7 +1368,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
      "src": "SBS, July 2026 (Caja Piura, the lowest caja)"
     },
     {
-     "label": "Mibanco",
+     "label": "Mibanco (a small-business bank)",
      "rate": 0.5878,
      "needs": [
       "papers"
@@ -1380,7 +1376,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
      "src": "SBS, Sept 2026"
     },
     {
-     "label": "The most expensive lender on the SBS list",
+     "label": "The most expensive lender on the government's list",
      "rate": 0.9567,
      "needs": [
       "papers"
@@ -1388,7 +1384,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
      "src": "SBS via Infomercado, Sept 2026"
     },
     {
-     "label": "A savings group or ayni among neighbors",
+     "label": "A savings group, or neighbors trading help (ayni)",
      "rate": 0,
      "needs": [
       "group"
@@ -1450,17 +1446,17 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
      }
     ]
    },
-   "notice": "The same amount costs the family with papers, a contract and a group a little, and the family with none of them a lot. The poorest borrower pays the highest price.",
-   "yourCall": "What would it take for this family to borrow at the bank's rate, and whose rule is it to change?"
+   "notice": "The same amount costs a family with papers, a contract and a group a little, and a family with none of them a lot. Borrowers with the least money pay the highest price.",
+   "yourCall": "What would it take for this family to borrow at the bank's rate? Whose rule would have to change?"
   },
   "WHO": {
    "kind": "WhoDecides",
    "title": "Who decides for Quispicanchi?",
-   "question": "Seven decisions that shape life in the South Valley. Who made each one: the comunidad, Cusco, or Lima?",
+   "question": "Seven decisions that shape life in the South Valley. Who made each one: the village community, Cusco, or the national government in Lima?",
    "levels": [
     {
      "id": "com",
-     "label": "The comunidad",
+     "label": "The village community (comunidad)",
      "home": true
     },
     {
@@ -1476,14 +1472,14 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
     {
      "q": "Who farms which plot",
      "level": "com",
-     "detail": "Most land is held through the comunidad campesina, not as private titles, and families farm small plots scattered across the mountain.",
+     "detail": "Most land belongs to the village community (*comunidad campesina*), not to families with private titles, and families farm small plots spread across the mountain.",
      "src": "This trip’s Barriers page, Barrier 1",
      "mark": "ok"
     },
     {
      "q": "When the irrigation canals are cleaned",
      "level": "com",
-     "detail": "Canals are kept up by faenas, communal work days the community organizes.",
+     "detail": "Canals are kept up on *faenas*, shared work days the community organizes.",
      "src": "This trip’s Barriers page, Barrier 2",
      "mark": "ok"
     },
@@ -1525,8 +1521,8 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
      "url": "https://www.gob.pe/institucion/regioncusco/noticias/1450600-cusco-cierra-filas-contra-la-violencia-gobernador-werner-salcedo-exige-accion-firme-para-proteger-a-mujeres-y-familias-de-la-region"
     }
    ],
-   "notice": "The comunidad decides a great deal about land and water close to home. The money, the rules for spending it and the national vote are decided in Lima. Both are true at once.",
-   "yourCall": "What does the comunidad decide for itself that your own neighborhood does not? What would you hand to it, and what to Lima?",
+   "notice": "The village community decides a lot about land and water close to home. The money, the rules for spending it and the national vote are decided in Lima. Both are true at once.",
+   "yourCall": "What does the village community decide for itself that your own neighborhood doesn't? What would you hand to it, and what to Lima?",
    "denver": {
     "levels": [
      {
@@ -1605,14 +1601,14 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
   },
   "FLOOR": {
    "kind": "NoFloor",
-   "title": "Work with no floor: Quispicanchi and Denver",
-   "question": "Most work in rural Peru is informal. What does that take away, and what does a woven piece pay by the hour?",
+   "title": "Work with no safety net: Quispicanchi and Denver",
+   "question": "Most work in rural Peru has no contract and no benefits. What does that take away? And how much does a woven piece pay for each hour of work?",
    "hereLabel": "Informal work in rural Peru",
-   "guessIntro": "For each item, guess whether the work comes with it. Then check, and compare with two Denver workers: one with a payslip and one paid in cash.",
+   "guessIntro": "For each item, guess whether the work comes with it. Then check, and compare with two Denver workers: one with a regular paycheck and one paid in cash.",
    "rates": [
     {
      "big": "94.5%",
-     "text": "of rural work in Peru is informal (69.8% nationally; 84.8% of workers aged 14–24), Apr 2025–Mar 2026.",
+     "text": "of rural work in Peru has no contract and no benefits (69.8% nationwide; 84.8% of workers 14–24), Apr 2025–Mar 2026.",
      "src": "INEI, EPEN, via Expreso"
     }
    ],
@@ -1664,18 +1660,18 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
       "q": "Paid time off after a new baby or a serious illness or injury",
       "here": {
        "v": false,
-       "text": "Paid leave runs through EsSalud and the pension system, and only for people who pay in.",
+       "text": "Paid leave comes through the job-based health and pension systems, and only for people who pay in.",
        "src": "INEI, EPEN, via Expreso"
       },
       "w2": {
        "v": true,
-       "text": "FAMLI: up to 12 weeks at about 90% of pay for lower earners, once you have $2,500 in reported Colorado wages.",
+       "text": "Colorado's paid family leave (FAMLI): up to 12 weeks at about 90% of pay for lower earners, once you have $2,500 in reported wages.",
        "src": "Colorado FAMLI",
        "url": "https://famli.colorado.gov/individuals-and-families/individuals-and-families-faqs"
       },
       "cash": {
        "v": false,
-       "text": "FAMLI runs on reported wages. Cash pay doesn't count.",
+       "text": "Paid family leave depends on reported wages. Cash pay doesn't count.",
        "src": "Colorado FAMLI",
        "url": "https://famli.colorado.gov/individuals-and-families/individuals-and-families-faqs"
       }
@@ -1704,7 +1700,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
       "q": "Credit toward a pension in old age",
       "here": {
        "v": false,
-       "text": "No contributions to EsSalud and the pension system, no pension from work.",
+       "text": "No payments into the pension system, so no pension from work.",
        "src": "INEI, EPEN, via Expreso"
       },
       "w2": {
@@ -1724,12 +1720,12 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
       "q": "Health care that comes with the work",
       "here": {
        "v": false,
-       "text": "Coverage through EsSalud and the pension system needs contributions.",
+       "text": "Health care through work needs payments into the job-based system.",
        "src": "INEI, EPEN, via Expreso"
       },
       "w2": {
        "v": "Depends on the job",
-       "text": "Many low-wage jobs offer none. Health First Colorado covers adults up to 133% of the poverty level whatever their job.",
+       "text": "Many low-wage jobs offer none. Colorado's Medicaid plan covers adults earning up to about 133% of the poverty line, whatever their job.",
        "src": "Denver mirror"
       },
       "cash": {
@@ -1742,12 +1738,12 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
       "q": "A pay record a bank or landlord will accept",
       "here": {
        "v": false,
-       "text": "No payslip, so no bank loan or formal lease on that income.",
+       "text": "No pay stub, so no bank loan or official lease based on that income.",
        "src": "INEI, EPEN, via Expreso"
       },
       "w2": {
        "v": true,
-       "text": "A payslip and a tax record.",
+       "text": "A pay stub and a tax record.",
        "src": "our reading of the eligibility rules (Denver mirror)",
        "mark": "care"
       },
@@ -1780,7 +1776,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
       }
      }
     ],
-    "after": "Informal doesn't mean illegal or lazy. It means work that the protections were never built to reach: social insurance, paid sick days, paid leave. Denver has informal work too. The difference is how much of all the work it is.",
+    "after": "Informal doesn't mean illegal or lazy. It means work that the protections were never built to reach: retirement, paid sick days, paid leave. Denver has informal work too. The difference is how much of all the work it is.",
     "def": {
      "src": "ILO (ILOSTAT), definition of informal employment",
      "url": "https://ilostat.ilo.org/blog/decent-work-reality-check-informality-is-everywhere/"
@@ -1792,13 +1788,13 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
     "units": "pieces",
     "minHour": 5.91,
     "minText": "S/1,230 a month on a 48-hour week, our arithmetic",
-    "intro": "A weaver thinks in pieces: what one piece brings. Turn it into an hour of work.",
+    "intro": "A weaver thinks in pieces: what one piece brings in. Turn it into pay for an hour of work.",
     "options": [
      {
       "label": "A woven piece (your estimate)",
       "price": 80,
       "mark": "yours",
-      "text": "Nobody publishes what a South Valley weaver receives. INEI, MINCETUR and PROMPERÚ don't count it. Set the price she gets, not the price in a Cusco shop.",
+      "text": "Nobody publishes what a South Valley weaver is paid; none of the government agencies count it. Set the price she gets, not the price in a Cusco shop.",
       "src": "This trip’s Barriers page, Barrier 2"
      }
     ],
@@ -1816,7 +1812,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
      "label": "Hours of work for one piece (your estimate)",
      "note": "16 hours is two working days. Spinning, dyeing and weaving all count. Set your own."
     },
-    "after": "Work paid by the piece is counted in pieces and prices, never in hours. The hours disappear, and so does the comparison with a wage."
+    "after": "When work is paid by the piece, nobody counts the hours. The hours disappear, and so does any comparison with a wage."
    },
    "month": {
     "days": 26,
@@ -1824,7 +1820,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
      "src": "CDLE, Healthy Families and Workplaces Act",
      "url": "https://cdle.colorado.gov/sites/cdle/files/info_%236b_rights_and_obligations_under_hfwa_2.27.2026.pdf"
     },
-    "denNote": "Paid sick leave (48 hours a year) covers your own illness, a child's, and weather closures. FAMLI covers a longer illness or injury once you have $2,500 in reported wages. Both need a payslip; cash work gets neither in practice.",
+    "denNote": "Paid sick leave (48 hours a year) covers your own illness, a sick child and weather closures. Colorado's paid family leave covers a longer illness or injury once you have $2,500 in reported wages. Both need a regular paycheck; cash work gets neither in practice.",
     "cur": "S/",
     "pay": {
      "monthly": 918.4,
@@ -1861,7 +1857,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
     {
      "label": "Slow week: half the usual sales (3 days)",
      "days": 3,
-     "w2": "a payslip job can cut hours too, so this is unpaid"
+     "w2": "a job with a regular paycheck can cut hours too, so this is unpaid"
     },
     {
      "label": "A buyer or boss doesn't pay (1 day)",
@@ -1870,19 +1866,19 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
     }
    ],
    "doing": {
-    "text": "Associations, cooperatives and ayni (trading work between neighbors) create floors where the law doesn't. Weaving associations sell direct.",
+    "text": "Associations, cooperatives and *ayni* (trading work with neighbors) build protection where the law doesn't. Weaving associations sell directly to buyers.",
     "src": "This trip’s Barriers page, Barriers 2 and 15"
    },
-   "notice": "The guess usually goes wrong in the same place: students assume a job comes with something. Most rural work comes with nothing but the pay for the piece or the day. Then notice part 2: when nobody counts hours, a piece that looks well priced can pay less than the minimum wage.",
+   "notice": "Most people guess wrong in the same place: they assume a job comes with something. Most rural work comes with nothing but the pay for the piece or the day. Then look at part 2: when nobody counts the hours, a piece that sounds well priced can pay less than the minimum wage.",
    "yourCall": "Which missing protection would change a family's year the most? What do they use in its place?"
   },
   "HOURS": {
    "kind": "HoursOfWork",
    "title": "What the pay has to cover: Quispicanchi and Denver",
-   "question": "How much of a rural Peruvian income does food alone take? Compare it with Denver's food, rent and bus at the minimum wage.",
+   "question": "How much of a rural Peruvian income does food alone take? Compare it with food, rent and the bus in Denver at the minimum wage.",
    "people": 5,
    "rides": 44,
-   "notice": "The average rural income from work buys the food basket for about three and a half people, with nothing left for anything else. Most rural families own an adobe house and walk, so there is no rent or bus here. Their cushion is the farm itself.",
+   "notice": "The average rural income from work buys the basic food budget for about three and a half people, with nothing left for anything else. Most rural families own their adobe house and walk, so there is no rent or bus fare here. Their safety net is the farm itself.",
    "yourCall": "If the food basket takes the whole income, what pays for school, a doctor or seed? Where does that money come from?",
    "places": [
     {
@@ -1919,7 +1915,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
       "pp": 260,
       "short": "Food",
       "lab": "Food at Peru's extreme-poverty line",
-      "text": "INEI's basic food basket: S/260 a person a month (2025). Below it is extreme poverty.",
+      "text": "Peru's statistics office: the basic food budget is S/260 a person a month (2025). Below it counts as extreme poverty.",
       "src": "INEI via El Peruano",
       "url": "https://elperuano.pe/noticia/295035-inei-pobreza-se-redujo-en-19-en-el-2025-y-afecta-al-257-de-peruanos"
      },

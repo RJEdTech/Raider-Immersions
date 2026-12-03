@@ -112,9 +112,9 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["denver"]={
    "oneDay": "a twelve-year-old who is ready to leave the hospital stays there for weeks, because there is nowhere to discharge him to.",
    "contested": "Whether fewer residential beds is a failure or a goal. Family First was written to move children out of institutions and into families; survivor-led groups (e.g., the Unsilenced Project's archive of congregate-care facilities, which includes Tennyson) document harm in group care.",
    "who": "The legislature and the state Medicaid agency (Health Care Policy and Financing) set rates; Congress set the Family First rules. **No one gains from an empty bed.** The state budget saves money in the short run — *a budget that never had to grow.* Children pay in waiting and distance; counties pay in caseworker hours; hospitals absorb children they cannot discharge.",
-   "nlb": "Nature: some children's needs are severe. Luck: whether a bed opens the week you need it. **Built:** the rate, the cap of 16, how many programs exist, where they are.",
+   "nlb": "Nature: some children's needs are severe. Luck: whether a bed opens the week you need it. **People made it:** ** the rate, the cap of 16, how many programs exist, where they are.",
    "doing": "County caseworkers spend hours a day calling facilities across the country (Denver7, 2021 ✅). Hundreds of child-welfare leaders wrote to the governor in 2023 asking for long-term funding instead of one-time money (CBS ✅). Tennyson kept its school, day treatment and in-home therapy open when residential closed — choosing to serve about 1,000 families at home.",
-   "denver": "The shortage does not check income. Tennyson serves Douglas and Arapahoe county families ✅, and in 2021 the sponsor of Colorado's behavioral-health bill, Rep. Dafna Michaelson Jenet, said she had sent her own son out of state for care. ✅ (CBS Colorado, Jun 2021). What differs is the cushion: in the CPR facility-school story, a family's **private insurance** covered a placement ✅ (CPR, 2023); paid leave to travel to an out-of-state program is FAMLI **Coverage differs inside the suburbs too.** The 2025 Colorado Health Access Survey found too few uninsured people in its Douglas County region to report a rate. ✅ (CHI, CHAS 2025 Region 3 profile). Census estimates put the uninsured share at about **3.9% in Douglas, 9.3% in Arapahoe and 9.0% in Denver** (all ages, 2024). ⚠️. Census QuickFacts gives Arapahoe **9.8%** uninsured under age 65. ✅.",
+   "denver": "The shortage does not check income. Tennyson serves Douglas and Arapahoe county families ✅, and in 2021 the sponsor of Colorado's behavioral-health bill, Rep. Dafna Michaelson Jenet, said she had sent her own son out of state for care. ✅ (CBS Colorado, Jun 2021). What differs is the safety net: in the CPR facility-school story, a family's **private insurance** covered a placement ✅ (CPR, 2023); paid leave to travel to an out-of-state program is FAMLI **Coverage differs inside the suburbs too.** The 2025 Colorado Health Access Survey found too few uninsured people in its Douglas County region to report a rate. ✅ (CHI, CHAS 2025 Region 3 profile). Census estimates put the uninsured share at about **3.9% in Douglas, 9.3% in Arapahoe and 9.0% in Denver** (all ages, 2024). ⚠️. Census QuickFacts gives Arapahoe **9.8%** uninsured under age 65. ✅.",
    "denverKeys": [
     "D-LEAVE"
    ],
@@ -159,7 +159,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["denver"]={
    "oneDay": "a child who has been expelled waits months at home for a seat in a school built for children like him.",
    "contested": "Whether fewer placements means districts are serving more children well in their own buildings, or children are going without.",
    "who": "The legislature set the per-day rate and let it sit for eight years. No one gains — a budget that never had to grow. Children and families pay in waiting; districts pay tuition; facility schools fundraise (one administrator reported raising $1 million a year — CPR ✅).",
-   "nlb": "Nature: trauma's effects on a child's brain and behavior are real. Luck: which district you live in, and whether a seat is open. **Built:** the daily rate, the approval rules, the number of schools.",
+   "nlb": "Nature: trauma's effects on a child's brain and behavior are real. Luck: which district you live in, and whether a seat is open. **People made it:** ** the daily rate, the approval rules, the number of schools.",
    "doing": "Facility-school teachers hold behavior that would get a student removed elsewhere (CPR on Tennyson ✅); the goal is to send children back to their home schools, and some go. A 2021 work group of educators and providers wrote what became SB 23-219.",
    "denver": "Districts pay the tuition, so a facility-school seat is also a line in a suburban district's budget. **School funding, what was found. Denver Public Schools spent **$18,235 per pupil** in 2023–24 ($12,096 at the school level plus $6,139 in the school's share of central spending), against a state average of **$15,805**. ✅ (CDE Financial Transparency, Denver County 1). Colorado's average formula funding (Total Program) was **$11,876 per pupil** in 2025–26. ✅ (Legislative Council, *School Finance in Colorado*, 2026). Pull them from the same CDE page, one district at a time.",
    "denverKeys": [],
@@ -222,9 +222,9 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["denver"]={
    "oneDay": "a mother who has done everything the court asked waits for her children because she cannot find an apartment she can afford.",
    "contested": "How much of neglect is poverty. Parents' attorneys and some researchers argue a great deal; state officials stress that removals involve safety concerns beyond poverty. The data cannot settle it because poverty is not a removal reason. It is not accurate to say children are taken for being poor.",
    "who": "State statute defines neglect; counties assess. No one gains from a removal. But a housing market that rewards scarcity, and a system that pays for foster care more readily than for rent, decide which help is easier to get. Parents and children pay; so do foster families.",
-   "nlb": "Nature: illness, addiction's grip. Luck: a landlord who waits a month. **Built:** the definition of neglect, what help is offered before a report, rent.",
+   "nlb": "Nature: illness, addiction's grip. Luck: a landlord who waits a month. **People made it:** ** the definition of neglect, what help is offered before a report, rent.",
    "doing": "Colorado created an Office of Respondent Parents' Counsel so parents have lawyers who know this system ✅ (its 2023 report is the source above). Tennyson's in-home therapy works with the whole family, 2–30 hours a week, in Spanish where needed ✅ — help brought to the house instead of a child taken from it. Grandparents and relatives take children in (Barrier 5).",
-   "denver": "The same night looks different with a cushion. *Sources:* income and all-ages poverty — Data USA from Census ACS. Cross-checks: Census QuickFacts, Arapahoe median **$97,215** (2019–23, in 2023 dollars) ✅; Census Reporter, Douglas **$151,659** (ACS 2024 one-year) ✅. Child poverty — Census Small Area Income and Poverty Estimates (SAIPE) 2024, via FRED (St. Louis Fed). ✅ **Read the row, then the child:** in Douglas County about 1 child in 28 lives below the poverty line; in Arapahoe about 1 in 10, close to the state rate. *(Our arithmetic.)* Some of Tennyson's children come from both counties ✅.",
+   "denver": "The same night looks different with a safety net. *Sources:* income and all-ages poverty — Data USA from Census ACS. Cross-checks: Census QuickFacts, Arapahoe median **$97,215** (2019–23, in 2023 dollars) ✅; Census Reporter, Douglas **$151,659** (ACS 2024 one-year) ✅. Child poverty — Census Small Area Income and Poverty Estimates (SAIPE) 2024, via FRED (St. Louis Fed). ✅ **Read the row, then the child:** in Douglas County about 1 child in 28 lives below the poverty line; in Arapahoe about 1 in 10, close to the state rate. *(Our arithmetic.)* Some of Tennyson's children come from both counties ✅.",
    "denverKeys": [
     "D-LEAVE"
    ],
@@ -275,7 +275,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["denver"]={
    "oneDay": "a child who had begun to trust one counselor arrives to find a new face — again.",
    "contested": "Whether low staffing caused the safety problems at Colorado centers. Tennyson says it met or exceeded state ratios; former staff said it was understaffed; the 2025 state inspection found no ratio violations. ✅ (*Colorado Sun*). Hold all three.",
    "who": "Rates set in the state budget decide wages. No one gains; the state saves in the short run. Workers pay in injuries and burnout; children pay in turnover.",
-   "nlb": "Nature: caring for traumatized children is hard. Luck: which adult is on shift. **Built:** the wage, the rate behind it, training, ratios.",
+   "nlb": "Nature: caring for traumatized children is hard. Luck: which adult is on shift. **People made it:** ** the wage, the rate behind it, training, ratios.",
    "doing": "Staff stay anyway; some former staff have tried to organize. The 2024 legislature put $26 million toward provider pay and training. ✅",
    "denver": "",
    "denverKeys": [],
@@ -326,9 +326,9 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["denver"]={
    "oneDay": "a grandmother on a fixed income feeds two more children with no check.",
    "contested": "Whether the cuts will reduce kinship placements; the state says it is too early to tell. ✅",
    "who": "The legislature and governor, in a budget shortfall, in writing. The state saves $5.5M. Relatives and children pay; some children who could have gone to kin go to strangers or wait.",
-   "nlb": "Nature: none. Luck: whether you have a relative who can say yes. **Built:** the certification rules and whether support follows the child.",
+   "nlb": "Nature: none. Luck: whether you have a relative who can say yes. **People made it:** ** the certification rules and whether support follows the child.",
    "doing": "Grandparents raise grandchildren without being asked twice. Host homes take in children. Denver holds an annual Adoption Day. ✅",
-   "denver": "When something happens to a parent in an RJ family, the cushion is often a relative with room — and life insurance: 71% of households earning $150k+ have it, vs 31% under $50k (2024). — LIMRA/Life Happens, national. ✅ ⚠️ National.",
+   "denver": "When something happens to a parent in an RJ family, the safety net is often a relative with room — and life insurance: 71% of households earning $150k+ have it, vs 31% under $50k (2024). — LIMRA/Life Happens, national. ✅ ⚠️ National.",
    "denverKeys": [
     "D-COMMON"
    ],
@@ -355,7 +355,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["denver"]={
    "oneDay": "a parent chooses between leaving a child with someone unsafe and losing a job — the choice that can become a neglect report (Barrier 3).",
    "contested": "How much the freeze stems from federal rule changes vs state funding. KUNC attributes it to Biden-era federal changes.",
    "who": "Federal and state rules; county budgets. No one gains. Low-income parents and providers pay.",
-   "nlb": "Nature: babies need care. Luck: which county you live in. **Built:** subsidy funding, county by county.",
+   "nlb": "Nature: babies need care. Luck: which county you live in. **People made it:** ** subsidy funding, county by county.",
    "doing": "Grandparents, neighbors and older siblings fill gaps; nonprofit centers such as Mile High Early Learning absorb losses until they can't.",
    "denver": "Colorado FAMLI gives up to 12 weeks of paid leave for a new child",
    "denverKeys": [
@@ -388,7 +388,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["denver"]={
    "oneDay": "a family waits nearly a year for a bed while a teenager's needs escalate at home.",
    "contested": "How Colorado's Behavioral Health Administration (created 2022) has changed this.",
    "who": "Two agencies, two funding streams, each written for one need. Nobody gains from the gap. Families pay.",
-   "nlb": "Nature: the condition. Luck: little. **Built:** separate systems. *Nature gives the condition; structure decides what it costs.*",
+   "nlb": "Nature: the condition. Luck: little. **People made it:** ** separate systems. *Nature gives the condition; structure decides what it costs.*",
    "doing": "Parents become experts in two bureaucracies; programs like TREE build toward work.",
    "denver": "Test the mechanism: do services follow the need or the paperwork?",
    "denverKeys": [],
@@ -445,7 +445,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["denver"]={
    "oneDay": "a grandmother brings a child to his first therapy appointment and cannot sign the consent form, so the appointment waits.",
    "contested": "",
    "who": "The legislature and courts decide who holds parental authority; Medicaid and school rules decide which paper counts. The strictness has a reason: it protects parents from losing a child without due process. No one gains from the delay. Relatives pay in court time, fees and missed work; children pay in waiting for school and care.",
-   "nlb": "Nature: none. Luck: whether the parent can be reached to sign. **Built:** which papers count, what they cost, how long a court takes, and whether records follow a child automatically.",
+   "nlb": "Nature: none. Luck: whether the parent can be reached to sign. **People made it:** ** which papers count, what they cost, how long a court takes, and whether records follow a child automatically.",
    "doing": "Relatives learn court procedure on the fly and keep folders of every document.",
    "denver": "In an RJ family, a parent signs the school forms, the medical forms, the immersion permission slip; the paper is easy because the parent is there and no one disputes it. When parents travel, many families leave a signed medical authorization for whoever is watching the children. ⚠️ (Practice, not data.)",
    "denverKeys": [],
@@ -492,7 +492,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["denver"]={
    "oneDay": "a grandmother puts $600 for a bed and clothes on a card charging about 22% a year — about $134 in interest over a year if she can't pay it down *(our arithmetic: 600 × 22.36%)*.",
    "contested": "",
    "who": "Voters capped payday loans; the legislature cut kinship support to close a budget gap; card issuers price by credit score. The state saves $5.5M; lenders earn the interest. Relatives pay, and the people with the lowest scores pay the most.",
-   "nlb": "Nature: none. Luck: whether the call comes the week after payday. **Built:** support tied to certification rather than to the child; the rate cap and what it leaves out; credit scoring.",
+   "nlb": "Nature: none. Luck: whether the call comes the week after payday. **People made it:** ** support tied to certification rather than to the child; the rate cap and what it leaves out; credit scoring.",
    "doing": "Relatives, neighbors and parishes collect beds, clothes and car seats; some Denver nonprofits pass on children's gear. Colorado voters chose the 36% cap by more than three to one ✅.",
    "denver": "A salaried family taking in a relative's child pays from savings or a card it pays off each month, or borrows against a house at mortgage-like rates (30-year fixed 7.11%, Nov 2026 ✅ national ). The same $600 costs it almost nothing.",
    "denverKeys": [
@@ -675,11 +675,11 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["denver"]={
    }
   }
  ],
- "cushionNotice": "Stack the rows. A Denver parent raising a child with intensive needs meets a job loss, a lapse in Medicaid or a closed child-care center with almost no cushion — and each of those can turn into a child-welfare case (Barrier 3). A Douglas County parent meets the same child's crisis with a salary, private insurance, paid leave, a second car, a relative with room. **The child's need can be the same. The cost is not.** And the suburbs are not one place: Arapahoe's child poverty (10.4%) is close to the state's, and its uninsured rate is about Denver's, while Douglas's are less than half of Arapahoe's. Some RJ families live on the thin side of that line.",
+ "cushionNotice": "Stack the rows. A Denver parent raising a child with intensive needs meets a job loss, a lapse in Medicaid or a closed child-care center with almost no safety net — and each of those can turn into a child-welfare case (Barrier 3). A Douglas County parent meets the same child's crisis with a salary, private insurance, paid leave, a second car, a relative with room. **The child's need can be the same. The cost is not.** And the suburbs are not one place: Arapahoe's child poverty (10.4%) is close to the state's, and its uninsured rate is about Denver's, while Douglas's are less than half of Arapahoe's. Some RJ families live on the thin side of that line.",
  "fences": [
   {
    "h": "Insulation",
-   "text": "Private insurance, paid leave, a parent who can leave work for a meeting, a lawyer if one is needed — these cushions decide whether a family's crisis becomes a case file. Inside them, another family's case looks like a choice."
+   "text": "Private insurance, paid leave, a parent who can leave work for a meeting, a lawyer if one is needed — these safety nets decide whether a family's crisis becomes a case file. Inside them, another family's case looks like a choice."
   },
   {
    "h": "Physical — *I drive past this every day.*",
@@ -769,8 +769,8 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["denver"]={
    "title": "One bad week",
    "question": "The same thing happens to three households. Why does it cost them so differently?",
    "changes": "paid leave yes/no and whether the job is old enough for FAMLI protection (180 days); health coverage (Medicaid / private / none); savings; English; a relative nearby; whether a missed day becomes a report.",
-   "notice": "the event is luck; the price is mostly built. Count each household's cushions and who built each one. Notice which shock turns into a child-welfare file in which house.",
-   "yourCall": "Which of your family's cushions did you earn, and which were built around you?"
+   "notice": "the event is luck; the price is mostly built. Count each household's safety nets and who built each one. Notice which shock turns into a child-welfare file in which house.",
+   "yourCall": "Which of your family's safety nets did you earn, and which were built around you?"
   },
   {
    "key": "C",
@@ -778,7 +778,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["denver"]={
    "question": "Same night, two houses: a 9-year-old is home alone until 9 p.m. because a parent's shift ran late. Who calls, and what happens next?",
    "changes": "neighborhood; whether a neighbor can help; car or bus; parent's job (hourly / salaried); child-care subsidy (frozen / not); whether the school has noticed anything before.",
    "data": "81.1% neglect (2024); 90% poverty (ORPC 2023); housing a factor in 13% of placements; officials' very rare statement; 24-hour mandatory reporting.",
-   "notice": "the definition is the same in both houses; the cushion decides whether anyone sees it.",
+   "notice": "the definition is the same in both houses; the safety net decides whether anyone sees it.",
    "yourCall": "What help, given before the call, would make the call unnecessary — and whose job is that?"
   },
   {
@@ -1002,7 +1002,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["denver"]={
      "label": "A salaried RJ family in Douglas or Arapahoe County",
      "leaveWeeks": 12,
      "leaveShare": 0.7,
-     "leaveNote": "Colorado FAMLI: up to 12 paid weeks; about 70% of pay at this salary (90% up to half the state average wage, 50% above).",
+     "leaveNote": "Colorado's paid family leave (FAMLI): up to 12 paid weeks, at about 70% of pay at this salary.",
      "health": "Insured through work. Colorado's uninsured rate is 5.9% (2025).",
      "loanRate": 0.2119,
      "loanNote": "Average credit-card rate, 21.19% a year (Federal Reserve, Q3 2026).",
@@ -1028,7 +1028,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["denver"]={
      "leaveWeeks": 0,
      "leaveShare": 0,
      "leaveNote": "FAMLI needs $2,500 in reported wages, and job protection starts after 180 days. 62% of surveyed Denver-area day laborers had experienced wage theft (DU, 2016–17; read with care).",
-     "health": "Coverage is uncertain; Denver Health is the city's safety net.",
+     "health": "Coverage is uncertain; Denver Health is the city hospital that treats people who can't pay.",
      "loanRate": 0.36,
      "loanNote": "Colorado caps small loans at 36% a year (Prop 111, 2018).",
      "lifeInsNote": "31% of U.S. households earning under $50,000 own life insurance (LIMRA 2024).",

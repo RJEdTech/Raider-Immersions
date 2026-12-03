@@ -111,7 +111,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
    "oneDay": "a family of ten or more shares a house by a creek in Paso Ancho, and the father leaves before dawn to weed a field he will never own.",
    "contested": "",
    "who": "No one decided that Ngäbe families should pick Chiriquí's vegetables. But three things were decided, in writing: Farms and consumers gain affordable labor and food. Workers pay in absent parents, crowded houses and interrupted school. The communities they come from pay in missing young adults (IDEA 2026).",
-   "nlb": "Nature: crops ripen when they ripen; the highlands are fertile. Luck: being born in Nole Duima or in Cerro Punta. **Built:** where the comarca's borders sit, where roads and jobs go, how farm labor is paid and housed, and whether a seasonal worker is covered by CSS.",
+   "nlb": "Nature: crops ripen when they ripen; the highlands are fertile. Luck: being born in Nole Duima or in Cerro Punta. **People made it:** ** where the comarca's borders sit, where roads and jobs go, how farm labor is paid and housed, and whether a seasonal worker is covered by CSS.",
    "doing": "",
    "denver": "Colorado's farms and building sites also run on workers from somewhere else, many paid by the day. In a DU survey of 411 day laborers at Denver-area hiring sites, 62% had experienced wage theft and fewer than 40% asked for help. — Galemba, University of Denver, 2016–17. ⚠️ Not recent. On where low-wage workers can afford to sleep, see (49% of Colorado renters cost-burdened ✅).",
    "denverKeys": [
@@ -147,7 +147,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
    "oneDay": "a family sells a truckload of onions for less than it cost to grow them, and in the same week a bag of geisha from the next valley sells to a buyer abroad for more than a picker earns in years.",
    "contested": "Whether imports lower highland prices, or only fill gaps in supply.",
    "who": "Trade agreements and import permits are written decisions, made in Panama City and Washington. City consumers gain cheaper food. Auction buyers and roasters capture coffee's value; the farm that owns the name gains too. Pickers are paid the same whether the lot sells for $10 or $1,000 a pound.",
-   "nlb": "Nature: altitude and volcanic soil make Barú coffee and highland vegetables possible. Luck: a good year or a bad one. **Built:** trade rules, the wholesale market, the auction system, the per-*lata* wage.",
+   "nlb": "Nature: altitude and volcanic soil make Barú coffee and highland vegetables possible. Luck: a good year or a bad one. **People made it:** ** trade rules, the wholesale market, the auction system, the per-*lata* wage.",
    "doing": "GORACE farmers went organic and certified, so they sell into a different market (AMIGOS). ⚠️ Partner's claim. Farms sell direct to tourists in Guadalupe and Cerro Punta: strawberries and cream, soaps, carvings (AMIGOS). Farmers who went to college run large sustainable farms and host visitors (AMIGOS, 2024). Agrotourism through AMIPILA keeps visitor money in town.",
    "denver": "App-based drivers and delivery workers take a rate set by an algorithm they can't inspect. Denver's own minimum wage is $19.29/hr (2026), but it reaches only workers classed as employees. — Denver Labor. ✅and (misclassification at two staffing apps, 2025 ✅).",
    "denverKeys": [
@@ -157,7 +157,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
    "mirrorQ": "What did the person who picked your coffee earn for the cup you drank today, and how would you find out?"
   },
   {
-   "title": "Work with no floor",
+   "title": "Work with no safety net",
    "numbers": [
     {
      "text": "Main deprivation, share of people deprived (Census 2023):",
@@ -194,9 +194,9 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
    "oneDay": "a worker hurt in a field the week before payday has no claim and no paid days to heal.",
    "contested": "How many highland farm jobs are on the books. Whether informality here is chosen (flexibility, family farms) or imposed. For many families it is both.",
    "who": "The Labor Code and CSS rules were written for formal employers. Small farms say contributions cost more than a short job is worth. Employers of day labor gain lower costs; workers carry the risk.",
-   "nlb": "Nature: harvests are seasonal. Luck: a relative with a formal job. **Built:** who must be registered, who inspects, what a short contract costs.",
+   "nlb": "Nature: harvests are seasonal. Luck: a relative with a formal job. **People made it:** ** who must be registered, who inspects, what a short contract costs.",
    "doing": "Producer groups such as GORACE organize sales and standards together.",
-   "denver": "Day labor, cash jobs, gig work and misclassification as independent contractors are Denver's informal economy. Denver's answer was an enforcement office. The Colorado Fiscal Institute estimates ~440,000 Colorado workers lose more than $728M a year to wage theft. — Denver Labor, 2023 report. ⚠️ Estimate, statewide. Denver Labor recovered $2.31M for about 7,200 workers in 2025. ✅for the cushions off-the-books work misses (FAMLI needs $2,500 in reported Colorado wages ✅).",
+   "denver": "Day labor, cash jobs, gig work and misclassification as independent contractors are Denver's informal economy. Denver's answer was an enforcement office. The Colorado Fiscal Institute estimates ~440,000 Colorado workers lose more than $728M a year to wage theft. — Denver Labor, 2023 report. ⚠️ Estimate, statewide. Denver Labor recovered $2.31M for about 7,200 workers in 2025. ✅for the safety nets off-the-books work misses (FAMLI needs $2,500 in reported Colorado wages ✅).",
    "denverKeys": [
     "D-INFORMAL",
     "D-LEAVE"
@@ -219,7 +219,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
      "note": "No count given."
     }
    ],
-   "plain": "Tierras Altas is steep and very wet. In November 2020 **Hurricane Eta** brought floods and landslides. The poorest workers live where land is cheapest, which is often where the water goes.",
+   "plain": "Tierras Altas is steep and very wet. In November 2020 **Hurricane Eta** brought floods and landslides. The lowest-income workers live where land is cheapest, which is often where the water goes.",
    "chain": [
     "Volcanic slopes cleared for vegetables",
     "heavy rain runs fast and carries soil",
@@ -232,7 +232,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
    "oneDay": "a family that lost its house in 2020 still lives on the same creek, because it is the land they can afford.",
    "contested": "How much of the flood damage came from rainfall alone, and how much from slope clearing and river-channel change. Both are real; the proportions are not known here.",
    "who": "No one chose the storm. But three things were decided: which land was cleared and how, which land is zoned for housing, and who gets reconstruction money. Families on the floodplain pay first. Ngäbe women are named as the most vulnerable in Tierras Altas (Cultural Survival 2022).",
-   "nlb": "Nature: real and large. Eta was a hurricane. Luck: which slope your house is on. **Built:** where poor families can afford to live, whether a house is insured, who recovery reaches.",
+   "nlb": "Nature: real and large. Eta was a hurricane. Luck: which slope your house is on. **People made it:** ** where poor families can afford to live, whether a house is insured, who recovery reaches.",
    "doing": "FUNDICCEP teaches soil-fertility practices. GORACE and AMIPILA promote farming that keeps soil on the slope (AMIGOS). The Paso Ancho community produced its own diagnostic of risk (Cultural Survival 2022).",
    "denver": "Where housing is cheap and what it sits next to are linked here too: highways, rail yards, floodplains. About 34% of Colorado households are cost-burdened (49% of renters). — Colorado statewide housing needs assessment, Nov 2026. ✅ On insurance: 13% of U.S. homeowners who own free and clear have no homeowners insurance, vs 3% with a mortgage (2025). — Fed SHED, via. ✅ National.",
    "denverKeys": [
@@ -269,7 +269,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
    "oneDay": "a ten-year-old who spent three harvests in coffee fields comes back to a classroom where she cannot yet read.",
    "contested": "Whether the children at the camp school include Ngäbe children.",
    "who": "No one gains from a child out of school. Two things were decided: the school calendar, set nationally and not matched to harvest migration, and the absence of schools on remote farms. The child pays, and so does the family's next generation.",
-   "nlb": "Nature: harvests are seasonal. Luck: whether your family migrates. **Built:** the school calendar, where schools are, whether school follows the child.",
+   "nlb": "Nature: harvests are seasonal. Luck: whether your family migrates. **People made it:** ** the school calendar, where schools are, whether school follows the child.",
    "doing": "Costa Rican farms run harvest-season childcare (Peñuelas 2023). Many workers travel with children, and some children have trouble enrolling in Costa Rican schools. — Guerra & Rodríguez 2026. ⚠️ Panama has an intercultural bilingual education law. ⚠️",
    "denver": "Children of families who move often also lose school. On the ladder: about half of Colorado graduates go to college; only 28.6% of low-income graduates earn a credential within four years. — Keystone Policy Center via Chalkbeat, 2024. ✅",
    "denverKeys": [
@@ -310,7 +310,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
    "chain": [],
    "contested": "Whether the trash is a collection problem, a packaging problem or a habit. The IPM measures the household's disposal, not why. Don't let the site settle it as people litter.",
    "who": "No one gains from trash in a creek. It is a budget that never had to grow. Municipal revenue, the national transfer formula and who pays for collection decide the route. Households outside the route pay in burning, smoke and dirty water.",
-   "nlb": "Nature: rain carries everything downhill. Luck: living on the truck's route. **Built:** the route, the budget, whether recycling exists, what packaging is sold.",
+   "nlb": "Nature: rain carries everything downhill. Luck: living on the truck's route. **People made it:** ** the route, the budget, whether recycling exists, what packaging is sold.",
    "doing": "There is a recycling center in Volcán. Community cleanups like the one students joined happen there. AMIPILA runs environmental education, and AMIGOS reports a community mural project. Guadalupe's streets are lined with flower gardens that residents keep (AMIGOS). **A town that keeps flowers on its streets is not careless about its streets.**",
    "denver": "Denver decided some budgets had to grow. Denver Water estimates 60,000–64,000 customer-owned lead lines and has replaced more than 36,000 since 2020 at no direct cost to the owner. On what Denver shares (MY Denver Card: free rec centers, pools and libraries for ages 5–18 ✅).",
    "denverKeys": [
@@ -334,9 +334,9 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
    "oneDay": "a worker with a season's wages in cash cannot open an account or collect a program payment, because her card expired while she was picking coffee.",
    "contested": "UNDP and Panamanian institutions propose an **Indigenous multidimensional poverty index** that would count loss of language, land and community. — UNDP Panama, 2025. ✅ It does not exist yet.",
    "who": "Registry rules, consular locations, birth-registration rules, border categories, election calendars and the comarca's collective land are all written decisions. The collective title was something the Ngäbe fought for: it keeps comarca land from being sold off. It also means the land cannot back a loan. It is an office no one had to bring to the fields. Employers who need workers for weeks gain from crossings that are easy and irregular. Workers pay in lost rights and benefits, and their children in missing surnames and missing coverage.",
-   "nlb": "Nature: none. Luck: being home when the card expires; which side of the border a baby is born on. **Built:** all of it.",
+   "nlb": "Nature: none. Luck: being home when the card expires; which side of the border a baby is born on. **People made it:** ** all of it.",
    "doing": "",
-   "denver": "Papers decide access to the cushions here too. Count them from 1 Oct 2026, 6,000–7,000 lawfully present immigrants in Colorado are expected to lose Medicaid, while Cover All Coloradans keeps children and pregnant people covered regardless of status. Language access is a decision too: 40.8% of DPS students speak another language at home; only 25.8% of multilingual learners currently receive services. — DPS Thrives Roadmap, 2024. ✅",
+   "denver": "Papers decide access to the safety nets here too. Count them from 1 Oct 2026, 6,000–7,000 lawfully present immigrants in Colorado are expected to lose Medicaid, while Cover All Coloradans keeps children and pregnant people covered regardless of status. Language access is a decision too: 40.8% of DPS students speak another language at home; only 25.8% of multilingual learners currently receive services. — DPS Thrives Roadmap, 2024. ✅",
    "denverKeys": [
     "D-BANK",
     "D-IMMIGRATION",
@@ -366,10 +366,10 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
      "note": "Dated. This decides who can save and who can borrow."
     }
    ],
-   "plain": "To fix a roof after a storm, replant after a flood, or start a stall for tourists, a family needs a few hundred dollars at once. Banks lend to people with an account, a payslip or a titled property. A day worker paid in cash often has none of the three. So most borrowing happens outside banks: relatives, shops that give credit, a cooperative if you belong to one, or an advance from an employer.",
+   "plain": "To fix a roof after a storm, replant after a flood, or start a stall for tourists, a family needs a few hundred dollars at once. Banks lend to people with an account, a pay stub or a titled property. A day worker paid in cash often has none of the three. So most borrowing happens outside banks: relatives, shops that give credit, a cooperative if you belong to one, or an advance from an employer.",
    "chain": [
     "Informal and seasonal work (Barrier 3)",
-    "no payslip and no CSS record",
+    "no pay stub and no CSS record",
     "an expired ID blocks an account (Barrier 7)",
     "collective comarca land and untitled plots can't be pledged (Barrier 7)",
     "formal credit is out of reach",
@@ -379,7 +379,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
    "oneDay": "a family needs $300 to fix the roof that leaked in the rains, and the only offer comes from someone who will take it back out of the next harvest's pay.",
    "contested": "Whether Tierras Altas farm families borrow mostly from banks, the BDA, cooperatives or input suppliers (seed and fertilizer on credit until harvest).",
    "who": "Banks decide what counts as proof of income and collateral. The comarca law decided that its land would not be sold (Barrier 7). Farm owners decided how and when pickers are paid. Lenders who ask for no paperwork set their own terms. The borrower with the fewest papers pays the highest price, or borrows from people who can't afford to lend.",
-   "nlb": "Nature: storms and harvests decide when the money is needed. Luck: a relative with a salary. **Built:** what counts as collateral, which documents a loan needs, rate rules, and when wages are paid.",
+   "nlb": "Nature: storms and harvests decide when the money is needed. Luck: a relative with a salary. **People made it:** ** what counts as collateral, which documents a loan needs, rate rules, and when wages are paid.",
    "doing": "Families borrow from each other and pool work.",
    "denver": "The same emergency costs different families very different prices here too. A card APR is 21.19%, a 30-year mortgage 7.11%, and Colorado has capped payday loans at 36% APR since 2019. ✅ 63% of U.S. adults could cover a $400 emergency in cash (2025). —. ✅ 77% of U.S. adults earning under $25,000 have a bank account. —. ✅ National.",
    "denverKeys": [
@@ -587,7 +587,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
    }
   }
  ],
- "cushionNotice": "Even with the gaps, the shape is visible. A Ngäbe worker in Paso Ancho meets a broken arm, a flood or a death with almost no cushion: no contract, a one-in-four chance of CSS coverage, an ID that may have expired, a house no one insured, and a country where about one adult in three who borrows does so from a formal lender *(our arithmetic: 15.9 of 47.3)*. Notice too that the minimum wage and the reported day rate are about the same number. In Panama the floor is not the problem students will assume; who it reaches is. Most RJ families meet the same events with five or six cushions they did not build and rarely see. That insulation is the fence in 2b.",
+ "cushionNotice": "Even with the gaps, the shape is visible. A Ngäbe worker in Paso Ancho meets a broken arm, a flood or a death with almost no safety net: no contract, a one-in-four chance of CSS coverage, an ID that may have expired, a house no one insured, and a country where about one adult in three who borrows does so from a formal lender *(our arithmetic: 15.9 of 47.3)*. Notice too that the minimum wage and the reported day rate are about the same number. In Panama the floor is not the problem students will assume; who it reaches is. Most RJ families meet the same events with five or six safety nets they did not build and rarely see. That insulation is the fence in 2b.",
  "fences": [
   {
    "h": "Insulation",
@@ -672,8 +672,8 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
    "title": "One bad week",
    "question": "The same thing happens to three families. Why does it cost them so differently?",
    "changes": "contract yes/no; CSS / insurance yes/no; distance to a hospital; a valid ID and a bank account; savings; the loan rate available; who they can call.",
-   "notice": "the event is luck; the price is mostly built. Count the cushions each family had, and who built each one.",
-   "yourCall": "Which of your family's cushions did you earn, and which were built around you? What would it take to build one in Paso Ancho?",
+   "notice": "The event is bad luck; what it costs a family is mostly decided by people. Count the safety nets each family had, and who built each one.",
+   "yourCall": "Which of your family's safety nets did you earn, and which were built around you? What would it take to build one in Paso Ancho?",
    "denverRun": "built in (two of the three families)."
   },
   {
@@ -710,9 +710,9 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
    "key": "E",
    "title": "Fix the roof or plant the field",
    "question": "After a storm, a family needs $300 to fix the roof or replant a plot. Where can it get the money, and what will it cost?",
-   "changes": "a valid cédula or not; a bank account or not; a payslip and CSS record or not; titled land, comarca land or no land; membership in a producer group or cooperative; a relative with a salary; whether the employer holds back part of the wage until the harvest ends.",
-   "data": "64.1% have an account, 45.5% of the poorest 40%; 47.3% borrowed but only 15.9% formally; 45.6% could find emergency money in 30 days (Findex 2025 ⚠️); 76.0% informal in the comarca (INEC ✅); withheld savings funds on Costa Rican farms (FLACSO 2014 ⚠️). Denver: card 21.19%, mortgage 7.11%, payday cap 36%; 63% could pay $400 in cash",
-   "notice": "the same storm, the same $300. The family with papers, a payslip and a title borrows from a bank. The family without them borrows from people who can't afford to lend, or waits.",
+   "changes": "a valid cédula or not; a bank account or not; a pay stub and CSS record or not; titled land, comarca land or no land; membership in a producer group or cooperative; a relative with a salary; whether the employer holds back part of the wage until the harvest ends.",
+   "data": "64.1% have an account, 45.5% of the lowest-income 40%; 47.3% borrowed but only 15.9% formally; 45.6% could find emergency money in 30 days (Findex 2025 ⚠️); 76.0% informal in the comarca (INEC ✅); withheld savings funds on Costa Rican farms (FLACSO 2014 ⚠️). Denver: card 21.19%, mortgage 7.11%, payday cap 36%; 63% could pay $400 in cash",
+   "notice": "the same storm, the same $300. The family with papers, a pay stub and a title borrows from a bank. The family without them borrows from people who can't afford to lend, or waits.",
    "yourCall": "Which one paper would change this family's options most, and who issues it?",
    "denverRun": "the same $300 in Denver with a credit card, a 36%-capped loan, or a relative. Which papers made those options yours?"
   }
@@ -949,7 +949,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
      "label": "A Denver family with a salaried parent",
      "leaveWeeks": 12,
      "leaveShare": 0.7,
-     "leaveNote": "Colorado FAMLI: up to 12 paid weeks; about 70% of pay at this salary (90% up to half the state average wage, 50% above).",
+     "leaveNote": "Colorado's paid family leave (FAMLI): up to 12 paid weeks, at about 70% of pay at this salary.",
      "health": "Insured through work. Colorado's uninsured rate is 5.9% (2025).",
      "loanRate": 0.2119,
      "loanNote": "Average credit-card rate, 21.19% a year (Federal Reserve, Q3 2026).",
@@ -979,8 +979,8 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
      "label": "A Denver family whose father does day labor for cash",
      "leaveWeeks": 0,
      "leaveShare": 0,
-     "leaveNote": "FAMLI needs $2,500 in reported Colorado wages; cash day labor often has none.",
-     "health": "Coverage is uncertain; Denver Health is the city's safety net.",
+     "leaveNote": "Colorado's paid family leave needs $2,500 in reported wages; cash day labor often has none on record.",
+     "health": "Coverage is uncertain; Denver Health is the city hospital that treats people who can't pay.",
      "loanRate": 0.36,
      "loanNote": "Colorado caps small loans at 36% a year (Prop 111, 2018).",
      "lifeInsNote": "31% of U.S. households earning under $50,000 own life insurance (LIMRA 2024).",
@@ -1224,10 +1224,10 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
   },
   "FLOOR": {
    "kind": "NoFloor",
-   "title": "Work with no floor: Tierras Altas and Denver",
+   "title": "Work with no safety net: Tierras Altas and Denver",
    "question": "Farm work in the highlands is day work, mostly without contract. What does that take away, and what does a lata of coffee pay by the hour?",
    "hereLabel": "Informal farm work in Tierras Altas",
-   "guessIntro": "For each item, guess whether the work comes with it. Then check, and compare with two Denver workers: one with a payslip and one paid in cash.",
+   "guessIntro": "For each item, guess whether the work comes with it. Then check, and compare with two Denver workers: one with a regular paycheck and one paid in cash.",
    "rates": [
     {
      "big": "76.0%",
@@ -1296,13 +1296,13 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
       },
       "w2": {
        "v": true,
-       "text": "FAMLI: up to 12 weeks at about 90% of pay for lower earners, once you have $2,500 in reported Colorado wages.",
+       "text": "Colorado's paid family leave (FAMLI): up to 12 weeks at about 90% of pay for lower earners, once you have $2,500 in reported wages.",
        "src": "Colorado FAMLI",
        "url": "https://famli.colorado.gov/individuals-and-families/individuals-and-families-faqs"
       },
       "cash": {
        "v": false,
-       "text": "FAMLI runs on reported wages. Cash pay doesn't count.",
+       "text": "Paid family leave depends on reported wages. Cash pay doesn't count.",
        "src": "Colorado FAMLI",
        "url": "https://famli.colorado.gov/individuals-and-families/individuals-and-families-faqs"
       }
@@ -1357,7 +1357,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
       },
       "w2": {
        "v": "Depends on the job",
-       "text": "Many low-wage jobs offer none. Health First Colorado covers adults up to 133% of the poverty level whatever their job.",
+       "text": "Many low-wage jobs offer none. Colorado's Medicaid plan covers adults earning up to about 133% of the poverty line, whatever their job.",
        "src": "Denver mirror"
       },
       "cash": {
@@ -1370,12 +1370,12 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
       "q": "A pay record a bank or landlord will accept",
       "here": {
        "v": false,
-       "text": "No payslip, so no bank loan or formal lease on that income.",
+       "text": "No pay stub, so no bank loan or official lease based on that income.",
        "src": "This trip’s Barriers page, Barrier 3"
       },
       "w2": {
        "v": true,
-       "text": "A payslip and a tax record.",
+       "text": "A pay stub and a tax record.",
        "src": "our reading of the eligibility rules (Denver mirror)",
        "mark": "care"
       },
@@ -1408,7 +1408,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
       }
      }
     ],
-    "after": "Informal doesn't mean illegal or lazy. It means work that the protections were never built to reach: social insurance, paid sick days, paid leave. Denver has informal work too. The difference is how much of all the work it is.",
+    "after": "Informal doesn't mean illegal or lazy. It means work that the protections were never built to reach: retirement, paid sick days, paid leave. Denver has informal work too. The difference is how much of all the work it is.",
     "def": {
      "src": "ILO (ILOSTAT), definition of informal employment",
      "url": "https://ilostat.ilo.org/blog/decent-work-reality-check-informality-is-everywhere/"
@@ -1443,7 +1443,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
      "label": "Latas picked in an hour (your estimate)",
      "note": "One worker reported 4–5 latas a day in Panama and 15–20 in Costa Rica, where the harvest is heavier (an anecdote, time unclear)."
     },
-    "after": "Work paid by the piece is counted in pieces and prices, never in hours. The hours disappear, and so does the comparison with a wage."
+    "after": "When work is paid by the piece, nobody counts the hours. The hours disappear, and so does any comparison with a wage."
    },
    "month": {
     "days": 26,
@@ -1451,7 +1451,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
      "src": "CDLE, Healthy Families and Workplaces Act",
      "url": "https://cdle.colorado.gov/sites/cdle/files/info_%236b_rights_and_obligations_under_hfwa_2.27.2026.pdf"
     },
-    "denNote": "Paid sick leave (48 hours a year) covers your own illness, a child's, and weather closures. FAMLI covers a longer illness or injury once you have $2,500 in reported wages. Both need a payslip; cash work gets neither in practice.",
+    "denNote": "Paid sick leave (48 hours a year) covers your own illness, a sick child and weather closures. Colorado's paid family leave covers a longer illness or injury once you have $2,500 in reported wages. Both need a regular paycheck; cash work gets neither in practice.",
     "cur": "$",
     "pay": {
      "monthly": 341,
@@ -1490,7 +1490,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
     {
      "label": "Slow week: half the usual sales (3 days)",
      "days": 3,
-     "w2": "a payslip job can cut hours too, so this is unpaid"
+     "w2": "a job with a regular paycheck can cut hours too, so this is unpaid"
     },
     {
      "label": "A buyer or boss doesn't pay (1 day)",

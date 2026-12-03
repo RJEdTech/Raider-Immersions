@@ -87,7 +87,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
      "note": "National."
     },
     {
-     "text": "**Drinking water is bought:** bottled water use for drinking went from 0.7% (1990) to **68% (2016) in rural areas**, 13% to 89% urban. The poorest 40% of households spend about **12% of income on water**, 95% of it on bottled water from private companies.",
+     "text": "**Drinking water is bought:** bottled water use for drinking went from 0.7% (1990) to **68% (2016) in rural areas**, 13% to 89% urban. The lowest-income 40% of households spend about **12% of income on water**, 95% of it on bottled water from private companies.",
      "src": "World Bank, *República Dominicana: el país del agua embotellada*, Sept 2021",
      "mark": "care",
      "note": "National, 2016 data."
@@ -736,7 +736,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
    "changes": "paid leave yes/no; health coverage and distance to care; a bank account; the loan rate available (Banco Agrícola 8% if reachable, 35.8% microcredit, 57.8% credit card, about 20% a month from a *prestamista* there; 21.19% card APR, 7.11% mortgage, 36% payday cap here —); title to borrow against (Barrier 8); a *san* turn coming up; crop or car insurance; life insurance; a relative abroad who can send money; who they can call (the cooperador, the junta, a neighbor).",
    "data": "every row of 2c.",
    "notice": "The event is bad luck; what it costs a family is mostly decided by people. Count the safety nets each family had, and who built each one. And notice what the campo family has that the Denver families may not: a health leader who knows them, and a village that digs together.",
-   "yourCall": "Which of your family's cushions did you earn, and which were built around you? What would it take to build one there?"
+   "yourCall": "Which of your family's safety nets did you earn, and which were built around you? What would it take to build one there?"
   },
   {
    "key": "E",
@@ -1313,13 +1313,13 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
       },
       "w2": {
        "v": true,
-       "text": "FAMLI: up to 12 weeks at about 90% of pay for lower earners, once you have $2,500 in reported Colorado wages.",
+       "text": "Colorado's paid family leave (FAMLI): up to 12 weeks at about 90% of pay for lower earners, once you have $2,500 in reported wages.",
        "src": "Colorado FAMLI",
        "url": "https://famli.colorado.gov/individuals-and-families/individuals-and-families-faqs"
       },
       "cash": {
        "v": false,
-       "text": "FAMLI runs on reported wages. Cash pay doesn't count.",
+       "text": "Paid family leave depends on reported wages. Cash pay doesn't count.",
        "src": "Colorado FAMLI",
        "url": "https://famli.colorado.gov/individuals-and-families/individuals-and-families-faqs"
       }
@@ -1376,7 +1376,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
       },
       "w2": {
        "v": "Depends on the job",
-       "text": "Many low-wage jobs offer none. Health First Colorado covers adults up to 133% of the poverty level whatever their job.",
+       "text": "Many low-wage jobs offer none. Colorado's Medicaid plan covers adults earning up to about 133% of the poverty line, whatever their job.",
        "src": "Denver mirror"
       },
       "cash": {
@@ -1519,7 +1519,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dr"]={
     {
      "label": "Slow week: half the usual sales (3 days)",
      "days": 3,
-     "w2": "a payslip job can cut hours too, so this is unpaid"
+     "w2": "a job with a regular paycheck can cut hours too, so this is unpaid"
     },
     {
      "label": "A buyer or boss doesn't pay (1 day)",
