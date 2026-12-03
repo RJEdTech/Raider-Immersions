@@ -375,7 +375,7 @@ add('peru',8,{b:'Who speaks',k:'dots',t:'Living in two languages',u:'%',s:['n0',
 add('peru',14,{b:'The missing ladder',k:'dots',t:'Who gets to higher education',u:'%',s:['n1','d'],w:{50:'About half'},
    rows:[['Rural young people in Peru (a second source says about 1 in 4)',12.6,'x'],['Colorado high school graduates who go to college (about half)',50,'h']],
    say:'The two groups are counted differently, so read the gap, not the decimals.'});
-add('quito',5,{b:'The *vacuna*',k:'bar',t:'Homicides for every 100,000 people',u:'',
+add('quito',5,{b:'Extortion',k:'bar',t:'Homicides for every 100,000 people',u:'',
    s:['n1',{t:'Axios Denver, 11 Aug 2025 (Colorado state data)',u:'https://www.axios.com/local/denver/2025/08/11/colorado-homicide-rate-2024',mark:'ok',v:[5.1]}],
    rows:[['Ecuador, 2025',50.91,'x'],['Colorado, 2024',5.1,'h']],
    say:'About ten times Colorado’s rate (our arithmetic). Among the dead in Ecuador in 2025: 46 children and 537 adolescents.'});
