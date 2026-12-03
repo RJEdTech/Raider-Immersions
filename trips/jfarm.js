@@ -271,7 +271,6 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["jfarm"]={
     "federal appraisers graded neighborhoods where people of color lived as *hazardous*, a practice called redlining ✅ (MARC 2023)",
     "banks lent less, or not at all, east of the line",
     "owners couldn't borrow to buy or to repair",
-    "real estate agents scared white owners into selling cheap, white families left for the suburbs, and home values were held down",
     "today the Northeast still has some of the city's lowest rates of people applying for loans and highest rates of being turned down"
    ],
    "contested": "How much of today's lending gap comes from the old maps, and how much from today's incomes, credit scores and old houses that get valued low. Economists argue about this. Hold the history and today's number together without making one fully explain the other.",

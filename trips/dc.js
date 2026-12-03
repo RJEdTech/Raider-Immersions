@@ -157,12 +157,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dc"]={
     }
    ],
    "plain": "Wards 7 and 8, across the Anacostia River, are about 82% Black. Their typical household incomes are a third to a half of Ward 3's, unemployment is three times as high, and they have only a few of the city's grocery stores. People in Ward 8 can expect to live about fifteen years less than people in Ward 3.",
-   "chain": [
-    "Decisions about where public housing went, where highways ran and which neighborhoods were torn down concentrated Black families with low incomes east of the river ⚠️",
-    "grocery chains, clinics and employers chose to locate west of the river",
-    "the river, and only a few bridges, separate the east side from downtown jobs",
-    "so incomes, health and services sort out by ward"
-   ],
+   "chain": [],
    "contested": "How much of the gap is history (where housing was put) and how much is today (where stores and clinics choose to open). Both, in amounts nobody has measured.",
    "who": "People west of the river get less competition for services and higher home values. People east of the river pay with travel time, prices, their health, and years of life.",
    "nlb": "Nature: a river. Luck: which side you were born on. **People made it:** the bridges, where housing was built, where stores open, and where clinics are.",
@@ -208,8 +203,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dc"]={
    "denverKeys": [
     "D-HOUSING"
    ],
-   "mirrorQ": "Who lived in your neighborhood before it looked the way it does now, and where did they go?",
-   "oneDay": "a man who grew up on these blocks eats breakfast in the church basement next to the towers built where his building used to stand."
+   "mirrorQ": "Who lived in your neighborhood before it looked the way it does now, and where did they go?"
   },
   {
    "title": "No vote in Congress",
@@ -389,8 +383,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dc"]={
     "D-IMMIGRATION",
     "D-PAPERS"
    ],
-   "mirrorQ": "Which of your family's safety nets would stop working if your wallet and your mailing address disappeared on the same day?",
-   "oneDay": "he spends a morning at the McKenna Center using its address and phone to restart a chain of forms, each one asking for the one before it."
+   "mirrorQ": "Which of your family's safety nets would stop working if your wallet and your mailing address disappeared on the same day?"
   },
   {
    "title": "What a loan costs: the 24% cap and the way around it",
@@ -445,8 +438,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dc"]={
     "D-CREDIT",
     "D-SAVINGS"
    ],
-   "mirrorQ": "If your family needed $400 tomorrow, where would it come from, and what would it cost a man with no bank account and no credit history to get the same $400?",
-   "oneDay": "a man three weeks out of prison needs $400 for a security deposit. No bank will lend to someone with no account and no credit history, so his choices are a relative, an app, or no room."
+   "mirrorQ": "If your family needed $400 tomorrow, where would it come from, and what would it cost a man with no bank account and no credit history to get the same $400?"
   }
  ],
  "cushion": [

@@ -49,7 +49,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["kentucky"]={
  "web": "These barriers land on the same person at once. One homeowner: in her seventies, disabled after years of work that was hard on the body; her house is a mobile home on the only flat ground, beside a creek that flooded twice in three years; it has no flood insurance because the premium would be a month's income and the map said she was safe; her coverage is Medicaid and Medicare; her income is a disability or retirement check that would shrink if she earned more; she is raising a great-grandchild because addiction took the generation in between; the porch steps she cannot climb are rotting, and there is no carpenter nearby she could afford if there were one. No one barrier decided her life. Together they set the price.",
  "barriers": [
   {
-   "title": "The ramp — a house that no longer fits the body inside it",
+   "title": "The ramp: a house that no longer fits the body inside it",
    "numbers": [
     {
      "text": "Floyd County: **28.4%** of residents report a disability (about 9,800 people), **10.5 points above Kentucky** and 15.1 above the U.S.; among adults 75+, **66.7%**.",
@@ -76,20 +76,20 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["kentucky"]={
      "note": "A median hides the mobile homes at the bottom."
     }
    ],
-   "plain": "Many older and disabled people in these counties own their home outright, but the house — often a mobile home or an old frame house — has steps, a porch or a bathroom they can no longer safely use. Fixing it costs cash, skill and labor that a fixed income cannot buy and the local market no longer supplies.",
+   "plain": "Many older people and people with disabilities in these counties own their homes outright. But the house (often a mobile home or an old wood-frame house) has steps, a porch or a bathroom they can no longer use safely. Fixing it takes cash, skill and labor that a fixed income can't buy, and that local businesses no longer offer.",
    "chain": [
-    "Work that is hard on the body (mining, logging, construction) and an older population",
-    "high rates of disability",
-    "houses built cheaply on the available land, many of them manufactured homes, which lose value rather than gain it",
-    "the house cannot be borrowed against for a repair",
-    "the region's building trades shrank, so a carpenter is scarce and expensive",
-    "floods add a repair backlog"
+    "Work that is hard on the body (mining, logging, construction), and an older population",
+    "so high rates of disability",
+    "houses built cheaply on whatever land was available, many of them mobile homes, which lose value over time instead of gaining it",
+    "so the house can't be borrowed against for a repair",
+    "the region's carpenters and builders dwindled, so hiring one is hard and expensive",
+    "and floods pile on more repairs"
    ],
-   "oneDay": "a woman who owns her home has not left it without help in months, because the steps are rotten and the ramp she needs costs more than she has.",
+   "oneDay": "a woman who owns her home hasn't left it without help in months, because the steps are rotten and the ramp she needs costs more than she has.",
    "contested": "How many homeowners in the four counties need a ramp or a safe bathroom and are waiting.",
-   "who": "No one profits from a rotten porch. But a manufactured home is financed like a car and loses value like one, so the family's largest possession is not wealth. The trades left when the coal money left. Public programs pay for medical equipment more readily than for the house it has to fit into. **A budget that never had to grow** — and volunteer groups from Colorado now fill a gap a market and a state left open. Older homeowners and their caregivers pay, mostly in isolation.",
-   "nlb": "Nature: aging, illness. Luck: which body, which job, which piece of ground. **People made it:** what kind of house was affordable, what public programs cover, where the tradespeople went. *Nature gives the condition; structure decides what it costs.*",
-   "doing": "Kin build ramps for each other; churches organize work days; Hand in Hand's site staff and contractors turn volunteer weeks into finished ramps; the Christian Appalachian Project replaces failing ramps and underpinning so older residents can stay safe, warm and dry ✅ (CAP); Appalachia Service Project repairs homes across the region ✅. Aging in place is a choice people make to stay near kin and land — the ramp protects a choice, not just a body.",
+   "who": "No one profits from a rotten porch. But a mobile home is financed like a car and loses value like one, so the family's biggest possession isn't wealth. The builders left when the coal money left. Government programs pay for medical equipment more easily than for the house it has to fit into. **A budget that never had to grow**, and now volunteer groups from Colorado fill a gap that the market and the state left open.",
+   "nlb": "Nature: aging, illness. Luck: which body, which job, which piece of ground. **People made it:** what kind of house was affordable, what government programs cover, and where the builders went. *Nature gives the condition; people decide what it costs.*",
+   "doing": "Relatives build ramps for each other; churches organize work days; Hand in Hand's staff and contractors turn volunteer weeks into finished ramps; the Christian Appalachian Project replaces failing ramps and skirting so older residents can stay safe, warm and dry ✅ (CAP); the Appalachia Service Project repairs homes across the region ✅. Staying in your own home as you age is a choice people make to stay near family and land; the ramp makes that choice possible.",
    "denver": "An older Denver homeowner in a 1920s bungalow faces the same steps, but usually with equity to borrow against and contractors a phone call away. Nearly 34% of Colorado households are cost-burdened (49% of renters). — Colorado statewide housing needs assessment, Nov 2026 (Colorado Newsline). ✅ Borrowing against a house: 30-year mortgage 7.11% (12 Nov 2026, Freddie Mac; national) ✅.",
    "denverKeys": [
     "D-CREDIT",
@@ -98,7 +98,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["kentucky"]={
    "mirrorQ": "When your grandparents could no longer manage the stairs, who paid to change the house — and could they have done it without equity, savings or a contractor they could call?"
   },
   {
-   "title": "The water — the only flat land is beside the river",
+   "title": "The water: the only flat land is next to the river",
    "numbers": [
     {
      "text": "July 2022: **44 deaths**; 13 counties declared; **nearly 9,000 homes** damaged or destroyed; Breathitt, Knott, Letcher and Perry took 74% of the damage.",
@@ -149,19 +149,19 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["kentucky"]={
      "note": "Average NFIP payout in Kentucky about **$49,000**. — E&E News."
     }
    ],
-   "plain": "In a narrow valley, the flat land is along the creeks and rivers, so that is where the roads and houses are. The floods of 2022 and 2025 showed that most damaged homes had no flood insurance, that the federal flood maps missed much of the real risk, and that disaster aid pays to make a home livable, not to rebuild it.",
+   "plain": "In a narrow mountain valley, the only flat land is along the creeks and rivers, so that's where the roads and houses are. The floods of 2022 and 2025 showed that most damaged homes had no flood insurance, that the government's flood maps missed much of the real risk, and that disaster aid pays to make a home livable, not to rebuild it.",
    "chain": [
-    "Steep slopes leave the bottomland for houses",
-    "heavy rain on steep, often mined or logged ground runs off fast",
-    "flash floods outside the mapped flood zones",
-    "homeowners outside the zones are not required to insure, and those with no mortgage (about half) are never asked",
-    "premiums of $1,200–1,400 a year against household incomes near $33,000–41,000",
-    "when the water comes, aid is capped and the family rebuilds with what it has"
+    "Steep slopes leave only the low land by the water for houses",
+    "heavy rain on steep ground, often mined or logged, runs off fast",
+    "so flash floods hit places outside the mapped flood zones",
+    "homeowners outside those zones aren't required to buy flood insurance, and those with no mortgage (about half) are never asked to",
+    "insurance costs $1,200–1,400 a year, when household incomes are around $33,000–41,000",
+    "when the water comes, aid has a limit and the family rebuilds with whatever it has"
    ],
    "oneDay": "a family that has lived in the same hollow for generations moves back into the house it just mucked out, because there is nowhere higher to go and no money to build there.",
    "contested": "Whether surface mining and logging made the 2022 flood worse is debated by scientists and residents. ⚠️ Present it as a question, not a finding.",
-   "who": "FEMA draws the maps, and its maps are built mostly for river and coastal flooding, not mountain flash floods. ✅ (E&E News). Congress sets the aid caps. Nobody gains from an uninsured house; the insurance program is priced for risk, and risk here is high and income low. Families pay — with savings they don't have, then with debt or by leaving.",
-   "nlb": "Nature: rain, steep slopes — real. Luck: **enormous — which creek, which night.** **People made it:** where flat land was left for houses, what the maps show, what insurance costs, what aid is capped at. *Mostly nature and luck at the moment of the flood; mostly built in what it costs afterward.*",
+   "who": "FEMA (the federal disaster agency) draws the flood maps, and its maps are made mostly for river and coastal flooding, not mountain flash floods ✅ (E&E News). Congress sets the limits on aid. Nobody gains from an uninsured house; flood insurance is priced by risk, and here the risk is high and incomes are low. Families pay, first with savings they don't have, then with debt or by leaving.",
+   "nlb": "Nature: rain and steep slopes are real. Luck: **huge: which creek, which night.** **People made it:** where flat land was left for houses, what the maps show, what insurance costs, and the limits on aid. *Mostly nature and luck the night of the flood; mostly made by people in what it costs afterward.*",
    "doing": "Neighbors rescue neighbors and muck out each other's houses; churches become shelters and kitchens. After the 2025 flood, Prestonsburg's mayor said everyone was pitching in. ✅ (WEKU). The **Foundation for Appalachian Kentucky** and its **Floyd County Community Foundation** run a Crisis and Recovery Fund ✅; the Team Eastern Kentucky Flood Relief Fund raised $5.2 million in the first two weeks of Aug 2022 ✅ (RFF); the Red Cross sheltered people at Jenny Wiley State Resort Park in 2025 ✅; the **Ohio River Valley Institute** documented who was hurt and why ✅.",
    "denver": "The same rule decides who is insured: **mortgage lenders require homeowners insurance**, so families who own outright go without most often. **6%** of U.S. homeowners had no homeowners insurance in 2025: 3% with a mortgage vs **13%** of free-and-clear owners. — Federal Reserve SHED 2025. ✅ National. That is the Floyd County pattern too: about half the homes in the disaster counties had no mortgage, so no lender asked.",
    "denverKeys": [
@@ -170,7 +170,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["kentucky"]={
    "mirrorQ": "Does your family's house have flood insurance? Who told you that you didn't need it — and what map were they using?"
   },
   {
-   "title": "Who owns the ground — minerals severed from the surface",
+   "title": "Who owns the ground: mineral rights split from the land",
    "numbers": [
     {
      "text": "The 1981 Appalachian land study (80 counties, six states, ~20 million acres, ~55,000 parcels, researched by about 100 local residents): **about 75% of surveyed surface acres and 80% of mineral rights were absentee-owned;** corporations held 40% of the land and **70% of mineral rights.**",
@@ -197,12 +197,12 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["kentucky"]={
      "note": ""
     }
    ],
-   "plain": "In much of eastern Kentucky, the people who live on the land do not own what is under it. A century ago, mineral rights were bought cheaply and separated from the surface; most of those rights, and much of the land itself, came to be owned by companies and people far away, and were taxed lightly. That decided what a county could collect for schools and roads, and what a family could do with its own ground.",
+   "plain": "In much of eastern Kentucky, the people who live on the land don't own what's under it. About a century ago, the rights to the coal and gas underground were bought cheaply and split off from the land on top. Most of those rights, and much of the land itself, ended up owned by companies and people far away, and taxed lightly. That decided how much a county could collect for schools and roads, and what a family could do with its own ground.",
    "chain": [],
    "contested": "Who owns the minerals and land in Floyd County *today* — ownership has shifted with bankruptcies, land companies and conservation buyers.",
-   "who": "Written down, with dates: the deeds, the court rulings, and the tax rules. Mineral owners and their shareholders, mostly outside the region, gained the coal at low tax. Counties and their schools paid in lost revenue; surface owners paid in damaged land and wells. Some of this was later changed by people here (below).",
-   "nlb": "Nature: coal under the mountains. Luck: whether your family's land had a seam worth buying. **People made it:** the deeds, the courts' reading of them, the tax rates. *Built, and written down.*",
-   "doing": "**The land study itself** — about 100 local residents researched who owned their own counties. ✅ It led to the **Kentucky Fair Tax Coalition**, now **Kentuckians For The Commonwealth (KFTC)**, which helped end strip mining over surface owners' objections. ✅ (*YES!*). That is not resilience; it is a research project and a statewide organizing campaign by people who were told it couldn't be changed.",
+   "who": "It was all written down, with dates: the deeds, the court rulings and the tax rules. Mineral owners and their shareholders, mostly outside the region, got the coal at a low tax. Counties and their schools paid with lost tax money; people who owned the land on top paid with damaged land and wells. Some of this was later changed by people here (below).",
+   "nlb": "Nature: coal under the mountains. Luck: whether your family's land had a coal seam worth buying. **People made it:** the deeds, how courts read them, and the tax rates. *Made by people, and written down.*",
+   "doing": "**The land study itself**: about 100 local people researched who owned their own counties ✅. It led to the **Kentucky Fair Tax Coalition**, now **Kentuckians For The Commonwealth (KFTC)**, which helped end strip mining on people's land when the owners objected ✅ (*YES!*). That isn't just resilience; it's a research project and a statewide organizing campaign by people who were told it couldn't be changed.",
    "denver": "Colorado's coal history — the southern coalfield company towns and the 1914 Ludlow Massacre — is the same story of who owned the ground and who worked it. ⚠️",
    "denverKeys": [
     "D-WATER"
@@ -210,7 +210,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["kentucky"]={
    "mirrorQ": "Do you know who owns what is under your house — or who owns the water that comes out of your tap?"
   },
   {
-   "title": "After coal — one industry, then what?",
+   "title": "After coal: one industry, then what?",
    "numbers": [
     {
      "text": "Floyd County median household income **$41,279** (2024), 35% below Kentucky and 49% below the U.S.; 105th of 120 Kentucky counties.",
@@ -255,19 +255,19 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["kentucky"]={
      "note": "Secondary, two states, older."
     }
    ],
-   "plain": "For a century, coal decided what work paid here, who built the roads and hospitals, and what young people planned to do. Coal employment fell steeply; the jobs that replaced it are mostly in health care, schools and retail, much of it paid for by public money. Many young people leave to find work, and the county shrinks.",
+   "plain": "For a century, coal decided what work paid here, who built the roads and hospitals, and what young people planned to do. Coal jobs dropped steeply. Most of the jobs that replaced them are in health care, schools and stores, much of it paid for by government money. Many young people leave to find work, and the county shrinks.",
    "chain": [
-    "Coal and timber companies build an economy around one export",
-    "wages tied to a world coal price and to machines that need fewer miners",
-    "natural gas, cheaper western coal, regulation and automation cut demand and jobs (−77% in mining jobs regionally, 2006–22 ✅)",
-    "the largest employers become health care, education and retail ✅",
-    "wages fall; young people with credentials leave for Lexington, Louisville or out of state"
+    "Coal and timber companies build the whole economy around one product shipped out",
+    "pay depends on the world price of coal, and on machines that need fewer miners",
+    "natural gas, cheaper coal from the West, regulations and automation cut demand and jobs (mining jobs in the region fell 77% from 2006 to 2022 ✅)",
+    "the biggest employers become hospitals, schools and stores ✅",
+    "pay falls, and young people with degrees leave for Lexington, Louisville or other states"
    ],
    "oneDay": "a family's grandchildren live in three other states, and the parents who stayed work for the hospital or the school.",
    "contested": "*Why* coal declined is politically charged — cheap natural gas, mechanization, regulation and depleted seams all play a part, and people disagree about the weights. ⚠️ **Name all of them; rank none.** Whether new industries (tourism, health care, remote work, prisons, solar on mine land) can replace coal wages is unknown.",
-   "who": "The companies decided where to mine and when to stop; the coal price is set far away; utilities chose gas when it was cheaper. Shareholders and electricity customers elsewhere gained cheap power for a century. Workers and towns paid twice — in the work, and then in its end. *No villain:* the price falls when someone in another state chooses the cheaper fuel.",
-   "nlb": "Nature: where the seams were, and that they run out. Luck: when your seam ran out. **People made it:** an economy left with one industry, and where the profits went.",
-   "doing": "Jenny Wiley State Resort Park and music heritage (Loretta Lynn's home place, which the group toured) draw visitors. ✅ Many who leave come home; many who stay chose to.",
+   "who": "Companies decided where to mine and when to stop; the coal price is set far away; power companies switched to gas when it was cheaper. Shareholders, and electricity customers elsewhere, got cheap power for a century. Workers and towns paid twice: in the work itself, and then when it ended. *There's no villain here:* the price falls when someone in another state picks the cheaper fuel.",
+   "nlb": "Nature: where the coal seams were, and the fact that they run out. Luck: when your seam ran out. **People made it:** an economy left with only one industry, and where the profits went.",
+   "doing": "Jenny Wiley State Resort Park and the region's music history (Loretta Lynn's childhood home, which the group visited) bring visitors ✅. Many people who leave come home, and many who stay chose to.",
    "denver": "And Denver is the *other end* of brain drain — it gains the young graduates rural places lose. About half of Colorado graduates go to college, ten points below the national rate; 28.6% of low-income graduates earn a credential within four years. — Keystone Policy Center via Chalkbeat, 2024. ✅ Denver median household income is **$94,718** (2024), more than double Floyd County's $41,279. — Data USA.",
    "denverKeys": [
     "D-LADDER",
@@ -276,7 +276,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["kentucky"]={
    "mirrorQ": "When you leave home for college or work, which town loses you — and does anyone count that as a cost?"
   },
   {
-   "title": "Medicaid — a county carried by public coverage",
+   "title": "Medicaid: a county held up by public health coverage",
    "numbers": [
     {
      "text": "Floyd County: **21,363 Medicaid beneficiaries in FY2024**, including 7,143 children; $199.3 million paid to their providers.",
@@ -315,12 +315,12 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["kentucky"]={
      "note": "Projection."
     }
    ],
-   "plain": "Most people in Floyd County get health coverage through Medicaid or Medicare. Kentucky's 2014 Medicaid expansion cut the uninsured rate sharply and now pays for much of the region's health care, including addiction treatment. That makes families and hospitals both secure and exposed: when the rules in Washington or Frankfort change, the whole county feels it at once.",
+   "plain": "Most people in Floyd County get health coverage through Medicaid (for people with low incomes) or Medicare (for people over 65). When Kentucky expanded Medicaid in 2014, the number of uninsured people dropped sharply, and Medicaid now pays for much of the region's health care, including addiction treatment. That makes families and hospitals both secure and exposed: when the rules change in Washington or in Frankfort, the state capital, the whole county feels it at once.",
    "chain": [],
    "contested": "Medicaid expansion and work requirements are **politically contested.** ⚠️ State what the law says and what each side predicts; take no side. Projections of coverage losses vary widely.",
-   "who": "Kentucky's governor expanded Medicaid in 2014 under the federal Affordable Care Act ✅; Congress changed the rules in 2025 ✅. Hospitals, clinics, pharmacies and health workers — now the county's largest employers — gain from coverage; so do patients. Taxpayers nationally pay most of the cost. Who pays when rules tighten: people who miss a form, and hospitals that lose payments.",
-   "nlb": "Nature: illness, age. Luck: none. **People made it: almost all** — who is eligible, what is covered, how often you must prove it.",
-   "doing": "Clinics enroll patients; churches and family resource centers help with paperwork; residential treatment programs run on Medicaid (at one, 9 in 10 clients rely on it ✅ USA Today, Perry County).",
+   "who": "Kentucky's governor expanded Medicaid in 2014 under the federal Affordable Care Act ✅; Congress changed the rules in 2025 ✅. Hospitals, clinics, pharmacies and health workers, now the county's biggest employers, gain from the coverage, and so do patients. Taxpayers across the country pay most of the cost. When the rules get stricter, the people who pay are those who miss a form, and the hospitals that lose payments.",
+   "nlb": "Nature: illness and age. Luck: none. **People made it: almost all of it:** who qualifies, what's covered, and how often you have to prove it.",
+   "doing": "Clinics sign patients up; churches and family resource centers help with paperwork; addiction treatment programs run on Medicaid (at one, 9 out of 10 patients rely on it ✅ USA Today, Perry County).",
    "denver": "Colorado's uninsured rate is 5.9% (2025 Colorado Health Access Survey). ✅ Floyd County's uninsured rate is about the same, but because of Medicaid, not employer plans. Colorado's Medicaid (Health First Colorado) covers about **1 in 4 Coloradans**, and the same 2025 federal law brings work requirements and six-month renewals from **1 Jan 2027**; about **377,000** Colorado members are affected.",
    "denverKeys": [
     "D-HEALTH"
@@ -328,7 +328,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["kentucky"]={
    "mirrorQ": "Who pays for your family's health insurance — and if it came from the government instead of a job, would you think of it differently?"
   },
   {
-   "title": "Disability as income — a floor that holds you in place",
+   "title": "Disability as income: a safety net that holds you in place",
    "numbers": [
     {
      "text": "Floyd County: **28.4%** of residents report a disability; 66.7% of those 75+.",
@@ -367,18 +367,18 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["kentucky"]={
      "note": ""
     }
    ],
-   "plain": "A large share of adults here live with a disability, often from work that broke the body or from age. For many families, a disability check (SSDI or SSI) is the steadiest income in the household. The rules are strict and nearly all-or-nothing: earn more than a set monthly amount and the benefit can stop — so a person who could work a little often can't risk it.",
+   "plain": "Many adults here live with a disability, often from work that wore out their bodies, or from age. For many families, a disability check (from Social Security's disability programs, SSDI or SSI) is the steadiest income in the house. The rules are strict and nearly all-or-nothing: earn more than a set amount a month and the check can stop, so a person who could work a little often can't risk it.",
    "chain": [
-    "Jobs in mining, logging and construction that injure bodies",
+    "Mining, logging and construction jobs that injure people's bodies",
     "an older population",
-    "few nearby jobs a disabled worker can do",
-    "federal disability programs become a major source of household income",
-    "the earnings limit makes part-time work a risk to the whole check"
+    "few jobs nearby that a worker with a disability can do",
+    "so federal disability checks become a big part of household income",
+    "and the earnings limit makes part-time work a risk to the whole check"
    ],
-   "oneDay": "a man who could work three days a week at the hardware store turns it down, because the paycheck would cost him the benefit that pays the mortgage on the trailer.",
+   "oneDay": "a man who could work three days a week at the hardware store turns the job down, because the paycheck would cost him the check that pays for his trailer.",
    "contested": "Too many people on disability is a common political claim about Appalachia. ⚠️ The structural facts are documented: injury-heavy work, age, distance, few suitable jobs. The motives of individuals are not. Never guess about a person. Some residents lost benefits after a regional lawyer's Social Security fraud case.",
-   "who": "Nobody gains from a person who could work part-time staying home — but the rule was written for a simpler idea of disability than people live. Disabled people pay in narrowed choices; the local economy loses their work.",
-   "nlb": "Nature: injury, illness, age. Luck: which job, which accident. **People made it:** the earnings limit, the application process, which jobs exist nearby.",
+   "who": "Congress wrote the disability programs and their earnings limit. The rule protects the program's budget by drawing a sharp line between *able to work* and *not able*. Nobody gains when someone who could work part time stays home, but the rule was written for a simpler idea of disability than the one people actually live. People with disabilities pay with fewer choices; the local economy loses their work.",
+   "nlb": "Nature: injury, illness, age. Luck: which job, which accident. **People made it:** the earnings limit, the application process, and which jobs exist nearby.",
    "doing": "",
    "denver": "A disabled Denver worker meets the same federal rules. Colorado adds paid family and medical leave (FAMLI) for short-term illness: up to 12 weeks at up to 90% of wages for lower earners. — CDLE. ✅ Kentucky has **no state paid family, medical or sick leave law**. — KFF state table, 2025. ✅ SSDI averages $1,630/month and SSI pays $994/month for an individual (2026). Employer long-term disability insurance reaches 37% of private-sector workers. — SSA; BLS. ✅ National. Working-age disabled households are unbanked at 11.2% nationally vs 4.2% overall. — FDIC 2023. ✅",
    "denverKeys": [
@@ -388,7 +388,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["kentucky"]={
    "mirrorQ": "If your parent were hurt and could only work part-time, what would catch your family — and would working more make it better or worse?"
   },
   {
-   "title": "The pills — an epidemic that came by prescription",
+   "title": "The pills: an epidemic that started with prescriptions",
    "numbers": [
     {
      "text": "Floyd County FY2024: **12,720 unique patients** filled a controlled-substance prescription (149,557 prescriptions) — about **36% of residents** *(our arithmetic)*.",
@@ -397,11 +397,11 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["kentucky"]={
      "note": "This counts **all** controlled substances, most legitimately prescribed; it is not a measure of misuse. Teach it only as how much medicine moves through a county, and only with this caution."
     }
    ],
-   "plain": "Eastern Kentucky was one of the first places hit by the prescription-opioid epidemic, then by heroin and fentanyl. Injured workers, high rates of pain and disability, and heavy marketing of opioids met a region with few treatment beds. The result reshaped families: many grandparents and great-grandparents are now raising children.",
+   "plain": "Eastern Kentucky was one of the first places hit by the prescription painkiller (opioid) epidemic, and then by heroin and fentanyl. Injured workers, high rates of pain and disability, and heavy advertising of opioid pills met a region with few places for addiction treatment. It reshaped families: many grandparents and great-grandparents are now raising children.",
    "chain": [],
    "contested": "How many grandparents in Floyd County are raising grandchildren. How much settlement money reaches counties like this, and who decides how it is spent. ⚠️ Avoid any number that circulates without a source (every family has someone).",
-   "who": "Regulators were slow. Families paid — and are still paying, mostly through the unpaid work of grandparents.",
-   "nlb": "Nature: pain, and how addiction works in a body. Luck: which pill, which friend, which year. **People made it:** how opioids were marketed and distributed, how few treatment beds there were, who pays for treatment now (Medicaid, Barrier 5).",
+   "who": "The companies that made, shipped and sold the pills profited, and courts and legal settlements have since made them pay part of the cost. Regulators were slow to act. Families paid, and are still paying, mostly through the unpaid work of grandparents.",
+   "nlb": "Nature: pain, and how addiction works in the body. Luck: which pill, which friend, which year. **People made it:** how opioids were advertised and shipped, how few treatment beds there were, and who pays for treatment now (Medicaid, Barrier 5).",
    "doing": "",
    "denver": "Fentanyl reached Denver too, and Denver grandparents also raise grandchildren. Colorado's Medicaid faces the same 2027 work-requirement and renewal rules A Colorado grandparent who takes in a child has HFWA paid sick leave for a family member's illness (up to 48 hours a year) and possibly FAMLI. Kentucky has neither.",
    "denverKeys": [
@@ -433,11 +433,11 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["kentucky"]={
      "note": ""
     }
    ],
-   "plain": "Many homes here pass from parent to child without a will, a probate or a new deed. The family has lived there for decades, but on paper the house belongs to a dead grandparent, or to every one of the heirs at once. That is **heirs' property**. A mobile home has its own title, separate from the land under it. When something goes wrong, aid, loans and insurance all ask the same first question: *can you prove you own it?*",
+   "plain": "Many homes here pass from parent to child without a will, without going through probate court, and without a new deed. The family has lived there for decades, but on paper the house belongs to a grandparent who died, or to every one of the heirs at once. That's called **heirs' property**. A mobile home also has its own title, separate from the land under it. When something goes wrong, disaster aid, loans and insurance all ask the same first question: *can you prove you own it?*",
    "chain": [],
    "contested": "How common heirs' property is here; no Appalachian Kentucky count was found. Never ask a homeowner.",
-   "who": "FEMA writes the proof rules, meant to pay owners for owners' repairs and to prevent fraud ⚠️; Congress sets the caps; banks and the SBA set collateral rules. Nobody profits from a clouded title. It is **a rule written for a world of recorded deeds, met by families who never needed one** until the day they had to prove it. Probate costs lawyer time and fees; heirs who live far away must sign; one heir can block the rest. Families pay in denied aid, unsellable land and repairs no one will lend for.",
-   "nlb": "Nature: none, except death, which starts the problem. Luck: whether your grandparent wrote a will, and whether every cousin answers the letter. **People made it:** what counts as proof, who must sign, what probate costs, whether a mobile home and its land are one property or two.",
+   "who": "FEMA writes the rules for proving ownership, meant to pay owners for owners' repairs and to prevent fraud ⚠️; Congress sets the limits; banks and the federal Small Business Administration (SBA, which also makes disaster loans) set the rules for what can back a loan. Nobody profits from a tangled title. It's **a rule written for a world of recorded deeds, meeting families who never needed one** until the day they had to prove it. Probate costs lawyer time and fees; heirs who live far away have to sign; one heir can block the rest. Families pay with denied aid, land they can't sell, and repairs no one will lend for.",
+   "nlb": "Nature: none, except a death, which starts the problem. Luck: whether your grandparent wrote a will, and whether every cousin answers the letter. **People made it:** what counts as proof, who has to sign, what probate costs, and whether a mobile home and its land count as one property or two.",
    "doing": "Families keep tax receipts and utility bills as everyday proof of living there ⚠️.",
    "denver": "A Denver home with a mortgage usually has a clear recorded title, because a lender checks title before it lends ⚠️. Lender-required homeowners insurance comes with the loan Papers decide safety nets in Denver too, but mostly through immigration status: who can get a Social Security number, FAMLI, Medicaid or a bank account.",
    "denverKeys": [
@@ -487,19 +487,19 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["kentucky"]={
      "note": ""
     }
    ],
-   "plain": "A rotten porch or a failing ramp needs a few hundred to a few thousand dollars at once. A family with a mortgage, a good credit score and equity borrows that cheaply. A family on a fixed income in an old mobile home often can't. A bank won't lend against a house that loses value or has no clear title (Barrier 8). What is left is a payday loan, an installment loan, a relative, or waiting for a free volunteer crew.",
+   "plain": "A rotten porch or a failing ramp needs a few hundred to a few thousand dollars all at once. A family with a mortgage, a good credit score and a house worth more than they owe can borrow that cheaply. A family on a fixed income in an old mobile home often can't. A bank won't lend against a house that's losing value or has no clear title (Barrier 8). What's left is a payday loan, an installment loan, a relative, or waiting for a free volunteer crew.",
    "chain": [
     "Fixed incomes from Social Security, SSI or disability (Barrier 6)",
-    "houses that lose value or lack clear title (Barriers 1, 8)",
-    "no home-equity loan, and SBA disaster loans need collateral and good credit ✅",
-    "payday (deferred-deposit) lenders ask only for a bank account and a check",
-    "Kentucky lets them charge $15 per $100 for two weeks"
+    "houses that lose value or don't have a clear title (Barriers 1 and 8)",
+    "so no home-equity loan, and federal disaster loans need something to back them and good credit ✅",
+    "payday lenders ask only for a bank account and a check",
+    "and Kentucky lets them charge $15 for every $100, for two weeks"
    ],
    "oneDay": "a homeowner borrows $300 for lumber, owes $345 two weeks later, and has to choose between the next loan and the light bill. Or she waits a year for a church or Hand in Hand crew.",
    "contested": "",
-   "who": "The General Assembly wrote the fee cap and raised the loan limit in 2026; banks decide whom they lend to; the SBA sets collateral rules. Lenders gain fees on the smallest loans. Homeowners with the least safety net pay the highest price per dollar, or pay in waiting.",
-   "nlb": "Nature: rot and weather. Luck: a relative who can lend, or a church crew that comes this year. **People made it:** the fee caps, what counts as collateral, which houses gain value and which lose it.",
-   "doing": "Kin lend to kin and build for each other; churches take up collections; Hand in Hand, the Christian Appalachian Project and Appalachia Service Project do the work for free ✅. In effect a volunteer week replaces a loan.",
+   "who": "The Kentucky legislature wrote the fee limit and raised the loan limit in 2026; banks decide whom to lend to; the SBA sets its rules for disaster loans. Lenders earn fees on the smallest loans. Homeowners with the smallest safety net pay the highest price per dollar, or pay by waiting.",
+   "nlb": "Nature: rot and weather. Luck: a relative who can lend, or a church crew that comes this year. **People made it:** the fee limits, what can back a loan, and which houses gain value and which lose it.",
+   "doing": "Relatives lend to relatives and build for each other; churches take up collections; Hand in Hand, the Christian Appalachian Project and the Appalachia Service Project do the work for free ✅. In a way, a volunteer week takes the place of a loan.",
    "denver": "Colorado caps payday loans at 36% APR (Prop 111, 77.25% of the vote, 2018); a family with good credit borrows to repair a house on a credit card at about 21%, or against home equity at mortgage rates. 63% of U.S. adults could pay a $400 surprise in cash (2025). — Fed SHED. ✅ National.",
    "denverKeys": [
     "D-CREDIT",
@@ -711,28 +711,28 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["kentucky"]={
  "cushionNotice": "No single row is the story. Stack them: an older Floyd County homeowner meets a fall, a flood or a death in the family with **public safety nets** — Medicaid, Social Security, SNAP — and almost no private ones: no flood insurance, no paid leave, no equity to borrow against, a minimum wage less than half of Denver's. Many RJ families meet the same events with private safety nets they did not build and rarely see — an employer's health plan, a mortgage-backed home that gains value, a 401(k), FAMLI, a credit line. **Here the safety net is visible because it comes with a form to fill out. At home it is invisible because it comes with a job.** That is the fence.",
  "fences": [
   {
-   "h": "Insulation",
-   "text": "Our families' safety nets come through jobs and property, so we don't see them as help. A Kentucky family's safety nets come through Medicaid and Social Security, so we do — and we judge."
+   "h": "Insulation: protected without noticing",
+   "text": "Our families' safety nets come through jobs and property, so we don't think of them as help. A Kentucky family's safety nets come through Medicaid and Social Security, so we do think of them as help, and we judge."
   },
   {
-   "h": "Physical",
+   "h": "Physical: where we are and how long",
    "text": "Eight days, a retreat center in an old schoolhouse, work sites 40 minutes away, rental cars. We see houses mostly from the outside and from the porch we are building. We meet the people who need a ramp; we don't meet the people who are doing fine, and we can come away thinking everyone needs one."
   },
   {
-   "h": "Cognitive — the hillbilly",
+   "h": "What we don’t know: the hillbilly picture",
    "text": "The images we bring were made elsewhere: cartoons, reality TV, the Hatfields and McCoys, *Deliverance*. They make the region white, backward, violent and lazy. It is none of those as a rule. Black Appalachians (the Affrilachian poets named themselves) and Latino families are part of this place; a coal economy built roads, unions and hospitals; people here have researched and organized to change their own laws (Barrier 3)."
   },
   {
-   "h": "Cognitive — the photograph",
-   "text": "Since the 1960s, photographers have come to eastern Kentucky to take pictures of poverty — children on porches, broken cars, trash — that tell the outside world what it expected. People here call it poverty porn. **Do not photograph homes, clutter, homeowners or children without asking, and never post a before picture of someone's house.**"
+   "h": "What we don’t know: the poverty photograph",
+   "text": "Since the 1960s, photographers have come to eastern Kentucky to take pictures of poverty (children on porches, broken-down cars, trash) that show the outside world what it expected to see. People here call it *poverty porn*. **Don't photograph homes, clutter, homeowners or children without asking, and never post a *before* picture of someone's house.**"
   },
   {
-   "h": "Affective",
-   "text": "Pity, or its twin, they are so happy with so little.\" Awkwardness at accents, at churches that pray differently, at politics students assume they know. Fear of the stories about drugs. Keep three things apart: what you saw, what you were told and by whom, and what you concluded."
+   "h": "What we feel",
+   "text": "Pity, or its twin, *they are so happy with so little*. Feeling awkward about accents, about churches that pray differently, about politics we think we already know. Fear from the stories about drugs. Keep three things separate: what you saw, what you were told and by whom, and what you concluded."
   },
   {
-   "h": "Theological",
-   "text": "We're so blessed — reading our comfort as God's favor. Treating Protestant mountain faith as less than ours, or Kentucky as a mission field for Catholics. The people here have been Christians in these hollows for two centuries; their churches were feeding flood survivors before we arrived."
+   "h": "What we believe",
+   "text": "*We're so blessed* can turn our comfort into a sign of God's favor. It's easy to treat Protestant mountain faith as less than ours, or Kentucky as a mission field for Catholics. People here have been Christians in these hollows for two centuries, and their churches were feeding flood survivors before we arrived."
   }
  ],
  "voices": [
@@ -778,11 +778,11 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["kentucky"]={
    ]
   },
   {
-   "h": "Framings that would be disrespectful or turn the trip into poverty tourism",
+   "h": "Ways of talking that disrespect people or turn the trip into poverty tourism",
    "items": [
     "Before and after photos of someone's home; photos of clutter, yards, children, or the inside of a house.",
     "Describing a home as junk or a person's life as hardship in public writing.",
-    "they are so happy with so little (romanticizing) and why don't they just move? (demonizing). Many have chosen to stay near kin and land; leaving costs more than students think.",
+    "Saying *they are so happy with so little* (making poverty pretty) or asking *why don't they just move?* (blaming). Many have chosen to stay near kin and land; leaving costs more than students think.",
     "Treating local Protestant churches as less Christian, or the trip as bringing faith to the mountains.",
     "Using Hand in Hand's donor language (hope, transform) as if it were the community's own description.",
     "The structure decides everything — it erases the people who mapped their own counties and changed their state's constitution."
@@ -794,7 +794,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["kentucky"]={
    "key": "A",
    "title": "One bad week",
    "question": "The same thing happens to three families. Why does it cost them so differently?",
-   "changes": "health coverage (Medicaid / employer / none) and distance to care; paid leave yes/no; flood insurance yes/no; equity in the house; savings; a credit option and its cost; who they can call (kin nearby or not); disability earnings limit on/off.",
+   "changes": "Health coverage (Medicaid, through a job, or none) and how far away care is; paid leave or not; flood insurance or not; how much the house is worth beyond what's owed; savings; a way to borrow and what it costs; who they can call (family nearby or not); the disability earnings limit on or off.",
    "data": "every row of 2c: Kentucky $7.25 vs Denver $19.29; FAMLI and HFWA vs no state leave in Kentucky (KFF ✅); 5% flood insurance; $37,900 FEMA cap; Medicaid coverage; 28.4% disability, SSDI and SSI counts; payday at ≈391% vs 36%; Hand in Hand pantry.",
    "notice": "the event is luck; the price is mostly built. Count the safety nets each family had, who built each one, and **which ones are visible** (a Medicaid form) versus invisible (an employer plan). Count kin as a safety net too — the Kentucky family may have more of those.",
    "yourCall": "Which of your family's safety nets did you earn, and which were built around you? Which safety net does the Kentucky family have that yours doesn't?"
@@ -820,7 +820,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["kentucky"]={
    "key": "D",
    "title": "What's under the house (older students)",
    "question": "A family farms its land for a century. Who decides whether a coal company can strip it?",
-   "changes": "the year (1905 / 1956 / 1988 / today); what the deed says; who owns the minerals and where they live; the tax per acre; whether local people organize.",
+   "changes": "The year (1905, 1956, 1988 or today); what the deed says; who owns the minerals and where they live; the tax per acre; whether local people organize.",
    "notice": "the barrier was written down — deeds, court rulings, tax rates — and that is exactly why people here could change part of it.",
    "yourCall": "If you found out who owned the land under your county, what would you do with that knowledge?"
   },
@@ -828,7 +828,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["kentucky"]={
    "key": "E",
    "title": "Fix the porch: what $1,000 costs",
    "question": "The porch steps are rotting and a homeowner needs about $1,000 for lumber and help. Where can she get it, and what will it cost her?",
-   "changes": "bank account yes/no; credit score; equity in the house (none / some); clear title or heirs' property (Barrier 8); a relative who can lend; whether a volunteer crew (Hand in Hand, a church) can come this year, and the wait.",
+   "changes": "A bank account or not; credit score; how much the house is worth beyond what's owed (nothing, or some); a clear title or heirs' property (Barrier 8); a relative who can lend; whether a volunteer crew (Hand in Hand, a church) can come this year, and the wait.",
    "notice": "the homeowner with the least safety net faces the highest price per dollar, or no loan at all. The volunteer crew is the cheapest option and the slowest. The price there is waiting, and a body that can't use the steps in the meantime.",
    "yourCall": "If you could change one rule so the Floyd County homeowner could borrow like the Denver one, which would it be: the fee cap, what counts as collateral, how mobile homes are titled, or something else? Who would have to agree?",
    "denverRun": "the same $1,000 for your family's house. Which option would you use, and who set its price?"
