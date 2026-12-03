@@ -125,7 +125,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dc"]={
    "oneDay": "a man who worked a shift yesterday is in line at 7 a.m. for breakfast and a shower in a church basement.",
    "contested": "Whether the 2026 rise in family homelessness is bad news or a sign more families are being reached. D.C.'s Department of Human Services argues the second. Whether encampment clearings move people into housing or simply move them: contested, with no published D.C. outcome data found.",
    "who": "Landowners and developers gain from scarcity. So do existing homeowners, quietly, whose homes appreciate. The D.C. Council and mayor decide how many vouchers exist; HUD decides federal shelter and housing grants. Renters at the bottom, overwhelmingly Black, pay. Nobody chose 94 hours. It is what happens when a wage floor and a rent market are set by different people.",
-   "nlb": "Nature: winter (D.C. delayed its 2026 count for cold). Luck: an illness, a landlord selling, a relative with a spare room. **People made it:** ** the rent market, the wage floor, the voucher count, shelter rules. *Mostly built.*",
+   "nlb": "Nature: winter (D.C. delayed its 2026 count for cold). Luck: an illness, a landlord selling, a relative with a spare room. **People made it:** the rent market, the wage floor, the voucher count, shelter rules. *Mostly built.*",
    "doing": "The **Father McKenna Center** runs a day program, winter overnight shelter, pantry and financial-stability work. **SOME**, founded by McKenna in 1970, serves meals and works on housing. Several McKenna staff have been homeless themselves (2009 ⚠️). Advocates won 336 vouchers back in the 2025 budget fight.",
    "denver": "The same gap between the wage floor and rent. Denver's minimum wage, **$19.29** (2026), is *higher* than D.C.'s $18.40.; NLIHC ✅. But metro rent ran about $1,874/month, 31.9% of renter income, and 49% of Colorado renters are cost-burdened. Denver's 2026 Point-in-Time count found **6,411** people (518 unsheltered), against D.C.'s 5,363. — (MDHI) ✅. Both counts miss doubled-up families (Lab D).",
    "denverKeys": [
@@ -160,7 +160,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dc"]={
    "chain": [],
    "contested": "How much of the gap is history (where housing was put) and how much is current (where stores and clinics choose to go). Both, in proportions nobody has measured.",
    "who": "People west of the river gain lower competition for services and higher property values. Residents east of the river pay in travel time, prices, health and years.",
-   "nlb": "Nature: a river. Luck: which side you were born on. **People made it:** ** the crossings, the housing sites, the store locations, the clinics.",
+   "nlb": "Nature: a river. Luck: which side you were born on. **People made it:** the crossings, the housing sites, the store locations, the clinics.",
    "doing": "D.C. Hunger Solutions publishes the grocery count every few years so the gap cannot be forgotten.",
    "denver": "Denver also sorts by neighborhood. Highway and industrial siting (I-70 through Globeville and Elyria-Swansea), grocery access and health differ sharply across the city.",
    "denverKeys": [
@@ -192,7 +192,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dc"]={
    ],
    "contested": "Whether gentrification mostly *displaces* people or mostly *replaces* those who leave for other reasons is genuinely debated by researchers.",
    "who": "The city, the housing authority and developers decided the redevelopment, often with promises of mixed-income replacement. Developers, new residents and the tax base gain. Low-income renters pay. So does the social fabric of churches, schools and corner stores that served them. St. Aloysius and Gonzaga stayed. Ask who their neighbors are now.",
-   "nlb": "Nature: none. Luck: whether your building sits near a new Metro station. **People made it:** ** all of it, including what mixed income means in a contract.",
+   "nlb": "Nature: none. Luck: whether your building sits near a new Metro station. **People made it:** all of it, including what mixed income means in a contract.",
    "doing": "Sursum Corda residents chose to stay out of the 2008 redevelopment and later negotiated their own deal.",
    "denver": "Rising rents push longtime residents out of neighborhoods near downtown.",
    "denverKeys": [
@@ -244,7 +244,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dc"]={
    "oneDay": "a D.C. resident at McKenna breakfast is affected by a decision made down the street by members of Congress, none of whom he voted for. The Colorado students touring the Capitol meet two members who represent *them*.",
    "contested": "What should change, if anything: statehood, retrocession to Maryland, a House vote, or the current arrangement. **This is a partisan question.",
    "who": "The framers and Congress, in writing (Constitution; Home Rule Act). Who gains from the arrangement is argued along partisan lines; leave that to students and say so. Who pays is factual: D.C. residents, who live under laws and budgets set partly by people they cannot vote for or against.",
-   "nlb": "Nature: none. Luck: none. **People made it:** all, by statute and constitution.**",
+   "nlb": "Nature: none. Luck: none. **People made it: all, by statute and constitution.**",
    "doing": "D.C. residents elect a council and mayor and vote for President.",
    "denver": "Who gets heard at the Colorado Capitol? **The mirror is in the room:** most students on this trip are under 18 and cannot vote either. Members of Congress met them anyway.",
    "denverKeys": [
@@ -292,7 +292,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dc"]={
    "oneDay": "a man home after years away needs an ID, a phone, an address and a job, and each one asks for the others first.",
    "contested": "How many people come home each year, and how many of them end up at a day shelter.",
    "who": "Congress, in writing (1997 ✅). The federal system gained control and the city shed a troubled prison and its cost; nobody gains from the distance itself. A budget that never had to grow, with consequences anyway. Families pay in travel and lost contact; returning citizens pay in the years after release.",
-   "nlb": "Nature: none. Luck: which facility has a bed. **People made it:** ** where D.C. prisoners go, what landlords may check, what IDs require.",
+   "nlb": "Nature: none. Luck: which facility has a bed. **People made it:** where D.C. prisoners go, what landlords may check, what IDs require.",
    "doing": "MORCA (case plans, vital-records waivers, job referrals ✅), the CIC, a D.C. office that publishes where D.C. residents are held and reports on individual federal prisons (e.g., USP McCreary, 2023) ✅, reentry nonprofits, and day programs like McKenna's, which offer an address, a shower, a locker, clothing for interviews and bus fare (2009 ⚠️).",
    "denver": "What a record costs after release runs through (finding a room) and (work off the books when a record blocks a W-2 job). Neither key gives a reentry figure yet.",
    "denverKeys": [
@@ -328,7 +328,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dc"]={
    "oneDay": "a group of Colorado high schoolers gets a Capitol tour from one member and a meeting with another, while a D.C. resident three blocks away has no member whose job is to meet him (Barrier 4).",
    "contested": "How much lobbying changes outcomes, as opposed to access. Research disagrees. The meeting is measurable; its effect is not.",
    "who": "No one decided access goes to the organized. Those with time, money and staff gain. People working two jobs, people without an address, and D.C. residents with no voting member pay in silence.",
-   "nlb": "Nature: there are only so many hours in a member's day. Luck: being from a member's district. **People made it:** ** the rules on lobbying, what counts as a constituent, D.C.'s status, and the schedule of who can take a weekday off to visit.",
+   "nlb": "Nature: there are only so many hours in a member's day. Luck: being from a member's district. **People made it:** the rules on lobbying, what counts as a constituent, D.C.'s status, and the schedule of who can take a weekday off to visit.",
    "doing": "JRS, the Ignatian Solidarity Network (IFTJ advocacy day) and Street Sense's writers all make unheard people audible. Street Sense lets people who are homeless speak in print, under their own bylines.",
    "denver": "The same mechanism runs at the Colorado Capitol on Colfax: who can testify at a weekday committee hearing. One example of a count someone fought for: Colorado Fiscal Institute estimates about 440,000 Colorado workers lose more than $728 million a year to wage theft, and Denver Labor recovered a record $2.31 million for about 7,200 workers in 2025. (estimate) / ✅.",
    "denverKeys": [
@@ -363,7 +363,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dc"]={
    "chain": [],
    "contested": "",
    "who": "The D.C. Council and DHCF set renewal rules and the Alliance cut (FY2026 budget). The federal government sets who may get Medicaid. Nobody gains from a lapse itself; a budget is smaller when fewer people stay enrolled. The person without a fixed address pays in lapses. Nobody decided the homeless lose coverage. It follows from a form mailed to an address.",
-   "nlb": "Nature: none. Luck: whether your papers were in the bag you kept. **People made it:** ** what an ID requires, renewal intervals, where notices are sent, which programs check status.",
+   "nlb": "Nature: none. Luck: whether your papers were in the bag you kept. **People made it:** what an ID requires, renewal intervals, where notices are sent, which programs check status.",
    "doing": "McKenna offers an address, lockers and help applying (2009 ⚠️); MORCA waives vital-records fees ✅; legal-aid groups publish know your rights sheets on the Alliance changes.",
    "denver": "Colorado's safety nets have the same paper doors: from 1 Jan 2027 Medicaid expansion adults face **six-month renewals** and work-reporting rules, and from 1 Oct 2026 many lawfully present immigrants lose Health First Colorado.",
    "denverKeys": [
@@ -414,7 +414,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["dc"]={
    ],
    "contested": "Whether a 24% cap protects borrowers or pushes them toward unregulated credit is argued both ways; the AG says large banks and credit unions still lend in D.C.",
    "who": "The D.C. Council set the cap; federal banking law lets banks export their home-state rates unless a jurisdiction opts out. Lenders that found the way around gained until enforcement; borrowers with the least safety net paid triple-digit rates. Lenders with low losses (banks, credit unions) gain the customers with accounts and credit files.",
-   "nlb": "Nature: none. Luck: a relative with $400. **People made it:** ** the cap, the exportation loophole, what counts as interest, and what a bank needs before it lends.",
+   "nlb": "Nature: none. Luck: a relative with $400. **People made it:** the cap, the exportation loophole, what counts as interest, and what a bank needs before it lends.",
    "doing": "",
    "denver": "Colorado capped payday loans at **36% APR** by voter initiative (Prop 111, 2018, 77% yes), above D.C.'s 24%. A family with good credit pays a card's **21.19%** or a mortgage's **7.11%**. 63% of U.S. adults could cover $400 in cash. — ✅.",
    "denverKeys": [

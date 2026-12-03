@@ -100,7 +100,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-sps"]={
    "oneDay": "a woman sorts the same number of bottles as last year and is paid half as much.",
    "contested": "Whether pickers are allowed inside the SPS landfill today, under what rules, and whether they are organized. What share of the price each link in the chain keeps — nobody publishes margins.",
    "who": "Nobody in El Ocotillo decides the price. Buyers further up the chain gain information and scale; exporters and bottlers buy at world prices; the municipality gains free sorting labor that recovers material it would otherwise bury. Pickers carry the price risk and the health risk (Barrier 2).",
-   "nlb": "Nature: none. Luck: the world price of oil and plastic in a given year. **People made it:** ** where the city's trash goes, who may enter the dump, the buying chain, and the absence of a price floor.",
+   "nlb": "Nature: none. Luck: the world price of oil and plastic in a given year. **People made it:** where the city's trash goes, who may enter the dump, the buying chain, and the absence of a price floor.",
    "doing": "Sort by material and hold back high-value pieces (copper, aluminum) for a better buyer; work in family teams; double shifts when prices fall (Grace Honduras reports families doing this after the pandemic and the 2020 storms ⚠️ self-reported).",
    "denver": "Where Denver's trash and recycling go, and who sorts it. Denver Labor recovered a record $2.31 million for about 7,200 workers in its 2025 reporting year (Denver Auditor via Denver7 ✅), and 62% of Denver-area day laborers surveyed had experienced wage theft (DU, 2016–17 ⚠️). The world price that halved for a picker in SPS also sets what a Denver recycling contract is worth.",
    "denverKeys": [
@@ -142,7 +142,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-sps"]={
    "oneDay": "a child with a cough lives two streets from the city's garbage, and no office has measured what he breathes.",
    "contested": "Whether the SPS site now operates as a true sanitary landfill (lined, covered daily, leachate treated) or remains an open dump in practice. Who audits it.",
    "who": "The municipality chose the site and the concession model; the city's other neighborhoods gain a place to send their waste out of sight. The neighbors pay in health and in the stigma of an address. Nobody gains from the smoke is true; *someone gains from where the smoke goes* is also true — every household whose trash disappears.",
-   "nlb": "Nature: heat and rain speed decomposition and fire. Luck: wind direction. **People made it:** ** where the dump is, whether it is covered and lined, and whether anyone measures the neighbors' air.",
+   "nlb": "Nature: heat and rain speed decomposition and fire. Luck: wind direction. **People made it:** where the dump is, whether it is covered and lined, and whether anyone measures the neighbors' air.",
    "doing": "",
    "denver": "Denver also decides where its dirty work goes. One designed answer from it: Denver Water's lead program has replaced over 36,000 lead service lines since 2020 at no direct cost to the customer. — Denver Water, Year in Review 2025. ✅ Someone decided that budget had to grow.",
    "denverKeys": [
@@ -183,7 +183,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-sps"]={
    "oneDay": "a family that sorted garbage before the storm doubles its shifts afterward to earn what it earned before, and starts the house again.",
    "contested": "How many El Ocotillo homes were damaged in 2020, and how many of IS's house repairs since are storm-related. The El Tablón dam project is named in the national poverty strategy as Sula Valley flood mitigation (ERP 2022–2046, p. 10 ✅); its status is a research question.",
    "who": "Nobody chose the hurricanes.",
-   "nlb": "Nature: **say it first** — a floodplain and two major hurricanes in two weeks. Luck: which side of a levee or a hill you live on. **People made it:** ** where poor families can afford land, what a house is made of, drainage and trash collection, and whether anything catches you afterward.",
+   "nlb": "Nature: **say it first** — a floodplain and two major hurricanes in two weeks. Luck: which side of a levee or a hill you live on. **People made it:** where poor families can afford land, what a house is made of, drainage and trash collection, and whether anything catches you afterward.",
    "doing": "Rebuild block by block; neighbors shelter neighbors; IS's house repair and rebuild; house blessings mark a home as a family's again.",
    "denver": "In Colorado, the safety net after a disaster is insurance, savings and a landlord's obligations. Nearly 34% of Colorado households are cost-burdened (49% of renters). — Colorado statewide housing needs assessment, Nov 2026 (Colorado Newsline). ✅ In the U.S., 6% of homeowners had no homeowners insurance in 2025: 3% of those with a mortgage vs. 13% of those who owned outright, because the lender requires it. — Federal Reserve SHED 2025. ✅ National.",
    "denverKeys": [
@@ -242,7 +242,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-sps"]={
    "oneDay": "a father who sells in the market is sick for a week; the family eats from the IS food delivery and a loan.",
    "contested": "Whether informality is a trap or a choice — for many families it is both: flexible and unprotected. Commerce holds the largest share of informal work (26%), then manufacturing (15%), agriculture (14%) and construction (13%). — ILO via *El Heraldo*, May 2026. ⚠️",
    "who": "The social-security system was built around formal employers; the cost of formality falls heaviest on the smallest businesses. Buyers of informal labor and goods pay less; workers carry the risk. *Nobody — a system that never had to grow to reach them* is part of the answer.",
-   "nlb": "Nature: illness and accident. Luck: a relative with a formal job. **People made it:** ** who IHSS covers, what formality costs, labor inspection.",
+   "nlb": "Nature: illness and accident. Luck: a relative with a formal job. **People made it:** who IHSS covers, what formality costs, labor inspection.",
    "doing": "Several earners per household; *pulperías* (corner stores) and street selling; family lending; remittances (Barrier 7). IS's food delivery and scholarships fill gaps the state does not.",
    "denver": "Denver's minimum wage is $19.29/hr (2026), protected regardless of immigration status. — Denver Labor. ✅ But the floor leaks: the Colorado Fiscal Institute estimates about 440,000 Colorado workers lose more than $728 million a year to wage theft (Denver Labor 2023 report ⚠️ estimate), and 62% of surveyed Denver-area day laborers had experienced wage theft (DU, 2016–17 ⚠️ older). Most Colorado safety nets run on reported W-2 wages: FAMLI needs $2,500 in reported Colorado wages (FAMLI FAQ ✅), so cash day labor usually misses it.",
    "denverKeys": [
@@ -290,7 +290,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-sps"]={
    "oneDay": "a young woman sews eight hours of T-shirts for U.S. stores and her wage covers about 60% of her family's food basket.",
    "contested": "Whether El Ocotillo families work in the maquilas today. Factories argue that a higher wage would move jobs to Nicaragua or Asia; unions argue the exemptions already pay for one. Both are claims, not findings.",
    "who": "A tripartite commission (employers, government, workers) signs the deal; brands buying from the valley gain low assembly costs; the state gives up L5,200 million a year in taxes; workers and the families depending on them carry the gap to the basket. Consumers far away — including in Denver — gain cheaper clothes.",
-   "nlb": "Nature: none. Luck: a factory hiring when you need work. **People made it:** ** all — the zones, the exemptions, the three-year wage, the basket.",
+   "nlb": "Nature: none. Luck: a factory hiring when you need work. **People made it:** all — the zones, the exemptions, the three-year wage, the basket.",
    "doing": "Codemuh documents maquila workers' health and rights; unions negotiate the tripartite deal; families pool a maquila wage with informal income and remittances.",
    "denver": "The wage floor here is set to the place: Denver $19.29/hr vs Colorado $15.16 (2026). — Denver Labor; CDLE. ✅ Full-time at Denver's minimum ≈ $3,340/month *(our arithmetic)*, against a Denver metro median rent of about $1,874 (ACS 2020–2024 via USAFacts ✅). Denver's median household income is $94,718 (2024, Data USA from ACS ⚠️ unclear).",
    "denverKeys": [
@@ -338,7 +338,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-sps"]={
    "oneDay": "a girl who loves school stops after sixth grade to watch younger siblings while her mother works.",
    "contested": "",
    "who": "The state funds the building and teacher; the family funds the rest. No one gains from a dropout; a budget that never covered transport and uniforms decides anyway. The family pays twice — the cost now and the narrower job later (Barriers 4 and 5).",
-   "nlb": "Nature: none — talent is everywhere. Luck: a secondary school within walking distance; a scholarship. **People made it:** ** where secondary schools are, what free covers, whether a scholarship exists.",
+   "nlb": "Nature: none — talent is everywhere. Luck: a secondary school within walking distance; a scholarship. **People made it:** where secondary schools are, what free covers, whether a scholarship exists.",
    "doing": "**Samaritan Scholars** pays for school and asks scholars to serve their community — this is the agency story; the Stage 2 map notes scholars in Honduras studying law, nursing and journalism. Older siblings pay for younger ones; mothers work extra shifts; the state's Mi Beca para Escalar and Becas Solidarias programs exist (ERP p. 15 ✅; amounts not stated).",
    "denver": "The ladder costs money here too. About half of Colorado graduates go to college, ten points below the national rate; only 28.6% of low-income graduates earned a credential within four years. — Keystone Policy Center via Chalkbeat, 2024. ✅ Colorado Promise covers tuition left after grants for up to two years at public colleges, for households at $90,000 or less, but the family fronts the money and waits for a tax refund. — CDHE. ✅",
    "denverKeys": [
@@ -417,7 +417,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-sps"]={
    "oneDay": "a mother receives a call that her son is on a flight to SPS; the money the family lived on stops that week.",
    "contested": "",
    "who": "U.S. immigration law and enforcement decide who stays; U.S. employers gain workers; the Honduran state and banks gain foreign currency (and fees on every transfer). Families pay in absence, in smuggling debt, and in the sudden loss of income when someone is deported.",
-   "nlb": "Nature: none (except storms that push departures, Barrier 3). Luck: who gets across, who gets caught. **People made it:** ** the wage gap, the border, deportation policy and protected statuses, transfer fees.",
+   "nlb": "Nature: none (except storms that push departures, Barrier 3). Luck: who gets across, who gets caught. **People made it:** the wage gap, the border, deportation policy and protected statuses, transfer fees.",
    "doing": "Families pool to send one person; returnees rebuild with local businesses; the CAMR receives them; Jesuit networks (ERIC-SJ / Radio Progreso in Honduras; Kino Border Initiative at the U.S.–Mexico border) accompany migrants and returnees.",
    "denver": "Denver is a destination. Denver's minimum wage protects workers regardless of immigration status (Denver Labor ✅); the job offer on a Denver corner still carries risk — 62% of surveyed day laborers had experienced wage theft (DU, 2016–17 ⚠️). From 1 Oct 2026, many lawfully present immigrants lose Health First Colorado eligibility; 6,000–7,000 Coloradans are expected to lose coverage. — HCPF. ✅",
    "denverKeys": [
@@ -485,7 +485,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-sps"]={
    "oneDay": "a father fixes the roof with money from a daily lender, because the bank asked for a title deed to a lot his family has paid for in installments for years.",
    "contested": "Whether the land El Ocotillo sits on was private, municipal (*ejidal*) or national before families settled it; that history decides who can grant title. Ask IS, not families.",
    "who": "The IP and the municipality decide which neighborhoods are titled and when; the U.S. government decides visa fees and who qualifies. Holders of titled land gain access to cheap credit and insurance; families without title pay more for every loan (Barrier 9) and risk the most when a disaster or a threat forces them to leave. Visa fees are paid by everyone who applies, approved or not.",
-   "nlb": "Nature: none. Luck: whether your neighborhood was in this year's titling program; whether a relative abroad can sponsor you. **People made it:** ** title rules, ID requirements, visa fees and criteria.",
+   "nlb": "Nature: none. Luck: whether your neighborhood was in this year's titling program; whether a relative abroad can sponsor you. **People made it:** title rules, ID requirements, visa fees and criteria.",
    "doing": "Keep every receipt for a lot paid in installments; attend IP titling fairs; enroll children for ID through school; pool family money for a passport.",
    "denver": "In Denver a deed brings a mortgage, and the mortgage brings insurance: only 3% of U.S. homeowners with a mortgage lack homeowners insurance, vs. 13% of those who own outright (SHED 2025 ✅). And one paper, immigration status, decides which safety nets reach a family: the minimum wage protects every worker, but Medicaid, Social Security and much else depend on status",
    "denverKeys": [
@@ -552,7 +552,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-sps"]={
    "oneDay": "a mother who runs a corner store pays the lender's collector in the morning and the war tax in the afternoon, and closes the store a month later.",
    "contested": "Whether daily lending in SPS is mainly run by organized networks or by individuals; the reporting covers raids, not the whole market. Whether microfinance's 34% is high or reasonable is argued both ways: lenders cite the cost of small loans, critics the burden on borrowers. Both are claims.",
    "who": "Daily lenders gain the most from the smallest borrowers. The borrower pays in interest, in fear, and sometimes in the business itself.",
-   "nlb": "Nature: the storm or fire that makes the loan necessary. Luck: a relative abroad who can send the money instead. **People made it:** ** collateral rules, title (Barrier 8), what an account costs, and how hard it is to report a lender.",
+   "nlb": "Nature: the storm or fire that makes the loan necessary. Luck: a relative abroad who can send the money instead. **People made it:** collateral rules, title (Barrier 8), what an account costs, and how hard it is to report a lender.",
    "doing": "Cooperatives and savings-and-loan groups; remittances in place of a loan (about a quarter of households receive them, INE 2024 ⚠️ the report's figure varies between 23.2% and 24.6%); IS house repair in place of a loan; neighbors lending to neighbors.",
    "denver": "Colorado capped payday loans at **36% APR** in 2019 (Prop 111, 77% of the vote); before that they averaged about 129%. Credit cards average **21.19%** (Q3 2026); a 30-year mortgage **7.11%** (12 Nov 2026). **63%** of U.S. adults could cover a $400 emergency with cash (2025). — Fed G.19; Freddie Mac; CPR; Ballotpedia; Fed SHED. ✅",
    "denverKeys": [

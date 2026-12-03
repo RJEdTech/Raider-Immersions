@@ -106,7 +106,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-teg"]={
    "oneDay": "a mother collects fifteen pounds of cardboard to earn the price of one egg.",
    "contested": "Whether the municipality registers or restricts pickers. Whether children work at the site — the 2022 article does not say; IS's blog implies children are present.",
    "who": "The city decided to send everything to one open site and has not built separation at source; it gains a free sorting workforce that keeps tonnes of recyclables out of the dump. Buyers gain information — they know the resale price; pickers don't. Recycling industries downstream gain cheap material. Pickers pay in health, time and price.",
-   "nlb": "Nature: none. Luck: which truck arrives when. **People made it:** all of it** — where waste goes, who may sort it, who buys and at what price.",
+   "nlb": "Nature: none. Luck: which truck arrives when. **People made it: all of it** — where waste goes, who may sort it, who buys and at what price.",
    "doing": "Pickers specialize in materials and keep their own networks; families combine dump income with other work. IS's scholarship and Family Life Center exist precisely so a child's future does not depend on the dump.",
    "denver": "Who is paid for the work no one sees? Day labor and cash work have no posted price either: in a survey of 411 day laborers at Denver-area hiring sites, 62% had experienced wage theft and fewer than 40% asked for help. — Galemba, University of Denver, 2016–17. ⚠️ Not recent. Denver Labor recovered a record $2.31 million for about 7,200 workers in its 2025 reporting year. — Denver Auditor via Denver7, Nov 2025. ✅",
    "denverKeys": [
@@ -171,7 +171,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-teg"]={
    "oneDay": "a 13-year-old who loves school is needed at the dump, and a scholarship is what decides whether she goes back in January.",
    "contested": "Reasons for dropping out are listed (poverty, violence, migration, work, a curriculum students call useless) but not ranked.",
    "who": "The state funds teachers but leaves many costs to families; nobody gains from a child leaving school, but a budget that never had to cover uniforms and bus fare stays smaller. Employers of informal labor gain teenage workers. Families pay twice: the cost of school now, and the lost wage of the child who stays in.",
-   "nlb": "Nature: none — talent is everywhere. Luck: being one of 60 out of 920. **People made it:** ** what free school still charges, where secondary schools sit, how many scholarships exist.",
+   "nlb": "Nature: none — talent is everywhere. Luck: being one of 60 out of 920. **People made it:** what free school still charges, where secondary schools sit, how many scholarships exist.",
    "doing": "Parents keep children in school against the arithmetic; older siblings pay for younger ones; IS scholars receive tutoring at the Family Life Center; graduates return as role models. A scholarship is a structure someone built — say so plainly, and say that 860 young people in the same community do not have one.",
    "denver": "The ladder costs money here too. About half of Colorado graduates go to college, ten points below the national rate; only 28.6% of low-income graduates earned a credential within four years. — Keystone Policy Center via Chalkbeat, 2024. ✅ The average U.S. family spent $1,016 on a child's primary sport in 2024. — Aspen Institute, Project Play. ✅",
    "denverKeys": [
@@ -230,7 +230,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-teg"]={
    "oneDay": "a picker, a street vendor and a domestic worker all fall sick in the same week, and none of them is paid for the days they miss.",
    "contested": "",
    "who": "The Labor Code and the IHSS were built for formal employers. Buyers of informal labor and informal goods gain lower costs; the state gains a smaller social-security bill. Workers carry every risk.",
-   "nlb": "Nature: none. Luck: a relative with a formal job. **People made it:** ** the cost of formality, who IHSS reaches, whether the minimum wage is enforced.",
+   "nlb": "Nature: none. Luck: a relative with a formal job. **People made it:** the cost of formality, who IHSS reaches, whether the minimum wage is enforced.",
    "doing": "Families pool incomes across several informal jobs; women run *pulperías* (corner stores) from their homes; neighbors lend. IS's family support and Family Life Center kitchen fill a gap the IHSS was never designed to fill.",
    "denver": "Denver's minimum wage is $19.29/hour in 2026 (Colorado $15.16) and protects workers regardless of immigration status. — Denver Labor; CDLE. ✅ But the Colorado Fiscal Institute estimates about 440,000 Colorado workers lose more than $728 million a year to wage theft. — Denver Labor, 2023 report. ⚠️ Estimate, statewide. Colorado's paid sick leave (HFWA) gives every employee 1 hour per 30 worked, up to 48 hours a year, at employers of every size; it does not reach real independent contractors. — CDLE, Feb 2026. ✅",
    "denverKeys": [
@@ -303,7 +303,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-teg"]={
    "oneDay": "a bus route a student would take to school stops running after a driver is killed, and the family must pay for a longer, costlier trip.",
    "contested": "Only IS staff can say whether it is relevant to the group's days.",
    "who": "The gangs gain, plainly — and so does anyone who launders or protects the money. The state decided to answer with emergency powers; ASJ's figures suggest arrests rose while convictions fell. Passengers pay in fares and time, drivers and shopkeepers in fear and sometimes their lives, and emigration rises (Barrier 6).",
-   "nlb": "Nature: none. Luck: which route your neighborhood sits on. **People made it:** ** territorial control that went unchallenged for years, a justice system that rarely convicts, and cash businesses with nowhere to turn.",
+   "nlb": "Nature: none. Luck: which route your neighborhood sits on. **People made it:** territorial control that went unchallenged for years, a justice system that rarely convicts, and cash businesses with nowhere to turn.",
    "doing": "Drivers suspend routes together rather than pay alone; transport leaders speak publicly; **ASJ** (Asociación para una Sociedad más Justa) tracks extortion and the state of exception; **CONADEH** receives complaints of abuses under it (798 between Dec 2022 and Dec 2024). Families arrange children's routes and hours around known risks.",
    "denver": "The mechanism to look for is a cut taken from someone's earnings by a person with power over them, and the silence around it. Among Denver-area day laborers who were cheated of wages, fewer than 40% asked for help. — Galemba, DU, 2016–17. ⚠️",
    "denverKeys": [
@@ -358,7 +358,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-teg"]={
    "oneDay": "a family stores water in barrels for nine or twelve days and decides whether today's water is for drinking, cooking, washing clothes or a child's bath.",
    "contested": "How many colonias have no network at all (no figure found). Whether the 2026 crisis reached Buen Samaritano's tank. The barrel price is disputed.",
    "who": "Nature set a dry year. People set the rest: decades of under-investment in storage and pipes, and growth on hillsides the network was never extended to. Private tanker owners gain when the crisis deepens. Families in the hills pay in money, time and illness.",
-   "nlb": "Nature: drought, El Niño — real, say it first. Luck: whether your street sits below or above the tank. **People made it:** ** reservoir capacity, leaking pipes, which colonias got a network, who gets the truck first.",
+   "nlb": "Nature: drought, El Niño — real, say it first. Luck: whether your street sits below or above the tank. **People made it:** reservoir capacity, leaking pipes, which colonias got a network, who gets the truck first.",
    "doing": "Barrels, roof tanks and careful schedules; neighbors share; IS and donors built Buen Samaritano's own tank. The city runs free tanker delivery and fines waste.",
    "denver": "Denver Water estimates 60,000–64,000 customer-owned lead service lines and has replaced more than 36,000 since 2020 at no direct cost to the customer. — Denver Water, Year in Review 2025. ✅ A roughly $670 million program. — Inside Climate News. ⚠️",
    "denverKeys": [
@@ -406,7 +406,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-teg"]={
    "oneDay": "a mother raises children alone while their father works in the U.S.; a cousin who was deported last month is looking for work at the dump.",
    "contested": "How many Buen Samaritano families have a member abroad or deported — no source. Whether deportees settle near the dump — no source; do not assume.",
    "who": "Two governments decide: Honduras's (wages, security, schools) and the U.S.'s (who may enter and stay). U.S. employers gain workers; Honduras gains remittances (Barrier 7). Migrants pay with the journey; the children left behind pay in absence.",
-   "nlb": "Nature: Mitch and droughts have pushed waves of migration. Luck: whether you have a relative already there. **People made it:** ** border policy, deportation policy, the wage gap.",
+   "nlb": "Nature: Mitch and droughts have pushed waves of migration. Luck: whether you have a relative already there. **People made it:** border policy, deportation policy, the wage gap.",
    "doing": "Families make the decision together and share the cost; returnee reception centers receive deportees; grandmothers and aunts raise children; the Jesuit migration network accompanies migrants.",
    "denver": "Denver's minimum wage protects workers regardless of immigration status. — Denver Labor. ✅for Denver's immigrant population and the 2025–26 enforcement picture.",
    "denverKeys": [
@@ -447,7 +447,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-teg"]={
    "oneDay": "a family that paid for a son's school with an uncle's transfers loses both when the uncle is deported.",
    "contested": "",
    "who": "The U.S. decides who can earn there; transfer companies earn fees on each send; the Honduran economy runs on the transfers. The sender pays in years away; the family pays when the transfer stops.",
-   "nlb": "Nature: none. Luck: a relative abroad with a job. **People made it:** ** visa and deportation rules, transfer fees, an economy that exports people instead of paying them at home.",
+   "nlb": "Nature: none. Luck: a relative abroad with a job. **People made it:** visa and deportation rules, transfer fees, an economy that exports people instead of paying them at home.",
    "doing": "Families share remittances across households; senders pay school fees directly; some returnees invest savings in small businesses.",
    "denver": "4.2% of U.S. households are unbanked (2023), 12.3% of single-parent households. — FDIC. ✅ National. Read from Denver, this barrier runs the other way: some Denver paychecks are another family's safety net.",
    "denverKeys": [
@@ -526,7 +526,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-teg"]={
    "oneDay": "a mother who has lived on her lot for twenty years cannot use it to borrow for a new roof, because the paper that would say it is hers is still in a queue.",
    "contested": "Whether any Buen Samaritano families are in the lot-legalization program. Do not guess about anyone's status.",
    "who": "The Instituto de la Propiedad and the city decide how fast a title moves and what it costs; the RNP sets the DNI fee; the U.S. government sets the visa fee and decides who gets a visa. Notaries, surveyors and sellers of informal lots earn fees; the U.S. collects the visa fee whether or not it says yes. Families pay in what they cannot borrow, claim or prove.",
-   "nlb": "Nature: none. Luck: settling in a colonia the city later legalized; a lost wallet. **People made it:** ** the title process and its price, the DNI fee and its amnesties, the visa fee, and what counts as proof.",
+   "nlb": "Nature: none. Luck: settling in a colonia the city later legalized; a lost wallet. **People made it:** the title process and its price, the DNI fee and its amnesties, the visa fee, and what counts as proof.",
    "doing": "",
    "denver": "Papers decide the safety nets here too: who can get a Social Security number, Medicaid, FAMLI, a bank account or a mortgage. From 1 Oct 2026, many lawfully present immigrants (refugees, asylees, humanitarian parolees and others) lose Health First Colorado eligibility; 6,000–7,000 Coloradans are expected to lose coverage. — HCPF. ✅ Denver's minimum wage protects workers regardless of status. — Denver Labor. ✅",
    "denverKeys": [
@@ -594,7 +594,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-teg"]={
    "oneDay": "a vendor in a capital market borrows to restock before Christmas and owes back more than twice what she borrowed.",
    "contested": "Whether lending and extortion in the capital are run by the same groups today (2022 reporting says yes for some markets; 2026 data say half of extortion complaints point to independent groups, Barrier 4).",
    "who": "The banks decide whom to lend to, at what rate, and what counts as collateral; Banhprovi decided its micro line would require a registered business; the state decides how hard usury is to report. Street lenders gain, and some are tied to organized crime. The smallest borrowers pay the highest price, often women running a stall or a pulpería.",
-   "nlb": "Nature: none. Luck: a relative who can lend, or a remittance that arrives the week the roof leaks. **People made it:** ** collateral rules, the formalization requirement, rate levels, and how safe it is to report a lender.",
+   "nlb": "Nature: none. Luck: a relative who can lend, or a remittance that arrives the week the roof leaks. **People made it:** collateral rules, the formalization requirement, rate levels, and how safe it is to report a lender.",
    "doing": "",
    "denver": "The same emergency costs one family a mortgage rate (7.11% for a 30-year fixed, week of 12 Nov 2026, Freddie Mac ✅) and another a credit-card rate (21.19%, Q3 2026, Federal Reserve G.19 ✅). Colorado capped payday loans at 36% APR in 2019 (Proposition 111), down from an average of about 129% in 2016 (CPR ✅). 63% of U.S. adults could cover a $400 emergency in cash (Federal Reserve SHED 2025 ✅, national).",
    "denverKeys": [

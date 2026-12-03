@@ -111,7 +111,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
    "oneDay": "a family of ten or more shares a house by a creek in Paso Ancho, and the father leaves before dawn to weed a field he will never own.",
    "contested": "",
    "who": "No one decided that Ngäbe families should pick Chiriquí's vegetables. But three things were decided, in writing: Farms and consumers gain affordable labor and food. Workers pay in absent parents, crowded houses and interrupted school. The communities they come from pay in missing young adults (IDEA 2026).",
-   "nlb": "Nature: crops ripen when they ripen; the highlands are fertile. Luck: being born in Nole Duima or in Cerro Punta. **People made it:** ** where the comarca's borders sit, where roads and jobs go, how farm labor is paid and housed, and whether a seasonal worker is covered by CSS.",
+   "nlb": "Nature: crops ripen when they ripen; the highlands are fertile. Luck: being born in Nole Duima or in Cerro Punta. **People made it:** where the comarca's borders sit, where roads and jobs go, how farm labor is paid and housed, and whether a seasonal worker is covered by CSS.",
    "doing": "",
    "denver": "Colorado's farms and building sites also run on workers from somewhere else, many paid by the day. In a DU survey of 411 day laborers at Denver-area hiring sites, 62% had experienced wage theft and fewer than 40% asked for help. — Galemba, University of Denver, 2016–17. ⚠️ Not recent. On where low-wage workers can afford to sleep, see (49% of Colorado renters cost-burdened ✅).",
    "denverKeys": [
@@ -147,7 +147,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
    "oneDay": "a family sells a truckload of onions for less than it cost to grow them, and in the same week a bag of geisha from the next valley sells to a buyer abroad for more than a picker earns in years.",
    "contested": "Whether imports lower highland prices, or only fill gaps in supply.",
    "who": "Trade agreements and import permits are written decisions, made in Panama City and Washington. City consumers gain cheaper food. Auction buyers and roasters capture coffee's value; the farm that owns the name gains too. Pickers are paid the same whether the lot sells for $10 or $1,000 a pound.",
-   "nlb": "Nature: altitude and volcanic soil make Barú coffee and highland vegetables possible. Luck: a good year or a bad one. **People made it:** ** trade rules, the wholesale market, the auction system, the per-*lata* wage.",
+   "nlb": "Nature: altitude and volcanic soil make Barú coffee and highland vegetables possible. Luck: a good year or a bad one. **People made it:** trade rules, the wholesale market, the auction system, the per-*lata* wage.",
    "doing": "GORACE farmers went organic and certified, so they sell into a different market (AMIGOS). ⚠️ Partner's claim. Farms sell direct to tourists in Guadalupe and Cerro Punta: strawberries and cream, soaps, carvings (AMIGOS). Farmers who went to college run large sustainable farms and host visitors (AMIGOS, 2024). Agrotourism through AMIPILA keeps visitor money in town.",
    "denver": "App-based drivers and delivery workers take a rate set by an algorithm they can't inspect. Denver's own minimum wage is $19.29/hr (2026), but it reaches only workers classed as employees. — Denver Labor. ✅and (misclassification at two staffing apps, 2025 ✅).",
    "denverKeys": [
@@ -194,7 +194,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
    "oneDay": "a worker hurt in a field the week before payday has no claim and no paid days to heal.",
    "contested": "How many highland farm jobs are on the books. Whether informality here is chosen (flexibility, family farms) or imposed. For many families it is both.",
    "who": "The Labor Code and CSS rules were written for formal employers. Small farms say contributions cost more than a short job is worth. Employers of day labor gain lower costs; workers carry the risk.",
-   "nlb": "Nature: harvests are seasonal. Luck: a relative with a formal job. **People made it:** ** who must be registered, who inspects, what a short contract costs.",
+   "nlb": "Nature: harvests are seasonal. Luck: a relative with a formal job. **People made it:** who must be registered, who inspects, what a short contract costs.",
    "doing": "Producer groups such as GORACE organize sales and standards together.",
    "denver": "Day labor, cash jobs, gig work and misclassification as independent contractors are Denver's informal economy. Denver's answer was an enforcement office. The Colorado Fiscal Institute estimates ~440,000 Colorado workers lose more than $728M a year to wage theft. — Denver Labor, 2023 report. ⚠️ Estimate, statewide. Denver Labor recovered $2.31M for about 7,200 workers in 2025. ✅for the safety nets off-the-books work misses (FAMLI needs $2,500 in reported Colorado wages ✅).",
    "denverKeys": [
@@ -232,7 +232,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
    "oneDay": "a family that lost its house in 2020 still lives on the same creek, because it is the land they can afford.",
    "contested": "How much of the flood damage came from rainfall alone, and how much from slope clearing and river-channel change. Both are real; the proportions are not known here.",
    "who": "No one chose the storm. But three things were decided: which land was cleared and how, which land is zoned for housing, and who gets reconstruction money. Families on the floodplain pay first. Ngäbe women are named as the most vulnerable in Tierras Altas (Cultural Survival 2022).",
-   "nlb": "Nature: real and large. Eta was a hurricane. Luck: which slope your house is on. **People made it:** ** where poor families can afford to live, whether a house is insured, who recovery reaches.",
+   "nlb": "Nature: real and large. Eta was a hurricane. Luck: which slope your house is on. **People made it:** where poor families can afford to live, whether a house is insured, who recovery reaches.",
    "doing": "FUNDICCEP teaches soil-fertility practices. GORACE and AMIPILA promote farming that keeps soil on the slope (AMIGOS). The Paso Ancho community produced its own diagnostic of risk (Cultural Survival 2022).",
    "denver": "Where housing is cheap and what it sits next to are linked here too: highways, rail yards, floodplains. About 34% of Colorado households are cost-burdened (49% of renters). — Colorado statewide housing needs assessment, Nov 2026. ✅ On insurance: 13% of U.S. homeowners who own free and clear have no homeowners insurance, vs 3% with a mortgage (2025). — Fed SHED, via. ✅ National.",
    "denverKeys": [
@@ -269,7 +269,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
    "oneDay": "a ten-year-old who spent three harvests in coffee fields comes back to a classroom where she cannot yet read.",
    "contested": "Whether the children at the camp school include Ngäbe children.",
    "who": "No one gains from a child out of school. Two things were decided: the school calendar, set nationally and not matched to harvest migration, and the absence of schools on remote farms. The child pays, and so does the family's next generation.",
-   "nlb": "Nature: harvests are seasonal. Luck: whether your family migrates. **People made it:** ** the school calendar, where schools are, whether school follows the child.",
+   "nlb": "Nature: harvests are seasonal. Luck: whether your family migrates. **People made it:** the school calendar, where schools are, whether school follows the child.",
    "doing": "Costa Rican farms run harvest-season childcare (Peñuelas 2023). Many workers travel with children, and some children have trouble enrolling in Costa Rican schools. — Guerra & Rodríguez 2026. ⚠️ Panama has an intercultural bilingual education law. ⚠️",
    "denver": "Children of families who move often also lose school. On the ladder: about half of Colorado graduates go to college; only 28.6% of low-income graduates earn a credential within four years. — Keystone Policy Center via Chalkbeat, 2024. ✅",
    "denverKeys": [
@@ -310,7 +310,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
    "chain": [],
    "contested": "Whether the trash is a collection problem, a packaging problem or a habit. The IPM measures the household's disposal, not why. Don't let the site settle it as people litter.",
    "who": "No one gains from trash in a creek. It is a budget that never had to grow. Municipal revenue, the national transfer formula and who pays for collection decide the route. Households outside the route pay in burning, smoke and dirty water.",
-   "nlb": "Nature: rain carries everything downhill. Luck: living on the truck's route. **People made it:** ** the route, the budget, whether recycling exists, what packaging is sold.",
+   "nlb": "Nature: rain carries everything downhill. Luck: living on the truck's route. **People made it:** the route, the budget, whether recycling exists, what packaging is sold.",
    "doing": "There is a recycling center in Volcán. Community cleanups like the one students joined happen there. AMIPILA runs environmental education, and AMIGOS reports a community mural project. Guadalupe's streets are lined with flower gardens that residents keep (AMIGOS). **A town that keeps flowers on its streets is not careless about its streets.**",
    "denver": "Denver decided some budgets had to grow. Denver Water estimates 60,000–64,000 customer-owned lead lines and has replaced more than 36,000 since 2020 at no direct cost to the owner. On what Denver shares (MY Denver Card: free rec centers, pools and libraries for ages 5–18 ✅).",
    "denverKeys": [
@@ -334,7 +334,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
    "oneDay": "a worker with a season's wages in cash cannot open an account or collect a program payment, because her card expired while she was picking coffee.",
    "contested": "UNDP and Panamanian institutions propose an **Indigenous multidimensional poverty index** that would count loss of language, land and community. — UNDP Panama, 2025. ✅ It does not exist yet.",
    "who": "Registry rules, consular locations, birth-registration rules, border categories, election calendars and the comarca's collective land are all written decisions. The collective title was something the Ngäbe fought for: it keeps comarca land from being sold off. It also means the land cannot back a loan. It is an office no one had to bring to the fields. Employers who need workers for weeks gain from crossings that are easy and irregular. Workers pay in lost rights and benefits, and their children in missing surnames and missing coverage.",
-   "nlb": "Nature: none. Luck: being home when the card expires; which side of the border a baby is born on. **People made it:** ** all of it.",
+   "nlb": "Nature: none. Luck: being home when the card expires; which side of the border a baby is born on. **People made it:** all of it.",
    "doing": "",
    "denver": "Papers decide access to the safety nets here too. Count them from 1 Oct 2026, 6,000–7,000 lawfully present immigrants in Colorado are expected to lose Medicaid, while Cover All Coloradans keeps children and pregnant people covered regardless of status. Language access is a decision too: 40.8% of DPS students speak another language at home; only 25.8% of multilingual learners currently receive services. — DPS Thrives Roadmap, 2024. ✅",
    "denverKeys": [
@@ -379,7 +379,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
    "oneDay": "a family needs $300 to fix the roof that leaked in the rains, and the only offer comes from someone who will take it back out of the next harvest's pay.",
    "contested": "Whether Tierras Altas farm families borrow mostly from banks, the BDA, cooperatives or input suppliers (seed and fertilizer on credit until harvest).",
    "who": "Banks decide what counts as proof of income and collateral. The comarca law decided that its land would not be sold (Barrier 7). Farm owners decided how and when pickers are paid. Lenders who ask for no paperwork set their own terms. The borrower with the fewest papers pays the highest price, or borrows from people who can't afford to lend.",
-   "nlb": "Nature: storms and harvests decide when the money is needed. Luck: a relative with a salary. **People made it:** ** what counts as collateral, which documents a loan needs, rate rules, and when wages are paid.",
+   "nlb": "Nature: storms and harvests decide when the money is needed. Luck: a relative with a salary. **People made it:** what counts as collateral, which documents a loan needs, rate rules, and when wages are paid.",
    "doing": "Families borrow from each other and pool work.",
    "denver": "The same emergency costs different families very different prices here too. A card APR is 21.19%, a 30-year mortgage 7.11%, and Colorado has capped payday loans at 36% APR since 2019. ✅ 63% of U.S. adults could cover a $400 emergency in cash (2025). —. ✅ 77% of U.S. adults earning under $25,000 have a bank account. —. ✅ National.",
    "denverKeys": [
