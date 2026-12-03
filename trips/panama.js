@@ -59,7 +59,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
    ]
   }
  ],
- "web": "These land on the same people at once. One Ngäbe child in Paso Ancho:",
+ "web": "All of these land on the same people at once. Picture one Ngäbe child in Paso Ancho. Her parents are paid by the day (Barrier 3), for vegetables whose price is set in Panama City (Barrier 2). The house sits by the creek, where the land was cheap and where Eta's floods came in 2020 (Barrier 4). For part of the year the family may go to Costa Rica for the coffee harvest, and she misses school (Barrier 5). Her mother's ID card has expired because the registry office is in another province (Barrier 7). If the roof goes in the next storm, the family has no pay stub or title to borrow against, so the money comes from relatives or an advance on wages (Barrier 8). No single barrier decides her life. All of them together do.",
  "barriers": [
   {
    "title": "The harvest comes from the comarca: who picks, and where they sleep",
@@ -101,17 +101,17 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
      "note": ""
     }
    ],
-   "plain": "Much of the field work in Tierras Altas, and in the coffee farms of Chiriquí and Costa Rica, is done by Ngäbe workers. Some have settled in places like Paso Ancho. Others come for a season from the Comarca Ngäbe-Buglé, where most land is held collectively and paid work is scarce. Many follow the harvest across the border to Costa Rica.",
+   "plain": "Much of the farm work in Tierras Altas, and on the coffee farms of Chiriquí province and Costa Rica, is done by Ngäbe workers, members of Panama's largest Indigenous people. Some have settled in towns like Paso Ancho. Others come for a season from the Comarca Ngäbe-Buglé, the Ngäbe and Buglé peoples' own self-governing territory (a *comarca*), where most land is owned by the community together and paid work is scarce. Many follow the harvest across the border to Costa Rica.",
    "chain": [
-    "A comarca with little paid work and the country's deepest poverty",
-    "young people, mostly men, leave each year for coffee and vegetable harvests in Chiriquí and Costa Rica",
-    "farms need hands for weeks, not years, so pay is by the day or by the *lata* (coffee can)",
-    "workers live where housing is provided or cheapest: shared quarters, or the flood-prone edge of town"
+    "A comarca with little paid work and the deepest poverty in the country",
+    "every year young people, mostly men, leave for the coffee and vegetable harvests in Chiriquí and Costa Rica",
+    "farms need workers for weeks, not years, so pay is by the day or by the *lata* (a can of coffee cherries)",
+    "workers live wherever housing is provided or cheapest: shared rooms, or the edge of town where it floods"
    ],
    "oneDay": "a family of ten or more shares a house by a creek in Paso Ancho, and the father leaves before dawn to weed a field he will never own.",
    "contested": "",
-   "who": "No one decided that Ngäbe families should pick Chiriquí's vegetables. But three things were decided, in writing: Farms and consumers gain affordable labor and food. Workers pay in absent parents, crowded houses and interrupted school. The communities they come from pay in missing young adults (IDEA 2026).",
-   "nlb": "Nature: crops ripen when they ripen; the highlands are fertile. Luck: being born in Nole Duima or in Cerro Punta. **People made it:** where the comarca's borders sit, where roads and jobs go, how farm labor is paid and housed, and whether a seasonal worker is covered by CSS.",
+   "who": "No one decided that Ngäbe families should pick Chiriquí's vegetables. But three things were decided, in writing: the comarca's borders (1997), drawn around land with few roads, markets or jobs; farm pay rules by region and type of work (Barrier 3); and the Panama–Costa Rica border rules for seasonal workers. Farms and shoppers get affordable workers and food. Workers pay with absent parents, crowded houses and interrupted school. The communities they come from pay by losing their young adults (IDEA 2026).",
+   "nlb": "Nature: crops ripen when they ripen, and the highlands are fertile. Luck: being born in Nole Duima (in the comarca) or in Cerro Punta (a farm town). **People made it:** where the comarca's borders are, where roads and jobs go, how farm workers are paid and housed, and whether a seasonal worker is covered by Panama's Social Security (CSS).",
    "doing": "",
    "denver": "Colorado's farms and building sites also run on workers from somewhere else, many paid by the day. In a DU survey of 411 day laborers at Denver-area hiring sites, 62% had experienced wage theft and fewer than 40% asked for help. — Galemba, University of Denver, 2016–17. ⚠️ Not recent. On where low-wage workers can afford to sleep, see (49% of Colorado renters cost-burdened ✅).",
    "denverKeys": [
@@ -137,18 +137,18 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
      "note": "Verified absence in one study."
     }
    ],
-   "plain": "The highlands grow vegetables for the whole country and coffee for the world. Farmers sell vegetables into a national market where the buyer and imports set the price. Panamanian specialty coffee (geisha) sells at auction for record prices, but the picker is paid by the can.",
+   "plain": "The highlands grow vegetables for the whole country and coffee for the world. Farmers sell vegetables into a national market where the buyer, and food brought in from other countries, set the price. Panama's prized geisha coffee sells at auction for record prices, but the person who picks it is paid by the can.",
    "chain": [
-    "Perishable vegetables + harvests at the same time + trucks to Panama City's wholesale market",
-    "the buyer and the import calendar set the price",
+    "Vegetables that spoil fast, everyone harvesting at once, and trucks to Panama City's wholesale market",
+    "the buyer, and the schedule of food imports, set the price",
     "when imports arrive, local prices fall",
-    "for coffee, the value sits in the bean's name and the auction; the picker's pay is fixed per *lata* before the harvest"
+    "with coffee, the value is in the bean's famous name and the auction, while the picker's pay per *lata* is set before the harvest"
    ],
-   "oneDay": "a family sells a truckload of onions for less than it cost to grow them, and in the same week a bag of geisha from the next valley sells to a buyer abroad for more than a picker earns in years.",
+   "oneDay": "a family sells a truckload of onions for less than it cost to grow them, and the same week a bag of geisha coffee from the next valley sells to a buyer abroad for more than a picker earns in years.",
    "contested": "Whether imports lower highland prices, or only fill gaps in supply.",
-   "who": "Trade agreements and import permits are written decisions, made in Panama City and Washington. City consumers gain cheaper food. Auction buyers and roasters capture coffee's value; the farm that owns the name gains too. Pickers are paid the same whether the lot sells for $10 or $1,000 a pound.",
-   "nlb": "Nature: altitude and volcanic soil make Barú coffee and highland vegetables possible. Luck: a good year or a bad one. **People made it:** trade rules, the wholesale market, the auction system, the per-*lata* wage.",
-   "doing": "GORACE farmers went organic and certified, so they sell into a different market (AMIGOS). ⚠️ Partner's claim. Farms sell direct to tourists in Guadalupe and Cerro Punta: strawberries and cream, soaps, carvings (AMIGOS). Farmers who went to college run large sustainable farms and host visitors (AMIGOS, 2024). Agrotourism through AMIPILA keeps visitor money in town.",
+   "who": "Trade agreements and import permits are written decisions, made in Panama City and Washington. Shoppers in the city get cheaper food. Auction buyers and coffee roasters capture coffee's value, and the farm that owns the famous name gains too. Pickers are paid the same whether the coffee sells for $10 a pound or $1,000.",
+   "nlb": "Nature: altitude and volcanic soil make Barú coffee and highland vegetables possible. Luck: a good year or a bad one. **People made it:** trade rules, the wholesale market, the auction system, and pay by the *lata*.",
+   "doing": "GORACE farmers switched to certified organic, so they sell into a different market (AMIGOS ⚠️ the partner's own claim). Farms sell directly to tourists in Guadalupe and Cerro Punta: strawberries and cream, soaps, carvings (AMIGOS). Farmers who went to college run large sustainable farms and host visitors (AMIGOS, 2024). Farm tourism through AMIPILA keeps visitors' money in town.",
    "denver": "App-based drivers and delivery workers take a rate set by an algorithm they can't inspect. Denver's own minimum wage is $19.29/hr (2026), but it reaches only workers classed as employees. — Denver Labor. ✅and (misclassification at two staffing apps, 2025 ✅).",
    "denverKeys": [
     "D-INFORMAL",
@@ -184,18 +184,18 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
      "note": "Read from extracted text; the same rows suggest most were underemployed. Re-read the table before using that."
     }
    ],
-   "plain": "In Tierras Altas the most common deprivation is not water or school but **precarious work**: no contract, no social security, no pension, day by day.",
+   "plain": "In Tierras Altas, the most common hardship isn't water or school but **unsteady work**: no contract, no Social Security, no pension, paid day by day.",
    "chain": [
-    "Seasonal, perishable farming",
-    "farms need many hands for short periods",
-    "day work and family work, often without contract",
-    "no contract means no CSS contributions, no sick pay, no pension and no record of what you were owed"
+    "Farming is seasonal, and the crops spoil fast",
+    "farms need lots of workers for short stretches",
+    "so the work is by the day, or done by family, often without a contract",
+    "and no contract means no Social Security payments, no sick pay, no pension, and no record of what you were owed"
    ],
    "oneDay": "a worker hurt in a field the week before payday has no claim and no paid days to heal.",
    "contested": "How many highland farm jobs are on the books. Whether informality here is chosen (flexibility, family farms) or imposed. For many families it is both.",
-   "who": "The Labor Code and CSS rules were written for formal employers. Small farms say contributions cost more than a short job is worth. Employers of day labor gain lower costs; workers carry the risk.",
-   "nlb": "Nature: harvests are seasonal. Luck: a relative with a formal job. **People made it:** who must be registered, who inspects, what a short contract costs.",
-   "doing": "Producer groups such as GORACE organize sales and standards together.",
+   "who": "The labor laws and Social Security rules were written for big employers. Small farms say the payments cost more than a short job is worth. People who hire day labor pay less; workers carry the risk.",
+   "nlb": "Nature: harvests are seasonal. Luck: a relative with a contract job. **People made it:** who has to be registered, who inspects, and what a short contract costs.",
+   "doing": "Farmer groups like GORACE organize their sales and standards together.",
    "denver": "Day labor, cash jobs, gig work and misclassification as independent contractors are Denver's informal economy. Denver's answer was an enforcement office. The Colorado Fiscal Institute estimates ~440,000 Colorado workers lose more than $728M a year to wage theft. — Denver Labor, 2023 report. ⚠️ Estimate, statewide. Denver Labor recovered $2.31M for about 7,200 workers in 2025. ✅for the safety nets off-the-books work misses (FAMLI needs $2,500 in reported Colorado wages ✅).",
    "denverKeys": [
     "D-INFORMAL",
@@ -219,21 +219,21 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
      "note": "No count given."
     }
    ],
-   "plain": "Tierras Altas is steep and very wet. In November 2020 **Hurricane Eta** brought floods and landslides. The lowest-income workers live where land is cheapest, which is often where the water goes.",
+   "plain": "Tierras Altas is steep and very wet. In November 2020 **Hurricane Eta** brought floods and landslides. The workers with the lowest incomes live where land is cheapest, which is often where the water goes.",
    "chain": [
-    "Volcanic slopes cleared for vegetables",
-    "heavy rain runs fast and carries soil",
+    "Volcanic slopes cleared for vegetable farms",
+    "heavy rain runs off fast and carries soil with it",
     "creeks flood",
     "land along the creek is cheap",
-    "workers who cannot buy higher land build there",
-    "Eta (Nov 2020) destroys homes",
-    "recovery reaches titled owners and organized groups first"
+    "so workers who can't buy higher land build there",
+    "Hurricane Eta (Nov 2020) destroys homes",
+    "and recovery help reaches people with land titles and organized groups first"
    ],
    "oneDay": "a family that lost its house in 2020 still lives on the same creek, because it is the land they can afford.",
    "contested": "How much of the flood damage came from rainfall alone, and how much from slope clearing and river-channel change. Both are real; the proportions are not known here.",
-   "who": "No one chose the storm. But three things were decided: which land was cleared and how, which land is zoned for housing, and who gets reconstruction money. Families on the floodplain pay first. Ngäbe women are named as the most vulnerable in Tierras Altas (Cultural Survival 2022).",
-   "nlb": "Nature: real and large. Eta was a hurricane. Luck: which slope your house is on. **People made it:** where poor families can afford to live, whether a house is insured, who recovery reaches.",
-   "doing": "FUNDICCEP teaches soil-fertility practices. GORACE and AMIPILA promote farming that keeps soil on the slope (AMIGOS). The Paso Ancho community produced its own diagnostic of risk (Cultural Survival 2022).",
+   "who": "No one chose the storm. But three things were decided: which land was cleared and how, which land is zoned for housing, and who gets rebuilding money. Families on the floodplain pay first. Ngäbe women are named as the most at risk in Tierras Altas (Cultural Survival 2022).",
+   "nlb": "Nature: real and big; Eta was a hurricane. Luck: which slope your house is on. **People made it:** where families with low incomes can afford to live, whether a house is insured, and whom recovery reaches.",
+   "doing": "FUNDICCEP teaches ways to keep soil healthy. GORACE and AMIPILA promote farming that keeps soil on the slope (AMIGOS). The Paso Ancho community did its own study of its risks (Cultural Survival 2022).",
    "denver": "Where housing is cheap and what it sits next to are linked here too: highways, rail yards, floodplains. About 34% of Colorado households are cost-burdened (49% of renters). — Colorado statewide housing needs assessment, Nov 2026. ✅ On insurance: 13% of U.S. homeowners who own free and clear have no homeowners insurance, vs 3% with a mortgage (2025). — Fed SHED, via. ✅ National.",
    "denverKeys": [
     "D-HOMEINS",
@@ -257,20 +257,20 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
      "note": "It is the top deprivation in the Comarca Ngäbe-Buglé in 2025. — MEF, *IPM 2025*, p. 19."
     }
    ],
-   "plain": "Panama's leading poverty deprivation nationally is **too little schooling**. In Tierras Altas it is the top deprivation in Paso Ancho and the second in Cerro Punta. Children of migrating families miss months of school when the family follows the harvest.",
+   "plain": "Across Panama, the most common sign of poverty is **too little schooling**. In Tierras Altas it is the top one in Paso Ancho and the second in Cerro Punta. Children of families who move with the harvest miss months of school.",
    "chain": [
-    "Seasonal work is the income (Barrier 1)",
-    "families migrate together for 4–6 months",
+    "Seasonal work is the family's income (Barrier 1)",
+    "families move together for 4–6 months",
     "farms are far from schools",
-    "children lose months each year",
-    "they fall behind and leave early",
-    "low schooling keeps the next generation in day labor"
+    "children lose months every year",
+    "they fall behind and leave school early",
+    "and little schooling keeps the next generation in day labor"
    ],
    "oneDay": "a ten-year-old who spent three harvests in coffee fields comes back to a classroom where she cannot yet read.",
    "contested": "Whether the children at the camp school include Ngäbe children.",
-   "who": "No one gains from a child out of school. Two things were decided: the school calendar, set nationally and not matched to harvest migration, and the absence of schools on remote farms. The child pays, and so does the family's next generation.",
-   "nlb": "Nature: harvests are seasonal. Luck: whether your family migrates. **People made it:** the school calendar, where schools are, whether school follows the child.",
-   "doing": "Costa Rican farms run harvest-season childcare (Peñuelas 2023). Many workers travel with children, and some children have trouble enrolling in Costa Rican schools. — Guerra & Rodríguez 2026. ⚠️ Panama has an intercultural bilingual education law. ⚠️",
+   "who": "No one gains when a child is out of school. Two things were decided: the national school calendar, which doesn't match the harvest season, and the lack of schools on remote farms. The child pays, and so does the family's next generation.",
+   "nlb": "Nature: harvests are seasonal. Luck: whether your family moves for work. **People made it:** the school calendar, where schools are, and whether school follows the child.",
+   "doing": "Some Costa Rican farms run childcare during harvest season (Peñuelas 2023). Many workers travel with their children, and some children have trouble getting into Costa Rican schools (Guerra & Rodríguez 2026 ⚠️). Panama has a law for schooling in both Spanish and Indigenous languages ⚠️.",
    "denver": "Children of families who move often also lose school. On the ladder: about half of Colorado graduates go to college; only 28.6% of low-income graduates earn a credential within four years. — Keystone Policy Center via Chalkbeat, 2024. ✅",
    "denverKeys": [
     "D-LADDER",
@@ -306,11 +306,11 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
      "note": "Garbage is the second deprivation in the Comarca Ngäbe-Buglé (2025). — MEF, p. 19."
     }
    ],
-   "plain": "Students picked up trash in Guadalupe and worked at a recycling center in Volcán. That is a window on a structure. Garbage collection, safe water and sanitation are common goods. No family can supply them alone, and in a young district they depend on a small municipal budget.",
+   "plain": "Students picked up trash in Guadalupe and worked at a recycling center in Volcán. That's a window into a bigger structure. Trash pickup, safe water and toilets are shared goods: no family can provide them alone, and in a young district they depend on a small town budget.",
    "chain": [],
    "contested": "Whether the trash is a collection problem, a packaging problem or a habit. The IPM measures the household's disposal, not why. Don't let the site settle it as people litter.",
-   "who": "No one gains from trash in a creek. It is a budget that never had to grow. Municipal revenue, the national transfer formula and who pays for collection decide the route. Households outside the route pay in burning, smoke and dirty water.",
-   "nlb": "Nature: rain carries everything downhill. Luck: living on the truck's route. **People made it:** the route, the budget, whether recycling exists, what packaging is sold.",
+   "who": "No one gains from trash in a creek. It's a budget that never had to grow. The town's income, the national formula for sharing money with towns, and who pays for pickup decide where the garbage truck goes. Households off the route pay with burning trash, smoke and dirty water.",
+   "nlb": "Nature: rain carries everything downhill. Luck: living on the garbage truck's route. **People made it:** the route, the budget, whether recycling exists, and what packaging stores sell.",
    "doing": "There is a recycling center in Volcán. Community cleanups like the one students joined happen there. AMIPILA runs environmental education, and AMIGOS reports a community mural project. Guadalupe's streets are lined with flower gardens that residents keep (AMIGOS). **A town that keeps flowers on its streets is not careless about its streets.**",
    "denver": "Denver decided some budgets had to grow. Denver Water estimates 60,000–64,000 customer-owned lead lines and has replaced more than 36,000 since 2020 at no direct cost to the owner. On what Denver shares (MY Denver Card: free rec centers, pools and libraries for ages 5–18 ✅).",
    "denverKeys": [
@@ -320,21 +320,21 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
    "mirrorQ": "Who picks up your trash and brings your water, and who paid for the pipe to your house?"
   },
   {
-   "title": "Papers: the cédula, the birth record and the land title",
+   "title": "Papers: the ID card, the birth record and the land title",
    "numbers": [],
-   "plain": "Three papers decide a great deal here. Offices run in Spanish. Many Ngäbe speak Ngäbere at home.",
+   "plain": "Three papers decide a lot here. **The ID card (*cédula*):** you need a valid one to vote, open a bank account, enroll a child or get a benefit in Panama, and Ngäbe workers who move for the harvest often can't renew theirs, because the government registry office and Panama's consulates are far from the fields. **The birth record:** a child born along the harvest route may be registered in Costa Rica, or late, or without the father's name. **The land title:** comarca land is owned by the community together, not by families with their own titles ⚠️, so a Ngäbe family may have a share of land back home that it can't use to back a loan. Government offices work in Spanish, and many Ngäbe speak Ngäbere at home.",
    "chain": [
     "Work is seasonal and far from home (Barrier 1)",
-    "ID renewal and the Civil Registry require in-person visits in Panamanian towns",
-    "workers in Costa Rica are five to six hours from the consulate",
-    "IDs expire",
-    "children born on the route are registered under rules written for someone else",
-    "no ID means no account, no benefit, no vote; no title means no collateral (Barrier 8)"
+    "renewing an ID means going in person to an office in a Panamanian town",
+    "workers in Costa Rica are five to six hours from Panama's consulate",
+    "so IDs expire",
+    "children born along the route are registered under rules written for someone else",
+    "no ID means no bank account, no benefit, no vote; no title means nothing to back a loan (Barrier 8)"
    ],
-   "oneDay": "a worker with a season's wages in cash cannot open an account or collect a program payment, because her card expired while she was picking coffee.",
+   "oneDay": "a worker with a whole season's pay in cash can't open a bank account or collect a government payment, because her ID card expired while she was picking coffee.",
    "contested": "UNDP and Panamanian institutions propose an **Indigenous multidimensional poverty index** that would count loss of language, land and community. — UNDP Panama, 2025. ✅ It does not exist yet.",
    "who": "Registry rules, consular locations, birth-registration rules, border categories, election calendars and the comarca's collective land are all written decisions. The collective title was something the Ngäbe fought for: it keeps comarca land from being sold off. It also means the land cannot back a loan. It is an office no one had to bring to the fields. Employers who need workers for weeks gain from crossings that are easy and irregular. Workers pay in lost rights and benefits, and their children in missing surnames and missing coverage.",
-   "nlb": "Nature: none. Luck: being home when the card expires; which side of the border a baby is born on. **People made it:** all of it.",
+   "nlb": "Nature: none. Luck: being home when your card expires, and which side of the border a baby is born on. **People made it: all of it.**",
    "doing": "",
    "denver": "Papers decide access to the safety nets here too. Count them from 1 Oct 2026, 6,000–7,000 lawfully present immigrants in Colorado are expected to lose Medicaid, while Cover All Coloradans keeps children and pregnant people covered regardless of status. Language access is a decision too: 40.8% of DPS students speak another language at home; only 25.8% of multilingual learners currently receive services. — DPS Thrives Roadmap, 2024. ✅",
    "denverKeys": [
@@ -366,20 +366,20 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
      "note": "Dated. This decides who can save and who can borrow."
     }
    ],
-   "plain": "To fix a roof after a storm, replant after a flood, or start a stall for tourists, a family needs a few hundred dollars at once. Banks lend to people with an account, a pay stub or a titled property. A day worker paid in cash often has none of the three. So most borrowing happens outside banks: relatives, shops that give credit, a cooperative if you belong to one, or an advance from an employer.",
+   "plain": "To fix a roof after a storm, replant after a flood, or start a stall for tourists, a family needs a few hundred dollars all at once. Banks lend to people with an account, a pay stub or land with a title. A day worker paid in cash often has none of the three. So most borrowing happens outside banks: relatives, shops that sell on credit, a cooperative if you belong to one, or an advance from an employer.",
    "chain": [
-    "Informal and seasonal work (Barrier 3)",
-    "no pay stub and no CSS record",
-    "an expired ID blocks an account (Barrier 7)",
-    "collective comarca land and untitled plots can't be pledged (Barrier 7)",
-    "formal credit is out of reach",
-    "money comes from family, informal lenders or advances against future work",
-    "on Costa Rican farms, part of the wage can be held back until the end of the harvest"
+    "Informal, seasonal work (Barrier 3)",
+    "no pay stub and no Social Security record",
+    "an expired ID blocks opening an account (Barrier 7)",
+    "comarca land owned in common, and land without a title, can't back a loan (Barrier 7)",
+    "so banks are out of reach",
+    "the money comes from family, informal lenders, or an advance on future work",
+    "and on Costa Rican farms, part of the pay can be held back until the end of the harvest"
    ],
    "oneDay": "a family needs $300 to fix the roof that leaked in the rains, and the only offer comes from someone who will take it back out of the next harvest's pay.",
    "contested": "Whether Tierras Altas farm families borrow mostly from banks, the BDA, cooperatives or input suppliers (seed and fertilizer on credit until harvest).",
-   "who": "Banks decide what counts as proof of income and collateral. The comarca law decided that its land would not be sold (Barrier 7). Farm owners decided how and when pickers are paid. Lenders who ask for no paperwork set their own terms. The borrower with the fewest papers pays the highest price, or borrows from people who can't afford to lend.",
-   "nlb": "Nature: storms and harvests decide when the money is needed. Luck: a relative with a salary. **People made it:** what counts as collateral, which documents a loan needs, rate rules, and when wages are paid.",
+   "who": "Banks decide what counts as proof of income and what can back a loan. The comarca law decided that its land would never be sold (Barrier 7). Farm owners decide how and when pickers are paid. Lenders who ask for no paperwork set their own terms. The borrower with the fewest papers pays the highest price, or borrows from people who can't afford to lend.",
+   "nlb": "Nature: storms and harvests decide when the money is needed. Luck: a relative with a salary. **People made it:** what can back a loan, which documents a loan needs, the rules on interest, and when pay is handed out.",
    "doing": "Families borrow from each other and pool work.",
    "denver": "The same emergency costs different families very different prices here too. A card APR is 21.19%, a 30-year mortgage 7.11%, and Colorado has capped payday loans at 36% APR since 2019. ✅ 63% of U.S. adults could cover a $400 emergency in cash (2025). —. ✅ 77% of U.S. adults earning under $25,000 have a bank account. —. ✅ National.",
    "denverKeys": [
@@ -590,24 +590,24 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
  "cushionNotice": "Even with the gaps, the shape is visible. A Ngäbe worker in Paso Ancho meets a broken arm, a flood or a death with almost no safety net: no contract, a one-in-four chance of CSS coverage, an ID that may have expired, a house no one insured, and a country where about one adult in three who borrows does so from a formal lender *(our arithmetic: 15.9 of 47.3)*. Notice too that the minimum wage and the reported day rate are about the same number. In Panama the floor is not the problem students will assume; who it reaches is. Most RJ families meet the same events with five or six safety nets they did not build and rarely see. That insulation is the fence in 2b.",
  "fences": [
   {
-   "h": "Insulation",
-   "text": "Paid leave, insurance, a bank that will open you an account, an ID you can renew online: these are invisible to those inside them. Panama uses the U.S. dollar, so its numbers look familiar. They aren't. A full day at the farm minimum ($13.12) is less than one hour at Denver's minimum ($19.29) *(our arithmetic)*."
+   "h": "Insulation: protected without noticing",
+   "text": "Paid leave, insurance, a bank that will open an account for you, an ID you can renew online: when you have these, they're invisible. Panama uses the U.S. dollar, so its numbers look familiar. They aren't. A full day at the farm minimum wage ($13.12) is less than one hour at Denver's minimum ($19.29) *(our arithmetic)*."
   },
   {
-   "h": "Physical",
-   "text": ""
+   "h": "Physical: where we are and how long",
+   "text": "There are two Panamas. The group starts in the Panama of skyscrapers, the Canal and the old colonial district, the richest-looking city in Central America, and never sees the comarca, where most of the highlands' farmworkers come from. In Tierras Altas you live with host families who often own farmland, run a camp in a school, and visit an orchid garden and a coffee tasting. **The people who do the field work may be the people you see least.** And the cool air, green slopes and strawberries feel like Colorado; feeling at home can hide the differences."
   },
   {
-   "h": "Cognitive",
-   "text": ""
+   "h": "What we don’t know",
+   "text": "*Panama is rich.* The national average is high and the Canal is famous, so we don't expect a district poorer than its province, or a comarca where 73% of people are poor. We arrive not knowing about 1903, 1964 or 1999, or that a U.S.-controlled zone once split the country in two, so Panamanians' feelings about the Canal surprise us. And we think *Panamanian* means Spanish-speaking and mixed-race, when about one person in six is Indigenous."
   },
   {
-   "h": "Affective",
-   "text": ""
+   "h": "What we feel",
+   "text": "A camp is fun, and fun can become the whole story: *we came to play with the kids.* A host family's warmth makes it easy to stop asking who isn't at the table. Pity for *the poor workers*, or the opposite, *they're so happy with so little*: both skip the reasons behind what you see. Keep three things separate: what you saw, what you were told and by whom, and what you concluded."
   },
   {
-   "h": "Theological",
-   "text": ""
+   "h": "What we believe",
+   "text": "*We're so blessed* can turn our comfort into a sign of God's favor. *We brought them a camp* casts us as the givers, when really the community hosts us, feeds us and teaches us. And it's easy to treat Ngäbe faith and practice as folklore, or not even know it exists."
   }
  ],
  "voices": [
@@ -656,11 +656,11 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
    ]
   },
   {
-   "h": "Framings that would be disrespectful or turn the trip into poverty tourism",
+   "h": "Ways of talking that disrespect people or turn the trip into poverty tourism",
    "items": [
     "*We ran a camp for poor kids.* The camp is something the community lets the group do.",
     "Photographing Ngäbe women's dresses (*naguas*) or workers in fields as scenery.",
-    "they have so little but they are so happy (romanticizing) and *why don't they just stay in school / get a contract* (demonizing).",
+    "Saying *they have so little but they are so happy* (making poverty pretty) and *why don't they just stay in school / get a contract* (demonizing).",
     "Using the poverty map as a description of the people.",
     "The structure decides everything. It erases the farmers who went organic, the communities that wrote their own risk diagnostic, and the writers who speak for their own children."
    ]
@@ -671,7 +671,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
    "key": "A",
    "title": "One bad week",
    "question": "The same thing happens to three families. Why does it cost them so differently?",
-   "changes": "contract yes/no; CSS / insurance yes/no; distance to a hospital; a valid ID and a bank account; savings; the loan rate available; who they can call.",
+   "changes": "A contract or not; Social Security or insurance or not; how far the hospital is; a valid ID and a bank account; savings; what a loan costs; who they can call.",
    "notice": "The event is bad luck; what it costs a family is mostly decided by people. Count the safety nets each family had, and who built each one.",
    "yourCall": "Which of your family's safety nets did you earn, and which were built around you? What would it take to build one in Paso Ancho?",
    "denverRun": "built in (two of the three families)."
@@ -688,9 +688,9 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
   },
   {
    "key": "C",
-   "title": "Five corregimientos, one budget",
+   "title": "Five towns, one budget",
    "question": "If you were mayor of Tierras Altas with money for one thing, what would you fix first, and for whom?",
-   "changes": "pick one corregimiento and one deprivation to fund (garbage, water, sanitation, schooling, work); see how the district's poverty rate moves.",
+   "changes": "Pick one of the district's five towns (*corregimientos*) and one problem to pay for (trash, water, toilets, schooling, work), and watch how the district's poverty rate moves.",
    "data": "IPM por Corregimiento 2024, p. 37: populations, H, A, M0 and the top three deprivations for Volcán, Cerro Punta, Paso Ancho, Cuesta de Piedra and Nueva California.",
    "notice": "",
    "yourCall": "Fund the most people, or the deepest need?",
@@ -700,7 +700,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
    "key": "D",
    "title": "Three ways to count a comarca",
    "question": "Is the Comarca Ngäbe-Buglé 73%, 78% or 86% poor, or not poor at all?",
-   "changes": "the measure (income poverty / multidimensional / the people's own definition); the year (2022 vs 2025); which deprivations count (add loss of language, loss of land).",
+   "changes": "How you measure (income, a list of hardships, or the community's own definition); the year (2022 or 2025); which hardships count (try adding the loss of language or land).",
    "data": "",
    "notice": "every number is honest. Each answers a different question. The people being counted were not asked what to count until recently.",
    "yourCall": "If you were writing a grant, a news story or a government report, which number would you use, and is choosing it honest?",
@@ -710,7 +710,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
    "key": "E",
    "title": "Fix the roof or plant the field",
    "question": "After a storm, a family needs $300 to fix the roof or replant a plot. Where can it get the money, and what will it cost?",
-   "changes": "a valid cédula or not; a bank account or not; a pay stub and CSS record or not; titled land, comarca land or no land; membership in a producer group or cooperative; a relative with a salary; whether the employer holds back part of the wage until the harvest ends.",
+   "changes": "A valid ID card or not; a bank account or not; a pay stub and Social Security record or not; land with a title, comarca land, or no land; belonging to a farmers' group or cooperative; a relative who can lend.",
    "data": "64.1% have an account, 45.5% of the lowest-income 40%; 47.3% borrowed but only 15.9% formally; 45.6% could find emergency money in 30 days (Findex 2025 ⚠️); 76.0% informal in the comarca (INEC ✅); withheld savings funds on Costa Rican farms (FLACSO 2014 ⚠️). Denver: card 21.19%, mortgage 7.11%, payday cap 36%; 63% could pay $400 in cash",
    "notice": "the same storm, the same $300. The family with papers, a pay stub and a title borrows from a bank. The family without them borrows from people who can't afford to lend, or waits.",
    "yourCall": "Which one paper would change this family's options most, and who issues it?",
@@ -719,8 +719,8 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["panama"]={
  ],
  "theology": {
   "readings": [
-   "Pair with Barrier 6.",
-   "Pair with Barrier 1 and the Ngäbe woman's definition of not being poor."
+   "**Pope Francis, *Laudato Si'* §30 (2015).** Safe drinking water is a basic right for everyone, and a world that keeps it from people living in poverty owes them a debt. Read it alongside Barrier 6.",
+   "**Pope Francis, *Laudato Si'* §146.** For Indigenous communities, land isn't something to buy and sell. It is a gift from God and from the ancestors buried there, a sacred place they need to stay connected to in order to remain who they are. Read it alongside Barrier 1."
   ],
   "question": "The people who picked the food at my host family's table may have come from a place I will never see. Whom did I meet this week, whom did I not meet, and what would it take to hear from them in their own words?"
  },
