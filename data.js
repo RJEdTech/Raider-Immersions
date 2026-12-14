@@ -131,9 +131,9 @@ window.IMM = [
  ]},
 
 {id:'memphis',name:'Memphis, Tennessee',short:'Memphis',flag:'US',status:'ready',
- place:'Memphis and Shelby County, on the Mississippi River',partner:'Local partners such as Room at the Inn and the Mid-South Food Bank',partnerNote:'Service with people experiencing homelessness and hunger, and the history of the civil rights movement.',
+ place:'Memphis and Shelby County, on the Mississippi River',partner:'Serve901, with local partners such as Room in the Inn and the Mid-South Food Bank',partnerNote:'Service with people experiencing homelessness and hunger, and the history of the civil rights movement.',
  ft:337,lat:35.15,lon:-90.05,lang:'English',
- church:'Dr. Martin Luther King Jr. came to Memphis in 1968 to support striking sanitation workers and was killed at the Lorraine Motel, now the National Civil Rights Museum. The Catholic Diocese of Memphis runs the Jubilee Catholic Schools in some of the city’s poorest neighborhoods.',
+ church:'Dr. Martin Luther King Jr. came to Memphis in 1968 to support striking sanitation workers and was killed at the Lorraine Motel, now the National Civil Rights Museum. From 1999 the Catholic Diocese of Memphis reopened closed parish schools in some of the city’s poorest neighborhoods as the Jubilee Catholic Schools. It closed them at the end of the 2018–19 school year, when the money that paid for them ran out; the buildings reopened that fall as charter schools that are not part of the diocese.',
  claim:'In Memphis, people work hard and still fall short because of decisions made about wages, maps, routes and money. Test that claim in each area.',
  areas:[
   {t:'Work and the 1968 strike',lead:'In 1968, Memphis sanitation workers struck after two men were crushed in a garbage truck. Their signs read “I AM A MAN.”',

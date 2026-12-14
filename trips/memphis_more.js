@@ -2,7 +2,7 @@
    Loaded right after trips/memphis.js. Adds, for every Memphis barrier, a "Look closer" sequence
    (See -> Hear -> Behind it -> Feel it) so students can hear behind what they see and feel beyond what they hear;
    adds three barriers (race and policing; HIV, chronic illness and prevention money; getting around and the cold);
-   adds "In their own words" links to local investigative reporting (b.reporting) on barriers 1, 2, 11, 12 and 13;
+   adds "In their own words" links to local investigative reporting (b.reporting) on barriers 1 to 6 and 11, 12 and 13 (3 to 6 added 14 Dec 2026);
    and adds the reflection "Thrown away" (lab key PICKUP).
    Rules kept: every number has a source, a mark and a link; no quotations from anyone; no named private people;
    "Hear" lines describe what someone might mention without being asked, never words put in a real person's mouth.
@@ -190,6 +190,19 @@ var REPORTING={
   R('Which 100 apartment complexes filed the most evictions in 2025, who owns them, and who was put out.','MLK50 (2026)','https://mlk50.com/?p=33939')],
  'No bed tonight':[
   R('After a friend was killed, people living in an encampment near Fletcher Creek watched their tents and belongings hauled to the landfill with the trash in a city sweep.','MLK50 (24 Oct 2025)','https://mlk50.com/2025/10/24/their-friend-was-killed-then-their-home-was-demolished-inside-a-memphis-homeless-encampment-sweep/')],
+ 'The district line':[
+  R('How the six suburbs that left the merged district in 2014 fit a national pattern of towns breaking away from larger school districts.','Chalkbeat Tennessee (May 2017)','https://www.chalkbeat.org/tennessee/2017/5/12/21102802/memphis-s-new-municipal-districts-reflect-a-broader-trend-school-district-secessions')],
+ 'Water underneath, air above':[
+  R('How the Chamber of Commerce promoted xAI to neighbors in Boxtown, including a mailer listing agencies that said they have no authority over the facility.','MLK50 and ProPublica (Aug 2025)','https://www.propublica.org/article/memphis-xai-colossus-elon-musk-chamber-messaging'),
+  R('An investigation that used public satellite data to compare air pollution in South Memphis before and after the data center opened.','TIME (Aug 2025)','https://time.com/7308925/elon-musk-memphis-ai-data-center/')],
+ 'The map drawn earlier':[
+  R('How the 1930s lending map marked South Memphis, North Memphis and Downtown in red, with patches on Orange Mound and Binghampton, and what residents are doing about it now.','High Ground News, Seeing Red, parts I and II (2019)','https://highgroundnews.com/features/SeeingRedlining.aspx'),
+  R('Three neighborhoods a few miles apart, and how the grade each was given in the 1930s still shows in people’s health.','Daily Memphian (May 2023)','https://dailymemphian.com/article/35310'),
+  R('A long history of housing and power in Memphis, starting from the day in 1953 the city burned down the Church family’s house.','Places Journal, Memphis Burning (2016)','https://placesjournal.org/article/memphis-burning/')],
+ 'Pay with no safety net':[
+  R('What happened when the 25 largest employers in the Memphis area were asked what they pay their workers.','MLK50 (Apr 2018)','https://mlk50.com/2018/04/02/do-memphis-25-largest-employers-pay-workers-enough-to-live-on-nearly-half-wont-say/'),
+  R('Warehouse workers who packed everyday goods through the first months of the pandemic, and how little protection they say they were given.','MLK50 and ProPublica (2020)','https://www.propublica.org/article/these-workers-packed-lip-gloss-and-pandora-charm-bracelets-they-were-labeled-essential-but-didnt-feel-safe'),
+  R('Workers at the FedEx hub describe pressure to work faster than felt safe, and what the state did after a temp worker died.','MLK50 and ProPublica (Dec 2020)','https://www.propublica.org/article/fedex-prioritizes-packages-over-employee-safety-workers-and-experts-say')],
  'Stopped and watched':[
   R('An investigation of aggressive policing across the 1,900-officer department, including how often Black Memphians are arrested on charges that start with a traffic stop.','The Marshall Project and the Institute for Public Service Reporting (Mar 2023)','https://www.themarshallproject.org/2023/03/14/memphis-police-beatings-tennessee'),
   R('Five federal judges found that Memphis officers violated residents’ rights during traffic and pedestrian stops, many of them in unmarked cars in mostly minority neighborhoods.','The Marshall Project and the Institute for Public Service Reporting (Sep 2023)','https://www.themarshallproject.org/2023/09/12/police-memphis-federal-judges'),

@@ -27,12 +27,19 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
    "h": "History, briefly — and where to hear it in people's own words",
    "text": "",
    "items": [
+    "**1866:** In the first days of May, white mobs attacked Black neighborhoods in Memphis; 46 African Americans and two white people were killed. — American Battlefield Trust, *1866 Memphis Massacre*. ⚠️",
+    "**1866, remembered in 2016:** For the 150th anniversary the NAACP placed its own marker so the word would be massacre, not riot. — NPR Code Switch, 2 May 2016. ⚠️",
+    "**1878–79:** Yellow fever emptied the city and it lost its charter. Robert Church, born enslaved, stayed, bought property and built up Beale Street; a marker at Beale and 4th records that he bought the first bond to restore the charter. — Tennessee Encyclopedia; Historical Marker Database. ⚠️",
     "**1890:** Developer E. E. Meacham lays out **Orange Mound** on part of the Deaderick plantation, with lots sold to Black buyers — now documented by the City of Memphis's own 2025 survey as the first planned community in the U.S. built by and for African Americans. Residents owned rather than rented; Carnes Avenue became a Black business district. — Tennessee Encyclopedia; Orange Mound Neighborhood Survey, City of Memphis HCD, Aug 2025. ✅",
-    "**1892:** After a white mob lynched three men who ran the People's Grocery, a Black-owned store in South Memphis, journalist **Ida B. Wells** — co-owner of a Memphis newspaper — wrote *Southern Horrors*. Her press was destroyed and she was driven from the city. *In her own words:* *Southern Horrors* (1892) is public domain.",
+    "**1892:** After a white mob lynched Thomas Moss, Calvin McDowell and Will Stewart, who ran the People's Grocery, a Black-owned store in South Memphis, on 9 March, journalist **Ida B. Wells** — co-owner of a Memphis newspaper — wrote *Southern Horrors*. Her press was destroyed and she was driven from the city. *In her own words:* *Southern Horrors* (1892) is public domain. A marker stands at Walker Avenue and Mississippi Boulevard. — Lynching Sites Project of Memphis. ⚠️",
     "**1930s:** The federal Home Owners' Loan Corporation drew a lending-risk map of Memphis.",
+    "**1951:** The Tri-State Defender, the city's Black weekly, publishes its first issue. — Tri-State Defender, *The road to 70 and beyond*. ⚠️",
     "**1957:** Stax Records opens in a former movie theater in South Memphis; the neighborhood takes the name **Soulsville**.",
     "**1968:** Black sanitation workers strike after two co-workers are crushed in a garbage truck; their signs read **I AM A MAN**. Dr. Martin Luther King Jr. comes to support them, gives his last speech at Mason Temple on 3 April, and is killed the next evening at the Lorraine Motel — now the National Civil Rights Museum, which students visit.",
+    "**2010:** The Commercial Appeal reports that Ernest Withers, the photographer who documented the movement, had also been an FBI informant. — NPR, 14 Sep 2010, on Marc Perrusquia's reporting. ⚠️",
     "**2013–2014:** Memphis City Schools merges into Shelby County Schools — which the Daily Memphian called the largest, and shortest-lived, public school district merger in U.S. history — and within a year six suburbs leave to form their own districts (Barrier 3). ✅",
+    "**2017:** The city gives $50,000 grants, later raised to $70,000, to the surviving 1968 strikers, who had taken Social Security in place of the city pension. — Memphis Flyer; NPR, July 2017. ⚠️",
+    "**2017:** Blocked by state law from removing its Confederate statues, the city sells two parks for $1,000 each to a nonprofit, and the Forrest statue comes down that night. — NPR, 21 Dec 2017; MLK50, 26 Dec 2017. ⚠️",
     "**2021:** Residents of Boxtown, a Black neighborhood in Southwest Memphis, stop a crude-oil pipeline routed through their wellfield (Barrier 4). ✅",
     "**2024–26:** xAI builds the Colossus supercomputer in South Memphis's industrial corridor (Barrier 4). ✅"
    ]
@@ -50,6 +57,8 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
     "**Manna House** — day hospitality (coffee, showers, clothes) for people without housing; it says it stands in the **Catholic Worker** tradition. ✅ (catholicworker.org directory)",
     "**Dorothy Day House** — family housing named for the Catholic Worker's founder.",
     "**Room in the Inn–Memphis** — a shelter network of 55 congregations (*Memphis Magazine*, 2020 ✅).",
+    "**St. Anthony of Padua** was the first Catholic church in the region built for African Americans; **St. Augustine**, founded by Franciscans in 1937, served Black Catholics in South Memphis. — West Tennessee Catholic, 16 Oct 2003; Rhodes College paper. ⚠️ Sources give 1908 and 1909 for St. Anthony.",
+    "**Jubilee Catholic Schools:** nine inner-city schools reopened from 1999 for about 1,500 students, most of them not Catholic. The diocese closed them in 2019 when the trust that paid for them ran out; several reopened as charter schools. — National Catholic Reporter, Jan 2018; America, July 2019. ⚠️",
     "**Neighborhood Christian Center**, **Streets Ministries**, **Urban Bicycle Food Ministry** — Protestant ministries. ⚠️",
     "**Catholic Charities of West Tennessee** — historically a refugee resettlement agency.",
     "**Mason Temple** (Church of God in Christ world headquarters) and **Clayborn Temple** (the 1968 strike's staging church) — the Black church as the infrastructure of the civil rights movement in this city. ⚠️",
@@ -196,6 +205,13 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
      "src": "Chalkbeat, Dec 2025",
      "mark": "ok",
      "note": ""
+    },
+    {
+     "text": "Six suburban districts left the merged county system in a single summer in 2014; a national report counted 47 such secessions since 2000 and called Shelby County among the worst cases.",
+     "src": "Chalkbeat Tennessee, 12 May and 21 June 2017, on EdBuild",
+     "url": "https://www.chalkbeat.org/posts/tn/2017/06/21/memphis-shelby-county-spotlighted-in-national-report-on-school-district-secession/",
+     "mark": "care",
+     "note": "Old year."
     }
    ],
    "plain": "In 2013 the Memphis city schools merged with the county schools. Within a year, six suburbs, mostly white and wealthier, left to start their own school districts, as a change in Tennessee law allowed. The Memphis district kept the oldest buildings, the students from families with the lowest incomes, and the repair bill.",
@@ -303,7 +319,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
    "contested": "Economic historians (e.g., Fishback and co-authors, NBER 2020 / *Journal of Economic History* 2023) argue HOLC maps mostly **recorded** existing segregation and lending patterns rather than creating them; others argue the maps entrenched them. Both views agree the patterns were built. Teach the debate honestly: the map may be a symptom, but the lending was a decision.",
    "who": "Lenders, home appraisers and federal agencies decided where loans went. White buyers in the suburbs got government-backed home loans and rising home values. Black homeowners paid twice: in loans they couldn't get, and in value their homes never gained.",
    "nlb": "Nature: none. Luck: none. **People made it: all of it — and well documented.**",
-   "doing": "Orange Mound residents and graduates keep Melrose High's pride alive in cities across the country; the city is pursuing National Register status for the neighborhood, and an affordable-house demonstration project (ABODE) with Self+Tucker Architects, a Black-owned Memphis firm (✅ survey; ⚠️ firm ownership). The Stax Museum and Stax Music Academy anchor Soulsville (⚠️). The Four Way has fed Soulsville for decades (⚠️).",
+   "doing": "Orange Mound residents and graduates keep Melrose High's pride alive in cities across the country; the city is pursuing National Register status for the neighborhood, and an affordable-house demonstration project (ABODE) with Self+Tucker Architects, a Black-owned Memphis firm (✅ survey; ⚠️ firm ownership). The Stax Museum and Stax Music Academy anchor Soulsville (⚠️). The Four Way has fed Soulsville for decades (⚠️). High Ground News embedded reporters in Orange Mound for months and published the neighborhood's own account of its history.",
    "denver": "Denver was mapped by HOLC too, and the neighborhoods graded worst — including parts of Five Points, Globeville and Elyria-Swansea — are among those later cut by I-70 and I-25.",
    "denverKeys": [
     "D-HOMEINS",
@@ -361,6 +377,27 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
      "src": "University of Memphis, *2025 Poverty Fact Sheet* (ACS 2024 1-year)",
      "mark": "ok",
      "note": "Full-time at $7.25 ≈ $15,080 a year *(our arithmetic: 7.25 × 2,080)*."
+    },
+    {
+     "text": "Logistics employs about 1 in 6 workers in the Memphis metro, a higher share than anywhere else in the country.",
+     "src": "MLK50 with ProPublica, 2020, citing the Greater Memphis Chamber",
+     "url": "https://www.propublica.org/article/these-workers-packed-lip-gloss-and-pandora-charm-bracelets-they-were-labeled-essential-but-didnt-feel-safe",
+     "mark": "care",
+     "note": "Old year."
+    },
+    {
+     "text": "In 2018 MLK50 asked the 25 largest Memphis-area employers what they pay; only 8 would say.",
+     "src": "MLK50 Living Wage Survey, 2 Apr 2018",
+     "url": "https://mlk50.com/2018/04/02/do-memphis-25-largest-employers-pay-workers-enough-to-live-on-nearly-half-wont-say/",
+     "mark": "care",
+     "note": "Old year."
+    },
+    {
+     "text": "After a temp worker was killed at the FedEx hub, the state fine was $7,000.",
+     "src": "MLK50 with ProPublica, Dec 2020",
+     "url": "https://www.propublica.org/article/fedex-prioritizes-packages-over-employee-safety-workers-and-experts-say",
+     "mark": "care",
+     "note": ""
     }
    ],
    "plain": "Tennessee has no state minimum wage, so the federal minimum of $7.25 an hour is the lowest legal pay. The state chose not to expand Medicaid, so many working adults earn too much for TennCare (Tennessee's Medicaid) and too little to buy insurance. There is no state paid sick leave or family leave. A full-time job here can still leave a family one illness away from losing their home.",
@@ -855,6 +892,8 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
     "**Chalkbeat Tennessee** (Bri Hatch and others) — school enrollment, closures, budgets.",
     "**Tennessee Lookout** (with ProPublica) — the 2025 series on flex loans and lender lawsuits (Barrier 10).",
     "**University of Memphis School of Social Work** — Elena Delavega's yearly *Memphis Poverty Fact Sheet*, the city's standard poverty source.",
+    "**High Ground News** — neighborhood reporting with embedded teams; the Memphis Black history series.",
+    "**Institute for Public Service Reporting** (University of Memphis) — investigative reporting cited on Barriers 11 and 12.",
     "**Daily Memphian**, **Commercial Appeal**, **Memphis Flyer**, **WKNO**, **Local Memphis** — daily coverage."
    ]
   },
@@ -872,7 +911,9 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
     "Ida B. Wells, *Southern Horrors* (1892) — written after the People's Grocery lynching in Memphis.",
     "Martin Luther King Jr., I've Been to the Mountaintop, Mason Temple, 3 April 1968.",
     "Stax Museum of American Soul Music, Soulsville — the neighborhood's own telling. ⚠️",
-    "City of Memphis, *Orange Mound Neighborhood Survey* (Aug 2025) — a primary document on what the neighborhood built."
+    "City of Memphis, *Orange Mound Neighborhood Survey* (Aug 2025) — a primary document on what the neighborhood built.",
+    "Lynching Sites Project of Memphis — markers and records for each documented lynching in Shelby County.",
+    "Memphis Massacre Project, University of Memphis."
    ]
   },
   {
@@ -1257,12 +1298,146 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
      "url": "https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html"
     }
    ]
+  },
+  {
+   "h": "History and memory (added 14 Dec 2026)",
+   "items": [
+    {
+     "t": "American Battlefield Trust, 1866 Memphis Massacre",
+     "url": "https://www.battlefields.org/visit/heritage-sites/1866-memphis-massacre"
+    },
+    {
+     "t": "NPR Code Switch on the 1866 marker",
+     "url": "https://www.npr.org/sections/codeswitch/2016/05/02/476450908/in-memphis-a-divide-over-how-to-remember-a-massacre-150-years-later"
+    },
+    {
+     "t": "Lynching Sites Project, People's Grocery marker",
+     "url": "https://lynchingsitesmem.org/archives/peoples-grocery-historical-marker"
+    },
+    {
+     "t": "Tennessee Encyclopedia, Robert R. Church Sr.",
+     "url": "https://tennesseeencyclopedia.net/entries/robert-r-church-sr/"
+    },
+    {
+     "t": "Robert Church marker",
+     "url": "https://www.hmdb.org/m.asp?m=107461"
+    },
+    {
+     "t": "NPR on Ernest Withers",
+     "url": "https://www.npr.org/sections/thetwo-way/2010/09/14/129860006/photographer-ernest-withers-chronicled-civil-rights-movement-worked-for-fbi"
+    },
+    {
+     "t": "Memphis Flyer, grants for 1968 strikers",
+     "url": "https://www.memphisflyer.com/city-council-approves-grants-for-1968-sanitation-workers/"
+    },
+    {
+     "t": "NPR, strikers' $70,000 grants",
+     "url": "https://www.npr.org/transcripts/540300118"
+    },
+    {
+     "t": "MLK50, The Workers",
+     "url": "https://medium.com/mlk50-justice-through-journalism/the-workers-b581c87a3db7"
+    },
+    {
+     "t": "MLK50, Reclaiming our space (statues)",
+     "url": "https://mlk50.com/2017/12/26/reclaiming-our-space/"
+    },
+    {
+     "t": "Tri-State Defender history",
+     "url": "https://tri-statedefender.com/the-new-tri-state-defender-the-road-to-70-and-beyond/11/04/"
+    },
+    {
+     "t": "Places Journal, Memphis Burning",
+     "url": "https://placesjournal.org/article/memphis-burning/"
+    }
+   ]
+  },
+  {
+   "h": "Map and neighborhoods (added 14 Dec 2026)",
+   "items": [
+    {
+     "t": "High Ground News, Seeing Red I",
+     "url": "https://www.highgroundnews.com/features/SeeingRedlining.aspx"
+    },
+    {
+     "t": "High Ground News, Orange Mound history",
+     "url": "https://highgroundnews.com/features/MemphisBlackHistoryOrangeMound.aspx"
+    },
+    {
+     "t": "Daily Memphian, redlining in three neighborhoods",
+     "url": "https://dailymemphian.com/article/35310"
+    },
+    {
+     "t": "MLK50, urban renewal and MHA",
+     "url": "https://mlk50.com/?p=28176"
+    }
+   ]
+  },
+  {
+   "h": "Work and wages (added 14 Dec 2026)",
+   "items": [
+    {
+     "t": "MLK50 Living Wage Survey 2018",
+     "url": "https://mlk50.com/2018/04/02/do-memphis-25-largest-employers-pay-workers-enough-to-live-on-nearly-half-wont-say/"
+    },
+    {
+     "t": "ProPublica with MLK50, warehouse workers",
+     "url": "https://www.propublica.org/article/these-workers-packed-lip-gloss-and-pandora-charm-bracelets-they-were-labeled-essential-but-didnt-feel-safe"
+    },
+    {
+     "t": "MLK50, FedEx worker safety",
+     "url": "https://mlk50.com/fedex/"
+    }
+   ]
+  },
+  {
+   "h": "Schools (added 14 Dec 2026)",
+   "items": [
+    {
+     "t": "Chalkbeat, municipal districts",
+     "url": "https://www.chalkbeat.org/tennessee/2017/5/12/21102802/memphis-s-new-municipal-districts-reflect-a-broader-trend-school-district-secessions"
+    },
+    {
+     "t": "Chalkbeat, EdBuild report",
+     "url": "https://www.chalkbeat.org/posts/tn/2017/06/21/memphis-shelby-county-spotlighted-in-national-report-on-school-district-secession/"
+    }
+   ]
+  },
+  {
+   "h": "Water and air (added 14 Dec 2026)",
+   "items": [
+    {
+     "t": "ProPublica with MLK50, xAI and Boxtown",
+     "url": "https://www.propublica.org/article/memphis-xai-colossus-elon-musk-chamber-messaging"
+    },
+    {
+     "t": "TIME investigation",
+     "url": "https://time.com/7308925/elon-musk-memphis-ai-data-center/"
+    },
+    {
+     "t": "Capital B with MLK50",
+     "url": "https://capitalbnews.org/?p=18872"
+    }
+   ]
+  },
+  {
+   "h": "Church (added 14 Dec 2026)",
+   "items": [
+    {
+     "t": "National Catholic Reporter, Jubilee closure",
+     "url": "https://www.ncronline.org/news/memphis-diocese-close-inner-city-catholic-school-network"
+    },
+    {
+     "t": "America, schools reopen as charters",
+     "url": "https://www.americamagazine.org/faith/2019/07/10/catholic-schools-memphis-reopen-charter-schools-fall/"
+    }
+   ]
   }
  ],
  "name": "Memphis, Tennessee",
  "short": "Memphis",
  "status": "public",
- "asOf": "2026-11-19",
+ "asOf": "2026-12-14",
  "region": "Memphis, Tennessee, with Serve901",
  "ft": 337,
  "lat": 35.15,
