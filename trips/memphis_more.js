@@ -202,6 +202,7 @@ var REPORTING={
  'Pay with no safety net':[
   R('What happened when the 25 largest employers in the Memphis area were asked what they pay their workers.','MLK50 (Apr 2018)','https://mlk50.com/2018/04/02/do-memphis-25-largest-employers-pay-workers-enough-to-live-on-nearly-half-wont-say/'),
   R('Warehouse workers who packed everyday goods through the first months of the pandemic, and how little protection they say they were given.','MLK50 and ProPublica (2020)','https://www.propublica.org/article/these-workers-packed-lip-gloss-and-pandora-charm-bracelets-they-were-labeled-essential-but-didnt-feel-safe'),
+  R('How the city’s largest hospital system took thousands of patients to court over unpaid bills, some of them its own workers, and what it changed after the reporting.','MLK50 and ProPublica, Profiting from the Poor (2019)','https://mlk50.com/profiting-from-the-poor/'),
   R('Workers at the FedEx hub describe pressure to work faster than felt safe, and what the state did after a temp worker died.','MLK50 and ProPublica (Dec 2020)','https://www.propublica.org/article/fedex-prioritizes-packages-over-employee-safety-workers-and-experts-say')],
  'Stopped and watched':[
   R('An investigation of aggressive policing across the 1,900-officer department, including how often Black Memphians are arrested on charges that start with a traffic stop.','The Marshall Project and the Institute for Public Service Reporting (Mar 2023)','https://www.themarshallproject.org/2023/03/14/memphis-police-beatings-tennessee'),

@@ -393,6 +393,13 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
      "note": "Old year."
     },
     {
+     "text": "A hospital system sued more than 8,300 people over unpaid bills between 2014 and 2018, some of them its own workers.",
+     "src": "MLK50 with ProPublica, *Profiting from the Poor*, 2019",
+     "url": "https://www.propublica.org/article/methodist-le-bonheur-healthcare-sues-poor-medical-debt",
+     "mark": "care",
+     "note": ""
+    },
+    {
      "text": "After a temp worker was killed at the FedEx hub, the state fine was $7,000.",
      "src": "MLK50 with ProPublica, Dec 2020",
      "url": "https://www.propublica.org/article/fedex-prioritizes-packages-over-employee-safety-workers-and-experts-say",
@@ -412,7 +419,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
    "contested": "Supporters of Tennessee's choices argue low costs and no state income tax attract employers (FedEx, logistics); opponents argue the cost moves to families and hospitals. Present the trade, not a verdict.",
    "who": "The Tennessee legislature and the governor, in writing. Employers pay less for labor; taxpayers avoid the state's share of Medicaid expansion. Workers pay with unpaid sick days and medical debt; hospitals absorb care no one pays for.",
    "nlb": "Nature: illness. Luck: which employer hires you. **People made it:** the minimum wage, who gets health coverage, and the leave rules.",
-   "doing": "Job-training programs; construction-trade pipelines such as We Build 901 (Chamber, 2019 ✅ ⚠️); church-based clinics; families pooling care. **Junior Achievement BizTown** teaches MSCS children budgeting and paychecks — RJ students help run it. Ask them: what wage did the simulation use?",
+   "doing": "Job-training programs; construction-trade pipelines such as We Build 901 (Chamber, 2019 ✅ ⚠️); church-based clinics; families pooling care. **Junior Achievement BizTown** teaches MSCS children budgeting and paychecks — RJ students help run it. Ask them: what wage did the simulation use? After MLK50's reporting, the hospital system stopped the lawsuits, erased $11.9 million in patient debt and raised its lowest wage. — ProPublica, Dec 2019. ⚠️",
    "denver": "Denver's minimum wage is $19.29/hour (2026), Colorado's $15.16, protected regardless of immigration status (Denver Labor; CDLE ✅). Denver median household income $94,718, poverty 11.2% (2024, Data USA ⚠️). FAMLI pays up to 12 weeks; HFWA gives up to 48 hours of paid sick leave a year at every employer. ✅ Colorado's uninsured rate is 5.9% (2025 ✅); Health First Colorado covers adults 19–64, with or without children, up to 133% of the poverty level. ✅ the floor holds only where it is enforced.",
    "denverKeys": [
     "D-HEALTH",
@@ -1374,8 +1381,20 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
    ]
   },
   {
-   "h": "Work and wages (added 14 Dec 2026)",
+   "h": "Work, debt and wages (added 14 Dec 2026)",
    "items": [
+    {
+     "t": "MLK50, Profiting from the Poor",
+     "url": "https://mlk50.com/profiting-from-the-poor/"
+    },
+    {
+     "t": "ProPublica, Methodist sues patients",
+     "url": "https://www.propublica.org/article/methodist-le-bonheur-healthcare-sues-poor-medical-debt"
+    },
+    {
+     "t": "ProPublica, $11.9 million erased",
+     "url": "https://www.propublica.org/article/what-it-looks-like-when-a-hospital-we-investigated-erases-millions-in-medical-debt"
+    },
     {
      "t": "MLK50 Living Wage Survey 2018",
      "url": "https://mlk50.com/2018/04/02/do-memphis-25-largest-employers-pay-workers-enough-to-live-on-nearly-half-wont-say/"
