@@ -363,9 +363,10 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
    "numbers": [
     {
      "text": "Tennessee has no state minimum wage; the federal $7.25/hour applies.",
-     "src": "",
-     "mark": "care",
-     "note": ""
+     "src": "U.S. Department of Labor, *State Minimum Wage Laws* (updated 5 Nov 2026)",
+     "mark": "ok",
+     "note": "",
+     "url": "https://www.dol.gov/agencies/whd/minimum-wage/state"
     },
     {
      "text": "**Memphis may not set its own.** State law says a local government may not require a private employer to pay an hourly wage above what federal or state law requires.",
@@ -397,9 +398,10 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
     },
     {
      "text": "No state paid sick or family leave law.",
-     "src": "",
-     "mark": "care",
-     "note": ""
+     "src": "KFF, *State Policies on Paid Family and Sick Leave* (2025)",
+     "mark": "ok",
+     "note": "",
+     "url": "https://www.kff.org/state-health-policy-data/state-indicator/paid-family-and-sick-leave/"
     },
     {
      "text": "A felony record (including a camping felony, Barrier 2) narrows which jobs are open (Barrier 9). The region had 15,000–20,000 job openings in 2019.",
@@ -1498,6 +1500,14 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
   {
    "h": "Number checks (added 14 Dec 2026)",
    "items": [
+    {
+     "t": "U.S. Department of Labor, State Minimum Wage Laws",
+     "url": "https://www.dol.gov/agencies/whd/minimum-wage/state"
+    },
+    {
+     "t": "KFF, State Policies on Paid Family and Sick Leave",
+     "url": "https://www.kff.org/state-health-policy-data/state-indicator/paid-family-and-sick-leave/"
+    },
     {
      "t": "USDA, SNAP Fiscal Year 2027 Cost-of-Living Adjustments",
      "url": "https://www.usda.gov/sites/default/files/guidance-documents/fna.snap-cola2027.pdf"
