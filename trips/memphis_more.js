@@ -2,13 +2,14 @@
    Loaded right after trips/memphis.js. Adds, for every Memphis barrier, a "Look closer" sequence
    (See -> Hear -> Behind it -> Feel it) so students can hear behind what they see and feel beyond what they hear;
    adds three barriers (race and policing; HIV, chronic illness and prevention money; getting around and the cold);
-   adds "In their own words" links to local investigative reporting (b.reporting) on barriers 1 to 6 and 11, 12 and 13 (3 to 6 added 14 Dec 2026);
+   adds "In their own words" links to local investigative reporting (b.reporting) on barriers 1 to 8 and 11, 12 and 13 (3 to 8 added 14 Dec 2026);
    and adds the reflection "Thrown away" (lab key PICKUP).
    Rules kept: every number has a source, a mark and a link; no quotations from anyone; no named private people;
    "Hear" lines describe what someone might mention without being asked, never words put in a real person's mouth.
    If these barriers are later written into the research packet, the guard below skips any that already exist. */
 (function(){'use strict';
 var T=window.TRIPS&&window.TRIPS.memphis;if(!T)return;
+T.classTools=true; /* class tools (copy lines, single-answer copies, See it sets): Memphis only for now */
 function N(text,src,url,mark,note){return {text:text,src:src,url:url,mark:mark||'ok',note:note||''}}
 
 /* ---------- Look closer: for the ten existing barriers (facts drawn only from each barrier's own number cards) ---------- */
@@ -19,17 +20,17 @@ var LAYERS={
   behind:'In 2025, 27,658 eviction cases were filed in Shelby County. The 100 complexes that filed the most account for about a third, and none of them is owned by a single person. A filing stays on a record whether or not the family is actually evicted.',
   feel:'If your family’s name went on a court list because rent was a week late, how would you feel the next time you applied for an apartment, or the next time rent was due?'},
  'No bed tonight':{
-  see:'Guests at Manna House, Room in the Inn and along the bicycle food route. People resting in parks or under overpasses downtown.',
-  hear:'A guest may mention where they slept, being told to move along, or the work they did before. Never ask how someone became homeless; listen to what they choose to tell you.',
+  see:'People resting in parks, at bus stops or under overpasses. Lines outside the places that offer a shower, a meal or a bed for the night.',
+  hear:'Someone may mention where they slept, being told to move along, or the work they did before. Never ask how someone became homeless; listen to what they choose to tell you.',
   behind:'Since 2022, camping on public land in Tennessee can be a Class E felony, with up to six years in prison and a $3,000 fine. A felony record then follows a person to every job application. Most of the help that exists is run by churches and nonprofits.',
   feel:'Where would you sleep tonight if every bench, park and underpass could give you a record? How would you stay rested enough to look for work in the morning?'},
  'The district line':{
-  see:'The school buildings you pass: how old they are, their windows, their roofs, and how many are closed.',
-  hear:'A teacher, a parent or a child at BizTown may mention a school that closed or merged, or a long ride to the school that is left.',
+  see:'School buildings across the city: how old they are, their windows, their roofs, and how many are closed.',
+  hear:'A teacher, a parent or a child may mention a school that closed or merged, or a long ride to the school that is left.',
   behind:'In 2013 the city and county schools merged. Within a year six suburbs left, as Tennessee law allows without the approval of the district they leave. Memphis–Shelby County Schools lost about 9% of its students in a decade and faces more than $1 billion in building repairs.',
   feel:'What would it say to you if your neighborhood school closed, and you learned that families with more money had drawn their own district line years before?'},
  'Water underneath, air above':{
-  see:'The tap water at the bunkhouse, which comes from deep under the city. If you go to South Memphis: smokestacks, power lines and industrial sites close to homes and schools.',
+  see:'Tap water that comes from deep under the city. In South Memphis: smokestacks, power lines and industrial sites close to homes and schools.',
   hear:'Someone may mention asthma, a bad-air day or the new data center. In Boxtown, people may talk with pride about the neighbors who stopped a pipeline.',
   behind:'Most of Memphis’s water is more than 2,000 years old, protected by a clay layer with 36 suspected and 6 known breaches. A crude-oil pipeline was routed through Boxtown and over a breached well field until neighbors stopped it in 2021. The Colossus AI center can use up to 1 million gallons of city water a day.',
   feel:'If your little sister’s school sat downwind of a plant nobody on your street voted for, what would you want the people who approved it to know?'},
@@ -44,13 +45,13 @@ var LAYERS={
   behind:'Tennessee has no state minimum wage, so $7.25 an hour applies, and Memphis is not allowed to set a higher one. The state did not expand Medicaid, and there is no state paid sick leave.',
   feel:'If staying home with a feverish child meant losing a day of pay you needed for rent, what would you choose, and how would you feel about it either way?'},
  'Food':{
-  see:'Corner stores and dollar stores on the main roads, the food-bank shelves you help sort, and how far it is to a full grocery store.',
+  see:'Corner stores and dollar stores on the main roads, lines at food pantries, and how far it is to a full grocery store.',
   hear:'Someone may mention taking two buses for groceries, or the last days of the month when the money runs out.',
   behind:'In parts of Memphis the nearest full grocery store is a bus ride away, so families buy from corner and dollar stores or rely on pantries. The most SNAP pays a family of four is $1,023 a month from October 2026, the same in Tennessee and Colorado.',
   feel:'Plan your family’s food for a week if the only store you could walk to sold chips, soda and canned goods. What would you miss first?'},
  'Starting over':{
-  see:'The apartment you help set up: secondhand furniture, a kitchen stocked with basics, a lease written in a language the family is still learning.',
-  hear:'Family members may mention the work they did before, or a relative still waiting abroad. Let them tell what they choose; never ask what they survived.',
+  see:'Families new to the city at a bus stop, a clinic or a school office, with their papers in a folder and a child translating for a parent.',
+  hear:'A parent may mention the work they did before, or a relative still waiting abroad. Let people tell what they choose; never ask what they survived.',
   behind:'Refugees arrive after years of screening, with a few months of help. In January 2025 refugee travel was frozen, and the ceiling for fiscal 2026 was set at 7,500 people for the whole country.',
   feel:'If you had been a nurse or an engineer at home, and the first job you could take was a night warehouse shift, what would you want your new neighbors to see in you?'},
  'Papers':{
@@ -72,8 +73,8 @@ var DOJ='https://www.justice.gov/crt/media/1379106/dl';
 var NEW=[
 {title:'Stopped and watched — race, police, cameras and the vote',
  layers:{
-  see:'On the bike route downtown and near the Civil Rights Museum: police cars, National Guard members on Beale Street, and cameras on poles at intersections.',
-  hear:'A guest may mention, without being asked, being pulled over again, or a son or brother who was. Someone may say they no longer call the police. Listen; do not ask for the story.',
+  see:'Police cars, National Guard members downtown, and cameras on poles at intersections.',
+  hear:'Someone may mention, without being asked, being pulled over again, or a son or brother who was. Someone may say they no longer call the police. Listen; do not ask for the story.',
   behind:'Between January 2018 and August 2023, Memphis police reported 866,164 traffic stops in a city of about 630,000 people. The Justice Department found that unlawful stops and force fell most on Black Memphians, then withdrew those findings in 2025. When the city limited stops for minor violations, the state voided the limit. In 2026 the state split the city’s congressional district in three.',
   feel:'What would it do to you to be stopped every few months on the way to work, never knowing which stop would go wrong? What would you teach your younger brother before he started driving?'},
  plain:'Memphis is a majority-Black city. For years its police relied on flooding neighborhoods with traffic stops, and a federal investigation found that Black Memphians bore the most unlawful stops, searches and force. When the city tried to limit stops for minor violations, the state overrode it. Now thousands of cameras and a federal task force watch the city, and in 2026 the state divided its congressional district in three. Many decisions about how Memphis is policed and represented are made outside Memphis.',
@@ -109,8 +110,8 @@ var NEW=[
 
 {title:'Living with illness — HIV, chronic disease and who pays for prevention',
  layers:{
-  see:'Hope House is in Midtown, the same part of the city as the bunkhouse. You may pass clinics, pharmacies and church health fairs. Most illness you will never see.',
-  hear:'At a meal, someone may mention a clinic appointment, a prescription that ran out, or a bus they missed to get there. Most people will not name an illness, and you should never ask.',
+  see:'Clinics, pharmacies and church health fairs. Most illness cannot be seen.',
+  hear:'Someone may mention a clinic appointment, a prescription that ran out, or a bus they missed to get there. Most people will not name an illness, and you should never ask.',
   behind:'In 2023, 352 people in Shelby County were newly diagnosed with HIV, and from 2018 to 2023 new cases among 15- to 19-year-olds rose 40%. Tennessee turned down federal HIV prevention money in 2023, and federal cuts in 2025 took a $4 million grant. Across Shelby County, expected life spans run from 65.3 to 84.6 years depending on the neighborhood.',
   feel:'What would it take for you to take one pill every day for the rest of your life, if the pharmacy were two buses away and you could not tell your boss why you needed the afternoon off?'},
  plain:'Memphis has one of the highest rates of new HIV diagnoses of any large U.S. metro area, and the rate among teenagers has been rising. With daily medicine, HIV is now a manageable illness, but staying on that medicine takes a doctor, a pharmacy, a ride and a way to pay: the same things that decide how people live with diabetes and high blood pressure. Who pays for testing and prevention has swung between Nashville and Washington. In one county, where you live can mean nearly 20 fewer years of life.',
@@ -145,8 +146,8 @@ var NEW=[
 
 {title:'Getting there — buses, ice and a city built for cars',
  layers:{
-  see:'The bus stops near the bunkhouse and along Crosstown. Is there a shelter, a bench, a posted schedule? Count how many buses you see in an hour. On a cold or rainy day, notice who is still standing at the stop.',
-  hear:'Listen for time: how long it took someone to get to the meal, how many buses, who drove them, the bus that never came.',
+  see:'Bus stops: is there a shelter, a bench, a posted schedule? How many buses pass in an hour? On a cold or rainy day, who is still standing at the stop?',
+  hear:'Listen for time: how long a trip took, how many buses, who gave someone a ride, the bus that never came.',
   behind:'Memphis went from 155 buses in service in 2000 to 54 in 2025, and from 10.4 million rides in 2013 to 2.9 million in 2024. Most routes now come once an hour on weekdays and every two hours on Sundays. In the January 2026 storm the city had 15 plows for 6,800 lane miles, most side streets are never treated, and the city’s schools stayed closed until 9 February.',
   feel:'Count your own week in bus time. If every errand meant an hour of waiting each way, which would you drop first: the doctor, the grocery store, church, or a visit to your grandmother?'},
  plain:'Memphis is spread out and built for cars, and about one household in eight has none. The bus system has shrunk for two decades: fewer buses, fewer routes, most of them once an hour. Ice and snow are rare, but the city has few plows, does not treat most side streets, and its water pipes are not built for deep freezes. In January 2024 so many pipes broke that the whole city had to boil its water for five days. For a family without a car, a bus that does not come or a week of ice can mean a missed shift, a missed appointment, an empty refrigerator.',
@@ -204,6 +205,10 @@ var REPORTING={
   R('Warehouse workers who packed everyday goods through the first months of the pandemic, and how little protection they say they were given.','MLK50 and ProPublica (2020)','https://www.propublica.org/article/these-workers-packed-lip-gloss-and-pandora-charm-bracelets-they-were-labeled-essential-but-didnt-feel-safe'),
   R('How the city’s largest hospital system took thousands of patients to court over unpaid bills, some of them its own workers, and what it changed after the reporting.','MLK50 and ProPublica, Profiting from the Poor (2019)','https://mlk50.com/profiting-from-the-poor/'),
   R('Workers at the FedEx hub describe pressure to work faster than felt safe, and what the state did after a temp worker died.','MLK50 and ProPublica (Dec 2020)','https://www.propublica.org/article/fedex-prioritizes-packages-over-employee-safety-workers-and-experts-say')],
+ 'Food':[
+  R('For one Memphis woman a trip for groceries can take several hours, until a grocery truck begins stopping a few minutes from her apartment.','MLK50 (2023)','https://mlk50.com/?p=27585')],
+ 'Starting over':[
+  R('Families forced out of Bhutan in the 1990s spent about twenty years in camps before reaching Memphis, where some of the women now make jewelry for a living while they learn English.','High Ground News (Oct 2016)','https://fromcommonground.com/BhutaneseRefugees/')],
  'Stopped and watched':[
   R('An investigation of aggressive policing across the 1,900-officer department, including how often Black Memphians are arrested on charges that start with a traffic stop.','The Marshall Project and the Institute for Public Service Reporting (Mar 2023)','https://www.themarshallproject.org/2023/03/14/memphis-police-beatings-tennessee'),
   R('Five federal judges found that Memphis officers violated residents’ rights during traffic and pedestrian stops, many of them in unmarked cars in mostly minority neighborhoods.','The Marshall Project and the Institute for Public Service Reporting (Sep 2023)','https://www.themarshallproject.org/2023/09/12/police-memphis-federal-judges'),
@@ -632,7 +637,7 @@ window.LAB_KINDS.Mix=function(t,c,root){
    if(dropped.length)h+='<p><b>No longer in the mix:</b> '+dropped.map(function(k){return esc(mixName(k))}).join(', ')+'.</p>';
    h+='<p class="muted">Not in this household’s week, as far as these facts tell us: '+rest.map(function(k){return link(MEM+(mixIdx(k)+1),mixName(k))}).join(' · ')+'.</p>';
    h+='<p class="muted" data-copyline>Household: '+esc(H.label)+'. '+(changed.length?'I changed: '+esc(changed.join('; '))+'. ':'')+'Barriers in its week: '+esc(keys.map(mixName).join(', '))+'.</p>';
-   if(mine){var q=on[mine]?'Your barrier, '+mixName(mine)+', is in this household’s week. Using what you found in your research, what would this household most want a visitor to understand about it?'
+   if(mine){var q=on[mine]?'Your barrier, '+mixName(mine)+', is in this household’s week. What do you understand about this household’s week now that you would have missed before your research?'
       :'Your barrier, '+mixName(mine)+', is not in this household’s week. What one change in their life would bring it in?';
     h+='<label class="ans"><span>'+esc(q)+'</span><textarea data-k="memphis:mix:q:'+H.id+':'+mine+'" rows="3">'+esc(store('memphis:mix:q:'+H.id+':'+mine))+'</textarea></label>'}
    h+='<label class="ans"><span>Which two barriers in this household’s week make each other worse? How?</span><textarea data-k="memphis:mix:pair:'+H.id+'" rows="3">'+esc(store('memphis:mix:pair:'+H.id))+'</textarea></label>';

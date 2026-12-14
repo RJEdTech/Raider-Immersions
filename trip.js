@@ -12,10 +12,44 @@ function miles(a){var R=3958.8,r=Math.PI/180,dl=(a.lat-D.lat)*r,dn=(a.lon-D.lon)
 function answerBox(k,label){return '<label class="ans"><span>'+esc(label||'Your answer')+'</span><textarea data-k="'+esc(k)+'" rows="3">'+esc(store(k))+'</textarea></label>'}
 function wireAnswers(root){root.querySelectorAll('textarea[data-k]').forEach(function(t){t.oninput=function(){store(t.dataset.k,t.value)}})}
 function copyBtn(id){return '<p><button class="btn" data-copy="'+id+'">Copy my answers</button> <span class="muted" data-copied="'+id+'"></span></p>'}
-function wireCopy(root,title){root.querySelectorAll('[data-copy]').forEach(function(b){b.onclick=function(){
+function wireCopy(root,title){wireCopy1(root);root.querySelectorAll('[data-copy]').forEach(function(b){b.onclick=function(){
   var parts=[];root.querySelectorAll('[data-copyline]').forEach(function(l){if(l.textContent)parts.push(l.textContent)});root.querySelectorAll('label.ans').forEach(function(l){var t=$('textarea',l);parts.push(l.querySelector('span').textContent+'\n'+(t.value||'(blank)'))});
   var txt=title+'\n\n'+parts.join('\n\n'),out=root.querySelector('[data-copied="'+b.dataset.copy+'"]');
   try{navigator.clipboard.writeText(txt).then(function(){out.textContent='Copied. Paste it into Canvas.'},function(){out.textContent='Select the text and copy it instead.'})}catch(e){out.textContent='Select the text and copy it instead.'}}})}
+
+/* Class tools (14 Dec 2026), on only for a trip that sets t.classTools. Every copy starts with one line naming the piece;
+   single answers can be copied on their own; a barrier page copies all of its work in one paste. */
+function ct(t){return !!(t&&t.classTools)}
+function pname(t,n){return (ct(t)?t.short:t.name)+' · '+n}
+function bshort(t,i){return bare(t.barriers[i].title).split(/ [—:] |: | — /)[0]}
+function bname(t,i){return 'Barrier '+(i+1)+(ct(t)?': '+bshort(t,i):'')}
+function copyText(txt,out){var ok=function(){if(out)out.textContent='Copied. Paste it into Canvas.'},no=function(){if(out)out.textContent='Select the text and copy it instead.'};
+  try{navigator.clipboard.writeText(txt).then(ok,no)}catch(e){no()}}
+function copy1(label){return '<p><button class="btn ghost" data-copy1>'+esc(label||'Copy this answer')+'</button> <span class="muted" data-copied1></span></p>'}
+function wireCopy1(root){root.querySelectorAll('[data-copy1]').forEach(function(b){b.onclick=function(){var w=b.closest('[data-piece]');if(!w)return;var parts=[];
+  w.querySelectorAll('[data-copyline]').forEach(function(l){if(l.textContent)parts.push(l.textContent)});
+  w.querySelectorAll('label.ans').forEach(function(l){var x=$('textarea',l);parts.push(l.querySelector('span').textContent+'\n'+(x.value||'(blank)'))});
+  copyText(w.dataset.piece+'\n\n'+parts.join('\n\n'),w.querySelector('[data-copied1]'))}})}
+function numsOf(b){return b.numbers.filter(function(n){return n.src||!/:\s*$/.test(n.text)})}
+function numPick(t,i){var nums=numsOf(t.barriers[i]);if(!nums.length)return '';var sel=store(t.id+':numsel:'+i);
+  return '<div class="sec"><p class="kick">One number</p><p>Open the list of numbers just above and pick one. What does it show you?</p>'+
+   '<select data-numsel aria-label="The number you picked" style="max-width:100%;font:inherit;padding:8px;border-radius:8px"><option value="">Choose a number…</option>'+
+   nums.map(function(n,k){var x=first(n.text);return '<option value="'+k+'"'+(sel===String(k)?' selected':'')+'>'+esc(x.length>110?x.slice(0,107)+'…':x)+'</option>'}).join('')+'</select>'+
+   answerBox(t.id+':num:'+i,'What this number shows:')+'</div>'}
+var SORTL={Nature:'Nature (weather, land, disease)',Luck:'Bad luck (timing, one event)',Built:'People made it (laws, prices, who pays)'};
+function wireBarWork(t,i,box){var b=t.barriers[i],nums=numsOf(b),s=box.querySelector('[data-numsel]');if(s)s.onchange=function(){store(t.id+':numsel:'+i,s.value)};
+  var btn=box.querySelector('[data-barwork]');if(!btn)return;
+  btn.onclick=function(){var P=[],sel=store(t.id+':numsel:'+i),n=sel!==''?nums[+sel]:null,v=hrs(t,i),left=10-v[0]-v[1]-v[2],why=store(t.id+':hrswhy:'+i),fl=store(t.id+':feel:'+i);
+   P.push('The number I chose: '+(n?first(n.text)+(n.src?' (Source: '+first(n.src)+')':''):'(none chosen)')+'\nWhat this number shows: '+(store(t.id+':num:'+i)||'(blank)'));
+   if(b.mirrorQ)P.push(bare(b.mirrorQ)+'\n'+(store(t.id+':mirror:'+i)||'(blank)'));
+   P.push('What causes it? My answer: '+(SORTL[store(t.id+':sort:'+i)]||'(not chosen)'));
+   P.push((left>0?left+' of 10 blocks left to place. So far: ':'My 10 blocks: ')+'help today '+v[0]+', change the rule '+v[1]+', stand with '+v[2]+'.'+(why?'\nWhy I split it that way: '+why:''));
+   if(b.layers&&b.layers.feel)P.push('Feel it: '+bare(b.layers.feel)+'\n'+(fl||'(blank)'));
+   copyText(pname(t,bname(t,i))+'\n\n'+P.join('\n\n'),box.querySelector('[data-barcopied]'))}}
+function guessLine(t,x){var p=x.p,xi=-1,g=store('pic:'+t.id+':'+(x.bi+1)+':'+x.k),d=dec(p);p.rows.forEach(function(r,k){if(r[2]==='x')xi=k});
+  var head=bare(p.t)+': ';if(xi<0||p.k==='split')return head+'no guess on this one.';
+  var real=val(p,p.rows[xi][1],d)+(p.of?' of '+p.of:'');
+  return head+(g===''?'not guessed yet.':g==='-'?'I did not move the slider. The number: '+real+'.':'my guess '+val(p,+g,d)+'; the number '+real+'.')}
 
 /* find a link for a source line, so every number has a "Check it yourself" */
 function srcUrl(t,src){if(!src)return '';var words=src.replace(/[*,().]/g,' ').split(/\s+/).filter(function(w){return w.length>3}).slice(0,3);
@@ -35,7 +69,10 @@ function page(t,tab,sub){
   app.querySelectorAll('[data-tab]').forEach(function(b){b.onclick=function(){location.hash=t.id+'/'+b.dataset.tab}});
   var pane=$('#pane');
   ({meet:meet,walk:walk,see:see,over:over,bar:barriers,cush:cushion,labs:labs,before:before,after:after,act:respond,src:sources}[tab]||over)(t,pane,sub);
-  wireAnswers(pane);wireCopy(pane,t.name+' · '+(TABS.filter(function(x){return x[0]===tab})[0]||TABS[0])[1]);
+  var tn=(TABS.filter(function(x){return x[0]===tab})[0]||TABS[0])[1];
+  if(ct(t)&&tab==='labs'&&sub!=null){var lb=labList(t).filter(function(l){return l.key===sub})[0];if(lb)tn=bare(lb.title)}
+  if(ct(t)&&tab==='bar'&&typeof sub==='number'&&t.barriers[sub])tn=bname(t,sub);
+  wireAnswers(pane);wireCopy(pane,pname(t,tn));
   if(sub==null||tab==='see')window.scrollTo(0,0)}
 
 function over(t,p){var up=t.ft-D.ft;
@@ -64,13 +101,13 @@ function meet(t,p){var M=t.meet;
   p.innerHTML='<p class="lede"><b>Start with what is good here.</b> '+md(M.lede)+'</p>'+
    '<p class="muted">Get to know the people, their culture and what they have built before you read about what makes life hard. The hard parts mean more once you know who and what they affect.</p>'+
    '<div class="meet-grid">'+M.cards.map(function(c,i){return '<article class="mcard"><div class="mhead"><span class="mic">'+micon(c.k)+'</span><h3>'+md(c.t)+'</h3></div>'+
-     (c.where?'<p class="mwhere"><b>Where you will see it:</b> '+md(c.where)+'</p>':'')+'<p>'+md(c.text)+'</p>'+
+     (c.where?'<p class="mwhere"><b>Where you will see it:</b> '+md(c.where)+'</p>':'')+'<p>'+md(c.text)+'</p>'+(c.why?'<p class="mwhere"><b>Why it matters:</b> '+md(c.why)+'</p>':'')+
      (c.n&&c.n.length?'<ul class="nums">'+c.n.map(function(n){return numberCard(t,n)}).join('')+'</ul>':'')+
      (c.url?'<p class="mlink"><a href="'+esc(c.url)+'" target="_blank" rel="noopener">Read more from them</a></p>':'')+
-     (c.ask?'<p class="mask"><b>On the trip:</b> '+md(c.ask)+'</p>':'')+'</article>'}).join('')+'</div>'+
+     (c.ask?'<p class="mask"><b>'+esc(M.askLabel||'On the trip:')+'</b> '+md(c.ask)+'</p>':'')+'</article>'}).join('')+'</div>'+
    (M.both?bothHTML(t,M.both):'')+
    '<h3>Before you move on</h3>'+
-   answerBox(t.id+':meet:1','Which of these do you most want to see in person? What would you ask the people who keep it going?')+
+   answerBox(t.id+':meet:1',M.q1||'Which of these do you most want to see in person? What would you ask the people who keep it going?')+
    answerBox(t.id+':meet:2','Name two things this place has that your own neighborhood could learn from.')+copyBtn('meet')+
    '<p class="muted">How you talk about people shapes what you see. <a href="#'+t.id+'/before">Words that see strengths</a> (on Before you go) shows how.</p>'+
    '<p><a class="btn" href="#'+t.id+'/bar">Next: what makes life hard here →</a> <span class="muted">Keep these in mind. Each barrier makes something on this page harder to keep going.</span></p>';
@@ -122,7 +159,7 @@ var LSTEPS=[['see','See','What you might see',
 function layersHTML(t,i,b){var L=b.layers;if(!L)return '';var raw=+store('lay:'+t.id+':'+i)||1,n=Math.max(1,Math.min(4,raw));
   return '<div class="lay sec"><p class="kick">Look closer</p><p class="muted" style="margin-top:0">You will only have a short time with people here. Start with what you will see, then go underneath it.</p><div class="lsteps">'+
    LSTEPS.map(function(s,k){var open=k<n;return '<div class="lstep l-'+s[0]+(open?' open':'')+(open&&k===n-1&&raw>1?' new':'')+'">'+s[3]+'<b>'+s[1]+'</b><span class="lsub">'+s[2]+'</span>'+
-     (open?'<p>'+md(L[s[0]]||'')+'</p>'+(s[0]==='feel'?answerBox(t.id+':feel:'+i,'Sit with it, then write:'):'')
+     (open?'<p>'+md(L[s[0]]||'')+'</p>'+(s[0]==='feel'?(ct(t)?'<div data-piece="'+esc(pname(t,bname(t,i)+' · Feel it'))+'"><span data-copyline hidden>'+esc(bare(L.feel||''))+'</span>'+answerBox(t.id+':feel:'+i,'Sit with it, then write:')+copy1()+'</div>':answerBox(t.id+':feel:'+i,'Sit with it, then write:')):'')
        :(k===n?'<button class="btn" data-lay="'+(k+1)+'">Open</button>':''))+'</div>'}).join('')+'</div></div>'}
 function barrier(t,i,box,keep){
   var b=t.barriers[i],k=t.id+':sort:'+i,mine=store(k);
@@ -144,12 +181,12 @@ function barrier(t,i,box,keep){
    '<div class="sec"><p class="kick">What would help?</p>'+hoursHTML(t,i,'What would help most here?','Why did you split it that way? What would you actually do first?')+
      '<p class="muted" style="font-size:14px"><a href="#'+t.id+'/act">More on these three choices →</a></p></div>'+
    (nums.length?'<div class="sec"><details class="numsd"><summary><b>See every number and where it comes from</b> ('+nums.length+')</summary><ul class="nums">'+nums.map(function(n){return numberCard(t,n)}).join('')+'</ul></details></div>':'')+
-   copyBtn('bar')+
+   (ct(t)?numPick(t,i)+'<p><button class="btn" data-barwork>Copy my barrier work</button> <span class="muted" data-barcopied></span></p>':copyBtn('bar'))+
    '<p style="margin-top:16px">'+(i>0?'<a class="btn ghost" href="#'+t.id+'/bar/'+i+'">← Barrier '+i+'</a> ':'')+(i<t.barriers.length-1?'<a class="btn" style="text-decoration:none" href="#'+t.id+'/bar/'+(i+2)+'">Barrier '+(i+2)+' →</a>':'')+'</p></div>';
-  function again(){barrier(t,i,box,true);wireAnswers(box);wireCopy(box,t.name+' · Barrier '+(i+1))}
+  function again(){barrier(t,i,box,true);wireAnswers(box);wireCopy(box,pname(t,bname(t,i)))}
   box.querySelectorAll('[data-s]').forEach(function(x){x.onclick=function(){store(k,x.dataset.s);again()}});
   box.querySelectorAll('[data-lay]').forEach(function(x){x.onclick=function(){store('lay:'+t.id+':'+i,x.dataset.lay);again();var nb=box.querySelector('.lay .lstep.new');if(nb&&nb.scrollIntoView)nb.scrollIntoView({block:'nearest'})}});
-  wirePics(box,t,true);
+  wirePics(box,t,true);if(ct(t))wireBarWork(t,i,box);
   wireHours(box,t,function(key,dir,kk){again();var nb=box.querySelector('[data-hrs] [data-'+dir+'="'+kk+'"]');if(nb&&!nb.disabled)nb.focus()});
   var top=$('#bar-top');if(!keep&&top&&top.scrollIntoView)top.scrollIntoView({block:'start'})}
 
@@ -477,25 +514,31 @@ function walk(t,p){var o=obwOf(t);if(!o){over(t,p);return}
     p.querySelectorAll('[data-sav]').forEach(function(b){b.onclick=function(){st.sav=Math.max(0,Math.min(26,st.sav+(+b.dataset.sav)));draw()}});
     p.querySelectorAll('[data-lend]').forEach(function(b){b.onclick=function(){st.lender=+b.dataset.lend;draw()}});
     var ag=p.querySelector('[data-again]');if(ag)ag.onclick=function(){st.shock=null;st.asked={};st.lender=null;go(1)};
-    wireAnswers(p);wireCopy(p,t.name+' · Walk it')}
+    wireAnswers(p);wireCopy(p,pname(t,'Walk it'))}
   draw()}
 
 /* ---------- See it: the pictures one at a time ---------- */
 function see(t,p,sub){var F=allPics(t);if(!F.length){over(t,p);return}
+  var set=null;if(sub&&typeof sub==='object'){if(ct(t)){var G=[];String(sub.ids||'').split('-').forEach(function(id){var q=id.split('.'),m=F.filter(function(x){return x.bi===+q[0]-1&&x.k===+q[1]-1})[0];if(m)G.push(m)});if(G.length){set=sub.ids;F=G}}sub=sub.at}
+  var base='#'+t.id+'/see/'+(set?'set/'+set+'/':'');
   var i=sub==null?0:Math.max(0,Math.min(F.length,sub));
-  var steps='<div class="steps" role="navigation" aria-label="Pictures">'+F.map(function(x,k){return '<a href="#'+t.id+'/see/'+(k+1)+'" class="'+(k===i?'on':k<i?'done':'')+'" aria-label="Picture '+(k+1)+'"'+(k===i?' aria-current="step"':'')+'></a>'}).join('')+
-    '<a href="#'+t.id+'/see/'+(F.length+1)+'" class="end'+(i===F.length?' on':'')+'" aria-label="All of it at once"></a></div>';
+  var steps='<div class="steps" role="navigation" aria-label="Pictures">'+F.map(function(x,k){return '<a href="'+base+(k+1)+'" class="'+(k===i?'on':k<i?'done':'')+'" aria-label="Picture '+(k+1)+'"'+(k===i?' aria-current="step"':'')+'></a>'}).join('')+
+    '<a href="'+base+(F.length+1)+'" class="end'+(i===F.length?' on':'')+'" aria-label="All of it at once"></a></div>';
   if(i<F.length){var x=F[i],b=t.barriers[x.bi];
     p.innerHTML=(i===0?'<p class="lede">The numbers behind the family you just walked beside. Every bar and dot stands for real people, their neighbors. Guess first, then look.</p>':'')+steps+
      '<div class="frame"><p class="kick">Picture '+(i+1)+' of '+F.length+'</p><h3 style="margin-top:0">'+md(b.title)+'</h3>'+
      (b.oneDay?'<div class="oneday"><b>Picture this:</b> '+md(cap(b.oneDay))+'</div>':b.plain?'<p>'+md(first(b.plain))+'</p>':'')+
      picHTML(t,x.bi,x.k,x.p,store('pic:'+t.id+':'+(x.bi+1)+':'+x.k),false)+
-     '<p class="seenav"><a class="btn ghost" href="#'+t.id+'/bar/'+(x.bi+1)+'">Why is it like this?</a> <a class="btn" href="#'+t.id+'/see/'+(i+2)+'">'+(i<F.length-1?'Next picture →':'All of it at once →')+'</a></p></div>';
-    wirePics(p,t,false)}
+     '<p class="seenav"><a class="btn ghost" href="#'+t.id+'/bar/'+(x.bi+1)+'">Why is it like this?</a> <a class="btn" href="'+base+(i+2)+'">'+(i<F.length-1?'Next picture →':set?'Finish →':'All of it at once →')+'</a></p>'+(ct(t)?'<p><button class="btn ghost" data-seecopy>Copy my guess</button> <span class="muted" data-seecopied></span></p>':'')+'</div>';
+    wirePics(p,t,false);
+    var sc=p.querySelector('[data-seecopy]');if(sc)sc.onclick=function(){copyText(pname(t,'See it')+'\n\n'+guessLine(t,x),p.querySelector('[data-seecopied]'))}}
+  else if(set)p.innerHTML=steps+'<div class="frame"><p class="kick">'+F.length+' picture'+(F.length>1?'s':'')+'</p><h3 style="margin-top:0">Your guesses</h3>'+F.map(function(x){return '<p data-copyline>'+esc(guessLine(t,x))+'</p>'}).join('')+
+     '<p class="muted">Your guesses stay on this device, so you can come back to them after the trip.</p>'+copyBtn('see')+'</div>';
   else p.innerHTML=steps+'<div class="frame"><p class="kick">All '+F.length+' pictures</p><h3 style="margin-top:0">All of it at once</h3>'+
      (t.web?'<div class="claim">'+md(t.web)+'</div>':'')+
      '<p>No picture here is the whole story of anyone you will meet. Two questions are left: why it is like this, and what would actually help.</p>'+
-     '<p class="seenav"><a class="btn ghost" href="#'+t.id+'/bar">Why is it like this? →</a> <a class="btn" href="#'+t.id+'/act">What would actually help? →</a></p></div>'}
+     '<p class="seenav"><a class="btn ghost" href="#'+t.id+'/bar">Why is it like this? →</a> <a class="btn" href="#'+t.id+'/act">What would actually help? →</a></p>'+
+     (ct(t)?'<h3>Your guesses</h3>'+F.map(function(x){return '<p data-copyline>'+esc(guessLine(t,x))+'</p>'}).join('')+copyBtn('see'):'')+'</div>'}
 
 /* ---------- Respond: help today, change the rule, stand with ---------- */
 var LANES=[['help','Help today','Meet the need in front of you.'],['rule','Change the rule','Change the law, price or system that makes it hard for everyone.'],['with','Stand with','Back the local people already working on it, and follow their lead.']];
@@ -514,7 +557,7 @@ var WAYS=[['help','Help today','Someone is hungry tonight, and you bring food. T
    '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 26h32c0 9-7 14-16 14S8 35 8 26z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M18 20c-2-3 2-5 0-8M24 20c-2-3 2-5 0-8M30 20c-2-3 2-5 0-8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>'],
   ['rule','Change the rule','Ask who decided what this costs here, and work to change the decision. The Church calls this justice.','It is slow, and it feeds no one tonight.',
    '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 8v32M12 40h24M10 14h28" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M10 14l-6 12a6 6 0 0012 0zM38 14l-6 12a6 6 0 0012 0z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg>'],
-  ['with','Stand with','People here are already working on it. Learn their names, follow their lead, and stay in it after you fly home. The Church calls this solidarity.','It costs you something: time, comfort, and being the one who does not lead.',
+  ['with','Stand with','People here are already working on it. Learn their names, follow their lead, and stay in it after you fly home. The Church calls this solidarity.','It asks you to stay, to give your time, and to follow instead of lead.',
    '<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="16" cy="13" r="5" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="32" cy="13" r="5" fill="none" stroke="currentColor" stroke-width="3"/><path d="M6 40V30a10 10 0 0118-6 10 10 0 0118 6v10" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>']];
 function respond(t,p){var th=t.theology||{readings:[]},n=0,sum=[0,0,0];
   t.barriers.forEach(function(b,i){var v=hrs(t,i);if(v[0]+v[1]+v[2]===10){n++;sum[0]+=v[0];sum[1]+=v[1];sum[2]+=v[2]}});
@@ -523,6 +566,7 @@ function respond(t,p){var th=t.theology||{readings:[]},n=0,sum=[0,0,0];
    '<div class="ways">'+WAYS.map(function(w){return '<div class="way '+w[0]+'">'+w[4]+'<h3>'+w[1]+'</h3><p>'+w[2]+'</p><p class="cant"><b>What it cannot do:</b> '+w[3]+'</p></div>'}).join('')+'</div>'+
    '<div class="sec"><h3>Where does a week like yours go?</h3>'+hoursHTML(t,'week','Think about what your group will actually do this week.','')+'</div>'+
    '<div class="sec"><h3>Your week, and what you would do</h3><p class="muted">On each barrier page you place 10 blocks. They add up here.</p>'+mix(wk,'The week we have')+mix(sum,n?'What I would do, across '+n+' barrier'+(n>1?'s':''):'What I would do')+
+     (ct(t)?'<p class="muted" data-copyline>The week we have: help today '+wk[0]+', change the rule '+wk[1]+', stand with '+wk[2]+'.</p><p class="muted" data-copyline>What I would do'+(n?', across '+n+' barrier'+(n>1?'s':''):'')+': help today '+sum[0]+', change the rule '+sum[1]+', stand with '+sum[2]+'.</p>':'')+
      '<p class="legend"><span class="sg lhelp"></span> help today <span class="sg lrule"></span> change the rule <span class="sg lwith"></span> stand with</p>'+
      answerBox(t.id+':act:gap','Look at the two bars. Where is the biggest gap, and what is one thing you could do from Denver about it?')+'</div>'+
    (doing?'<div class="sec"><h3>Who is already at work here</h3><p class="muted">Solidarity starts with knowing who these people are.</p><ul class="work">'+doing+'</ul></div>':'')+
@@ -534,7 +578,7 @@ function respond(t,p){var th=t.theology||{readings:[]},n=0,sum=[0,0,0];
     '<li><b>Love is still needed in a just society.</b> Building fair structures is the work of politics; no structure removes the need for someone to show up. <a href="https://www.vatican.va/content/benedict-xvi/en/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html" target="_blank" rel="noopener">Benedict XVI, Deus Caritas Est</a>, 28.</li></ul></div>'+
    (th.readings.length?'<div class="sec"><h3>For this place</h3><ul class="read">'+th.readings.map(function(r){return '<li>'+md(r)+'</li>'}).join('')+'</ul>'+
      (th.question?'<div class="claim"><b>Carry this question:</b> '+md(th.question)+'</div>'+answerBox(t.id+':faith',th.question):'')+'</div>':'')+copyBtn('act');
-  wireHours(p,t,function(key,dir,k){respond(t,p);wireAnswers(p);wireCopy(p,t.name+' · Respond');var b=p.querySelector('[data-hrs="'+key+'"] [data-'+dir+'="'+k+'"]');if(b&&!b.disabled)b.focus()})}
+  wireHours(p,t,function(key,dir,k){respond(t,p);wireAnswers(p);wireCopy(p,pname(t,'Respond'));var b=p.querySelector('[data-hrs="'+key+'"] [data-'+dir+'="'+k+'"]');if(b&&!b.disabled)b.focus()})}
 
 function before(t,p){
   p.innerHTML='<h3>The fences in us</h3><p class="lede">Fences are the things in us that keep us from seeing a place and its people clearly: where we live, what we assume, what we feel, what we believe. Open each one, and check the ones that fit you.</p><div class="fences">'+
@@ -545,7 +589,7 @@ function before(t,p){
   function mine(){var L=[];p.querySelectorAll('[data-fence]').forEach(function(c){if(c.checked)L.push(c.dataset.h)});var o=$('#fmine',p);if(o)o.textContent=L.length?'Fences I marked as mine: '+L.join('; ')+'.':''}
   p.querySelectorAll('[data-fence]').forEach(function(c){c.onchange=function(){store(c.dataset.fence,c.checked?'1':'0');c.closest('.fence').classList.toggle('mine',c.checked);mine()}});mine();
   if(t.beforeExtra)t.beforeExtra(p)}
-function after(t,p){p.innerHTML='<p class="lede">Do these in the first week home. Your answers stay on this device.</p>'+(window.AFTER||[]).map(function(q,i){return answerBox(t.id+':after:'+i,(i+1)+'. '+q)}).join('')+copyBtn('after');if(t.afterExtra)t.afterExtra(p)}
+function after(t,p){p.innerHTML='<p class="lede">Do these in the first week home. Your answers stay on this device.</p>'+(window.AFTER||[]).map(function(q,i){var a=answerBox(t.id+':after:'+i,(i+1)+'. '+q);return ct(t)?'<div data-piece="'+esc(pname(t,'After you return · Question '+(i+1)))+'">'+a+copy1()+'</div>':a}).join('')+(ct(t)?'<p class="muted">Or copy all six at once:</p>':'')+copyBtn('after');if(t.afterExtra)t.afterExtra(p)}
 function sources(t,p){p.innerHTML='<p class="lede">Every number on these pages comes from one of these. Check them yourself: newer data may exist.</p>'+
   (t.sources||[]).map(function(g){return '<h3>'+md(g.h)+'</h3><ul class="src">'+g.items.map(function(i){return '<li>'+(i.url?'<a href="'+esc(i.url)+'" target="_blank" rel="noopener">'+md(i.t)+'</a>':md(i.t))+'</li>'}).join('')+'</ul>'}).join('')+
   ((t.voices||[]).length?'<h2>Voices from the place</h2>'+t.voices.map(function(v){return '<h3>'+md(v.h)+'</h3><ul>'+v.items.map(function(i){return '<li>'+md(i)+'</li>'}).join('')+'</ul>'}).join(''):'')}
@@ -569,6 +613,7 @@ window.TRIP_ROUTE=function(h){
   if(h[0]==='rules'&&window.RULES_PAGE){window.RULES_PAGE();return true}
   if(h[0]==='road'&&window.ROAD_PAGE){window.ROAD_PAGE();return true}
   var t=T[h[0]];if(!t||t.status!=='public')return false;
-  var sub=h[2];if((h[1]==='bar'||h[1]==='see')&&sub!=null){sub=parseInt(sub,10)-1;if(isNaN(sub))sub=null}
+  var sub=h[2];if(h[1]==='see'&&sub==='set'){var at=parseInt(h[4],10);sub={ids:h[3]||'',at:isNaN(at)?0:Math.max(0,at-1)}}
+  else if((h[1]==='bar'||h[1]==='see')&&sub!=null){sub=parseInt(sub,10)-1;if(isNaN(sub))sub=null}
   page(t,h[1],sub==null?null:sub);return true};
 })();

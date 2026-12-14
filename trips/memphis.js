@@ -9,11 +9,6 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
    "items": []
   },
   {
-   "h": "Where you will be",
-   "text": "**Midtown** (the bunkhouse, Crosstown, Manna House) and **downtown and South Main** (the National Civil Rights Museum, Beale Street, the bike route). Possibly Soulsville (the Four Way).",
-   "items": []
-  },
-  {
    "h": "Who lives there",
    "text": "",
    "items": [
@@ -499,7 +494,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
    "contested": "Whether food desert describes distance or price; whether new stores change diets. Research is mixed.",
    "who": "Grocery chains decide where to build; the city and county decide what incentives to offer; Congress decides food-assistance (SNAP) rules. Food banks take what is left. Families pay with time and health.",
    "nlb": "Nature: none. Luck: having a car. **People made it:** where stores are built, incentives, and food-assistance rules.",
-   "doing": "",
+   "doing": "A South Memphis couple bought a vacant corner store with their own savings to reopen it as a neighborhood grocery with fresh produce and meat from local farms. A South Memphis community group, The Works, runs a grocery truck that stops in neighborhoods with no supermarket and sells greens and tomatoes it grows on its own city plots. Churches and volunteers run pantries, weekly meals and outdoor community fridges. — MLK50 (2022 and 2023). ✅",
    "denver": "About 612,700 Coloradans received SNAP each month in FY2025 (10.2% of the population, vs.",
    "denverKeys": [
     "D-FOOD"
@@ -542,7 +537,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
    "contested": "The right number of admissions is a political question.",
    "who": "The President decides the number; Congress decides the money; the state sets rules for charities. Employers gain workers; congregations and volunteers fill the gaps. Refugee families carry the risk of having so little time.",
    "nlb": "Nature: none. Luck: a huge amount: which refugee camp, which year, what limit the President set. **People made it:** the yearly limit, how short the help lasts, and the funding.",
-   "doing": "",
+   "doing": "A mother who came to Memphis as a refugee from Sudan started an after-school program for refugee children at her church. It grew into the Refugee Empowerment Program in Binghampton, which runs classes for children and adults with the help of volunteers. — High Ground News (2018). ✅",
    "denver": "From 1 Oct 2026, refugees, asylees and other lawfully present immigrants lose Health First Colorado eligibility; 6,000–7,000 Coloradans are expected to lose coverage. Colorado keeps children and pregnant people covered regardless of status (Cover All Coloradans). ✅ 40.8% of DPS students speak another language at home. ✅",
    "denverKeys": [
     "D-IMMIGRATION",
@@ -987,9 +982,9 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
   {
    "h": "Handle with care (adults first)",
    "items": [
-    "Many guests at Manna House, Room in the Inn and on the bicycle route have been evicted, jailed or lost family. **Never ask a guest how they became homeless.** Questions about causes go to Serve901 and partner staff.",
-    "Refugee families have survived things students should not ask about. Set up the apartment; let them tell what they choose.",
-    "Do not photograph guests at shelters or meals, children at LaRose or BizTown, or the inside of a refugee family's home."
+    "Many people who use shelters and meal programs have been evicted, jailed or lost family. **Never ask anyone how they became homeless.** Take questions about causes to your leaders and to staff, not to guests.",
+    "Refugee families have survived things you should not ask about. Let them tell what they choose.",
+    "Do not photograph guests, children, or the inside of anyone's home."
    ]
   },
   {
@@ -1535,6 +1530,27 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
     {
      "t": "WREG via Yahoo, Connect Memphis cameras",
      "url": "https://www.yahoo.com/news/mpd-introduces-camera-based-crime-222031987.html"
+    }
+   ]
+  },
+  {
+   "h": "Food and new arrivals (added 14 Dec 2026)",
+   "items": [
+    {
+     "t": "MLK50, a new neighborhood grocery in South Memphis (Feb 2022)",
+     "url": "https://mlk50.com/2022/02/07/b-l-grocery-hopes-to-fill-a-void-inspire-south-memphis-community/"
+    },
+    {
+     "t": "MLK50, how Memphians get food to neighbors (2023)",
+     "url": "https://mlk50.com/?p=27585"
+    },
+    {
+     "t": "High Ground News, the Refugee Empowerment Program (28 Mar 2018)",
+     "url": "https://fromcommonground.com/RefugeeEmpowermentProgram/"
+    },
+    {
+     "t": "High Ground News, Bhutanese refugee families in Binghampton (13 Oct 2016)",
+     "url": "https://fromcommonground.com/BhutaneseRefugees/"
     }
    ]
   }
