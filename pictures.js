@@ -404,9 +404,6 @@ add('jfarm',10,{b:'What a loan costs',k:'bar',t:'Households with no bank account
 add('memphis',11,{b:'Stopped and watched',k:'bar',t:'Traffic stops in under six years, beside everyone who lives in the city',u:'',s:['n0'],
    rows:[['Traffic stops Memphis police reported, Jan 2018 to Aug 2023',866164,'x'],['People who live in Memphis (about)',630000]],
    say:'More stops than residents. Of the stops that ended in a ticket or an arrest, most were for minor infractions.'});
-add('memphis',11,{b:'Stopped and watched',k:'bar',t:'Stops for the targeted minor violations, for every 100 before the city\u2019s limit',u:'',s:['n3'],
-   rows:[['Before the limit (set to 100: our arithmetic)',100],['First eight months with the limit (54% fewer: our arithmetic)',46,'x']],
-   say:'Then the state voided the limit, in March 2024.'});
 add('memphis',12,{b:'Living with illness',k:'bar',t:'New HIV diagnoses for every 100,000 people in a year',u:'',s:['n2','n3','n4'],
    rows:[['Memphis (2021)',39,'x'],['United States (2023)',13.7,'u'],['Colorado (2022)',7.5,'h']],
    say:'The years differ, but the gap does not close: Memphis is close to three times the national rate (our arithmetic).'});

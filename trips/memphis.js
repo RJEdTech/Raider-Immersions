@@ -75,31 +75,36 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
      "text": "27,658 eviction filings in Shelby County in 2025.",
      "src": "Eviction Lab (Princeton) via MLK50, *These 100 Memphis apartment complexes filed for nearly 10,000 evictions in 2025*, 2026",
      "mark": "ok",
-     "note": ""
+     "note": "",
+     "url": "https://mlk50.com/2026/06/02/these-100-memphis-apartment-complexes-filed-for-nearly-10000-evictions-in-2025-is-your-home-among-them/"
     },
     {
      "text": "The 100 complexes with the most filings accounted for 9,781 — about a third of the county total. None is owned by an individual; more than two-thirds are owned by out-of-state entities (17 in New York alone). The top complex filed 420 times, about 8 a week; two complexes filed about 70 times per 100 units.",
      "src": "MLK50, 2026 (Shelby County Register of Deeds)",
      "mark": "ok",
-     "note": ""
+     "note": "",
+     "url": "https://mlk50.com/2026/06/02/these-100-memphis-apartment-complexes-filed-for-nearly-10000-evictions-in-2025-is-your-home-among-them/"
     },
     {
      "text": "29 of the top 100 receive a PILOT (payment in lieu of taxes) property-tax break; PILOT properties account for 33% of the list's filings.",
      "src": "MLK50, 2026",
      "mark": "ok",
-     "note": ""
+     "note": "",
+     "url": "https://mlk50.com/2026/06/02/these-100-memphis-apartment-complexes-filed-for-nearly-10000-evictions-in-2025-is-your-home-among-them/"
     },
     {
      "text": "Black renters were an estimated ~81% of Memphis renters facing eviction (Apr 2024–Apr 2025), against 67% of all renters.",
      "src": "MLK50 / Eviction Lab",
      "mark": "care",
-     "note": "Estimate."
+     "note": "Estimate.",
+     "url": "https://mlk50.com/2026/06/02/these-100-memphis-apartment-complexes-filed-for-nearly-10000-evictions-in-2025-is-your-home-among-them/"
     },
     {
      "text": "165,150 filings since 16 March 2020; 1,560 in September 2026 alone.",
      "src": "Legal Services Corporation, Civil Court Data Initiative, Shelby County",
      "mark": "ok",
-     "note": ""
+     "note": "",
+     "url": "https://civilcourtdata.lsc.gov/data/eviction/tennessee/shelby/"
     }
    ],
    "plain": "In Shelby County, an eviction case is not a rare event at the end of a long crisis. Some big landlords file eviction cases against tenants many times a year, as a routine way to collect rent and late fees.",
@@ -127,19 +132,22 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
      "text": "2022: Tennessee became the first state to make camping on public land a **Class E felony** — up to six years in prison and a $3,000 fine — expanding a 2012 ban on state property that was raised to a felony in 2020.",
      "src": "WPLN, Apr 2025; NPR, 2026",
      "mark": "care",
-     "note": ""
+     "note": "",
+     "url": "https://wpln.org/post/three-years-after-making-camping-a-felony-tennessee-lawmakers-add-more-homelessness-penalties/"
     },
     {
      "text": "2025: Tennessee added faster clearing of encampments under highways and bridges (30 days from a complaint) and easier removal from vacant commercial property.",
      "src": "WPLN, Apr 2025",
      "mark": "ok",
-     "note": ""
+     "note": "",
+     "url": "https://wpln.org/post/three-years-after-making-camping-a-felony-tennessee-lawmakers-add-more-homelessness-penalties/"
     },
     {
      "text": "The model bill came from the Cicero Institute, a Texas think tank.",
      "src": "NPR",
      "mark": "ok",
-     "note": ""
+     "note": "",
+     "url": "https://www.npr.org/transcripts/nx-s1-5887358"
     }
    ],
    "plain": "When someone loses their home in Memphis, most of the help comes from churches and nonprofits: day centers, church shelters that rotate from congregation to congregation, and meals on the street. If a person sleeps outside on public land, Tennessee law can treat it as a felony, a serious crime.",
@@ -168,43 +176,50 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
      "text": "Tennessee lets a municipality with at least 1,500 students leave a district **without the approval of the district it leaves behind** — ranked among the most permissive of 30 states that allow secession.",
      "src": "EdBuild, *Fractured* (2017), via Chalkbeat",
      "mark": "care",
-     "note": "Pull EdBuild's own poverty and race figures for MSCS vs. the six districts."
+     "note": "",
+     "url": "https://www.chalkbeat.org/posts/tn/2017/06/21/memphis-shelby-county-spotlighted-in-national-report-on-school-district-secession/"
     },
     {
      "text": "MSCS enrollment fell from about 116,000 to 105,000 over a decade (~9%), against just under 2.5% statewide. Charter enrollment has held at about 20,000.",
      "src": "Chalkbeat, Sep 2025 (TDOE data)",
      "mark": "ok",
-     "note": ""
+     "note": "",
+     "url": "https://www.chalkbeat.org/tennessee/2025/09/16/memphis-public-school-enrollment-drops-nine-percent-in-decade"
     },
     {
      "text": "More than $1 billion in needed building repairs over the next decade; one in four schools fills under 60% of its seats; 21 underused schools in the Northwest and Southwest vs. 13 in the east; 35 schools closed in the two western regions since 2010; a facilities plan proposing up to 15 closures.",
      "src": "Chalkbeat, Dec 2025",
      "mark": "ok",
-     "note": ""
+     "note": "",
+     "url": "https://www.chalkbeat.org/tennessee/2025/12/18/memphis-school-closure-superintendent-richmond-recommends-15-by-2028/"
     },
     {
      "text": "The district asked the Shelby County Commission for $750 million over 10 years; the year before, the county did not fill a $35 million capital request.",
      "src": "Chalkbeat, Dec 2025 and May 2026",
      "mark": "ok",
-     "note": "In Tennessee, the county commission holds final budget approval."
+     "note": "In Tennessee, the county commission holds final budget approval.",
+     "url": "https://www.chalkbeat.org/tennessee/2026/05/18/four-takeaways-from-next-memphis-schools-budget-proposal/"
     },
     {
      "text": "2026–27 proposed budget: $1.7 billion, down from $1.9 billion; nearly 100 specialized-education-assistant positions cut.",
      "src": "Chalkbeat, May 2026",
      "mark": "ok",
-     "note": ""
+     "note": "",
+     "url": "https://www.chalkbeat.org/tennessee/2026/05/18/four-takeaways-from-next-memphis-schools-budget-proposal/"
     },
     {
      "text": "More than 33 MSCS schools were built before 1950; LaRose Elementary (South Memphis) hosted Cummings K-8's students after a library ceiling collapsed in Aug 2022.",
      "src": "Chalkbeat, Jan 2023",
      "mark": "care",
-     "note": "Old year."
+     "note": "Old year.",
+     "url": "https://chalkbeat.org/tennessee/2023/1/24/23570088/memphis-shelby-county-schools-cummings-k-8-optional-larose-elementary-deferred-maintenance"
     },
     {
      "text": "2024–25 state report card: 16 MSCS schools earned an A, 23 an F; about two-thirds earned C or higher.",
      "src": "Chalkbeat, Dec 2025",
      "mark": "ok",
-     "note": ""
+     "note": "",
+     "url": "https://www.chalkbeat.org/tennessee/2025/12/19/memphis-schools-earn-higher-letter-grades-on-tennessee-report-card/"
     },
     {
      "text": "Six suburban districts left the merged county system in a single summer in 2014; a national report counted 47 such secessions since 2000 and called Shelby County among the worst cases.",
@@ -241,37 +256,50 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
      "text": "The Memphis Sand Aquifer is Shelby County's primary water supply; most water pumped is over 2,000 years old; 36 suspected and 6 known breaches in its protective clay.",
      "src": "CAESER, University of Memphis",
      "mark": "ok",
-     "note": ""
+     "note": "",
+     "url": "https://caeser.memphis.edu/resources/memphis-aquifer/"
     },
     {
      "text": "MLGW serves more than 255,000 customers from 10 pumping stations and 135+ wells, 500–1,400 ft deep; the aquifer holds an estimated 100 trillion gallons; Memphis is the largest city in the world relying solely on artesian wells.",
      "src": "MLGW, *From Sky to Faucet* 2025",
      "mark": "care",
-     "note": "Utility's own claim."
+     "note": "Utility's own claim.",
+     "url": "https://www.mlgw.com/images/content/files/pdf/Brochures/from%20Sky%20to%20Faucet%202025.pdf"
     },
     {
      "text": "**Byhalia Connection pipeline:** routed from the Valero refinery south through **Boxtown** and the **Davis Well Field**, which has a known clay breach. Companies described the route as the path of least resistance. Canceled 2 July 2021. Afterward the City Council passed a wellhead-protection overlay and a pipeline right-of-way rule; the County Commission set a 1,500-ft pipeline setback from homes.",
      "src": "Protect Our Aquifer",
      "mark": "care",
-     "note": "Advocacy source; the quote is the group's report of the companies' words."
+     "note": "Advocacy source; the quote is the group's report of the companies' words.",
+     "url": "https://protectouraquifer.org/issues/stop-the-byhalia-pipeline"
     },
     {
-     "text": "Colossus uses up to 1 million gallons a day of city water (MLGW via Inside Climate News",
-     "src": "",
+     "text": "Colossus uses up to 1 million gallons a day of city water.",
+     "src": "MLGW, via Inside Climate News (Jul 2025)",
+     "url": "https://insideclimatenews.org/news/17072025/elon-musk-xai-data-center-gas-turbines-memphis/",
      "mark": "care",
-     "note": "). xAI's $80 million recycling plant would conserve an estimated 4.745 billion gallons of aquifer water a year by reusing treated wastewater. — Greater Memphis Chamber, Jul 2025. Promoter's claim."
+     "note": ""
+    },
+    {
+     "text": "xAI's $80 million recycling plant would conserve an estimated 4.745 billion gallons of aquifer water a year by reusing treated wastewater.",
+     "src": "Greater Memphis Chamber, Jul 2025",
+     "url": "https://memphischamber.com/blog/press-release/greater-memphis-chamber-commends-shelby-county-health-departments-approval-of-xais-environmentally-advanced-backup-power-system/",
+     "mark": "care",
+     "note": "The promoter's own claim."
     },
     {
      "text": "The Chamber says the permitted turbines use selective catalytic reduction with NOx limited to 2 ppm.",
      "src": "Chamber, 2025",
      "mark": "care",
-     "note": "SELC estimated the unpermitted turbines could emit over 2,000 tons of NOx a year. — via Inside Climate News. Both are interested parties: **give students both numbers and who said each.**"
+     "note": "The Southern Environmental Law Center estimated the unpermitted turbines could emit over 2,000 tons of NOx a year (via Inside Climate News). Both sides have a stake in the answer.",
+     "url": "https://memphischamber.com/blog/press-release/greater-memphis-chamber-commends-shelby-county-health-departments-approval-of-xais-environmentally-advanced-backup-power-system/"
     },
     {
      "text": "Aug 2025: the City Council directed 25% of xAI-generated tax revenue to nearby communities.",
      "src": "SELC, 2026",
      "mark": "care",
-     "note": ""
+     "note": "",
+     "url": "https://www.selc.org/news/inside-memphis-fight-against-xai/"
     }
    ],
    "plain": "Memphis drinks some of the best water of any U.S. city, pumped from deep sand underground (the aquifer), much of it more than 2,000 years old. But the clay layer that protects it has holes, and the neighborhoods above those holes are also where the city has put its oil refinery, its power plants, and now the world's largest AI supercomputer.",
@@ -299,19 +327,22 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
      "text": "Orange Mound: platted in 1890 on the Deaderick plantation; ~982 original shotgun houses, most under $100; by 1979, 97% of about 8,400 residents were African American.",
      "src": "Tennessee Encyclopedia; City of Memphis, *Orange Mound Neighborhood Survey*, Aug 2025",
      "mark": "ok",
-     "note": ""
+     "note": "",
+     "url": "https://tennesseeencyclopedia.net/?p=1390"
     },
     {
      "text": "The 2025 survey covered 593 properties on about 106 acres: 315 eligible for the National Register, 106 not eligible, **173 vacant lots**; most original shotgun houses demolished.",
      "src": "City of Memphis HCD, Aug 2025",
      "mark": "ok",
-     "note": "(The report itself gives 593 and 594 in different sections.)"
+     "note": "(The report itself gives 593 and 594 in different sections.)",
+     "url": "https://memphistn.gov/download/232/orange-mound-land-trust-abode/8707/orange-mound-survey-report-august-18-2025_final"
     },
     {
      "text": "Binghampton was redlined in the 1930s; Black Memphians in redlined areas have the highest local rates of asthma, diabetes and high blood pressure.",
      "src": "Daily Memphian, May 2023",
      "mark": "care",
-     "note": "No numbers given; the study is unnamed."
+     "note": "No numbers given; the study is unnamed.",
+     "url": "https://dailymemphian.com/article/35310"
     }
    ],
    "plain": "Many of the neighborhoods you will pass through were built by Black Memphians who owned their homes and businesses. Then lenders and governments graded those neighborhoods as risky, ran highways around or through them, and stopped investing in them. A neighborhood that looks run-down is often one whose value was taken out by decisions.",
@@ -340,25 +371,29 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
      "text": "**Memphis may not set its own.** State law says a local government may not require a private employer to pay an hourly wage above what federal or state law requires.",
      "src": "Tenn. Code § 50-2-112",
      "mark": "care",
-     "note": "Denver did the opposite"
+     "note": "Denver did the opposite: it sets its own, higher minimum wage.",
+     "url": "https://law.justia.com/codes/tennessee/2019/title-50/chapter-2/part-1/section-50-2-112/"
     },
     {
      "text": "Tennessee has **not adopted** the ACA Medicaid expansion; it is one of 10 states.",
      "src": "KFF, status as of Nov 2026",
      "mark": "ok",
-     "note": ""
+     "note": "",
+     "url": "https://www.kff.org/medicaid/state-indicator/state-activity-around-expanding-medicaid-under-the-affordable-care-act/"
     },
     {
      "text": "**TennCare's line for a working parent is the poverty line**: caretaker relatives qualify up to 100% of the federal poverty level, **$2,277 a month for a family of three**. Pregnant women qualify to 250%; children to 133–195% by age; CoverKids to 250%. **There is no general category for adults without children**; adults otherwise qualify only through disability (SSI-related), certain cancers, or former foster care.",
      "src": "TennCare *Eligibility Reference Guide* (page modified 27 Feb 2026)",
      "mark": "ok",
-     "note": ""
+     "note": "",
+     "url": "https://www.tn.gov/tenncare/members-applicants/eligibility-reference-guide.html"
     },
     {
      "text": "Tennessee uninsured rate **9.7%** (U.S. 8.2%), 40th among states.",
      "src": "ACS 2024 1-year via America's Health Rankings",
      "mark": "ok",
-     "note": ""
+     "note": "",
+     "url": "https://www.americashealthrankings.org/explore/measures/HealthInsurance/TN"
     },
     {
      "text": "No state paid sick or family leave law.",
@@ -367,16 +402,18 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
      "note": ""
     },
     {
-     "text": "Reentry: a felony record (including a camping felony — Barrier 2) narrows which jobs are open. See Barrier 9. The region had 15,000–20,000 job openings in 2019",
+     "text": "A felony record (including a camping felony, Barrier 2) narrows which jobs are open (Barrier 9). The region had 15,000–20,000 job openings in 2019.",
      "src": "Greater Memphis Chamber",
      "mark": "care",
-     "note": "Old."
+     "note": "Old year.",
+     "url": "https://memphischamber.com/?p=6012"
     },
     {
      "text": "Memphis median household income **$52,679**; poverty **24.0%**, children 38.8% (2024).",
      "src": "University of Memphis, *2025 Poverty Fact Sheet* (ACS 2024 1-year)",
      "mark": "ok",
-     "note": "Full-time at $7.25 ≈ $15,080 a year *(our arithmetic: 7.25 × 2,080)*."
+     "note": "Full-time at $7.25 ≈ $15,080 a year *(our arithmetic: 7.25 × 2,080)*.",
+     "url": "https://www.memphis.edu/socialwork/research/2025-poverty-fact-sheet.pdf"
     },
     {
      "text": "Logistics employs about 1 in 6 workers in the Memphis metro, a higher share than anywhere else in the country.",
@@ -435,21 +472,17 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
    "numbers": [
     {
      "text": "SNAP's maximum benefit for a family of four is **$1,023 a month** from 1 Oct 2026, the same in Tennessee and Colorado (48 states).",
-     "src": "USDA via *Colorado Politics*, Sept 2026",
+     "src": "USDA, *SNAP Fiscal Year 2027 Cost-of-Living Adjustments* (21 Aug 2026)",
      "mark": "care",
-     "note": "National. That is about **$8.50 per person per day** at the maximum *(our arithmetic: 1,023 ÷ 4 ÷ 30)*. Use it to check the trip's own food-stamp meal."
-    },
-    {
-     "text": "",
-     "src": "",
-     "mark": "care",
-     "note": "The question of who may own the neighborhood store is old here."
+     "note": "National. That is about **$8.50 per person per day** at the maximum *(our arithmetic: 1,023 ÷ 4 ÷ 30)*. Use it to check the trip's own food-stamp meal.",
+     "url": "https://www.usda.gov/sites/default/files/guidance-documents/fna.snap-cola2027.pdf"
     },
     {
      "text": "Midtown is described as a food desert by a Belmont group on a Serve901 trip.",
      "src": "Belmont, 2023",
      "mark": "care",
-     "note": "Secondary, informal."
+     "note": "Secondary, informal.",
+     "url": "https://belmont.edu/stories/articles/2023/plunge-trip-staff-reflection.html"
     }
    ],
    "plain": "In parts of Memphis, the nearest full grocery store is a bus ride away, so families buy from corner stores and dollar stores or get food from food pantries. The pantries are stocked by a regional food bank, which RJ students help sort.",
@@ -478,19 +511,22 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
      "text": "**Jan 2025:** an executive order on the President's first day froze refugee travel to the U.S., and a 24 Jan stop work letter halted reception and placement services at agencies nationwide. Tennessee's Office of Refugees had expected **2,385** new arrivals between Sept 2024 and Sept 2025. Initial support was stipends of about **$1,300 a month for the first three months**.",
      "src": "*Tennessee Lookout*, Feb 2025",
      "mark": "ok",
-     "note": ""
+     "note": "",
+     "url": "https://tennesseelookout.com/2025/02/03/fate-of-2000-tennessee-bound-refugees-in-limbo-after-trump-order-halts-arrivals/"
     },
     {
-     "text": "**FY2026 ceiling: 7,500 refugees**, set by presidential determination on 30 Sept 2025, to be allocated primarily among Afrikaners from South Africa.",
-     "src": "Presidential Determination, govinfo.gov",
+     "text": "**FY2026 ceiling: 7,500 refugees**, set by presidential determination on 30 Sept 2025, to be allocated primarily among Afrikaners from South Africa. On 21 May 2026 an emergency determination raised the ceiling to 17,500, with the added places for Afrikaners from South Africa.",
+     "src": "Presidential Determinations of 30 Sept 2025 and 21 May 2026, Federal Register",
      "mark": "care",
-     "note": "The lowest ceiling on record (multiple outlets )."
+     "note": "When it was set, 7,500 was the lowest ceiling on record.",
+     "url": "https://www.federalregister.gov/documents/2026/05/27/2026-10598/emergency-presidential-determination-on-refugee-admissions-for-fiscal-year-2026"
     },
     {
      "text": "2025: Tennessee passed HB0811, opening charities that help people find housing to lawsuits if someone they housed is undocumented and later commits a crime.",
-     "src": "WPLN, Apr 2025",
+     "src": "WPLN, Apr 2025; Tennessee Public Chapter 311 (2025)",
      "mark": "care",
-     "note": "Applies to undocumented people, not refugees, who have legal status — **do not conflate them on the site.**"
+     "note": "This law is about undocumented people. Refugees have legal status and are a different group.",
+     "url": "https://wpln.org/?p=175826"
     }
    ],
    "plain": "Refugees arrive after years of security checks, with a few months of federal help to find an apartment and a job. How many come, and how much help they get, is decided in Washington. Whether the rent and the job work out is decided in Memphis.",
@@ -519,25 +555,29 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
      "text": "Camping on public land became a **Class E felony** in Tennessee in 2022.",
      "src": "WPLN; NPR",
      "mark": "ok",
-     "note": "(Barrier 2)"
+     "note": "(Barrier 2)",
+     "url": "https://wpln.org/post/three-years-after-making-camping-a-felony-tennessee-lawmakers-add-more-homelessness-penalties/"
     },
     {
      "text": "A filing follows the tenant whether or not they are evicted; 27,658 filings in Shelby County in 2025.",
      "src": "MLK50 / Eviction Lab",
      "mark": "ok",
-     "note": "(Barrier 1)"
+     "note": "(Barrier 1)",
+     "url": "https://mlk50.com/2026/06/02/these-100-memphis-apartment-complexes-filed-for-nearly-10000-evictions-in-2025-is-your-home-among-them/"
     },
     {
      "text": "The Shelby County Criminal Court Clerk's Office held a **free expungement clinic** at a Westwood church in May 2025; the clerk's notice says a record can affect getting a job, housing or higher education.",
      "src": "WREG, 31 May 2025",
      "mark": "ok",
-     "note": ""
+     "note": "",
+     "url": "https://www.yahoo.com/news/expungement-clinic-offers-fresh-start-123859102.html"
     },
     {
      "text": "Refugees: see Barrier 8 for the 2026 Medicaid change. Tennessee's 2025 HB0811 concerns undocumented people, not refugees.",
      "src": "WPLN",
      "mark": "ok",
-     "note": "Keep the categories apart."
+     "note": "",
+     "url": "https://wpln.org/?p=175826"
     }
    ],
    "plain": "In Memphis, the papers that decide the most are **records**. A criminal record or an eviction filing is public, and it shows up every time a person applies for a job or an apartment. For a newcomer, the paper is their legal status itself: it decides which help they can get, and the rules can change after they arrive.",
@@ -566,21 +606,24 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
    "numbers": [
     {
      "text": "**Car-title (title pledge) loans:** interest up to 2% a month plus a fee of up to 20% of the principal; 30-day terms that may renew automatically; up to $2,500 per title; if unpaid, the lender's remedy is to take and sell the car.",
-     "src": "TN Dept. of Financial Institutions, *Title Pledge FAQ* (Tenn.",
+     "src": "TN Dept. of Financial Institutions, *Title Pledge FAQ*",
      "mark": "ok",
-     "note": "Renewed all year, that is about **264% a year** *(our arithmetic: (2% + 20%) × 12)*."
+     "note": "Renewed all year, that is about **264% a year** *(our arithmetic: (2% + 20%) × 12)*.",
+     "url": "https://www.tn.gov/tdfi/mortgage-consumer-lending/tpl/tdfi-tpl-faq.html"
     },
     {
      "text": "**Payday (deferred presentment) loans:** a fee of up to 15% of the check or $30, whichever is less; no more than $500 outstanding per customer and two checks at once; up to 31 days; no renewals.",
      "src": "Tenn. Code § 45-17-112 (2010 text)",
      "mark": "care",
-     "note": "A $30 fee on a two-week $200 loan works out to about **391% a year** *(our arithmetic: 15% × 365 ÷ 14)*."
+     "note": "A $30 fee on a two-week $200 loan works out to about **391% a year** *(our arithmetic: 15% × 365 ÷ 14)*.",
+     "url": "https://law.justia.com/codes/tennessee/2010/title-45/chapter-17/45-17-112/"
     },
     {
      "text": "**Bank credit, for comparison:** credit cards 21.19% a year; 30-year mortgage 7.11% (Nov 2026).",
      "src": "Federal Reserve G.19; Freddie Mac",
      "mark": "ok",
-     "note": "National — the same in both states."
+     "note": "National — the same in both states.",
+     "url": "https://www.federalreserve.gov/releases/g19/current/"
     }
    ],
    "plain": "To fix a car, patch a roof or start a small food business, a family needs a few hundred to a few thousand dollars all at once. Banks lend cheaply to people with good credit and something to back the loan. Many Memphians without those borrow from **licensed high-cost lenders**, at rates Tennessee law allows but Colorado voters banned. A few community lenders (called CDFIs) sit in between.",
@@ -747,7 +790,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
   {
    "label": "If you're a refugee",
    "there": {
-    "text": "FY2026 ceiling 7,500; three months of stipends (~$1,300/month); Medicaid ends for many refugees from 1 Oct 2026. See Barrier 8.",
+    "text": "FY2026 ceiling 7,500, raised to 17,500 in May 2026; three months of stipends (~$1,300/month); Medicaid ends for many refugees from 1 Oct 2026. See Barrier 8.",
     "mark": "care",
     "keys": []
    },
@@ -1217,7 +1260,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
      "url": "https://www.americashealthrankings.org/explore/measures/HealthInsurance/TN"
     },
     {
-     "t": "Tenn.",
+     "t": "Tenn. Code § 50-2-112, local wage rules (2019 text)",
      "url": "https://law.justia.com/codes/tennessee/2019/title-50/chapter-2/part-1/section-50-2-112/"
     },
     {
@@ -1234,11 +1277,11 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
      "url": "https://www.tn.gov/tdfi/mortgage-consumer-lending/tpl/tdfi-tpl-faq.html"
     },
     {
-     "t": "Tenn.",
+     "t": "Tenn. Code § 45-12-111 (2017 text)",
      "url": "https://law.justia.com/codes/tennessee/2017/title-45/chapter-12/section-45-12-111/"
     },
     {
-     "t": "Tenn.",
+     "t": "Tenn. Code § 45-17-112, payday loans (2010 text)",
      "url": "https://law.justia.com/codes/tennessee/2010/title-45/chapter-17/45-17-112/"
     },
     {
@@ -1449,6 +1492,39 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
     {
      "t": "America, schools reopen as charters",
      "url": "https://www.americamagazine.org/faith/2019/07/10/catholic-schools-memphis-reopen-charter-schools-fall/"
+    }
+   ]
+  },
+  {
+   "h": "Number checks (added 14 Dec 2026)",
+   "items": [
+    {
+     "t": "USDA, SNAP Fiscal Year 2027 Cost-of-Living Adjustments",
+     "url": "https://www.usda.gov/sites/default/files/guidance-documents/fna.snap-cola2027.pdf"
+    },
+    {
+     "t": "Federal Register, Emergency Presidential Determination on Refugee Admissions for FY2026 (27 May 2026)",
+     "url": "https://www.federalregister.gov/documents/2026/05/27/2026-10598/emergency-presidential-determination-on-refugee-admissions-for-fiscal-year-2026"
+    },
+    {
+     "t": "WPLN, bill on charities that house undocumented immigrants (Apr 2025)",
+     "url": "https://wpln.org/?p=175826"
+    },
+    {
+     "t": "Federal Reserve, Consumer Credit (G.19)",
+     "url": "https://www.federalreserve.gov/releases/g19/current/"
+    },
+    {
+     "t": "WHYY, Memphis follows Philadelphia's Driving Equality Act (Apr 2023)",
+     "url": "https://whyy.org/articles/driving-equality-act-traffic-stop-laws-black-drivers-memphis"
+    },
+    {
+     "t": "Memphis Police Department, crime at a 25-year low (9 Sep 2025)",
+     "url": "https://www.memphispolice.org/?p=5013"
+    },
+    {
+     "t": "WREG via Yahoo, Connect Memphis cameras",
+     "url": "https://www.yahoo.com/news/mpd-introduces-camera-based-crime-222031987.html"
     }
    ]
   }
