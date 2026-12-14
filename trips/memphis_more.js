@@ -553,6 +553,100 @@ T.interactive.CARD={kind:'Card',title:'Trash pickup 3 · During: the pocket card
  notice:'The card is short on purpose. The thinking happens before and after; on the street, the job is to notice and to listen.',yourCall:'Leaders: anything to add for your group?'};
 T.interactive.PICKUP.title='Trash pickup 4 · After: read the street';
 
+/* ---------- Different households, a different mix (14 Dec 2026) ----------
+   No barrier is ranked. Each composite household meets its own mix of barriers; changing one thing changes the mix.
+   Households are composites drawn from each barrier's "One day" line. They are not real families and not people students will meet.
+   No numbers here: every line points to the barrier page, where each number has its source, mark and link.
+   Barriers are found by the start of their title, so the lab survives any change in barrier order. */
+var MIXB={evict:'The eviction docket',bed:'No bed tonight',school:'The district line',air:'Water underneath',map:'The map drawn earlier',pay:'Pay with no safety net',food:'Food',
+ start:'Starting over',papers:'Papers',loan:'What a loan costs',stop:'Stopped and watched',ill:'Living with illness',bus:'Getting there'};
+function mixIdx(k){for(var i=0;i<T.barriers.length;i++)if(bare(T.barriers[i].title).indexOf(MIXB[k])===0)return i;return -1}
+function mixName(k){var i=mixIdx(k);return i<0?MIXB[k]:bare(T.barriers[i].title).split(/ [—:] |: | — /)[0]}
+var MIXH=[
+ {id:'renter',label:'A mother who rents, paid by the hour at a warehouse',
+  facts:['Rents an apartment in a large complex','Paid by the hour, with no paid sick days','Drives an older car to work','Two children in public school'],
+  on:{pay:'When a child is sick she stays home, and the day is not paid.',
+      evict:'One short paycheck can make the rent a week late, and a late week can become a court filing that stays on her record.',
+      loan:'When the car needs a repair, the fastest money is a loan against the car itself.',
+      school:'Her children’s school is old and half full, the kind the district is deciding whether to close.',
+      stop:'She drives every day. A dim light or an expired tag can mean a traffic stop, and stops like these fall hardest on Black drivers.'},
+  ifs:[{t:'The car breaks down for good',add:{bus:'Now the trip to work depends on a bus that may come once an hour.',food:'Groceries are now as far as she can carry them from the nearest store.'},drop:['loan','stop'],note:'Two barriers leave and two arrive. Losing the car did not make the week easier.'},
+       {t:'Her employer starts offering paid sick days',drop:['pay'],note:'This was one employer’s choice. No Tennessee law requires it, so the next job may not have it.'}]},
+ {id:'record',label:'A man with a conviction from ten years ago, staying with a cousin',
+  facts:['A felony record that is ten years old','No lease in his own name','No car','Applying for warehouse work'],
+  on:{papers:'Job and apartment applications both ask about a record, however old it is.',
+      pay:'The jobs still open to him pay by the hour and come with few protections.',
+      bus:'Without a car, the warehouses with openings are an hour or more away by bus.'},
+  ifs:[{t:'His cousin has to move out',add:{bed:'With no lease and a record, he may have nowhere to sleep, and sleeping outside can bring a new charge.'},note:'One change in someone else’s life brings a new barrier into his.'},
+       {t:'A free clinic clears his record',drop:['papers'],note:'Memphis court clerks and volunteers already run clinics like this.'}]},
+ {id:'arrived',label:'A father who arrived as a refugee last year, with his family',
+  facts:['Came with legal status, after years of screening','Trained in a profession in his home country','Works a night shift, the first job he was offered','Learning English'],
+  on:{start:'Help from the resettlement agency lasts only a few months, and the first job offered has to be taken.',
+      pay:'The night shift pays by the hour, far below what his training earned at home.',
+      papers:'Which benefits his family can use depends on the exact papers they hold.',
+      bus:'Few buses run when a night shift ends.'},
+  ifs:[{t:'The first months of support end',add:{evict:'Now the whole rent comes from one hourly paycheck.',loan:'With no credit history here, a bank is unlikely to lend, so a costly lender is what is left.'},note:'Nothing about the family changed. A deadline passed.'},
+       {t:'A coworker sells him a used car',add:{loan:'The car is bought on credit from the kind of lender that will take a new arrival.',stop:'He now drives at night, when a small equipment problem is most likely to be noticed.'},drop:['bus'],note:'One barrier leaves and two arrive.'}]},
+ {id:'owner',label:'A grandmother who owns her home in a neighborhood marked red on the 1930s lending map',
+  facts:['Owns the house her parents bought','Lives on a fixed income','Does not drive','Raising a grandchild'],
+  on:{map:'Lenders were told for decades not to lend on her street, and houses there are still worth less than the same house a few miles away.',
+      food:'The nearest full grocery store is two bus rides away.',
+      bus:'Every errand and appointment is planned around the bus.',
+      school:'Her grandchild’s school is one of the old buildings waiting for repairs.'},
+  ifs:[{t:'A grocery store opens within walking distance',drop:['food'],note:'Neighbors in several Memphis neighborhoods have worked for exactly this.'},
+       {t:'The roof starts to leak',add:{loan:'A low-value house and a fixed income make a bank loan hard to get, which leaves lenders that charge far more.'},note:'The map drawn before she was born shows up in what a roof repair costs her now.'}]},
+ {id:'boxtown',label:'A family in Southwest Memphis, near the industrial corridor',
+  facts:['Own a home that has been in the family for generations','One parent works at a hospital, paid by the hour','A child with asthma','One car'],
+  on:{air:'Refineries, a power plant and now a data center’s turbines are close to their home and school.',
+      ill:'A child’s asthma means regular medicine and sometimes the emergency room.'},
+  ifs:[{t:'The parent’s hours are cut and the job’s insurance ends',add:{pay:'Tennessee did not expand Medicaid, so a working parent can earn too much for TennCare and too little to buy insurance.'},note:'The illness did not change. Who pays for it did.'},
+       {t:'The car is in the shop for a month',add:{bus:'Clinic visits and the pharmacy now depend on the bus.'},note:'Count how many households on this page are one car repair away from a different week.'}]},
+ {id:'outside',label:'A man who has had no home of his own for a year',
+  facts:['Sleeps in a shelter when there is a bed, and outside when there is not','Does day labor when he can get it','Lost his ID','Has a long-term illness and no regular doctor'],
+  on:{bed:'Shelter beds run out, and sleeping on public land can be charged as a crime.',
+      papers:'Without an ID he cannot be hired on the books, rent a room or pick up a prescription.',
+      pay:'Day labor pays in cash, by the day, with nothing if he is hurt.',
+      ill:'An illness that needs steady care is hard to manage without a doctor, a fridge or a place to rest.',
+      bus:'The shelter, the clinic and the day-labor corner are in three different parts of the city.'},
+  ifs:[{t:'A housing program places him in an apartment',drop:['bed'],note:'Memphis agencies do this now. The other barriers do not leave when the keys arrive, but each one gets easier to work on.'},
+       {t:'A clinic near the shelter takes him as a patient',drop:['ill'],note:'Church-based and free clinics in Memphis already do this work.'}]}];
+window.LAB_KINDS.Mix=function(t,c,root){
+ var st={h:store('memphis:mix:h')||'',w:{}};
+ function draw(){
+  var mine=store('memphis:mix:mine')||'',H=MIXH.filter(function(x){return x.id===st.h})[0],h='';
+  h+='<div class="claim"><b>These households are composites.</b> Each one is put together from what the numbers and local reporting on this site say is common in Memphis. They are not real families, and they are not people you will meet. No household meets every barrier, and no two meet the same mix.</div>';
+  h+='<div class="sec"><p class="kick">Researching one barrier with a partner?</p><p class="muted" style="margin-top:0">Choose it, and each household will ask you about it. You can skip this.</p><p>'+
+   Object.keys(MIXB).map(function(k){return '<button class="btn'+(mine===k?'':' ghost')+'" style="margin:0 6px 6px 0;padding:6px 10px;font-size:14px" data-mine="'+k+'">'+esc(mixName(k))+'</button>'}).join('')+'</p></div>';
+  h+='<h3>Pick a household</h3><div class="wchoices">'+MIXH.map(function(x){return '<button data-h="'+x.id+'" class="'+(st.h===x.id?'on':'')+'">'+esc(x.label)+'</button>'}).join('')+'</div>';
+  if(H){
+   var w=st.w[H.id]||{},on={},added={},dropped=[],notes=[];
+   Object.keys(H.on).forEach(function(k){on[k]=H.on[k]});
+   H.ifs.forEach(function(f,i){if(!w[i])return;notes.push(f.note);(f.drop||[]).forEach(function(k){if(on[k]){delete on[k];dropped.push(k)}});Object.keys(f.add||{}).forEach(function(k){if(!on[k]){on[k]=f.add[k];added[k]=1}})});
+   var keys=Object.keys(MIXB).filter(function(k){return on[k]}),rest=Object.keys(MIXB).filter(function(k){return !on[k]&&dropped.indexOf(k)<0});
+   var changed=H.ifs.filter(function(f,i){return w[i]}).map(function(f){return f.t});
+   h+='<div class="fam walked"><h4>'+esc(H.label)+'</h4><ul>'+H.facts.map(function(f){return '<li>'+esc(f)+'</li>'}).join('')+'</ul></div>';
+   h+='<p class="kick">Change one thing</p><div class="wchoices">'+H.ifs.map(function(f,i){return '<button data-if="'+i+'" class="'+(w[i]?'on':'')+'" aria-pressed="'+!!w[i]+'">'+(w[i]?'✓ ':'')+esc(f.t)+'</button>'}).join('')+'</div>'+
+    (notes.length?notes.map(function(n){return '<p class="rfact">'+esc(n)+'</p>'}).join(''):'');
+   h+='<p class="kick">The barriers in this household’s week: '+keys.length+' of '+T.barriers.length+'</p><div class="areas">'+keys.map(function(k){var i=mixIdx(k);
+     return '<a class="area-btn" href="'+MEM+(i+1)+'"'+(mine===k?' aria-current="true"':'')+'><span class="n">'+(i+1)+'</span><b>'+esc(mixName(k))+(added[k]?' <span class="pill care">new</span>':'')+(mine===k?' <span class="pill ok">yours</span>':'')+'</b><span style="display:block;margin-top:6px">'+esc(on[k])+'</span></a>'}).join('')+'</div>';
+   if(dropped.length)h+='<p><b>No longer in the mix:</b> '+dropped.map(function(k){return esc(mixName(k))}).join(', ')+'.</p>';
+   h+='<p class="muted">Not in this household’s week, as far as these facts tell us: '+rest.map(function(k){return link(MEM+(mixIdx(k)+1),mixName(k))}).join(' · ')+'.</p>';
+   h+='<p class="muted" data-copyline>Household: '+esc(H.label)+'. '+(changed.length?'I changed: '+esc(changed.join('; '))+'. ':'')+'Barriers in its week: '+esc(keys.map(mixName).join(', '))+'.</p>';
+   if(mine){var q=on[mine]?'Your barrier, '+mixName(mine)+', is in this household’s week. Using what you found in your research, what would this household most want a visitor to understand about it?'
+      :'Your barrier, '+mixName(mine)+', is not in this household’s week. What one change in their life would bring it in?';
+    h+='<label class="ans"><span>'+esc(q)+'</span><textarea data-k="memphis:mix:q:'+H.id+':'+mine+'" rows="3">'+esc(store('memphis:mix:q:'+H.id+':'+mine))+'</textarea></label>'}
+   h+='<label class="ans"><span>Which two barriers in this household’s week make each other worse? How?</span><textarea data-k="memphis:mix:pair:'+H.id+'" rows="3">'+esc(store('memphis:mix:pair:'+H.id))+'</textarea></label>';
+   h+='<p class="muted">Now pick a different household. Notice which barriers come back, and which ones only one household meets.</p>'}
+  root.innerHTML=h;
+  root.querySelectorAll('[data-mine]').forEach(function(b){b.onclick=function(){store('memphis:mix:mine',mine===b.dataset.mine?'':b.dataset.mine);draw()}});
+  root.querySelectorAll('[data-h]').forEach(function(b){b.onclick=function(){st.h=b.dataset.h;store('memphis:mix:h',st.h);draw()}});
+  root.querySelectorAll('[data-if]').forEach(function(b){b.onclick=function(){var w=st.w[st.h]=st.w[st.h]||{};w[b.dataset.if]=!w[b.dataset.if];draw();var x=root.querySelector('[data-if="'+b.dataset.if+'"]');x&&x.focus()}});
+  root.querySelectorAll('textarea[data-k]').forEach(function(x){x.oninput=function(){store(x.dataset.k,x.value)}})}
+ draw()};
+T.interactive.MIX={kind:'Mix',title:'Different households, a different mix',question:'No two households in Memphis meet the same barriers. Pick a household, see which barriers are in its week, then change one thing and watch the mix change.',
+ notice:'No barrier came first or mattered most for everyone. What mattered was the mix, and how one barrier made another worse. A single change (a car, a deadline, a cousin moving) could bring in a barrier that was not there the week before.',
+ yourCall:'After looking at three households: which barrier showed up most often, and which one would you have missed if you had only met one household?'};
+
 /* pointers: Before you go (parts 1 to 3) and After you return (part 4) */
 var prevBefore=T.beforeExtra;
 T.beforeExtra=function(p){if(prevBefore)prevBefore(p);var d=document.createElement('div');
