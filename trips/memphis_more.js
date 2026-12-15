@@ -766,3 +766,57 @@ if(T.theology&&T.theology.readings)T.theology.readings=T.theology.readings.conca
  '**Presence as witness.** People with a court date in Memphis sometimes ask a court-watch volunteer to sit in, because they are treated with more respect when someone is watching (Court Watch, on the *Before you go* tab). Encounter starts with showing up and seeing. Being present is already a way of honoring a person’s dignity.',
  '**Profit over people.** In 1892 a white mob destroyed the People’s Grocery because a Black-owned store was succeeding. Today the xAI turbines in Boxtown put a data center’s power ahead of the air its neighbors breathe. Both put what something earns ahead of who it harms. Encounter refuses that trade: it starts with the person in front of you, not with what they are worth.']);
 })();
+
+/* ---- Lab: Who gets cut off (Memphis addendum D2, 15 Dec 2026). One February bill, two cities.
+   Every number carries its source and link; interest is simple monthly interest, our arithmetic. ---- */
+(function(){'use strict';
+var T=window.TRIPS&&window.TRIPS.memphis;if(!T||!window.LAB_KINDS)return;
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function store(k,v){try{if(v===undefined)return localStorage.getItem('imm:'+k)||'';localStorage.setItem('imm:'+k,v)}catch(e){return ''}}
+function money(x){return '$'+(Math.round(x*100)/100).toFixed(2).replace(/\.00$/,'')}
+function src(t,u,m){return ' <span class="muted">('+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(t)+'</a>':esc(t))+')</span> <span class="pill '+(m==='care'?'care':'ok')+'">'+(m==='care'?'read with care':'checked')+'</span>'}
+var HOW='https://mlk50.com/2026/08/13/mlgw-utility-cutoffs-hit-low-income-memphians-the-hardest-how-do-they-actually-work/',
+    RATE='https://mlk50.com/2026/08/12/1-in-5-memphis-households-had-its-utilities-cut-off-in-2025-and-disconnections-are-on-the-rise/';
+var BILL=287,
+    WAGE={m:{w:7.25,t:'U.S. Department of Labor',u:'https://www.dol.gov/agencies/whd/minimum-wage/state',l:'Tennessee uses the federal minimum, $7.25 an hour'},
+          d:{w:19.29,t:'Denver Department of Finance',u:'https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Department-of-Finance/News/2025/Denver-Local-Minimum-Wage-Adjusts-to-19.29-per-Hour-for-2026',l:'Denver’s minimum wage, $19.29 an hour (2026)'}},
+    LEND={m:[{id:'flex',l:'A flex loan',apr:2.795,s:'Tennessee allows flex loans up to 279.5% a year',t:'ProPublica',u:'https://www.propublica.org/article/flex-loans-tennessee-advance-financial'},
+             {id:'card',l:'A credit card, if the credit file allows',apr:0.2119,s:'Average credit-card rate, 21.19% a year (Q3 2026)',t:'Federal Reserve G.19',u:'https://www.federalreserve.gov/releases/g19/20261106/g19.pdf'}],
+          d:[{id:'pay',l:'A payday loan',apr:0.36,s:'Colorado caps payday loans at 36% a year (since 2019)',t:'CPR News',u:'https://cpr.org/2018/10/15/proposition-111-new-limitations-on-payday-lenders-explained'},
+             {id:'card',l:'A credit card, if the credit file allows',apr:0.2119,s:'Average credit-card rate, 21.19% a year (Q3 2026)',t:'Federal Reserve G.19',u:'https://www.federalreserve.gov/releases/g19/20261106/g19.pdf'}]};
+window.LAB_KINDS.Cutoff=function(t,c,root){
+ var st={m:store('memphis:cut:m')||'flex',d:store('memphis:cut:d')||'pay',n:+(store('memphis:cut:n')||1)};
+ function pick(city){return LEND[city].filter(function(x){return x.id===st[city]})[0]||LEND[city][0]}
+ function cost(L){return BILL*L.apr/12*st.n}
+ function draw(){
+  var M=pick('m'),D=pick('d'),cm=cost(M),cd=cost(D),hm=(BILL+cm)/WAGE.m.w,hd=(BILL+cd)/WAGE.d.w,h='';
+  h+='<div class="claim"><b>The household is a composite.</b> It is not a real family and not someone you will meet. The numbers are real.</div>';
+  h+='<p>Say the February bill from MLGW, the city’s public utility for power, gas and water, comes to <b>'+money(BILL)+'</b>, the average monthly MLGW bill as of July 2025'+src('MLK50',HOW,'ok')+'. A winter bill can run higher. This month there is no money for it.</p>';
+  h+='<h3>If they wait</h3><ol class="tl">'+
+   '<li>After a cutoff notice, the household has <b>10 business days</b> to pay down the balance.</li>'+
+   '<li>Then the <b>electricity</b> is cut first.</li>'+
+   '<li><b>7 days</b> later, if nothing is paid, the <b>gas</b> is cut. In February, that is the heat.</li>'+
+   '<li>From <b>20 days</b> after the electricity, the <b>water</b> can be cut.</li>'+
+   '<li>Getting service back costs a <b>$58</b> reconnection fee, on top of the bill.</li></ol>'+
+   '<p class="muted">All from MLGW’s policies as reported by'+src('MLK50',HOW,'ok')+'</p>'+
+   '<p>MLGW has a winter shutoff pause, but only for seniors and disabled customers who owe <b>under $200</b>, and only if they are under $200 by 30 November'+src('MLK50',HOW,'ok')+'. A '+money(BILL)+' balance is over that line (our arithmetic).</p>'+
+   '<p>In 2025, <b>75,378</b> of <b>379,420</b> MLGW households were cut off at least once for not paying, <b>19.9%</b>, about 1 in 5'+src('MLK50, from MLGW records',RATE,'ok')+'. The Denver figure is not on this site yet.</p>';
+  h+='<h3>If they borrow</h3><p>How many months until they can pay it back? '+[1,2,3].map(function(n){return '<button class="btn'+(st.n===n?'':' ghost')+'" style="margin:0 6px 6px 0;padding:6px 12px" data-n="'+n+'" aria-pressed="'+(st.n===n)+'">'+n+'</button>'}).join('')+'</p>';
+  function col(city,name,L,c2,hrs){return '<div class="fam walked"><h4>'+esc(name)+'</h4><div class="wchoices">'+LEND[city].map(function(x){return '<button data-'+city+'="'+x.id+'" class="'+(x.id===L.id?'on':'')+'" aria-pressed="'+(x.id===L.id)+'">'+esc(x.l)+'</button>'}).join('')+'</div>'+
+   '<p>'+esc(L.s)+src(L.t,L.u,'ok')+'</p>'+
+   '<p>Interest on '+money(BILL)+' for '+st.n+' month'+(st.n>1?'s':'')+': <b>'+money(c2)+'</b>. Paid back in all: <b>'+money(BILL+c2)+'</b>.</p>'+
+   '<p>Hours of work at the minimum wage to pay it back: <b>'+(Math.round(hrs*10)/10)+'</b>. '+esc(WAGE[city].l)+src(WAGE[city].t,WAGE[city].u,'ok')+'</p></div>'}
+  h+='<div class="rlist">'+col('m','In Memphis',M,cm,hm)+col('d','In Denver',D,cd,hd)+'</div>';
+  h+='<p class="muted">Interest here is simple interest at the yearly rate, divided by 12, for each month borrowed. Hours are before taxes. Real loans add fees and terms, so real costs can be higher (our arithmetic).</p>';
+  h+='<p class="muted" data-copyline>Who gets cut off: borrowing '+money(BILL)+' for '+st.n+' month'+(st.n>1?'s':'')+'. Memphis, '+esc(M.l.toLowerCase())+': '+money(cm)+' in interest, '+(Math.round(hm*10)/10)+' hours at $7.25. Denver, '+esc(D.l.toLowerCase())+': '+money(cd)+' in interest, '+(Math.round(hd*10)/10)+' hours at $19.29.</p>';
+  h+='<label class="ans"><span>The bill is the same. What made keeping the heat on cost more in one city than the other, and who decided it?</span><textarea data-k="memphis:cut:why" rows="3">'+esc(store('memphis:cut:why'))+'</textarea></label>';
+  h+='<label class="ans"><span>Who in your house would know what to do if the gas were shut off in February?</span><textarea data-k="memphis:cut:home" rows="3">'+esc(store('memphis:cut:home'))+'</textarea></label>';
+  root.innerHTML=h;
+  root.querySelectorAll('[data-n]').forEach(function(b){b.onclick=function(){st.n=+b.dataset.n;store('memphis:cut:n',String(st.n));draw();var x=root.querySelector('[data-n="'+st.n+'"]');x&&x.focus()}});
+  ['m','d'].forEach(function(city){root.querySelectorAll('[data-'+city+']').forEach(function(b){b.onclick=function(){st[city]=b.dataset[city];store('memphis:cut:'+city,st[city]);draw();var x=root.querySelector('[data-'+city+'="'+st[city]+'"]');x&&x.focus()}})});
+  root.querySelectorAll('textarea[data-k]').forEach(function(x){x.oninput=function(){store(x.dataset.k,x.value)}})}
+ draw()};
+T.interactive.CUTOFF={kind:'Cutoff',title:'Who gets cut off',question:'A household gets a February utility bill it can’t cover this month. What does it take to keep the heat on, in Memphis and in Denver?',
+ notice:'The bill was the same in both cities. What changed was the rules around it: how fast the power goes off, who the winter pause protects, and how much a lender may legally charge to cover the gap.',
+ yourCall:'If you could change one rule in Memphis so fewer households lose their heat in February, which would it be, and who would have to agree?'};
+})();
