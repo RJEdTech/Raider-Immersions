@@ -863,9 +863,9 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
    "doing": "Women's producer groups and the common kitchen (Barrier 12); women running for office under the 2020 law that requires equal numbers of men and women on ballots; workshops where men and women act out each other's work; grandmothers and older sisters sharing care.",
    "denver": "",
    "denverKeys": [
+    "D-UNPAID",
     "D-CHILDCARE",
-    "D-LEAVE",
-    "D-UNPAID"
+    "D-LEAVE"
    ],
    "mirrorQ": "Who does the *woman's job* in your house, and what would it cost to pay someone to do it?"
   }
