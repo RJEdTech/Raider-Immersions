@@ -133,7 +133,7 @@ window.DMIRROR={
     "mark": "care"
    },
    {
-    "text": "Denver Health served **271,089** people (1.41 million visits) in 2025, including **13,784** people experiencing homelessness. — Denver Health, *Report to the City 2025*. It projected **$155.5 million** in uncompensated care for 2024; uninsured visits rose from 61,000 (2022) to 75,000 (2023). — Denver7, Sept 2024. Projection; find the 2025 actual in the full Report to the City (Uncompensated Care section, beyond the part read).",
+    "text": "Denver Health served **271,089** people (1.41 million visits) in 2025, including **13,784** people experiencing homelessness. — Denver Health, *Report to the City 2025*. It projected **$155.5 million** in uncompensated care for 2024; uninsured visits rose from 61,000 (2022) to 75,000 (2023). — Denver7, Sept 2024. The 2024 figure is a projection.",
     "mark": "care"
    },
    {
