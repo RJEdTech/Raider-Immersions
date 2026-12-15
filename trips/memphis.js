@@ -289,11 +289,25 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
      "url": "https://memphischamber.com/blog/press-release/greater-memphis-chamber-commends-shelby-county-health-departments-approval-of-xais-environmentally-advanced-backup-power-system/"
     },
     {
-     "text": "Aug 2025: the City Council directed 25% of xAI-generated tax revenue to nearby communities.",
-     "src": "SELC, 2026",
-     "mark": "care",
+     "text": "**Jul 2025:** the Shelby County Health Department's permit lets the 15 turbines emit up to **87 tons** of NOx a year, counted over any 12 months.",
+     "src": "TechCrunch, reporting the permit (3 Jul 2025)",
+     "mark": "ok",
+     "note": "Set it beside the card above: the Chamber's 2 ppm, and SELC's estimate for the turbines that ran without a permit.",
+     "url": "https://techcrunch.com/2025/07/03/xai-gets-permits-for-15-natural-gas-generators-at-memphis-data-center"
+    },
+    {
+     "text": "**Aug 2025:** the City Council voted **11–0** to set aside 25% of the city's property tax on the xAI sites for neighborhoods within five miles of them.",
+     "src": "Daily Memphian (19 Aug 2025); City of Memphis ordinance text",
+     "mark": "ok",
      "note": "",
-     "url": "https://www.selc.org/news/inside-memphis-fight-against-xai/"
+     "url": "https://dailymemphian.com/article/54266/memphis-city-council-xai-funds-hyde-park-land"
+    },
+    {
+     "text": "**Jul 2026:** for fiscal 2026 that 25% came to **$3,259,282**. The city proposed spending it in Boxtown and the rest of ZIP code 38109 within five miles. Some residents said the amount was too small.",
+     "src": "WSMV (22 Jul 2026)",
+     "mark": "ok",
+     "note": "A proposal when reported; check whether the full Council has voted on it.",
+     "url": "https://www.wsmv.com/2026/07/22/boxtown-residents-react-3m-xai-tax-revenue-reinvestment-proposal/"
     }
    ],
    "plain": "Memphis drinks some of the best water of any U.S. city, pumped from deep sand underground (the aquifer), much of it more than 2,000 years old. But the clay layer that protects it has holes, and the neighborhoods above those holes are also where the city has put its oil refinery, its power plants, and now the world's largest AI supercomputer.",
@@ -335,7 +349,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
      "text": "Binghampton was redlined in the 1930s; Black Memphians in redlined areas have the highest local rates of asthma, diabetes and high blood pressure.",
      "src": "Daily Memphian, May 2023",
      "mark": "care",
-     "note": "No numbers given; the study is unnamed.",
+     "note": "No numbers given, and the article does not say where the health rates come from. The study it does name, by Michael Esposito of Washington University in St. Louis, ties today's home values and life expectancy to the old map.",
      "url": "https://dailymemphian.com/article/35310"
     }
    ],

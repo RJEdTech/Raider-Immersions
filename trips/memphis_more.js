@@ -135,7 +135,7 @@ var NEW=[
  numbers:[
   N('Memphis has the **second-highest** rate of newly diagnosed HIV cases among large U.S. metro areas, after Miami.','Daily Memphian (2023)','https://dailymemphian.com/article/36940/shelby-county-health-department-free-hiv-testing-2023'),
   N('**352** people in Shelby County were newly diagnosed with HIV in 2023 (338 in 2022; 258 in 2017).','MLK50, from federal data (2025)','https://mlk50.com/?p=32013'),
-  N('New HIV diagnoses in Memphis: **39** per 100,000 people (2021).','AIDSVu, Memphis city profile','https://aidsvu.org/local-data/united-states/south/tennessee/shelby-county/','care','AIDSVu has moved its city pages; the link opens its Shelby County profile.'),
+  N('New HIV diagnoses in Shelby County: **38.6** per 100,000 people in 2023. Tennessee as a whole: **12.7**.','Tennessee Department of Health, *Tennessee HIV Epidemiological Profile* (Oct 2025)','https://www.tn.gov/content/dam/tn/health/program-areas/hiv/Tennessee-HIV-Epidemiological-Profile.pdf','ok','County, not city: Memphis is most of Shelby County.'),
   N('United States: **13.7** new HIV diagnoses per 100,000 people aged 13 and older (2023).','CDC, HIV Surveillance Report (2023 data)','https://stacks.cdc.gov/view/cdc/177771/cdc_177771_DS1.pdf'),
   N('Colorado: **7.5** new HIV diagnoses per 100,000 (2022).','Colorado Department of Public Health and Environment, *HIV in Colorado* (2022)','https://spl.cde.state.co.us/artemis/heserials/he1946015internet/he19460152022internet.pdf'),
   N('From 2018 to 2023, HIV rates in Shelby County rose **36%** overall and **40%** among 15- to 19-year-olds.','Tennessee Department of Health and Shelby County Health Department, via Memphis Flyer (2024)','https://www.memphisflyer.com/?p=25141013'),
@@ -198,11 +198,13 @@ var REPORTING={
   R('How the six suburbs that left the merged district in 2014 fit a national pattern of towns breaking away from larger school districts.','Chalkbeat Tennessee (May 2017)','https://www.chalkbeat.org/tennessee/2017/5/12/21102802/memphis-s-new-municipal-districts-reflect-a-broader-trend-school-district-secessions')],
  'Water underneath, air above':[
   R('How the Chamber of Commerce promoted xAI to neighbors in Boxtown, including a mailer listing agencies that said they have no authority over the facility.','MLK50 and ProPublica (Aug 2025)','https://www.propublica.org/article/memphis-xai-colossus-elon-musk-chamber-messaging'),
-  R('An investigation that used public satellite data to compare air pollution in South Memphis before and after the data center opened.','TIME (Aug 2025)','https://time.com/7308925/elon-musk-memphis-ai-data-center/')],
+  R('An investigation that used public satellite data to compare air pollution in South Memphis before and after the data center opened.','TIME (Aug 2025)','https://time.com/7308925/elon-musk-memphis-ai-data-center/'),
+  R('Neighbors in Boxtown and Southwest Memphis ask for answers from xAI, a say before new plants are approved near them, and an end to the gas turbines.','MLK50, via Capital B (Apr 2025)','https://capitalbnews.org/?p=18872')],
  'The map drawn earlier':[
   R('How the 1930s lending map marked South Memphis, North Memphis and Downtown in red, with patches on Orange Mound and Binghampton, and what residents are doing about it now.','High Ground News, Seeing Red, parts I and II (2019)','https://highgroundnews.com/features/SeeingRedlining.aspx'),
   R('Three neighborhoods a few miles apart, and how the grade each was given in the 1930s still shows in people’s health.','Daily Memphian (May 2023)','https://dailymemphian.com/article/35310'),
-  R('A long history of housing and power in Memphis, starting from the day in 1953 the city burned down the Church family’s house.','Places Journal, Memphis Burning (2016)','https://placesjournal.org/article/memphis-burning/')],
+  R('A long history of housing and power in Memphis, starting from the day in 1953 the city burned down the Church family’s house.','Places Journal, Memphis Burning (2016)','https://placesjournal.org/article/memphis-burning/'),
+  R('After 1968, Black public-housing tenants and organizers fought poor conditions, harsh rules and urban-renewal clearance with rent strikes and lawsuits.','MLK50, series on the Memphis renters movement','https://mlk50.com/?p=28176')],
  'Pay with no safety net':[
   R('What happened when the 25 largest employers in the Memphis area were asked what they pay their workers.','MLK50 (Apr 2018)','https://mlk50.com/2018/04/02/do-memphis-25-largest-employers-pay-workers-enough-to-live-on-nearly-half-wont-say/'),
   R('Warehouse workers who packed everyday goods through the first months of the pandemic, and how little protection they say they were given.','MLK50 and ProPublica (2020)','https://www.propublica.org/article/these-workers-packed-lip-gloss-and-pandora-charm-bracelets-they-were-labeled-essential-but-didnt-feel-safe'),

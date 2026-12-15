@@ -415,8 +415,8 @@ add('memphis',11,{b:'Stopped and watched',k:'bar',t:'Traffic stops in under six 
    rows:[['Traffic stops Memphis police reported, Jan 2018 to Aug 2023',866164,'x'],['People who live in Memphis (about)',630000]],
    say:'More stops than residents. Of the stops that ended in a ticket or an arrest, most were for minor infractions.'});
 add('memphis',12,{b:'Living with illness',k:'bar',t:'New HIV diagnoses for every 100,000 people in a year',u:'',s:['n2','n3','n4'],
-   rows:[['Memphis (2021)',39,'x'],['United States (2023)',13.7,'u'],['Colorado (2022)',7.5,'h']],
-   say:'The years differ, but the gap does not close: Memphis is close to three times the national rate (our arithmetic).'});
+   rows:[['Shelby County (2023)',38.6,'x'],['Tennessee (2023)',12.7],['United States (2023)',13.7,'u'],['Colorado (2022)',7.5,'h']],
+   say:'Shelby County is close to three times the national rate (our arithmetic). The U.S. figure counts people 13 and older.'});
 add('memphis',12,{b:'Living with illness',k:'bar',t:'Years a baby born here can expect to live, by neighborhood',u:' years',s:['n9'],
    rows:[['A census tract near Presidents Island',65.3,'x'],['One pocket of Binghampton, near Midtown (about)',66],['A census tract in Collierville',84.6]],
    say:'Same county, more than 19 years apart (our arithmetic).'});
