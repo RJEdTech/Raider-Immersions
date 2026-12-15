@@ -9,7 +9,8 @@
    If these barriers are later written into the research packet, the guard below skips any that already exist. */
 (function(){'use strict';
 var T=window.TRIPS&&window.TRIPS.memphis;if(!T)return;
-T.classTools=true; /* class tools (copy lines, single-answer copies, See it sets): Memphis only for now */
+T.classTools=true; /* class tools (copy lines, single-answer copies, See it sets, before-the-trip view): Memphis only for now */
+T.preNote='You travel with **Serve901**, a program of the Memphis nonprofit **City Leadership**. It plans each group’s week with local organizations.';
 function N(text,src,url,mark,note){return {text:text,src:src,url:url,mark:mark||'ok',note:note||''}}
 
 /* ---------- Look closer: for the ten existing barriers (facts drawn only from each barrier's own number cards) ---------- */
@@ -88,7 +89,7 @@ var NEW=[
  who:'**Who decided:** the Memphis Police Department chose its stop strategy; the Tennessee General Assembly and the governor voided the city’s limit on minor stops (2024) and redrew the congressional map (2026); the U.S. Justice Department investigated, issued findings and then withdrew them; the President created the Memphis Safe Task Force (2025). **Who gains:** supporters say residents gain safety from violent crime, and point to falling crime numbers. **Who pays:** Black drivers stopped for minor violations; voters whose district was split; immigrant families caught in the task force’s arrests.',
  contested:'Whether the 2025–26 drop in crime came from the federal task force: the White House credits it, while Memphis police had already reported overall crime at a 25-year low, and murders at a six-year low, days before the task force was created. Whether cameras reduce crime: a 2021 newspaper analysis found crime rose through a decade of camera growth; police point to falling crime downtown since 2025. Whether the new congressional map is legal: lawsuits were filed in 2026. Weigh the claims yourself.',
  nlb:'Nature: nothing. Luck: which officer, which night. **Built:** the stop strategy, the state override, the camera network, the district lines.',
- doing:'Tyre Nichols’s family, civil rights groups and local organizers pushed the city’s Driving Equality Act in 2023; in its first eight months, stops for the targeted minor violations fell by about half, until the state voided it. The NAACP and other groups challenge the new congressional map in court. MLK50 and the Daily Memphian investigate police and camera spending. At the National Civil Rights Museum, where students stand at the Lorraine Motel, the long history stays in view.',
+ doing:'Tyre Nichols’s family, civil rights groups and local organizers pushed the city’s Driving Equality Act in 2023; in its first eight months, stops for the targeted minor violations fell by about half, until the state voided it. The NAACP and other groups challenge the new congressional map in court. MLK50 and the Daily Memphian investigate police and camera spending. The National Civil Rights Museum, at the Lorraine Motel, keeps the long history in view.',
  denver:'Denver sends a mental-health clinician and a paramedic, not police, to some 911 calls (the STAR program); a Stanford study of its 2020 pilot found reports of the targeted low-level crimes fell 34%, with no rise in serious crime. In May 2025 the Denver City Council voted unanimously against extending its license-plate camera contract over fears about who could see the data; the city later moved to a new vendor and proposed cutting its cameras from 111 to 50. Colorado’s congressional districts are drawn by an independent commission rather than by the legislature.',
  denverKeys:[],
  mirrorQ:'Who decides how your neighborhood in Denver is policed and watched, and how your vote is counted? Could your state override your city the way Tennessee overrode Memphis?',
@@ -262,7 +263,7 @@ var TRASHG=[
   ['soda','Soda or energy-drink cans and bottles',{q:'What does the nearest store stock, and how far is the nearest full grocery store?',bar:7,f:N('Tennessee is not one of the 10 states with a bottle deposit (Colorado isn’t either), so nobody is paid to bring cans back. Instead, since the early 1980s a tax that the soft-drink and beer industries lobbied for has paid for litter cleanup: about **$7.8 million** in fiscal 2022. Bills to change that tax are written to end it if a deposit law ever passes.','Tennessee Department of Transportation (2022); Tennessee General Assembly bill summaries','https://www.tn.gov/content/dam/tn/tdot/environmental/Litter%20Memo%20and%20Infographic%20Oct%202022.pdf','care','The repeal clause is in recent bills; check the current law.')}],
   ['water','Water bottles',{q:'Did people trust the tap that week? Is there anywhere nearby to refill a bottle?',bar:13,f:N('In January 2024 a deep freeze broke about 70 water mains, and all of Memphis had to boil its water for **five days**.','AP (Jan 2024)','https://wtop.com/national/2024/01/memphis-utility-lifts-boil-water-advisory-after-5-days')}],
   ['alcohol','Beer cans or liquor bottles',{q:'Who sells it on this block, and what else can you buy within walking distance?',f:N('Trash is real evidence: archaeologist William Rathje’s Garbage Project sorted household garbage in Tucson from 1973 and found more drinking than people reported on surveys. But household garbage belongs to one home; street litter belongs to everyone who passes by.','SAGE Encyclopedia of Consumption and Waste','https://sk.sagepub.com/ency/edvol/embed/consumption-waste/chpt/arizona-waste-characterization-study','care','The second sentence is our caution, not Rathje’s finding.')}],
-  ['fastfood','Fast-food cups and wrappers',{q:'If you had no car, where could you buy a fresh meal within a ten-minute walk?',bar:7,f:N('A university group on a Serve901 trip described Midtown, where you stay, as a food desert.','Belmont University (2023)','https://belmont.edu/stories/articles/2023/plunge-trip-staff-reflection.html','care')}],
+  ['fastfood','Fast-food cups and wrappers',{q:'If you had no car, where could you buy a fresh meal within a ten-minute walk?',bar:7,f:N('A university group on a Serve901 trip described Midtown as a food desert.','Belmont University (2023)','https://belmont.edu/stories/articles/2023/plunge-trip-staff-reflection.html','care')}],
   ['snack','Chips, candy and single-serve sizes',{q:'Why might someone buy the small size, even when the big one is cheaper per ounce?',bar:6,f:N('Low-income households save by buying cheaper brands, but lose much of it buying **smaller packages** at a higher price per unit: they pay 5.5% more per roll of toilet paper than if they bought like high-income households. Buying in bulk could save them about 5% on groceries, if they had the cash on hand.','University of Michigan (Orhun and Palazzolo); Chicago Booth Review (Hossain)','https://www.ns.umich.edu/new/releases/23488-why-the-poor-pay-more-at-the-store')}]]],
  ['Tobacco',[
   ['smoke','Cigarette butts, packs or vape cartridges',{q:'Who advertises here, and to whom?',bar:12,f:N('Since the 1950s tobacco companies have aimed menthol marketing at Black Americans through event sponsorships, free samples and store promotions. In the 1950s fewer than 10% of Black smokers used menthols; today about **85%** do.','Campaign for Tobacco-Free Kids; CDC','https://TobaccoFreeKids.org/what-we-do/industry-watch/menthol-report')}]]],
@@ -556,7 +557,7 @@ T.interactive.HOME={kind:'Home',title:'Trash pickup 2 · Before: your own block 
  yourCall:'What did your own street teach you that you want to remember in Memphis?'};
 T.interactive.CARD={kind:'Card',title:'Trash pickup 3 · During: the pocket card',question:'No phones on the street. Print the half-sheet: safety, three things to notice, what to do if a neighbor talks to you, and two lists to mark in pen. One page makes two cards.',
  notice:'The card is short on purpose. The thinking happens before and after; on the street, the job is to notice and to listen.',yourCall:'Leaders: anything to add for your group?'};
-T.interactive.PICKUP.title='Trash pickup 4 · After: read the street';
+T.interactive.PICKUP.title='Trash pickup 4 · After: read the street';T.interactive.PICKUP.afterOnly=true;
 
 /* ---------- Different households, a different mix (14 Dec 2026) ----------
    No barrier is ranked. Each composite household meets its own mix of barriers; changing one thing changes the mix.
@@ -615,11 +616,30 @@ var MIXH=[
       bus:'The shelter, the clinic and the day-labor corner are in three different parts of the city.'},
   ifs:[{t:'A housing program places him in an apartment',drop:['bed'],note:'Memphis agencies do this now. The other barriers do not leave when the keys arrive, but each one gets easier to work on.'},
        {t:'A clinic near the shelter takes him as a patient',drop:['ill'],note:'Church-based and free clinics in Memphis already do this work.'}]}];
+/* The same household under Colorado and Denver rules (14 Dec 2026). Reasons come only from each barrier's own Denver note
+   and from the loan lab; no numbers are repeated here. leave:1 = the barrier leaves this household's week. */
+var MIXD={
+ pay:{leave:1,t:'Colorado sets a higher minimum wage, requires paid sick days at every employer and covers low-income working adults through Medicaid. A rule helps only where it is enforced.'},
+ loan:{leave:1,t:'Colorado voters capped what a small loan can cost, so the fastest cash is far cheaper there. The loan lab shows the difference.',href:'#memphis/labs/E'},
+ evict:{t:'Rent is high in Denver too, and many Colorado renters are stretched to pay it.'},
+ bed:{t:'Colorado does not make camping a felony, but Denver bans it by city ordinance, and people still sleep outside.'},
+ school:{t:'Denver families can choose a school outside their zone, but getting there limits who can use the choice. Denver had its own fight over a district line.'},
+ air:{t:'Denver has its own industrial corridor, along I-70, beside homes and a refinery.'},
+ map:{t:'Denver was graded by the same federal lending maps, and the neighborhoods marked worst were later cut by highways.'},
+ food:{t:'Food assistance is a federal program, so the benefit is the same in both states. Where the grocery stores are is not set by the state.'},
+ start:{t:'Refugee support follows federal rules, so the deadlines are the same in Colorado.'},
+ papers:{t:'A record or a missing ID follows a person across a state line.'},
+ stop:{t:'Denver has changed who answers some 911 calls and cut back its license-plate cameras. Traffic stops are still part of policing there.'},
+ ill:{t:'Colorado’s Medicaid covers more working adults, which changes who pays. The illness and the trip to the clinic stay.'},
+ bus:{t:'Fewer Denver households go without a car, but a household with no car depends on the bus there too.'}};
+var MIXDH={outside:{pay:{t:'Cash day labor sits outside wage and sick-leave rules in Denver too. A rule helps only where it is enforced.'}}};
+function mixDen(hid,k){return (MIXDH[hid]&&MIXDH[hid][k])||MIXD[k]}
 window.LAB_KINDS.Mix=function(t,c,root){
- var st={h:store('memphis:mix:h')||'',w:{}};
+ var st={h:store('memphis:mix:h')||'',w:{},dv:false};
  function draw(){
   var mine=store('memphis:mix:mine')||'',H=MIXH.filter(function(x){return x.id===st.h})[0],h='';
-  h+='<div class="claim"><b>These households are composites.</b> Each one is put together from what the numbers and local reporting on this site say is common in Memphis. They are not real families, and they are not people you will meet. No household meets every barrier, and no two meet the same mix.</div>';
+  h+='<div class="claim"><b>These households are composites.</b> Each one is put together from what the numbers and local reporting on this site say is common in Memphis. They are not real families, and they are not people you will meet. No household meets every barrier, and no two meet the same mix.</div>'+
+   '<p><b>When you meet someone in Memphis, they are not one of these households. Do not fit a person to a page.</b></p>';
   h+='<div class="sec"><p class="kick">Researching one barrier with a partner?</p><p class="muted" style="margin-top:0">Choose it, and each household will ask you about it. You can skip this.</p><p>'+
    Object.keys(MIXB).map(function(k){return '<button class="btn'+(mine===k?'':' ghost')+'" style="margin:0 6px 6px 0;padding:6px 10px;font-size:14px" data-mine="'+k+'">'+esc(mixName(k))+'</button>'}).join('')+'</p></div>';
   h+='<h3>Pick a household</h3><div class="wchoices">'+MIXH.map(function(x){return '<button data-h="'+x.id+'" class="'+(st.h===x.id?'on':'')+'">'+esc(x.label)+'</button>'}).join('')+'</div>';
@@ -632,10 +652,20 @@ window.LAB_KINDS.Mix=function(t,c,root){
    h+='<div class="fam walked"><h4>'+esc(H.label)+'</h4><ul>'+H.facts.map(function(f){return '<li>'+esc(f)+'</li>'}).join('')+'</ul></div>';
    h+='<p class="kick">Change one thing</p><div class="wchoices">'+H.ifs.map(function(f,i){return '<button data-if="'+i+'" class="'+(w[i]?'on':'')+'" aria-pressed="'+!!w[i]+'">'+(w[i]?'✓ ':'')+esc(f.t)+'</button>'}).join('')+'</div>'+
     (notes.length?notes.map(function(n){return '<p class="rfact">'+esc(n)+'</p>'}).join(''):'');
-   h+='<p class="kick">The barriers in this household’s week: '+keys.length+' of '+T.barriers.length+'</p><div class="areas">'+keys.map(function(k){var i=mixIdx(k);
-     return '<a class="area-btn" href="'+MEM+(i+1)+'"'+(mine===k?' aria-current="true"':'')+'><span class="n">'+(i+1)+'</span><b>'+esc(mixName(k))+(added[k]?' <span class="pill care">new</span>':'')+(mine===k?' <span class="pill ok">yours</span>':'')+'</b><span style="display:block;margin-top:6px">'+esc(on[k])+'</span></a>'}).join('')+'</div>';
-   if(dropped.length)h+='<p><b>No longer in the mix:</b> '+dropped.map(function(k){return esc(mixName(k))}).join(', ')+'.</p>';
-   h+='<p class="muted">Not in this household’s week, as far as these facts tell us: '+rest.map(function(k){return link(MEM+(mixIdx(k)+1),mixName(k))}).join(' · ')+'.</p>';
+   function bcard(k,txt,extra){var i=mixIdx(k);return '<a class="area-btn" href="'+((extra&&extra.href)||MEM+(i+1))+'"'+(mine===k?' aria-current="true"':'')+'><span class="n">'+(i+1)+'</span><b>'+esc(mixName(k))+(added[k]?' <span class="pill care">new</span>':'')+(mine===k?' <span class="pill ok">yours</span>':'')+'</b><span style="display:block;margin-top:6px">'+esc(txt)+'</span></a>'}
+   h+='<p><button class="btn'+(st.dv?'':' ghost')+'" data-dv aria-pressed="'+st.dv+'">'+(st.dv?'✓ ':'')+'The same household under Colorado and Denver rules</button></p>';
+   if(!st.dv){
+    h+='<p class="kick">The barriers in this household’s week: '+keys.length+' of '+T.barriers.length+'</p><div class="areas">'+keys.map(function(k){return bcard(k,on[k])}).join('')+'</div>';
+    if(dropped.length)h+='<p><b>No longer in the mix:</b> '+dropped.map(function(k){return esc(mixName(k))}).join(', ')+'.</p>';
+    h+='<p class="muted">Not in this household’s week, as far as these facts tell us: '+rest.map(function(k){return link(MEM+(mixIdx(k)+1),mixName(k))}).join(' · ')+'.</p>';
+   }else{
+    var lv=keys.filter(function(k){return mixDen(H.id,k).leave}),sy=keys.filter(function(k){return !mixDen(H.id,k).leave});
+    h+='<p class="rfact">This is the same household with one thing changed: the state it lives in. Some rules are different there. Many things are not.</p>';
+    h+='<p class="kick">Leave the week under Colorado and Denver rules: '+lv.length+'</p>'+(lv.length?'<div class="areas">'+lv.map(function(k){return bcard(k,mixDen(H.id,k).t,mixDen(H.id,k))}).join('')+'</div>':'<p class="muted">None of this household’s barriers leave.</p>');
+    h+='<p class="kick">Stay in the week: '+sy.length+'</p>'+(sy.length?'<div class="areas">'+sy.map(function(k){return bcard(k,mixDen(H.id,k).t,mixDen(H.id,k))}).join('')+'</div>':'<p class="muted">None stay.</p>');
+    h+='<p class="muted">Each card opens the barrier page, where the note on Denver gives the sources.</p>';
+    h+='<p class="muted" data-copyline>Under Colorado and Denver rules: '+(lv.length?'leave: '+esc(lv.map(mixName).join(', ')):'none leave')+'; '+(sy.length?'stay: '+esc(sy.map(mixName).join(', ')):'none stay')+'.</p>';
+    h+='<label class="ans"><span>Which barriers stayed, and why would a state line not move them?</span><textarea data-k="memphis:mix:den:'+H.id+'" rows="3">'+esc(store('memphis:mix:den:'+H.id))+'</textarea></label>'}
    h+='<p class="muted" data-copyline>Household: '+esc(H.label)+'. '+(changed.length?'I changed: '+esc(changed.join('; '))+'. ':'')+'Barriers in its week: '+esc(keys.map(mixName).join(', '))+'.</p>';
    if(mine){var q=on[mine]?'Your barrier, '+mixName(mine)+', is in this household’s week. What do you understand about this household’s week now that you would have missed before your research?'
       :'Your barrier, '+mixName(mine)+', is not in this household’s week. What one change in their life would bring it in?';
@@ -645,11 +675,12 @@ window.LAB_KINDS.Mix=function(t,c,root){
   root.innerHTML=h;
   root.querySelectorAll('[data-mine]').forEach(function(b){b.onclick=function(){store('memphis:mix:mine',mine===b.dataset.mine?'':b.dataset.mine);draw()}});
   root.querySelectorAll('[data-h]').forEach(function(b){b.onclick=function(){st.h=b.dataset.h;store('memphis:mix:h',st.h);draw()}});
+  var dvb=root.querySelector('[data-dv]');if(dvb)dvb.onclick=function(){st.dv=!st.dv;draw();var x=root.querySelector('[data-dv]');x&&x.focus()};
   root.querySelectorAll('[data-if]').forEach(function(b){b.onclick=function(){var w=st.w[st.h]=st.w[st.h]||{};w[b.dataset.if]=!w[b.dataset.if];draw();var x=root.querySelector('[data-if="'+b.dataset.if+'"]');x&&x.focus()}});
   root.querySelectorAll('textarea[data-k]').forEach(function(x){x.oninput=function(){store(x.dataset.k,x.value)}})}
  draw()};
 T.interactive.MIX={kind:'Mix',title:'Different households, a different mix',question:'No two households in Memphis meet the same barriers. Pick a household, see which barriers are in its week, then change one thing and watch the mix change.',
- notice:'No barrier came first or mattered most for everyone. What mattered was the mix, and how one barrier made another worse. A single change (a car, a deadline, a cousin moving) could bring in a barrier that was not there the week before.',
+ notice:'No barrier came first or mattered most for everyone. What mattered was the mix, and how one barrier made another worse. A single change (a car, a deadline, a cousin moving) could bring in a barrier that was not there the week before. Changing the state changed part of this household’s week. It did not change all of it.',
  yourCall:'After looking at three households: which barrier showed up most often, and which one would you have missed if you had only met one household?'};
 
 /* pointers: Before you go (parts 1 to 3) and After you return (part 4) */

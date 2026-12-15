@@ -20,6 +20,9 @@ function wireCopy(root,title){wireCopy1(root);root.querySelectorAll('[data-copy]
 /* Class tools (14 Dec 2026), on only for a trip that sets t.classTools. Every copy starts with one line naming the piece;
    single answers can be copied on their own; a barrier page copies all of its work in one paste. */
 function ct(t){return !!(t&&t.classTools)}
+/* Before-the-trip view: the address carries ?view=before. It hides tabs; it does not protect anything. */
+var PRETABS=['walk','see','bar','cush','labs','before'];
+function pre(t){return ct(t)&&/(^|[?&])view=before(&|$)/.test(String(location.search||'').slice(1))}
 function pname(t,n){return (ct(t)?t.short:t.name)+' · '+n}
 function bshort(t,i){return bare(t.barriers[i].title).split(/ [—:] |: | — /)[0]}
 function bname(t,i){return 'Barrier '+(i+1)+(ct(t)?': '+bshort(t,i):'')}
@@ -32,15 +35,15 @@ function wireCopy1(root){root.querySelectorAll('[data-copy1]').forEach(function(
   copyText(w.dataset.piece+'\n\n'+parts.join('\n\n'),w.querySelector('[data-copied1]'))}})}
 function numsOf(b){return b.numbers.filter(function(n){return n.src||!/:\s*$/.test(n.text)})}
 function numPick(t,i){var nums=numsOf(t.barriers[i]);if(!nums.length)return '';var sel=store(t.id+':numsel:'+i);
-  return '<div class="sec"><p class="kick">One number</p><p>Open the list of numbers just above and pick one. What does it show you?</p>'+
+  return '<div class="sec"><p class="kick">One number</p><p>Open the list of numbers just above and pick one.</p>'+
    '<select data-numsel aria-label="The number you picked" style="max-width:100%;font:inherit;padding:8px;border-radius:8px"><option value="">Choose a number…</option>'+
    nums.map(function(n,k){var x=first(n.text);return '<option value="'+k+'"'+(sel===String(k)?' selected':'')+'>'+esc(x.length>110?x.slice(0,107)+'…':x)+'</option>'}).join('')+'</select>'+
-   answerBox(t.id+':num:'+i,'What this number shows:')+'</div>'}
+   answerBox(t.id+':num:'+i,'What does this number show?')+answerBox(t.id+':numnot:'+i,'What does it not show?')+'</div>'}
 var SORTL={Nature:'Nature (weather, land, disease)',Luck:'Bad luck (timing, one event)',Built:'People made it (laws, prices, who pays)'};
 function wireBarWork(t,i,box){var b=t.barriers[i],nums=numsOf(b),s=box.querySelector('[data-numsel]');if(s)s.onchange=function(){store(t.id+':numsel:'+i,s.value)};
   var btn=box.querySelector('[data-barwork]');if(!btn)return;
   btn.onclick=function(){var P=[],sel=store(t.id+':numsel:'+i),n=sel!==''?nums[+sel]:null,v=hrs(t,i),left=10-v[0]-v[1]-v[2],why=store(t.id+':hrswhy:'+i),fl=store(t.id+':feel:'+i);
-   P.push('The number I chose: '+(n?first(n.text)+(n.src?' (Source: '+first(n.src)+')':''):'(none chosen)')+'\nWhat this number shows: '+(store(t.id+':num:'+i)||'(blank)'));
+   P.push('The number I chose: '+(n?first(n.text)+(n.src?' (Source: '+first(n.src)+')':''):'(none chosen)')+'\nWhat does this number show? '+(store(t.id+':num:'+i)||'(blank)')+'\nWhat does it not show? '+(store(t.id+':numnot:'+i)||'(blank)'));
    if(b.mirrorQ)P.push(bare(b.mirrorQ)+'\n'+(store(t.id+':mirror:'+i)||'(blank)'));
    P.push('What causes it? My answer: '+(SORTL[store(t.id+':sort:'+i)]||'(not chosen)'));
    P.push((left>0?left+' of 10 blocks left to place. So far: ':'My 10 blocks: ')+'help today '+v[0]+', change the rule '+v[1]+', stand with '+v[2]+'.'+(why?'\nWhy I split it that way: '+why:''));
@@ -62,10 +65,10 @@ function numberCard(t,n){var u=n.url||srcUrl(t,n.src);
 var TABS=[['meet','Meet it'],['walk','Walk it'],['see','See it'],['bar','Barriers'],['cush','Safety nets'],['labs','Labs'],['act','Respond'],['before','Before you go'],['after','After you return'],['over','The place'],['src','Sources']];
 
 function page(t,tab,sub){
-  document.title=t.name+' · Raider Immersions';if(!t.meet&&window.MEET&&MEET[t.id])t.meet=MEET[t.id];if(tab==='meet'&&!t.meet)tab=null;tab=tab||(t.meet?'meet':t.weekIntro?'over':obwOf(t)?'walk':allPics(t).length?'see':'over');if(tab==='faith')tab='act';if(tab==='see'&&!allPics(t).length)tab='over';
+  document.title=t.name+' · Raider Immersions';if(!t.meet&&window.MEET&&MEET[t.id])t.meet=MEET[t.id];if(tab==='meet'&&!t.meet)tab=null;tab=tab||(t.meet?'meet':t.weekIntro?'over':obwOf(t)?'walk':allPics(t).length?'see':'over');if(tab==='faith')tab='act';if(pre(t)&&PRETABS.indexOf(tab)<0)tab=obwOf(t)?'walk':'bar';if(tab==='see'&&!allPics(t).length)tab='over';
   var app=$('#app');
-  app.innerHTML='<a class="back" href="#">← All immersions</a><p class="kick">Immersion · research as of '+esc(t.asOf)+'</p><h2 style="margin-top:0">'+esc(t.name)+'</h2>'+
-   '<div class="tabs" role="tablist">'+TABS.filter(function(x){return x[0]!=='meet'||t.meet}).map(function(x){return '<button role="tab" aria-selected="'+(x[0]===tab)+'" data-tab="'+x[0]+'">'+x[1]+'</button>'}).join('')+'</div><div id="pane"></div>';
+  app.innerHTML='<a class="back" href="#">← All immersions</a><p class="kick">Immersion · '+(pre(t)?'before the trip · ':'')+'research as of '+esc(t.asOf)+'</p><h2 style="margin-top:0">'+esc(t.name)+'</h2>'+(pre(t)&&t.preNote?'<p class="muted">'+md(t.preNote)+'</p>':'')+
+   '<div class="tabs" role="tablist">'+TABS.filter(function(x){return (x[0]!=='meet'||t.meet)&&(!pre(t)||PRETABS.indexOf(x[0])>=0)}).map(function(x){return '<button role="tab" aria-selected="'+(x[0]===tab)+'" data-tab="'+x[0]+'">'+x[1]+'</button>'}).join('')+'</div><div id="pane"></div>';
   app.querySelectorAll('[data-tab]').forEach(function(b){b.onclick=function(){location.hash=t.id+'/'+b.dataset.tab}});
   var pane=$('#pane');
   ({meet:meet,walk:walk,see:see,over:over,bar:barriers,cush:cushion,labs:labs,before:before,after:after,act:respond,src:sources}[tab]||over)(t,pane,sub);
@@ -143,7 +146,7 @@ function wireBoth(t,p,B){var inp=$('#gap-in',p),out=$('[data-gv]',p),X=function(
 
 function barriers(t,p,sub){
   var i=sub==null?null:sub;
-  p.innerHTML=(t.meet?'<p class="muted">Read <a href="#'+t.id+'/meet">Meet it</a> first, so you know the people and places these barriers affect.</p>':'')+'<p class="lede">A barrier is something about how life is set up here that makes ordinary things (clean water, a doctor, a loan, school) harder or more expensive for families. It is not about anyone being lazy: if a family worked twice as hard, the barrier would still be there. Pick one to read.</p>'+
+  p.innerHTML=(t.meet&&!pre(t)?'<p class="muted">Read <a href="#'+t.id+'/meet">Meet it</a> first, so you know the people and places these barriers affect.</p>':'')+'<p class="lede">A barrier is something about how life is set up here that makes ordinary things (clean water, a doctor, a loan, school) harder or more expensive for families. It is not about anyone being lazy: if a family worked twice as hard, the barrier would still be there. Pick one to read.</p>'+
    '<div class="areas">'+t.barriers.map(function(b,k){return '<a class="area-btn" href="#'+t.id+'/bar/'+(k+1)+'" aria-current="'+(k===i)+'"><span class="n">'+(k+1)+'</span><b>'+md(b.title)+'</b></a>'}).join('')+'</div><div id="bar"></div>';
   if(i!=null&&t.barriers[i])barrier(t,i,$('#bar',p))}
 
@@ -179,7 +182,7 @@ function barrier(t,i,box,keep){
      (keys.length?'<p class="muted">More on Denver: '+keys.map(function(x){return '<a href="#denver-mirror/'+x+'">'+esc(M[x].title)+'</a>'}).join(' · ')+'</p>':'')+
      (b.mirrorQ?answerBox(t.id+':mirror:'+i,b.mirrorQ):'')+'</div>':'')+
    '<div class="sec"><p class="kick">What would help?</p>'+hoursHTML(t,i,'What would help most here?','Why did you split it that way? What would you actually do first?')+
-     '<p class="muted" style="font-size:14px"><a href="#'+t.id+'/act">More on these three choices →</a></p></div>'+
+     (pre(t)?'':'<p class="muted" style="font-size:14px"><a href="#'+t.id+'/act">More on these three choices →</a></p>')+'</div>'+
    (nums.length?'<div class="sec"><details class="numsd"><summary><b>See every number and where it comes from</b> ('+nums.length+')</summary><ul class="nums">'+nums.map(function(n){return numberCard(t,n)}).join('')+'</ul></details></div>':'')+
    (ct(t)?numPick(t,i)+'<p><button class="btn" data-barwork>Copy my barrier work</button> <span class="muted" data-barcopied></span></p>':copyBtn('bar'))+
    '<p style="margin-top:16px">'+(i>0?'<a class="btn ghost" href="#'+t.id+'/bar/'+i+'">← Barrier '+i+'</a> ':'')+(i<t.barriers.length-1?'<a class="btn" style="text-decoration:none" href="#'+t.id+'/bar/'+(i+2)+'">Barrier '+(i+2)+' →</a>':'')+'</p></div>';
@@ -202,7 +205,7 @@ function cushion(t,p){var I=t.interactive||{},obw=Object.keys(I).filter(function
 
 /* ---------- labs ---------- */
 function labList(t){var L=(t.labs||[]).slice(),I=t.interactive||{};
-  Object.keys(I).forEach(function(k){if(!L.some(function(l){return l.key===k})&&I[k].title)L[I[k].first?'unshift':'push']({key:k,title:I[k].title,question:I[k].question,notice:I[k].notice,yourCall:I[k].yourCall})});
+  Object.keys(I).forEach(function(k){if(pre(t)&&I[k].afterOnly)return;if(!L.some(function(l){return l.key===k})&&I[k].title)L[I[k].first?'unshift':'push']({key:k,title:I[k].title,question:I[k].question,notice:I[k].notice,yourCall:I[k].yourCall})});
   return L}
 function labs(t,p,sub){var L=labList(t);
   if(sub==null||!L.filter(function(l){return l.key===sub})[0]){
@@ -537,7 +540,7 @@ function see(t,p,sub){var F=allPics(t);if(!F.length){over(t,p);return}
   else p.innerHTML=steps+'<div class="frame"><p class="kick">All '+F.length+' pictures</p><h3 style="margin-top:0">All of it at once</h3>'+
      (t.web?'<div class="claim">'+md(t.web)+'</div>':'')+
      '<p>No picture here is the whole story of anyone you will meet. Two questions are left: why it is like this, and what would actually help.</p>'+
-     '<p class="seenav"><a class="btn ghost" href="#'+t.id+'/bar">Why is it like this? →</a> <a class="btn" href="#'+t.id+'/act">What would actually help? →</a></p>'+
+     '<p class="seenav"><a class="btn ghost" href="#'+t.id+'/bar">Why is it like this? →</a>'+(pre(t)?'':' <a class="btn" href="#'+t.id+'/act">What would actually help? →</a>')+'</p>'+
      (ct(t)?'<h3>Your guesses</h3>'+F.map(function(x){return '<p data-copyline>'+esc(guessLine(t,x))+'</p>'}).join('')+copyBtn('see'):'')+'</div>'}
 
 /* ---------- Respond: help today, change the rule, stand with ---------- */
@@ -585,7 +588,7 @@ function before(t,p){
    (t.fences||[]).map(function(f,i){var k=t.id+':fence:'+i,on=store(k)==='1';return '<details class="fence'+(on?' mine':'')+'"><summary><b>'+md(f.h)+'</b></summary><p>'+md(f.text)+'</p><label class="chk"><input type="checkbox" data-fence="'+k+'" data-h="'+esc(bare(f.h))+'"'+(on?' checked':'')+'> This one is mine</label></details>'}).join('')+'</div><p class="muted" data-copyline id="fmine"></p>'+
    (t.carry||[]).map(function(c){return '<h3>'+md(c.h.replace(/\s*\(.*\)/,''))+'</h3><ul>'+c.items.map(function(i){return '<li>'+md(i)+'</li>'}).join('')+'</ul>'}).join('')+
    (window.ASSET_WORDS?window.ASSET_WORDS(t,answerBox):'')+
-   '<h3>Before you go</h3><p class="muted">Your answers stay on this device.</p>'+(window.BEFORE||[]).map(function(q,i){return answerBox(t.id+':before:'+i,(i+1)+'. '+q)}).join('')+copyBtn('before');
+   (pre(t)?'':'<h3>Before you go</h3><p class="muted">Your answers stay on this device.</p>'+(window.BEFORE||[]).map(function(q,i){return answerBox(t.id+':before:'+i,(i+1)+'. '+q)}).join(''))+copyBtn('before');
   function mine(){var L=[];p.querySelectorAll('[data-fence]').forEach(function(c){if(c.checked)L.push(c.dataset.h)});var o=$('#fmine',p);if(o)o.textContent=L.length?'Fences I marked as mine: '+L.join('; ')+'.':''}
   p.querySelectorAll('[data-fence]').forEach(function(c){c.onchange=function(){store(c.dataset.fence,c.checked?'1':'0');c.closest('.fence').classList.toggle('mine',c.checked);mine()}});mine();
   if(t.beforeExtra)t.beforeExtra(p)}

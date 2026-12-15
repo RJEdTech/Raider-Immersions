@@ -30,7 +30,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
     "**1930s:** The federal Home Owners' Loan Corporation drew a lending-risk map of Memphis.",
     "**1951:** The Tri-State Defender, the city's Black weekly, publishes its first issue. — Tri-State Defender, *The road to 70 and beyond*. ⚠️",
     "**1957:** Stax Records opens in a former movie theater in South Memphis; the neighborhood takes the name **Soulsville**.",
-    "**1968:** Black sanitation workers strike after two co-workers are crushed in a garbage truck; their signs read **I AM A MAN**. Dr. Martin Luther King Jr. comes to support them, gives his last speech at Mason Temple on 3 April, and is killed the next evening at the Lorraine Motel — now the National Civil Rights Museum, which students visit.",
+    "**1968:** Black sanitation workers strike after two co-workers are crushed in a garbage truck; their signs read **I AM A MAN**. Dr. Martin Luther King Jr. comes to support them, gives his last speech at Mason Temple on 3 April, and is killed the next evening at the Lorraine Motel — now the National Civil Rights Museum.",
     "**2010:** The Commercial Appeal reports that Ernest Withers, the photographer who documented the movement, had also been an FBI informant. — NPR, 14 Sep 2010, on Marc Perrusquia's reporting. ⚠️",
     "**2013–2014:** Memphis City Schools merges into Shelby County Schools — which the Daily Memphian called the largest, and shortest-lived, public school district merger in U.S. history — and within a year six suburbs leave to form their own districts (Barrier 3). ✅",
     "**2017:** The city gives $50,000 grants, later raised to $70,000, to the surviving 1968 strikers, who had taken Social Security in place of the city pension. — Memphis Flyer; NPR, July 2017. ⚠️",
@@ -41,14 +41,13 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
   },
   {
    "h": "The partner",
-   "text": "**Serve901**, a program of the Memphis nonprofit **City Leadership**, plans service-learning trips for school and college groups. Director **Jeff Riddle** (public role) has lived in Memphis since 2012 and leads groups start to finish. Serve901 describes its purpose as bridging the gap between visitors and locals, with relational work and project work set by what partners say they need and want. Its stated partner areas include food insecurity, education equity, criminal justice reform, refugee resettlement and homelessness; local speakers address education equity, civil rights and criminal justice reform. — serve901 (Bunkhouse, FAQs, Your Guides pages), 2026. ✅ Groups eat at local businesses (e.g., the Four Way). **No host families**: students sleep in the bunkhouse.",
+   "text": "**Serve901**, a program of the Memphis nonprofit **City Leadership**, plans each group's week with local organizations. Serve901 describes its purpose as bridging the gap between visitors and locals, with relational work and project work set by what partners say they need and want. Its stated partner areas include food insecurity, education equity, criminal justice reform, refugee resettlement and homelessness; local speakers address education equity, civil rights and criminal justice reform. — serve901 (Bunkhouse, FAQs, Your Guides pages), 2026. ✅",
    "items": []
   },
   {
    "h": "The Church's presence",
    "text": "",
    "items": [
-    "**St. Patrick's** — the parish where RJ groups attend Mass (Feb 2026 and Oct 2025). ✅.",
     "**Manna House** — day hospitality (coffee, showers, clothes) for people without housing; it says it stands in the **Catholic Worker** tradition. ✅ (catholicworker.org directory)",
     "**Dorothy Day House** — family housing named for the Catholic Worker's founder.",
     "**Room in the Inn–Memphis** — a shelter network of 55 congregations (*Memphis Magazine*, 2020 ✅).",
@@ -57,7 +56,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
     "**Neighborhood Christian Center**, **Streets Ministries**, **Urban Bicycle Food Ministry** — Protestant ministries. ⚠️",
     "**Catholic Charities of West Tennessee** — historically a refugee resettlement agency.",
     "**Mason Temple** (Church of God in Christ world headquarters) and **Clayborn Temple** (the 1968 strike's staging church) — the Black church as the infrastructure of the civil rights movement in this city. ⚠️",
-    "Memphis is a city of churches; most of the organizations students serve with are faith-based. **Hold both**: churches run much of the safety net, and a safety net run by volunteers is also a decision about what the public will not fund."
+    "Memphis is a city of churches; most of the organizations that serve neighbors here are faith-based. **Hold both**: churches run much of the safety net, and a safety net run by volunteers is also a decision about what the public will not fund."
    ]
   }
  ],
@@ -110,7 +109,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
     "some of the same complexes get tax breaks from the county (called PILOTs: payments in lieu of taxes)"
    ],
    "oneDay": "a mother is a week late after a cut in hours; by the end of the month her name is on a court docket, and the next landlord who screens her will see it.",
-   "contested": "How many filings end in an actual move-out — a filing is not an eviction, and a trade-press post claims one in three ends without the landlord getting possession (⚠️ unvetted). Landlords' side: high late-payment rates and thin margins in older stock are real; ask Serve901 or a housing speaker how small local landlords see it.",
+   "contested": "How many filings end in an actual move-out — a filing is not an eviction, and a trade-press post claims one in three ends without the landlord getting possession (⚠️ unvetted). Landlords' side: high late-payment rates and thin margins in older stock are real; small local landlords see it differently from large out-of-state owners.",
    "who": "Filing is cheap and legal, and filing again and again lets a landlord collect late fees and court costs. Owners and their investors get steady payments. The county board that grants tax breaks decided which complexes get them, and until the news site MLK50 compared the two lists, no one had to notice the overlap. Tenants pay in fees, in records and in moves.",
    "nlb": "Nature: none. Luck: a cut in hours, a sick child, a car repair. **People made it:** how cheap filing is, what tenant-screening companies report, which buildings get tax breaks, and whether anyone tracks the overlap.",
    "doing": "MLK50: Justice Through Journalism publishes the names of the landlords who file and the data behind them; Memphis Area Legal Services gives tenants free lawyers; a Shelby County judge runs a program teaching tenants about eviction. Families move in with relatives to avoid getting a record.",
@@ -237,7 +236,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
    "contested": "Supporters of the municipal districts argue for local control and smaller districts; EdBuild argues secession concentrates poverty. Supporters of state oversight cite results; opponents cite local democracy. Describe both; take neither.",
    "who": "The Tennessee legislature wrote the rule that lets towns leave. Families in the six towns gained districts drawn around their tax money. MSCS families pay with old buildings, closures and longer bus rides. For the repair bill, *nobody; a budget that never had to grow* is a fair answer: no one decided to let the roofs fail.",
    "nlb": "Nature: none. Luck: which side of a town line your house is on. **People made it:** the law letting towns leave, the county's building budget, and state funding tied to enrollment.",
-   "doing": "Parents organize to keep community schools open; MSCS teachers stay in priority schools with retention bonuses; churches and nonprofits run tutoring and after-school programs; Junior Achievement BizTown brings MSCS fifth-graders to run a simulated economy (RJ students help).",
+   "doing": "Parents organize to keep community schools open; MSCS teachers stay in priority schools with retention bonuses; churches and nonprofits run tutoring and after-school programs; Junior Achievement BizTown brings MSCS fifth-graders to run a simulated economy.",
    "denver": "Denver families may choose schools outside their zone, but transport limits who can use the choice; RTD youth fares are free. ⚠️ Denver had its own fight over a district line: after the Supreme Court's *Keyes v. School District No. 1* (1973) ordered Denver to desegregate, Colorado voters passed the Poundstone Amendment (1974), which made it far harder for Denver to annex suburban land.",
    "denverKeys": [
     "D-SCHOOL"
@@ -308,7 +307,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
    "contested": "Whether Colossus's jobs and tax revenue outweigh its air and water costs is a live public argument in Memphis. Present it as one: the Chamber, the mayor and xAI on one side; MCAP, Young, Gifted & Green, the NAACP and SELC on the other; residents on both. What the aquifer can sustain long-term (recharge is poorly understood, per CAESER).",
    "who": "Permits are decided by the Shelby County Health Department and a county air pollution board, under EPA rules; where industry can go was decided by zoning decades ago. The company and the region's business leaders gain a famous project, and the local and regional power companies (MLGW and TVA) gain a big customer. Neighbors in South and Southwest Memphis breathe the air.",
    "nlb": "Nature: the aquifer itself, a gift. Luck: where the protective clay happens to be thin. **People made it:** where industry is zoned, where pipelines may run, what a temporary turbine needs, and whose objections are expected.",
-   "doing": "**Memphis Community Against the Pipeline** (founded Oct 2020 in Boxtown, led by Justin J. Pearson, now a state representative) stopped Byhalia; it continues as **Memphis Community Against Pollution** (KeShaun Pearson, director). **Protect Our Aquifer** won wellhead and setback rules; **Young, Gifted & Green** organizes youth on air quality; **CAESER** at the University of Memphis maps the breaches. Students meet Protect Our Aquifer.",
+   "doing": "**Memphis Community Against the Pipeline** (founded Oct 2020 in Boxtown, led by Justin J. Pearson, now a state representative) stopped Byhalia; it continues as **Memphis Community Against Pollution** (KeShaun Pearson, director). **Protect Our Aquifer** won wellhead and setback rules; **Young, Gifted & Green** organizes youth on air quality; **CAESER** at the University of Memphis maps the breaches.",
    "denver": "Denver's lead service lines are the water mirror: an estimated 60,000–64,000 remain, more than 36,000 replaced since 2020 at no direct cost to customers, in a roughly $670 million program. — Denver Water, *Year in Review* 2025 ✅; Inside Climate News ⚠️. The air mirror is the industrial corridor along I-70 — Globeville, Elyria-Swansea and the Suncor refinery in Commerce City.",
    "denverKeys": [
     "D-WATER"
@@ -340,7 +339,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
      "url": "https://dailymemphian.com/article/35310"
     }
    ],
-   "plain": "Many of the neighborhoods you will pass through were built by Black Memphians who owned their homes and businesses. Then lenders and governments graded those neighborhoods as risky, ran highways around or through them, and stopped investing in them. A neighborhood that looks run-down is often one whose value was taken out by decisions.",
+   "plain": "Many Memphis neighborhoods were built by Black Memphians who owned their homes and businesses. Then lenders and governments graded those neighborhoods as risky, ran highways around or through them, and stopped investing in them. A neighborhood that looks run-down is often one whose value was taken out by decisions.",
    "chain": [],
    "contested": "Economic historians (e.g., Fishback and co-authors, NBER 2020 / *Journal of Economic History* 2023) argue HOLC maps mostly **recorded** existing segregation and lending patterns rather than creating them; others argue the maps entrenched them. Both views agree the patterns were built. Teach the debate honestly: the map may be a symptom, but the lending was a decision.",
    "who": "Lenders, home appraisers and federal agencies decided where loans went. White buyers in the suburbs got government-backed home loans and rising home values. Black homeowners paid twice: in loans they couldn't get, and in value their homes never gained.",
@@ -453,7 +452,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
    "contested": "Supporters of Tennessee's choices argue low costs and no state income tax attract employers (FedEx, logistics); opponents argue the cost moves to families and hospitals. Present the trade, not a verdict.",
    "who": "The Tennessee legislature and the governor, in writing. Employers pay less for labor; taxpayers avoid the state's share of Medicaid expansion. Workers pay with unpaid sick days and medical debt; hospitals absorb care no one pays for.",
    "nlb": "Nature: illness. Luck: which employer hires you. **People made it:** the minimum wage, who gets health coverage, and the leave rules.",
-   "doing": "Job-training programs; construction-trade pipelines such as We Build 901 (Chamber, 2019 ✅ ⚠️); church-based clinics; families pooling care. **Junior Achievement BizTown** teaches MSCS children budgeting and paychecks — RJ students help run it. Ask them: what wage did the simulation use? After MLK50's reporting, the hospital system stopped the lawsuits, erased $11.9 million in patient debt and raised its lowest wage. — ProPublica, Dec 2019. ⚠️",
+   "doing": "Job-training programs; construction-trade pipelines such as We Build 901 (Chamber, 2019 ✅ ⚠️); church-based clinics; families pooling care. **Junior Achievement BizTown** teaches MSCS children budgeting and paychecks. After MLK50's reporting, the hospital system stopped the lawsuits, erased $11.9 million in patient debt and raised its lowest wage. — ProPublica, Dec 2019. ⚠️",
    "denver": "Denver's minimum wage is $19.29/hour (2026), Colorado's $15.16, protected regardless of immigration status (Denver Labor; CDLE ✅). Denver median household income $94,718, poverty 11.2% (2024, Data USA ⚠️). FAMLI pays up to 12 weeks; HFWA gives up to 48 hours of paid sick leave a year at every employer. ✅ Colorado's uninsured rate is 5.9% (2025 ✅); Health First Colorado covers adults 19–64, with or without children, up to 133% of the poverty level. ✅ the floor holds only where it is enforced.",
    "denverKeys": [
     "D-HEALTH",
@@ -482,7 +481,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
      "url": "https://belmont.edu/stories/articles/2023/plunge-trip-staff-reflection.html"
     }
    ],
-   "plain": "In parts of Memphis, the nearest full grocery store is a bus ride away, so families buy from corner stores and dollar stores or get food from food pantries. The pantries are stocked by a regional food bank, which RJ students help sort.",
+   "plain": "In parts of Memphis, the nearest full grocery store is a bus ride away, so families buy from corner stores and dollar stores or get food from food pantries. The pantries are stocked by a regional food bank.",
    "chain": [
     "Grocery chains build where incomes and sales are highest",
     "neighborhoods that lost investment (Barrier 5) lose their stores",
@@ -635,7 +634,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
    "contested": "Lenders argue that high-cost credit serves people banks will not, and that small loans to risky borrowers cost more to make; critics argue that repeat renewals are the business model. Present the trade, not a verdict.",
    "who": "The Tennessee legislature wrote each limit; flex loans became legal in 2015 under a bill signed by Gov. Bill Haslam (ProPublica ✅). Banks decide whom to lend to. Licensed lenders and their investors gain. Borrowers with the smallest safety net pay the highest rates for the smallest loans. The history goes back further than the laws: the lending map drawn in the 1930s (Barrier 5) decided which families built up home value they could borrow against.",
    "nlb": "Nature: the breakdown, the storm. Luck: a relative who can lend. **People made it:** the rate ceilings, what counts as collateral, what a credit file holds, and where banks and lenders open branches.",
-   "doing": "Community lenders (CDFIs) and HOPE Credit Union; River City Capital's loans, which come with coaching on money and paperwork; church emergency funds; families pooling money. **Junior Achievement BizTown** teaches MSCS fifth-graders about budgets and paychecks; ask the staff whether it teaches borrowing.",
+   "doing": "Community lenders (CDFIs) and HOPE Credit Union; River City Capital's loans, which come with coaching on money and paperwork; church emergency funds; families pooling money. **Junior Achievement BizTown** teaches MSCS fifth-graders about budgets and paychecks.",
    "denver": "",
    "denverKeys": [
     "D-BANK",
@@ -875,7 +874,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
    }
   }
  ],
- "cushionNotice": "Federal programs (Social Security, disability benefits, food assistance) are the same in both places. The gaps open where **states** decide: the minimum wage and whether a city may raise it, Medicaid, paid leave, loan limits, eviction rules, what counts as a felony. Put them together: a single parent of two in Memphis earning $14 an hour faces a broken leg with no paid leave, no Medicaid, and a 279.5% loan as the fastest cash. Most RJ families face it with insurance from work, paid leave, savings and a lender who charges a small fraction of that. That is one of the fences that is hard to see from the inside.",
+ "cushionNotice": "Federal programs (Social Security, disability benefits, food assistance) are the same in both places. The gaps open where **states** decide: the minimum wage and whether a city may raise it, Medicaid, paid leave, loan limits, eviction rules, what counts as a felony. Put them together: a single parent of two in Memphis earning $14 an hour faces a broken leg with no paid leave, no Medicaid, and a 279.5% loan as the fastest cash. Many Denver families face it with insurance from work, paid leave, savings and a lender who charges a small fraction of that. That is one of the fences that is hard to see from the inside.",
  "fences": [
   {
    "h": "Insulation: protected without noticing",
@@ -883,7 +882,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
   },
   {
    "h": "Physical: where we are and how long",
-   "text": "We sleep in Midtown, eat at well-known restaurants, and move by van from site to site. We see shelters and pantries — places people go *after* something went wrong — not the apartment complex, the courtroom or the factory fence line where the price was set. Memphis is also a destination city (Beale Street, Graceland, the pyramid); it is easy to be a tourist and a volunteer in the same afternoon without noticing the switch."
+   "text": "We sleep in one neighborhood and move by van. We mostly see the places people go *after* something went wrong, not where the price was set. Memphis is also a destination city (Beale Street, Graceland, the pyramid); it is easy to be a tourist and a volunteer in the same afternoon without noticing the switch."
   },
   {
    "h": "What we don’t know",
@@ -891,7 +890,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
   },
   {
    "h": "What we feel",
-   "text": "Fear of neighborhoods we've only seen on the news, which can turn into avoiding them or into a brave story to tell back home. Guilt, especially for white students in a majority-Black city, which can make a student perform or go quiet. Pity at a shelter, which needs the guest to be sad. Feeling good about a finished task (boxes sorted, apartment set up), which can take the place of understanding why the task was needed. Keep three things separate: what you saw, what you were told and by whom, and what you concluded."
+   "text": "Fear of neighborhoods we've only seen on the news, which can turn into avoiding them or into a brave story to tell back home. Guilt, especially for white students in a majority-Black city, which can make a student perform or go quiet. Pity at a shelter, which needs the guest to be sad. Feeling good about a finished task, which can take the place of understanding why the task was needed. Keep three things separate: what you saw, what you were told and by whom, and what you concluded."
   },
   {
    "h": "What we believe",
@@ -949,7 +948,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
    "items": [
     "**Justin J. Pearson** and **KeShaun Pearson** — Memphis Community Against the Pipeline / Pollution.",
     "**Young, Gifted & Green** — youth environmental organizing in Southwest Memphis.",
-    "**Protect Our Aquifer** — the group students meet."
+    "**Protect Our Aquifer** — a Memphis group that works to protect the city's drinking water."
    ]
   },
   {
