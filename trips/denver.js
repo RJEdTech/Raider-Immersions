@@ -34,7 +34,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["denver"]={
     "**K–12 School and Day Treatment**: school combined with therapy and behavioral support, ages 5–18; the goal is a return to a less restrictive school. ✅ (childabuse.org; Colorado Gives). Tennyson is a state-approved **facility school** — the kind of school Colorado calls a placement of last resort (Barrier 2). CPR (May 2023) described it as serving about 50 metro students in grades K–12. ⚠️ 2023 count.",
     "**TREE** (Transition Readiness, Employment & Engagement), for ages 16–21 with intellectual and developmental disabilities. ✅",
     "**Community-based services**: in-home therapy for the whole family, 2–30 hours a week, **with bilingual services for Spanish-speaking families**; BRANCH; outpatient. ✅ Tennyson says its in-home and school programs serve about 1,000 families. ⚠️ (Tennyson via *Colorado Sun*, spring 2026).",
-    "**Residential treatment is closed. Tennyson closed it in 2021, reopened it in 2024, and closed it again in spring 2026, citing staffing; capacity was 16 and it had dwindled to six children. ✅. This is the second residential closure in five years."
+    "**Residential treatment is closed.** Tennyson closed it in 2021, reopened it in 2024, and closed it again in spring 2026, citing staffing; capacity was 16 and it had dwindled to six children. ✅. This is the second residential closure in five years."
    ]
   },
   {
