@@ -41,7 +41,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["honduras-sps"]={
   },
   {
    "h": "What the Oct 2026 RJ group did",
-   "text": "(RJ immersion blog, 12–17 Oct 2026, ✅): arrival, lunch, the cathedral and city hall; first visit to El Ocotillo; house repair, cooking and food delivery; a hamburger fundraiser, haircuts and soccer; an artisan market, making *baleadas*, hauling sand and gravel for a house rebuild; Mass, a 5K fun run in the rain, a house blessing, and food deliveries. Led by **Fr. Gary Menard, SJ**. The blog does not mention a dump visit, recycling, gangs or migration. — regisjesuit.com/immersion-experience-honduras.",
+   "text": "(RJ immersion blog, 12–17 Oct 2026, ✅): arrival, lunch, the cathedral and city hall; first visit to El Ocotillo; house repair, cooking and food delivery; a hamburger fundraiser, haircuts and soccer; an artisan market, making *baleadas*, hauling sand and gravel for a house rebuild; Mass, a 5K fun run in the rain, a house blessing, and food deliveries. Led by **Fr. Gary Menard, SJ**. — regisjesuit.com/immersion-experience-honduras.",
    "items": []
   },
   {

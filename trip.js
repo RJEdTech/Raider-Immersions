@@ -178,7 +178,7 @@ function barrier(t,i,box,keep){
      (b.contested?'<p class="kick" style="margin-top:14px">What nobody knows yet</p><p>'+md(b.contested)+'</p>':''):'')+'</div>'+
    (b.doing?'<div class="sec doing"><p class="kick">What people here already do about it</p><p>'+md(b.doing)+'</p>'+(b.doingLink?'<p><a href="'+esc(b.doingLink.href)+'">'+esc(b.doingLink.t)+' →</a></p>':'')+'</div>':'')+
    (b.reporting&&b.reporting.length?'<div class="sec voicesec"><p class="kick">In their own words</p><p class="muted" style="margin-top:0">Local reporters let the people who live with this tell it themselves. Pick one and read it.</p><ul class="voices">'+b.reporting.map(function(v){return '<li><a href="'+esc(v.url)+'" target="_blank" rel="noopener">'+esc(v.text)+'</a> <span class="muted">'+esc(v.src)+'</span></li>'}).join('')+'</ul></div>':'')+
-   ((b.denver||b.mirrorQ)?'<div class="sec mirror"><p class="kick">Is there something like this in Denver?</p>'+(b.denver?'<p>'+md(b.denver)+'</p>':'')+
+   ((b.denver||b.mirrorQ)?'<div class="sec mirror"><p class="kick">Is there something like this in Denver?</p>'+(b.denver?'<p>'+md(b.denver)+'</p>':(keys.length?'<p>'+mirrorLine(keys)+'</p>':''))+
      (keys.length?'<p class="muted">More on Denver: '+keys.map(function(x){return '<a href="#denver-mirror/'+x+'">'+esc(M[x].title)+'</a>'}).join(' · ')+'</p>':'')+
      (b.mirrorQ?answerBox(t.id+':mirror:'+i,b.mirrorQ):'')+'</div>':'')+
    '<div class="sec"><p class="kick">What would help?</p>'+hoursHTML(t,i,'What would help most here?','Why did you split it that way? What would you actually do first?')+
@@ -199,8 +199,8 @@ function cushion(t,p){var I=t.interactive||{},obw=Object.keys(I).filter(function
   p.innerHTML='<p class="lede">When something goes wrong, like a broken leg, a storm or a death in the family, what keeps a family from going under? Paid sick days, health insurance, savings, a loan you can afford: these are safety nets. Most Denver families have several and hardly notice them.</p>'+
    '<a class="card seefirst" href="#'+t.id+'/labs/'+obw+'"><span class="badge ready">Try it</span><h3>One bad week</h3><div class="meta">Pick what goes wrong. See how a family here and a family in Denver get through it, side by side.</div></a>'+
    '<h3>Compare them one at a time</h3><p class="muted">Open one to see what a family has here and what a family has in Denver.</p><div class="cush">'+
-   t.cushion.map(function(r){var dv=r.denver.text?md(r.denver.text):mirrorLine(r.denver.keys);
-     return '<details class="crd"><summary>'+md(r.label)+'</summary><div class="cr2"><div class="there"><b>'+esc(t.short)+'</b>'+(r.there.text?md(r.there.text):'<span class="muted">We have not found a sourced answer yet.</span>')+'</div><div class="home"><b>Denver and Colorado</b>'+(dv||'<span class="muted">We have not found a sourced answer yet.</span>')+'</div></div></details>'}).join('')+'</div>'+
+   t.cushion.filter(function(r){return r.there.text||r.denver.text||mirrorLine(r.denver.keys)}).map(function(r){var dv=r.denver.text?md(r.denver.text):mirrorLine(r.denver.keys);
+     return '<details class="crd"><summary>'+md(r.label)+'</summary><div class="cr2">'+(r.there.text?'<div class="there"><b>'+esc(t.short)+'</b>'+md(r.there.text)+'</div>':'')+(dv?'<div class="home"><b>Denver and Colorado</b>'+dv+'</div>':'')+'</div></details>'}).join('')+'</div>'+
    (t.cushionNotice?'<div class="claim">'+md(t.cushionNotice)+'</div>':'')}
 
 /* ---------- labs ---------- */
@@ -580,7 +580,7 @@ function respond(t,p){var th=t.theology||{readings:[]},n=0,sum=[0,0,0];
     '<li><b>Solidarity goes to the causes.</b> It includes working against the structures that keep people poor. <a href="https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html" target="_blank" rel="noopener">Francis, Fratelli Tutti</a>, 116.</li>'+
     '<li><b>Love is still needed in a just society.</b> Building fair structures is the work of politics; no structure removes the need for someone to show up. <a href="https://www.vatican.va/content/benedict-xvi/en/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html" target="_blank" rel="noopener">Benedict XVI, Deus Caritas Est</a>, 28.</li></ul></div>'+
    (th.readings.length?'<div class="sec"><h3>For this place</h3><ul class="read">'+th.readings.map(function(r){return '<li>'+md(r)+'</li>'}).join('')+'</ul>'+
-     (th.question?'<div class="claim"><b>Carry this question:</b> '+md(th.question)+'</div>'+answerBox(t.id+':faith',th.question):'')+'</div>':'')+copyBtn('act');
+     (th.question?answerBox(t.id+':faith','Carry this question: '+bare(th.question)):'')+'</div>':'')+copyBtn('act');
   wireHours(p,t,function(key,dir,k){respond(t,p);wireAnswers(p);wireCopy(p,pname(t,'Respond'));var b=p.querySelector('[data-hrs="'+key+'"] [data-'+dir+'="'+k+'"]');if(b&&!b.disabled)b.focus()})}
 
 function before(t,p,sub){
