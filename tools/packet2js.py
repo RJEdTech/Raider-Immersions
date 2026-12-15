@@ -32,6 +32,8 @@ def clean(t):
     t = re.sub(r'\s*\((?:checker|Jason|confirmed by|the course called)[^)]*\)', '', t)
     t = re.sub(r'["\u201c]([^"\u201d]{1,40})["\u201d]', lambda m: m.group(1) if len(m.group(1).split()) <= 5 else m.group(0), t)
     t = re.sub(r'\*On the student site[^*]*\*', '', t)
+    t = re.sub(r'\*Student-facing:\*\s*', '', t)
+    t = re.sub(r'\s*\*?\((?:v\d|moved here|added in v\d)[^)]*\)\*?', '', t)   # version markers: '(v3)', '*(moved here in v3)*'
     t = t.replace('⚠', '⚠')
     return re.sub(r'\s+', ' ', t).strip()
 
@@ -109,7 +111,16 @@ def number(b):
 
 def barrier(title, body):
     b = {'title': clean(title), 'numbers': []}
-    body = '\n'.join(l for l in body.split('\n') if not re.match(r'^\*[^*].*\*$', l.strip()))
+    # v3 packets: a '> ' line is a rule box students see on the card; '*Where it came from...*' and
+    # '*Teacher view only...*' paragraphs are teacher notes and never publish (the site has no teacher view).
+    lines = body.split('\n')
+    rule = [re.sub(r'\s*\*\([^)]*student-facing[^)]*\)\*', '', l.strip()[1:].strip()) for l in lines if l.strip().startswith('>')]
+    if rule:
+        b['rule'] = clean(' '.join(rule))
+    lines = [l for l in lines if not l.strip().startswith('>')
+             and not re.match(r'^\*(Where it came from|Teacher view|Teacher-only|Leaders)', l.strip(), re.I)]
+    lines = [re.sub(r'^\*Student-facing:\*\s*', '', l) for l in lines]
+    body = '\n'.join(l for l in lines if not re.match(r'^\*[^*].*\*$', l.strip()))
     for blk in bold_blocks(body):
         h, t = blk['h'].lower(), clean(blk['text'])
         if h.startswith('plain'):
@@ -217,7 +228,9 @@ def main(path, tid):
     care = []
     for b in bold_blocks(S.get('4', '')):
         if b['h'].lower().startswith(('handle with care', 'framings')):
-            care.append({'h': b['h'], 'items': [drop_red(clean(i)) for i in b['items'] if RED not in i]})
+            # leaders' notes and drafts waiting for a decision are teacher-only (v3 packets: the child-safety draft)
+            care.append({'h': b['h'], 'items': [drop_red(clean(i)) for i in b['items'] if RED not in i
+                                                and not re.search(r"(?i)leaders'? (view|only|version)|\bdraft for\b|teacher view", i)]})
     trip['carry'] = care
 
     # 5 · labs (text; config can attach an interactive kind by lab letter)
@@ -225,7 +238,7 @@ def main(path, tid):
     for p in re.split(r'^### Lab ', S.get('5', ''), flags=re.M)[1:]:
         head, _, body = p.partition('\n')
         m = re.match(r'(\w+)?\s*·?\s*(.*)', head)
-        lab = {'key': (m.group(1) or '').strip(), 'title': clean(m.group(2).replace('(required)', ''))}
+        lab = {'key': (m.group(1) or '').strip(), 'title': clean(re.sub(r'\s*\*\([^)]*\)\*', '', m.group(2)).replace('(required)', ''))}
         for b in body.split('\n'):
             fm = re.match(r'^- \*\*([^*:]+):?\*\*:?\s*(.*)', b)
             if fm and RED not in fm.group(2):
@@ -331,8 +344,12 @@ def main(path, tid):
 
 
 # ---- public-safety pass, applied to every trip after the config is merged ----
+# A packet cross-reference ("see §3", "§2b", "(§4)") marks a builder note. A Church or legal paragraph number
+# ("Laudato Si' §§25 and 51", "Evangelii Gaudium §198", "Tenn. Code § 50-2-112") is content and must stay:
+# until 14 Dec 2026 the bare "§\s?\d" here dropped every sentence that cited one (Peru, DR, Tijuana doc, J Farm, SPS theology).
+PACKET_REF = r"(?<!§)§\s?[1-8][a-c]?(?![\w§,-])"
 PRIVATE_SENT = re.compile(r"Canvas \d{4,}|[Ss]tudents? wrote|[Ss]tudent writing|[Ss]tudents' (?:drafts|papers|essays)|\bthe \d{4} writing\b|"
-                          r"§\s?\d|\bJason\b(?! Crow)|teacher-only|leaders-only|student-facing|[Tt]he site (?:says|names|should|must|will)|RJ blog|"
+                          + PACKET_REF + r"|\bJason\b(?! Crow)|teacher-only|leaders-only|student-facing|[Tt]he site (?:says|names|should|must|will)|RJ blog|"
                           r"[Ss]tudents'? (?:own )?(?:trip |Canvas )?writing|Canvas writing|context box")
 PAREN_PRIVATE = re.compile(r"\s*\((?:[^()]*?)(?:Canvas \d+|RJ blog|teacher pages|student writing)[^()]*\)")
 QUOTE = re.compile(r'[\u201c"]([^\u201c\u201d"]{3,}?)[\u201d"]')
@@ -344,7 +361,7 @@ FRAMING = ('fences', 'carry')
 
 
 def sentences_keep(t):
-    parts = re.split(r'(?<=[.!?])\s+(?=[A-Z*(\u201c"])', t)
+    parts = re.split(r'(?:(?<=[.!?])|(?<=[.!?]\*)|(?<=[.!?]\*\*))\s+(?=[A-Z*(\u201c"])', t)
     return ' '.join(x for x in parts if not PRIVATE_SENT.search(x)).strip()
 
 

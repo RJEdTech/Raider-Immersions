@@ -375,6 +375,16 @@ add('peru',8,{b:'Who speaks',k:'dots',t:'Living in two languages',u:'%',s:['n0',
 add('peru',14,{b:'The missing ladder',k:'dots',t:'Who gets to higher education',u:'%',s:['n1','d'],w:{50:'About half'},
    rows:[['Rural young people in Peru (a second source says about 1 in 4)',12.6,'x'],['Colorado high school graduates who go to college (about half)',50,'h']],
    say:'The two groups are counted differently, so read the gap, not the decimals.'});
+/* round 2 (14 Dec 2026): Barriers 16-18, every value copied from the barrier's own number cards (checked or read with care) */
+add('peru',16,{b:'Care down the mountain',k:'dots',t:'Children with tooth decay',u:'%',s:['n0','n1'],
+  rows:[['Schoolchildren aged 3 to 15, all of Peru',85.6],['Children in Sullumayo, a high community',96,'x']],
+  say:'Almost every child. A one-day mission cannot finish that much work.'});
+add('peru',17,{b:'How you are seen',k:'bar',t:'Is Peru racist? What Peruvians said (2018)',u:'%',s:['n0'],
+  rows:[['Say Peruvians are racist or very racist',53,'x'],['Say it of themselves',8]],
+  say:'Most people see it in others. Few see it in themselves.'});
+add('peru',18,{b:'Whose work counts',k:'bar',t:'Unpaid work on a weekday (2024)',u:' min',s:['n0'],w:{307:'5 h 07 min',129:'2 h 09 min'},
+  rows:[['Women (5 hours 7 minutes)',307,'x'],['Men (2 hours 9 minutes)',129]],
+  say:'Every weekday, about 2.4 times as much.'});
 add('quito',5,{b:'Extortion',k:'bar',t:'Homicides for every 100,000 people',u:'',
    s:['n1',{t:'Axios Denver, 11 Aug 2025 (Colorado state data)',u:'https://www.axios.com/local/denver/2025/08/11/colorado-homicide-rate-2024',mark:'ok',v:[5.1]}],
    rows:[['Ecuador, 2025',50.91,'x'],['Colorado, 2024',5.1,'h']],

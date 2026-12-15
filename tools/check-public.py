@@ -10,6 +10,8 @@ BAD = [('red mark (unverified)', r'\U0001F534'),
        # added 20 Nov 2026: notes written for whoever builds the site must never reach the page
        ('builder note', r'(?i)this session|before publishing|\bpackets?\b|\bCanvas\b|mirror (key|agent)|not (re-?)?(fetched|opened|reopened)\b|teacher pages?|\bunverified\b'),
        ('builder note', r'Do not (tell students|publish)|Treat as history|Standard (history|reference|dates)'),
+       # added 14 Dec 2026 (round 2): a builder note leaked onto Peru Barrier 4
+       ('builder note', r'(?i)correction to\b|sept(ember)?\.? (encounter )?cards?\b|\bdo not say\b|\bdo not publish\b|\bchecker\b'),
        ('key left in text', r'D-[A-Z]{3,}(?=[^A-Z]|$).|.D-[A-Z]{3,}|\bSee[.,]'),
        ('from student work', r'(?i)most journals|post-trip analyses|\(about \d+ of \d+\)|in either year|\b\d{5} \((Monaghan|Dawkins)')]
 dump = "global.window={};for(const f of process.argv.slice(1))require(require('path').resolve(f));console.log(JSON.stringify({t:window.TRIPS||{},m:window.DMIRROR||{},meet:window.MEET||{}}))"
@@ -23,6 +25,7 @@ def strings(o, path=''):
         for i, v in enumerate(o): yield from strings(v, path + '[%d]' % i)
 bad = 0
 for path, s in strings(data):
+    if path.endswith(('.href', '.url', '.u')): continue   # links, not text
     for name, pat in BAD:
         m = re.search(pat, s)
         if m:

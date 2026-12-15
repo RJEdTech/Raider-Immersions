@@ -88,6 +88,7 @@ PROC = re.compile('|'.join([
  r'\bcheck (the (statute|Census|COG)|it against)', r'\bRe-?check\b', r'exact date not', r'not reachable', r'site not stated',
  r'widely cited', r'listing page read', r'label it as ours', r'Not in the mirror', r'No mirror key', r'[Vv]intage to confirm',
  r'purpose unconfirmed', r'Not recent\b(?=\.? *$)',
+ r'correction to\b', r'sept(ember)?\.? (encounter )?cards?\b', r'\bdo not say\b', r'\bdo not publish\b', r'\bchecker\b',   # 14 Dec 2026
  r'(?-i:Look for\b)', r'(?-i:Pull Colorado)', r'(?-i:Not pulled)', r'(?-i:Find its latest)', r"didn.t (load|show)", r'(?-i:Check (USDA|transportation))', r'shows charts only']), re.I)
 
 DK = r'\**D-[A-Z]{3,}\**'
@@ -228,4 +229,31 @@ def run():
     if REPORT:
         for fid, path, text in removed: print(f'  {fid}{path}: {text[:150]}')
 
-if __name__ == '__main__': run()
+# ---------- 3. fail if a builder note survived (14 Dec 2026: Peru Barrier 4 showed "Correction to the Sept card... Do not say") ----------
+LEAK = re.compile(r'(?i)correction to\b|sept(ember)?\.? (encounter )?cards?\b|\bdo not say\b|\bdo not publish\b|before publishing|\bchecker\b|\bJason\b(?! Crow)')
+
+def leaks():
+    hits = []
+    def rec(o, where):
+        if isinstance(o, str):
+            m = LEAK.search(o)
+            if m: hits.append(where + ': ' + o[max(0, m.start() - 50):m.end() + 30])
+        elif isinstance(o, dict):
+            for k, v in o.items():
+                if k not in ('url', 'u'): rec(v, where + '.' + k)
+        elif isinstance(o, list):
+            for i, v in enumerate(o): rec(v, where + '[%d]' % i)
+    for f in sorted(glob.glob('trips/*.js')):
+        raw = open(f, encoding='utf-8').read()
+        if 'window.TRIPS[' not in raw and 'window.DMIRROR' not in raw: continue
+        i = raw.index('window.TRIPS[') if 'window.TRIPS[' in raw else raw.index('window.DMIRROR')
+        rec(json.loads(raw[raw.index('=', i) + 1:].strip().rstrip(';')), f)
+    for f in sorted(glob.glob('labs/*.json')):
+        rec(json.load(open(f, encoding='utf-8')), f)
+    return hits
+
+if __name__ == '__main__':
+    if '--check' not in sys.argv: run()
+    bad = leaks()
+    for h in bad: print('LEAK', h)
+    if bad: print(f'clean-public: {len(bad)} builder note(s) still public. Fix them by hand.'); sys.exit(1)

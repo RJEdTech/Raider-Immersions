@@ -289,7 +289,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["tijuana-toe"]={
      "text": "Border-area beaches were closed continuously from **8 Dec 2021**, reopened 12 Oct 2025, and closed again the next day.",
      "src": "Coastkeeper",
      "mark": "care",
-     "note": "The Imperial Beach shoreline was closed again on **27 Sep 2026**. — *Times of San Diego*, 28 Sep 2026. Coastkeeper's page gives both over 1,800 and 1,000 consecutive days; **do not publish a day count** until reconciled."
+     "note": "The Imperial Beach shoreline was closed again on **27 Sep 2026**. — *Times of San Diego*, 28 Sep 2026. Coastkeeper's page gives two different counts of consecutive closed days, so no day count is given here."
     },
     {
      "text": "Hydrogen sulfide near an Imperial Beach elementary school reached about **600 ppb** in March 2026, against a level Coastkeeper describes as safe at 5 ppb.",

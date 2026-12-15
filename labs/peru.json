@@ -2,7 +2,7 @@
  "name": "Quispicanchi, Peru",
  "short": "Peru",
  "status": "public",
- "asOf": "2026-11-19",
+ "asOf": "2026-12-14",
  "region": "Andahuaylillas, Huaro and Urcos: the South Valley of Quispicanchi province, Cusco",
  "ft": 10500,
  "lat": -13.67,
@@ -845,6 +845,131 @@
      }
     }
    ]
+  },
+  "F": {
+   "kind": "Heard",
+   "signals": [
+    "all",
+    "every",
+    "everyone",
+    "always",
+    "never",
+    "nobody",
+    "none",
+    "no one",
+    "they don't know",
+    "they don’t know",
+    "they believe",
+    "no way out",
+    "can't",
+    "can’t",
+    "must",
+    "probably"
+   ]
+  },
+  "H": {
+   "kind": "SecondVisit",
+   "cur": "S/",
+   "teeth": {
+    "min": 1,
+    "max": 10,
+    "def": 6
+   },
+   "treated": {
+    "def": 2
+   },
+   "trips": {
+    "min": 1,
+    "max": 6,
+    "def": 2
+   },
+   "fill": {
+    "amalgam": {
+     "label": "Amalgam (silver-colored)",
+     "min": 60,
+     "max": 120,
+     "def": 80,
+     "basis": "A filling at a town dentist in Urcos or Cusco, S/60–120: the amalgam and low resin range, because prices in the provinces run below Lima. Private prices across Peru, April 2026: amalgam S/60–120, resin S/100–250 (CuántoMeCuesta, citing dental.pe, El Comercio, Gestión and the Colegio Odontológico).",
+     "src": {
+      "t": "CuántoMeCuesta, Precios dentales en Perú (Apr 2026)",
+      "u": "https://cuantomecuesta.com/pe/dentista/",
+      "mark": "care",
+      "note": "National ranges."
+     }
+    },
+    "resin": {
+     "label": "Resin (tooth-colored)",
+     "min": 100,
+     "max": 250,
+     "def": 100,
+     "basis": "Private clinics across Peru charge S/100–250 for a resin filling (April 2026). The slider starts at the bottom of that range, because prices in the provinces run below Lima.",
+     "src": {
+      "t": "CuántoMeCuesta, Precios dentales en Perú (Apr 2026)",
+      "u": "https://cuantomecuesta.com/pe/dentista/",
+      "mark": "care",
+      "note": "National ranges."
+     }
+    }
+   },
+   "consult": {
+    "v": 40,
+    "text": "A consultation in the provinces costs from S/40.",
+    "src": {
+     "t": "CuántoMeCuesta, Precios dentales en Perú (Apr 2026)",
+     "u": "https://cuantomecuesta.com/pe/dentista/",
+     "mark": "care",
+     "note": "National ranges."
+    }
+   },
+   "fare": {
+    "min": 5,
+    "max": 10,
+    "def": 7,
+    "basis": "Getting from Sullumayo to Urcos or Andahuaylillas: 1–2 hours on foot to where a vehicle passes, then S/5–10 each way per person by colectivo (shared minibus). No published fare exists for this route. Basis: QP says Sullumayo families live up to two hours' walk apart; Cusco's interurban minibus fare was set at S/2.50 in 2022, and rural routes run longer and cost more.",
+    "src": {
+     "t": "La República, Cusco interurban fare S/2.50 (22 Mar 2022)",
+     "u": "https://larepublica.pe/sociedad/2022/03/22/transporte-urbano-en-cusco-eleva-tarifas-en-50-lrsd",
+     "mark": "care"
+    }
+   },
+   "lostDay": {
+    "min": 20,
+    "max": 25,
+    "def": 22,
+    "basis": "Farm day labor pays S/120–150 a week (Barrier 9), so a lost day costs about S/20–25 (our arithmetic)."
+   },
+   "week": {
+    "lo": 120,
+    "hi": 150,
+    "text": "a week of farm day labor (S/120–150)"
+   },
+   "sis": "SIS, Peru's public health plan, is free for anyone without insurance (2019 decree). We have not found which dental treatments it covers, so treat this as a what-if: the treatment is free, the trip is not.",
+   "qp": {
+    "text": "QP's own figure: about US$20 provides dental treatment for one child on a mission day.",
+    "src": {
+     "t": "The Quispicanchi Project, North Texas Giving Day (2025)",
+     "u": "https://www.northtexasgivingday.org/story/h6ntbf",
+     "mark": "care",
+     "note": "The partner's own fundraising figure."
+    }
+   },
+   "denver": {
+    "medicaid": {
+     "label": "An adult on Colorado Medicaid",
+     "text": "Health First Colorado pays for adult dental care up to $3,000 a year from July 2026 (it had no yearly cap from July 2023). Children have no cap.",
+     "src": {
+      "t": "Colorado Dental Association, 2026",
+      "u": "https://cdaonline.org/?p=148223",
+      "mark": "ok"
+     }
+    },
+    "uninsured": {
+     "label": "An adult with no dental insurance",
+     "disabled": true,
+     "text": "Not shown yet. We have not found a published price for a filling in Denver, so this choice stays off until one is sourced."
+    }
+   },
+   "example": "Check: 6 teeth need care and the team treats 2. Four fillings at S/80 = S/320, one consultation S/40, two trips for a child and a parent at S/7 each way = S/56, two lost days at S/22 = S/44. Total S/460, about three to four weeks of farm day labor."
   }
  },
  "replace": [

@@ -339,3 +339,29 @@ svg.tracks .guessmark line{stroke:var(--fg);stroke-width:2;stroke-dasharray:3 3}
 .rw-bad{margin:0 0 6px}.rw-bad span{font-weight:700}
 .rw summary{cursor:pointer;font-weight:600}
 .words details.more summary{cursor:pointer;margin:4px 0 8px}
+/* round 2 (Dec 14, 2026): the rule box, and the gift block on Before you go */
+.rulebox{border:2px solid var(--rj);background:var(--card);padding:10px 14px;border-radius:10px;margin:12px 0;max-width:75ch}
+.gift{border-left:5px solid var(--good);background:var(--card);padding:4px 16px 8px;border-radius:0 10px 10px 0;margin:18px 0;max-width:75ch}
+.gift h3{margin-top:10px}
+/* Lab F (Heard) and Lab H (SecondVisit), labs-more.js */
+.hd-list{list-style:none;padding:0;margin:8px 0}
+.hd-list li{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:8px 0;border-bottom:1px solid var(--line)}
+.hd-piece{flex:1 1 260px}
+.hd-piece mark{background:#fde7a6;color:#1c1c1f;border-radius:3px;padding:0 2px}
+.hd-sort{margin:0}
+.hd-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.hd-col{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--line);border-radius:10px;padding:8px 12px}
+.hd-col ul{margin:6px 0 0;padding-left:18px}
+.hd-saw{border-top-color:#1565c0}.hd-told{border-top-color:#2e7d32}.hd-added{border-top-color:#d08a2c}
+.hv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.hv-in{display:block;margin:10px 0}
+.hv-in>span{display:block;margin-bottom:4px}
+.hv-in input[type=range]{width:100%}
+.hv-basis{font-size:14px;color:var(--muted);margin:4px 0 10px}
+.hv-total{font-size:34px;font-weight:700;margin:0 0 6px}
+.hv-stack i{display:block;height:100%}
+.hv-chair{background:#1565c0}.hv-road{background:#a15c00}.hv-days{background:#b71c1c}
+.hv-weeks{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 12px}
+.hv-weeks .wk{display:inline-block;width:34px;height:34px;border-radius:6px;border:2px solid #2e7d32}
+.hv-weeks .wk.on{background:#2e7d32}
+.hv-weeks .wk.maybe{background:repeating-linear-gradient(45deg,transparent 0 5px,rgba(46,125,50,.35) 5px 10px)}

@@ -146,7 +146,7 @@ function wireBoth(t,p,B){var inp=$('#gap-in',p),out=$('[data-gv]',p),X=function(
 
 function barriers(t,p,sub){
   var i=sub==null?null:sub;
-  p.innerHTML=(t.meet&&!pre(t)?'<p class="muted">Read <a href="#'+t.id+'/meet">Meet it</a> first, so you know the people and places these barriers affect.</p>':'')+'<p class="lede">A barrier is something about how life is set up here that makes ordinary things (clean water, a doctor, a loan, school) harder or more expensive for families. It is not about anyone being lazy: if a family worked twice as hard, the barrier would still be there. Pick one to read.</p>'+
+  p.innerHTML=(t.meet&&!pre(t)?'<p class="muted">Read <a href="#'+t.id+'/meet">Meet it</a> first, so you know the people and places these barriers affect.</p>':'')+'<p class="lede">A barrier is something about how life is set up here that makes ordinary things (clean water, a doctor, a loan, school) harder or more expensive for families. It is not about anyone being lazy: if a family worked twice as hard, the barrier would still be there. Pick one to read.</p>'+(t.barRule?'<div class="rulebox" role="note">'+md(t.barRule)+'</div>':'')+
    '<div class="areas">'+t.barriers.map(function(b,k){return '<a class="area-btn" href="#'+t.id+'/bar/'+(k+1)+'" aria-current="'+(k===i)+'"><span class="n">'+(k+1)+'</span><b>'+md(b.title)+'</b></a>'}).join('')+'</div><div id="bar"></div>';
   if(i!=null&&t.barriers[i])barrier(t,i,$('#bar',p))}
 
@@ -167,7 +167,7 @@ function layersHTML(t,i,b){var L=b.layers;if(!L)return '';var raw=+store('lay:'+
 function barrier(t,i,box,keep){
   var b=t.barriers[i],k=t.id+':sort:'+i,mine=store(k);
   var keys=(b.denverKeys||[]).filter(function(x){return M[x]}),nums=b.numbers.filter(function(n){return n.src||!/:\s*$/.test(n.text)}),pics=picsHTML(t,i,true);
-  box.innerHTML='<div class="area" id="bar-top"><p class="kick">Barrier '+(i+1)+' of '+t.barriers.length+'</p><h3 style="margin-top:0">'+md(b.title)+'</h3>'+layersHTML(t,i,b)+
+  box.innerHTML='<div class="area" id="bar-top"><p class="kick">Barrier '+(i+1)+' of '+t.barriers.length+'</p><h3 style="margin-top:0">'+md(b.title)+'</h3>'+(b.rule?'<div class="rulebox" role="note">'+md(b.rule)+'</div>':'')+layersHTML(t,i,b)+
    (b.plain?'<p class="lede">'+md(b.plain)+'</p>':'')+
    (b.oneDay?'<div class="oneday"><b>Picture this:</b> '+md(cap(b.oneDay))+'</div>':'')+
    (pics?'<div class="sec"><p class="kick">See it</p>'+pics+'</div>':'')+
@@ -176,7 +176,7 @@ function barrier(t,i,box,keep){
    (mine?(b.nlb?'<div class="nlbt">'+md(b.nlb)+'</div>':'')+
      (b.who?'<p class="kick" style="margin-top:14px">Who decided, who gains, who pays</p><div class="gains">'+md(b.who)+'</div>':'')+
      (b.contested?'<p class="kick" style="margin-top:14px">What nobody knows yet</p><p>'+md(b.contested)+'</p>':''):'')+'</div>'+
-   (b.doing?'<div class="sec doing"><p class="kick">What people here already do about it</p><p>'+md(b.doing)+'</p></div>':'')+
+   (b.doing?'<div class="sec doing"><p class="kick">What people here already do about it</p><p>'+md(b.doing)+'</p>'+(b.doingLink?'<p><a href="'+esc(b.doingLink.href)+'">'+esc(b.doingLink.t)+' →</a></p>':'')+'</div>':'')+
    (b.reporting&&b.reporting.length?'<div class="sec voicesec"><p class="kick">In their own words</p><p class="muted" style="margin-top:0">Local reporters let the people who live with this tell it themselves. Pick one and read it.</p><ul class="voices">'+b.reporting.map(function(v){return '<li><a href="'+esc(v.url)+'" target="_blank" rel="noopener">'+esc(v.text)+'</a> <span class="muted">'+esc(v.src)+'</span></li>'}).join('')+'</ul></div>':'')+
    ((b.denver||b.mirrorQ)?'<div class="sec mirror"><p class="kick">Is there something like this in Denver?</p>'+(b.denver?'<p>'+md(b.denver)+'</p>':'')+
      (keys.length?'<p class="muted">More on Denver: '+keys.map(function(x){return '<a href="#denver-mirror/'+x+'">'+esc(M[x].title)+'</a>'}).join(' · ')+'</p>':'')+
@@ -583,16 +583,24 @@ function respond(t,p){var th=t.theology||{readings:[]},n=0,sum=[0,0,0];
      (th.question?'<div class="claim"><b>Carry this question:</b> '+md(th.question)+'</div>'+answerBox(t.id+':faith',th.question):'')+'</div>':'')+copyBtn('act');
   wireHours(p,t,function(key,dir,k){respond(t,p);wireAnswers(p);wireCopy(p,pname(t,'Respond'));var b=p.querySelector('[data-hrs="'+key+'"] [data-'+dir+'="'+k+'"]');if(b&&!b.disabled)b.focus()})}
 
-function before(t,p){
+function before(t,p,sub){
   p.innerHTML='<h3>The fences in us</h3><p class="lede">Fences are the things in us that keep us from seeing a place and its people clearly: where we live, what we assume, what we feel, what we believe. Open each one, and check the ones that fit you.</p><div class="fences">'+
    (t.fences||[]).map(function(f,i){var k=t.id+':fence:'+i,on=store(k)==='1';return '<details class="fence'+(on?' mine':'')+'"><summary><b>'+md(f.h)+'</b></summary><p>'+md(f.text)+'</p><label class="chk"><input type="checkbox" data-fence="'+k+'" data-h="'+esc(bare(f.h))+'"'+(on?' checked':'')+'> This one is mine</label></details>'}).join('')+'</div><p class="muted" data-copyline id="fmine"></p>'+
    (t.carry||[]).map(function(c){return '<h3>'+md(c.h.replace(/\s*\(.*\)/,''))+'</h3><ul>'+c.items.map(function(i){return '<li>'+md(i)+'</li>'}).join('')+'</ul>'}).join('')+
+   (t.gift?'<div class="gift" id="gift"><h3>'+md(t.gift.h)+'</h3><ul>'+t.gift.items.map(function(i){return '<li>'+md(i)+'</li>'}).join('')+'</ul></div>':'')+
    (window.ASSET_WORDS?window.ASSET_WORDS(t,answerBox):'')+
    (pre(t)?'':'<h3>Before you go</h3><p class="muted">Your answers stay on this device.</p>'+(window.BEFORE||[]).map(function(q,i){return answerBox(t.id+':before:'+i,(i+1)+'. '+q)}).join(''))+copyBtn('before');
   function mine(){var L=[];p.querySelectorAll('[data-fence]').forEach(function(c){if(c.checked)L.push(c.dataset.h)});var o=$('#fmine',p);if(o)o.textContent=L.length?'Fences I marked as mine: '+L.join('; ')+'.':''}
   p.querySelectorAll('[data-fence]').forEach(function(c){c.onchange=function(){store(c.dataset.fence,c.checked?'1':'0');c.closest('.fence').classList.toggle('mine',c.checked);mine()}});mine();
-  if(t.beforeExtra)t.beforeExtra(p)}
-function after(t,p){p.innerHTML='<p class="lede">Do these in the first week home. Your answers stay on this device.</p>'+(window.AFTER||[]).map(function(q,i){var a=answerBox(t.id+':after:'+i,(i+1)+'. '+q);return ct(t)?'<div data-piece="'+esc(pname(t,'After you return · Question '+(i+1)))+'">'+a+copy1()+'</div>':a}).join('')+(ct(t)?'<p class="muted">Or copy all six at once:</p>':'')+copyBtn('after');if(t.afterExtra)t.afterExtra(p)}
+  if(t.beforeExtra)t.beforeExtra(p);
+  if(sub==='gift'){var g=$('#gift',p);if(g&&g.scrollIntoView)g.scrollIntoView({block:'start'})}}
+function after(t,p){
+  /* a trip's own list (t.after, round 2) uses new keys, so old answers never land on a new question */
+  var L=t.after?t.after.map(function(q,i){return {k:t.id+':after2:'+i,q:q.q,link:q.link}}):(window.AFTER||[]).map(function(q,i){return {k:t.id+':after:'+i,q:q}});
+  p.innerHTML='<p class="lede">Do these in the first week home. Your answers stay on this device.</p>'+L.map(function(o,i){
+    var a=answerBox(o.k,(i+1)+'. '+o.q)+(o.link?'<p class="muted" style="margin-top:-4px"><a href="'+esc(o.link.href)+'">'+esc(o.link.t)+' →</a></p>':'');
+    return ct(t)?'<div data-piece="'+esc(pname(t,'After you return · Question '+(i+1)))+'">'+a+copy1()+'</div>':a}).join('')+
+   (ct(t)?'<p class="muted">Or copy all '+(L.length===6?'six':L.length)+' at once:</p>':'')+copyBtn('after');if(t.afterExtra)t.afterExtra(p)}
 function sources(t,p){p.innerHTML='<p class="lede">Every number on these pages comes from one of these. Check them yourself: newer data may exist.</p>'+
   (t.sources||[]).map(function(g){return '<h3>'+md(g.h)+'</h3><ul class="src">'+g.items.map(function(i){return '<li>'+(i.url?'<a href="'+esc(i.url)+'" target="_blank" rel="noopener">'+md(i.t)+'</a>':md(i.t))+'</li>'}).join('')+'</ul>'}).join('')+
   ((t.voices||[]).length?'<h2>Voices from the place</h2>'+t.voices.map(function(v){return '<h3>'+md(v.h)+'</h3><ul>'+v.items.map(function(i){return '<li>'+md(i)+'</li>'}).join('')+'</ul>'}).join(''):'')}
