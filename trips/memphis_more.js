@@ -700,3 +700,69 @@ T.afterExtra=function(p){var d=document.createElement('div');
  p.insertBefore(d.firstChild,p.firstChild)};
 var pkMove=T.interactive.PICKUP;delete T.interactive.PICKUP;T.interactive.PICKUP=pkMove;
 })();
+
+/* ---- Memphis addendum (15 Dec 2026): Before you go: read, watch, look; three fences; two theology connections.
+   Teacher-only items (Part F, Feed sixty, D-UTILITY and D-COURTS anchors, Tour of Possibilities) are NOT here:
+   they are in the private Memphis teacher notes. Cards are tagged by barrier, never by site. ---- */
+(function(){'use strict';
+var T=window.TRIPS&&window.TRIPS.memphis;if(!T)return;
+var HOUSING='Who in Denver is one rent increase away from moving, and how would you know?',
+    SCHOOL='Which Denver-area high schools would be big green circles on EdGap, and which wouldn’t? Where is RJ?';
+T.resources={
+ title:'Before you go: read, watch, look',
+ lede:'Pick from these before the week. Each card says what it is, how long it takes, which barrier it helps you see, and a question to bring home to Denver.',
+ groups:[
+ {h:'For everyone',items:[
+  {kind:'Read',title:'Memphis Burning',by:'Preston Lauterbach, Places Journal (7 Mar 2016)',url:'https://placesjournal.org/article/memphis-burning/',time:'About 25 minutes',mark:'ok',
+   what:'A long article arguing that inequality in Memphis was built on purpose, through housing policy and who held political power, starting with the Crump machine. It runs from the burning of the Church family’s mansion in 1953, through slum clearance and segregated public housing, to the suburbs leaving the merged school district after 2011.',
+   care:'Historical figures are quoted using racial slurs. It describes a bombing and a mob, and mentions an abuse allegation against a city official. Its facts are as of 2016.',
+   bars:['The map drawn earlier','The district line'],d:[['D-HOUSING',HOUSING],['D-SCHOOL',SCHOOL]]},
+  {kind:'Watch',title:'Black Ice',by:'Reel Rock, Season 7, Episodes 9 and 10 (Red Bull TV)',url:'https://www.redbull.com/za-en/episodes/reel-rock-s7-e10',time:'Two parts, 25 and 23 minutes',mark:'ok',
+   what:'Climbers from Memphis Rox, a Memphis climbing gym, travel to Montana to learn ice climbing with mentors Manoah Ainuu, Conrad Anker and Fred Campbell. It meets young Memphians doing something hard and new, not as a list of what they lack. (Not the 2022 hockey film with the same name.)',
+   note:'The link opens Part 2; Part 1 is listed on the same page.',
+   d:[['D-LADDER','What does it cost to climb in Colorado, and who gets to?'],['D-COMMON','Who in Denver gets the mountains for free?']]},
+  {kind:'Watch',title:'The Memphis 13',by:'Documentary by Daniel Kiel, with a classroom discussion guide; listed by Choose901 (Jul 2020)',url:'https://choose901.com/4-racial-reconciliation-resources-for-kids-in-memphis/',time:'35 minutes',mark:'ok',
+   what:'In October 1961, thirteen Black first graders desegregated four all-white Memphis elementary schools. As adults, they tell what it was like.',
+   bars:['The district line'],d:[['D-SCHOOL',SCHOOL]]}]},
+ {h:'For research',items:[
+  {kind:'Look',title:'EdGap',by:'Memphis Teacher Residency',url:'https://www.edgap.org#11/35.1143/-89.9437',time:'Explore it',mark:'care',
+   what:'A map of high schools in 31 states. Each circle is a high school: bigger and greener means a higher average SAT or ACT score. The blue behind the circles is household income: darker means higher.',
+   care:'The site does not say what years its scores come from, so use it for the pattern, not for today’s numbers. States test differently, so compare schools within one state.',
+   ask:'Find Memphis. Where are the big green circles, and where is the blue darkest? Then read the next card.',
+   bars:['The district line'],d:[['D-SCHOOL',SCHOOL],['D-LADDER']]},
+  {kind:'Read',title:'Local schools reach 100% college acceptance',by:'Choose901 (8 Jun 2022)',url:'https://choose901.com/local-schools-reach-100-college-acceptance/',time:'Short read',mark:'care',
+   what:'Two charter high schools that serve students from the city’s poorest zip codes, Collegiate School of Memphis and Soulsville Charter School, reported that **100%** of their graduates were accepted to college. The story counts **over $8 million** in scholarships and grants, from Soulsville’s numbers.',
+   care:'Choose901 is run by City Leadership, the same nonprofit that runs Serve901, our host. This is a promotional story about schools it supports.',
+   ask:'What does the EdGap map show? What does this story show? What does neither show?',
+   bars:['The district line'],d:[['D-LADDER']]},
+  {kind:'Read',title:'MLK50: Justice Through Journalism',by:'A nonprofit Memphis newsroom on poverty, power and policy, founded in 2017 by Wendi C. Thomas',url:'https://mlk50.com/',time:'Pick one story',mark:'ok',
+   what:'Start with one of these:',
+   stories:[
+    {t:'1 in 5 Memphis households had its utilities cut off in 2025',u:'https://mlk50.com/2026/08/12/1-in-5-memphis-households-had-its-utilities-cut-off-in-2025-and-disconnections-are-on-the-rise/',mark:'ok',
+     s:'MLGW’s own records, obtained by MLK50: **75,378** of **379,420** households lost power, gas or water at least once for nonpayment, a rate of **19.9%** (MLK50, Aug 2026).',
+     d:[['D-UTILITY','Who in your house would know what to do if the gas were shut off in February?']]},
+    {t:'These 100 Memphis apartment complexes filed nearly 10,000 evictions in 2025',u:'https://mlk50.com/2026/06/02/these-100-memphis-apartment-complexes-filed-for-nearly-10000-evictions-in-2025-is-your-home-among-them/',mark:'care',
+     s:'The top 100 complexes filed **9,781** evictions. About **81%** of Memphis renters facing eviction (Apr 2024 to Apr 2025) were Black, against **67%** of all renters; the 81% is an Eviction Lab estimate (MLK50, Jun 2026).',
+     bars:['The eviction docket'],d:[['D-HOUSING',HOUSING]]}]},
+  {kind:'Research',title:'Memphis nonprofits to know about',by:'Choose901 (Dec 2024, updated Dec 2025)',url:'https://choose901.com/memphis-non-profits-to-know-about/',time:'One organization each',mark:'ok',
+   what:'A long list of Memphis nonprofits, sorted by what they do. Split it up: each of you takes one organization and finds out what it does, who it serves and which barrier it works on. Some to start with: Advance Memphis (jobs), Church Health (faith-based health care), Community Alliance for the Homeless, Hospitality Hub, Just City, Latino Memphis and the other immigration and refugee groups on the list, Memphis Athletic Ministries, Mid-South Food Bank, Neighborhood Christian Center, Streets Ministries.',
+   bars:['No bed tonight','Pay with no safety net','Food','Starting over','Stopped and watched','Living with illness'],
+   d:[['D-HEALTH'],['D-HOUSING'],['D-WAGE'],['D-IMMIGRATION'],['D-LANGUAGE']]}]},
+ {h:'Go deeper',items:[
+  {kind:'Read',title:'Books from our host’s reading list',by:'Serve901, recommended reading (Dec 2026)',time:'Longer',
+   what:'*The Last Segregated Hour* (Stephen R. Haynes, 2012), on the kneel-ins at Memphis churches. *Just Mercy* (Bryan Stevenson, 2014). *The American Plague* (Molly Caldwell Crosby, 2003), on the 1878 yellow fever epidemic. *Beale Street Dynasty* (Preston Lauterbach, 2015). Also on the list: *The New Jim Crow* (Michelle Alexander), *Hellhound on His Trail* (Hampton Sides), *Respect Yourself* and *It Came from Memphis* (Robert Gordon), *Why Are All the Black Kids Sitting Together in the Cafeteria?* (Beverly Daniel Tatum), *Country Soul* (Charles Hughes).'},
+  {kind:'Read',title:'Court Watch',by:'Just City, Judicial Report (Nov 2022), as covered by the Memphis Flyer',url:'https://www.memphisflyer.com/just-citys-court-watch-grades-county-judges',time:'Short read',mark:'care',
+   what:'Volunteers sit in Shelby County criminal courtrooms and score each judge from 1 to 4: Is court on time? Does the judge seem neutral? Are the accused and the victims treated with dignity? People with a hearing sometimes ask Court Watch to send someone, because they feel they are treated with more respect when someone is watching.',
+   care:'This report is from 2022.',
+   bars:['Stopped and watched'],d:[['D-COURTS','Have you ever been treated differently because someone was watching?']]}]}
+ ]};
+
+T.fences=(T.fences||[]).concat([
+ {h:'I already know this',text:'Many of us grew up on Selma and Birmingham, and the civil rights story can feel like history we have already covered. In Memphis the 1968 sanitation strike is often only a footnote to Dr. King’s death, and the city’s present (evictions, utility cutoffs) is not in the textbook. Boredom can pass for knowledge.'},
+ {h:'A trip at home counts less',text:'Classmates go to Honduras, Ecuador and Peru. It is easy to decide that Memphis is the lesser immersion, or that poverty in the United States is less real.'},
+ {h:'The tourist’s Memphis',text:'Beale Street, barbecue, Graceland, the Pyramid. The city is sold as a place to visit, and that is the Memphis we meet first. *Memphis Burning* names the Pyramid as a business project that drew redevelopment money.'}]);
+
+if(T.theology&&T.theology.readings)T.theology.readings=T.theology.readings.concat([
+ '**Presence as witness.** People with a court date in Memphis sometimes ask a court-watch volunteer to sit in, because they are treated with more respect when someone is watching (Court Watch, on the *Before you go* tab). Encounter starts with showing up and seeing. Being present is already a way of honoring a person’s dignity.',
+ '**Profit over people.** In 1892 a white mob destroyed the People’s Grocery because a Black-owned store was succeeding. Today the xAI turbines in Boxtown put a data center’s power ahead of the air its neighbors breathe. Both put what something earns ahead of who it harms. Encounter refuses that trade: it starts with the person in front of you, not with what they are worth.']);
+})();

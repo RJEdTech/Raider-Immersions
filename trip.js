@@ -583,8 +583,19 @@ function respond(t,p){var th=t.theology||{readings:[]},n=0,sum=[0,0,0];
      (th.question?answerBox(t.id+':faith','Carry this question: '+bare(th.question)):'')+'</div>':'')+copyBtn('act');
   wireHours(p,t,function(key,dir,k){respond(t,p);wireAnswers(p);wireCopy(p,pname(t,'Respond'));var b=p.querySelector('[data-hrs="'+key+'"] [data-'+dir+'="'+k+'"]');if(b&&!b.disabled)b.focus()})}
 
+/* Before you go: read, watch, look (t.resources; Memphis addendum 15 Dec 2026). Cards are tagged by barrier, never by site. */
+function resHTML(t){var R=t.resources;if(!R)return '';
+  function pl(m){return m?' <span class="pill '+(m==='care'?'care':'ok')+'">'+(m==='care'?'read with care':'checked')+'</span>':''}
+  function bl(L){var a=(L||[]).map(function(n){var i=-1;t.barriers.forEach(function(b,j){if(i<0&&bare(b.title).indexOf(n)===0)i=j});return i<0?'':'<a href="#'+t.id+'/bar/'+(i+1)+'">'+esc(n)+'</a>'}).filter(Boolean);return a.length?'<p class="rbar">Helps you see: '+a.join(' · ')+'</p>':''}
+  function dl(L){var a=(L||[]).map(function(x){var k=x[0],q=x[1],lk=M[k]?'<a href="#denver-mirror/'+k+'">'+esc(M[k].title)+'</a>':'';if(!lk&&!q)return '';return '<li>'+(lk?'Denver: '+lk+(q?'. ':''):'Back home: ')+(q?'<i>'+esc(q)+'</i>':'')+'</li>'}).filter(Boolean);return a.length?'<ul class="rden">'+a.join('')+'</ul>':''}
+  function card(c){return '<div class="res"><p class="rkind">'+esc(c.kind)+(c.time?' · '+esc(c.time):'')+'</p><h4>'+(c.url?'<a href="'+esc(c.url)+'" target="_blank" rel="noopener">'+md(c.title)+'</a>':md(c.title))+'</h4>'+
+    '<p class="muted">'+md(c.by)+pl(c.mark)+'</p><p>'+md(c.what)+'</p>'+
+    (c.stories?'<ul class="rst">'+c.stories.map(function(x){return '<li><a href="'+esc(x.u)+'" target="_blank" rel="noopener">'+md(x.t)+'</a>'+pl(x.mark)+'<br><span class="muted">'+md(x.s)+'</span>'+bl(x.bars)+dl(x.d)+'</li>'}).join('')+'</ul>':'')+
+    (c.care?'<p class="rcare"><b>Before you start:</b> '+md(c.care)+'</p>':'')+(c.note?'<p class="muted">'+md(c.note)+'</p>':'')+
+    (c.ask?'<p><b>Think about:</b> '+md(c.ask)+'</p>':'')+bl(c.bars)+dl(c.d)+'</div>'}
+  return '<h3 id="read">'+md(R.title)+'</h3><p class="lede">'+md(R.lede)+'</p>'+R.groups.map(function(g){return '<h4 class="rgrp">'+md(g.h)+'</h4><div class="rlist">'+g.items.map(card).join('')+'</div>'}).join('')}
 function before(t,p,sub){
-  p.innerHTML='<h3>The fences in us</h3><p class="lede">Fences are the things in us that keep us from seeing a place and its people clearly: where we live, what we assume, what we feel, what we believe. Open each one, and check the ones that fit you.</p><div class="fences">'+
+  p.innerHTML=resHTML(t)+'<h3>The fences in us</h3><p class="lede">Fences are the things in us that keep us from seeing a place and its people clearly: where we live, what we assume, what we feel, what we believe. Open each one, and check the ones that fit you.</p><div class="fences">'+
    (t.fences||[]).map(function(f,i){var k=t.id+':fence:'+i,on=store(k)==='1';return '<details class="fence'+(on?' mine':'')+'"><summary><b>'+md(f.h)+'</b></summary><p>'+md(f.text)+'</p><label class="chk"><input type="checkbox" data-fence="'+k+'" data-h="'+esc(bare(f.h))+'"'+(on?' checked':'')+'> This one is mine</label></details>'}).join('')+'</div><p class="muted" data-copyline id="fmine"></p>'+
    (t.carry||[]).map(function(c){return '<h3>'+md(c.h.replace(/\s*\(.*\)/,''))+'</h3><ul>'+c.items.map(function(i){return '<li>'+md(i)+'</li>'}).join('')+'</ul>'}).join('')+
    (t.gift?'<div class="gift" id="gift"><h3>'+md(t.gift.h)+'</h3><ul>'+t.gift.items.map(function(i){return '<li>'+md(i)+'</li>'}).join('')+'</ul></div>':'')+

@@ -1082,7 +1082,7 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
  ],
  "theology": {
   "readings": [
-   "**Martin Luther King Jr., *I've Been to the Mountaintop* (Mason Temple, Memphis, April 3, 1968).** The night before he was killed, Dr. King retold the story of the Good Samaritan. The priest and the Levite asked what would happen to *them* if they stopped; the Samaritan asked what would happen to the hurt man if he didn't. King applied it to the sanitation workers. You will stand at the Lorraine Motel, where he was killed the next day.",
+   "**Martin Luther King Jr., *I've Been to the Mountaintop* (Mason Temple, Memphis, April 3, 1968).** The night before he was killed, Dr. King retold the story of the Good Samaritan. The priest and the Levite asked what would happen to *them* if they stopped; the Samaritan asked what would happen to the hurt man if he didn't. King applied it to the sanitation workers. He was killed the next day at the Lorraine Motel.",
    "**Pope Francis, *Fratelli Tutti*, chapter 2 (2020).** A long reflection on the same parable: every person is the hurt man, a passer-by or the Samaritan, and the real question is not *who is my neighbor?* but whether I will become one. Francis also asks who robbed the man: systems, not only bandits."
   ],
   "question": "Dr. King asked what would happen to the workers if he didn't stop. In Memphis, who is on that road today, and what will happen to them after I go home?"

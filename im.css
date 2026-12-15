@@ -365,3 +365,8 @@ svg.tracks .guessmark line{stroke:var(--fg);stroke-width:2;stroke-dasharray:3 3}
 .hv-weeks .wk{display:inline-block;width:34px;height:34px;border-radius:6px;border:2px solid #2e7d32}
 .hv-weeks .wk.on{background:#2e7d32}
 .hv-weeks .wk.maybe{background:repeating-linear-gradient(45deg,transparent 0 5px,rgba(46,125,50,.35) 5px 10px)}
+
+/* Before you go: read, watch, look (Memphis addendum, 15 Dec 2026) */
+.rlist{display:grid;gap:12px;margin:8px 0 18px}.res{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;max-width:75ch;overflow-wrap:anywhere}
+.res h4{margin:2px 0 4px}.res p{margin:.35em 0}.rkind{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.rcare{border-left:4px solid #d08a2c;padding-left:10px}.rbar,.rden{font-size:15px}.rden{margin:.4em 0 0;padding-left:18px}.rst{padding-left:18px}.rst li{margin:.5em 0}.rgrp{margin-top:18px}
