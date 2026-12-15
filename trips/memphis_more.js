@@ -73,6 +73,7 @@ T.barriers.forEach(function(b){var k=Object.keys(LAYERS).filter(function(x){retu
 var DOJ='https://www.justice.gov/crt/media/1379106/dl';
 var NEW=[
 {title:'Stopped and watched — race, police, cameras and the vote',
+ rule:'**A barrier explains a place. It never explains one family.** If someone you meet has been stopped, arrested or hurt, this page cannot tell you why. Do not guess.',
  layers:{
   see:'Police cars, National Guard members downtown, and cameras on poles at intersections.',
   hear:'Someone may mention, without being asked, being pulled over again, or a son or brother who was. Someone may say they no longer call the police. Listen; do not ask for the story.',
@@ -110,6 +111,7 @@ var NEW=[
   N('Denver’s license-plate cameras would drop from **111 to 50** under the replacement contract.','Axios Denver (11 Mar 2026)','https://www.axios.com/local/denver/2026/03/11/new-axon-contract-details')]},
 
 {title:'Living with illness — HIV, chronic disease and who pays for prevention',
+ rule:'**A barrier explains a place. It never explains one family.** If someone you meet is sick, this page cannot tell you why or with what. Do not guess.',
  layers:{
   see:'Clinics, pharmacies and church health fairs. Most illness cannot be seen.',
   hear:'Someone may mention a clinic appointment, a prescription that ran out, or a bus they missed to get there. Most people will not name an illness, and you should never ask.',

@@ -542,7 +542,8 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
     "D-IMMIGRATION",
     "D-LANGUAGE"
    ],
-   "mirrorQ": "If your family had three months to find work and an apartment in a new country, what would you need first, and who would you call?"
+   "mirrorQ": "If your family had three months to find work and an apartment in a new country, what would you need first, and who would you call?",
+   "rule": "**A barrier explains a place. It never explains one family.** If you meet someone who came here as a refugee, this page cannot tell you their story. Do not guess."
   },
   {
    "title": "Papers — what a record or a document decides",
@@ -927,6 +928,10 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
   {
    "h": "Letting a machine do the noticing",
    "text": "Pasting in a chatbot's opinion of whether you really encountered people. The noticing is the part only you can do."
+  },
+  {
+   "h": "*Home is cold, Memphis was warm*",
+   "text": "Many students come home sure that Denver is unfriendly and Memphis is kind. Ask what in each place makes greeting easy or hard: how people get around, who lives close to whom, the places everyone passes through, a guest everyone was told about. And at home: cars, private yards, separate schedules. About half of U.S. adults say they have felt lonely (U.S. Surgeon General, *Our Epidemic of Loneliness and Isolation*, 2023 ✅). See *Lonely in a crowd* on the Denver pages."
   }
  ],
  "voices": [
@@ -1052,6 +1057,13 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
    "changes": "The kind of record (a charge for sleeping outside, an old felony, an eviction filing that was dismissed); whether it was cleared; the employer's and landlord's screening rules; what clearing a record costs and how long it takes; whether a lawyer or clinic helped.",
    "notice": "The record lasts longer than the sentence. The screening rule, not the person, decides who hears back.",
    "yourCall": "How long should a record follow a person, and who should decide?"
+  },
+  {
+   "key": "HEARD",
+   "title": "What you heard, and what you added",
+   "question": "When someone who lives this tells you something, how do you carry it home without changing it?",
+   "notice": "The person who told you is the source; you are carrying their message. Messages drift: one number told to a whole group can come home four different ways. What you add is usually about people you never spoke with.",
+   "yourCall": "Rewrite your sentence so the person who told you would recognize it, and so would the people it is about."
   }
  ],
  "theology": {
@@ -1981,6 +1993,65 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["memphis"]={
      }
     ]
    }
+  },
+  "HEARD": {
+   "kind": "Heard",
+   "signals": [
+    "all",
+    "every",
+    "everyone",
+    "always",
+    "never",
+    "nobody",
+    "none",
+    "no one",
+    "they don't know",
+    "they don’t know",
+    "they believe",
+    "no way out",
+    "can't",
+    "can’t",
+    "must",
+    "probably"
+   ]
   }
- }
+ },
+ "barRule": "**A barrier explains a place. It never explains one family.** These pages describe how life is set up in a city. They cannot tell you why one person is away, sick, hurt or short of money, so do not use them to guess.",
+ "gift": {
+  "h": "When someone gives you something",
+  "items": [
+   "**You may receive.** Someone may give you a meal, a small gift or an afternoon of their time. Taking it is not stealing.",
+   "**Say thank you.**",
+   "**Use it.**",
+   "**Remember what it may have cost.** Time spent with you, or a thing given instead of sold, can come out of someone's pay or their week."
+  ]
+ },
+ "after": [
+  {
+   "q": "What I saw, what I was told, what I added. Pick one thing you are telling people at home and run it through the lab.",
+   "link": {
+    "t": "What you heard, and what you added",
+    "href": "#memphis/labs/HEARD"
+   }
+  },
+  {
+   "q": "One moment, one structure. Pick one moment from the trip. Name a structure in the place (not “the barrier she faces”). Find one number on these pages that goes with it. Then write one thing the number cannot tell you about the person."
+  },
+  {
+   "q": "The gift. Something you were given. What might it have cost the giver? How did you receive it? How would you receive it now?"
+  },
+  {
+   "q": "The home mirror, done honestly. If you came home thinking Denver is cold and Memphis was warm, find one structure behind it: a page on the Denver side, the Surgeon General's loneliness numbers, or who we walk past (6,411 people were counted as homeless in Denver on one night in January 2026, down from 7,327 in 2025, Metro Denver Homeless Initiative). What is one place in your week where you could greet the same person twice?",
+   "link": {
+    "t": "Lonely in a crowd (Denver)",
+    "href": "#denver-mirror/D-ISOLATION"
+   }
+  },
+  {
+   "q": "Six words: describe the immersion in exactly six words."
+  },
+  {
+   "q": "Don't decide their future. Write one sentence about a person you met that is true today and leaves their future open."
+  }
+ ]
 };

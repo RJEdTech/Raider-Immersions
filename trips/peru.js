@@ -502,7 +502,8 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
    "denverKeys": [
     "D-DV"
    ],
-   "mirrorQ": "How far is help, in hours and in language, for a woman in a high community in Quispicanchi, and for a woman in Montbello?"
+   "mirrorQ": "How far is help, in hours and in language, for a woman in a high community in Quispicanchi, and for a woman in Montbello?",
+   "rule": "**A barrier explains a place. It never explains one family.** This page describes a province. It cannot tell you what happens inside any home you visit. Do not guess."
   },
   {
    "title": "The house: one room, one fire",
@@ -773,7 +774,8 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["peru"]={
     "D-DENTAL",
     "D-HEALTH"
    ],
-   "mirrorQ": "Who in Denver puts off the second dental appointment, and what decides whether they can come back?"
+   "mirrorQ": "Who in Denver puts off the second dental appointment, and what decides whether they can come back?",
+   "rule": "**A barrier explains a place. It never explains one family.** If someone you meet is sick or missing teeth, this page cannot tell you why. Do not guess."
   },
   {
    "title": "How you are seen: skin, clothes and language",

@@ -364,7 +364,8 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["quito"]={
     "D-IMMIGRATION",
     "D-TRAFFICK"
    ],
-   "mirrorQ": "When something goes wrong at your family's store or job, whom do you call? Who in Denver would think twice before calling?"
+   "mirrorQ": "When something goes wrong at your family's store or job, whom do you call? Who in Denver would think twice before calling?",
+   "rule": "**A barrier explains a place. It never explains one family.** If a family you meet has closed a stall or moved, this page cannot tell you why. Do not guess."
   },
   {
    "title": "When the lights went out: the 2024 blackouts",
@@ -460,7 +461,8 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["quito"]={
     "D-IMMIGRATION",
     "D-INFORMAL"
    ],
-   "mirrorQ": "Whose parent in Denver is working for a family in another country, and what do their papers decide about their pay?"
+   "mirrorQ": "Whose parent in Denver is working for a family in another country, and what do their papers decide about their pay?",
+   "rule": "**A barrier explains a place. It never explains one family.** If a parent you hear about is away, or a family has just arrived, this page cannot tell you why. Do not guess."
   },
   {
    "title": "Papers: what a visa decides",
@@ -801,6 +803,10 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["quito"]={
   {
    "h": "What we believe",
    "text": "*We're so blessed* can turn our safety nets into a sign of God's favor. This partner raises a subtler fence too: the Center talks about personal responsibility (rules, saving, *not a charity*), which can make us think poverty is a moral failure people must fix on their own. But its own founder built meals, school, a clinic and the *minga* *because* effort alone wasn't enough. Both are true; hold them together. Students more often go the other way and tell the story as a **rescue** that saved a family, leaving out the families' own saving, membership and work, which are part of the Center's model."
+  },
+  {
+   "h": "*Home is cold, Quito was warm*",
+   "text": "Many students come home sure that Denver is unfriendly and Quito is kind. Ask what in each place makes greeting easy or hard: how people get around, who lives close to whom, the places everyone passes through, a guest everyone was told about. And at home: cars, private yards, separate schedules. About half of U.S. adults say they have felt lonely (U.S. Surgeon General, *Our Epidemic of Loneliness and Isolation*, 2023 ✅). See *Lonely in a crowd* on the Denver pages."
   }
  ],
  "voices": [
@@ -914,6 +920,13 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["quito"]={
    "notice": "Some weeks, the child's income is what keeps the family in their home. The law can forbid the work; only income, school and food together can replace it.",
    "yourCall": "If you could change one thing (the law, the school day, the family's income, or the program), which would actually keep her in school, and who would pay for it?",
    "denverRun": "a 16-year-old in Denver works evenings to help with rent. What does Colorado law allow, and what does it cost him in school?"
+  },
+  {
+   "key": "HEARD",
+   "title": "What you heard, and what you added",
+   "question": "When someone who lives this tells you something, how do you carry it home without changing it?",
+   "notice": "The person who told you is the source; you are carrying their message. Messages drift: one number told to a whole group can come home four different ways. What you add is usually about people you never spoke with.",
+   "yourCall": "Rewrite your sentence so the person who told you would recognize it, and so would the people it is about."
   }
  ],
  "theology": {
@@ -1897,6 +1910,65 @@ window.TRIPS=window.TRIPS||{};window.TRIPS["quito"]={
    },
    "notice": "In Quito about a quarter of workers are in the informal sector, but half have no Social Security at all; among the Center's families, informal work is normal. Part 3 shows why a sick child is a money problem here and only a scheduling problem for a Denver worker with a regular paycheck.",
    "yourCall": "What would the Center's families need first: a higher price per piece, or something that holds them up in the bad weeks? Why?"
+  },
+  "HEARD": {
+   "kind": "Heard",
+   "signals": [
+    "all",
+    "every",
+    "everyone",
+    "always",
+    "never",
+    "nobody",
+    "none",
+    "no one",
+    "they don't know",
+    "they don’t know",
+    "they believe",
+    "no way out",
+    "can't",
+    "can’t",
+    "must",
+    "probably"
+   ]
   }
- }
+ },
+ "barRule": "**A barrier explains a place. It never explains one family.** These pages describe how life is set up in a city. They cannot tell you why one person is away, sick, hurt or short of money, so do not use them to guess.",
+ "gift": {
+  "h": "When someone gives you something",
+  "items": [
+   "**You may receive.** Someone may give you a meal, a small gift or an afternoon of their time. Taking it is not stealing.",
+   "**Say thank you.**",
+   "**Use it.**",
+   "**Remember what it may have cost.** Time spent with you, or a thing given instead of sold, can come out of someone's pay or their week."
+  ]
+ },
+ "after": [
+  {
+   "q": "What I saw, what I was told, what I added. Pick one thing you are telling people at home and run it through the lab.",
+   "link": {
+    "t": "What you heard, and what you added",
+    "href": "#quito/labs/HEARD"
+   }
+  },
+  {
+   "q": "One moment, one structure. Pick one moment from the trip. Name a structure in the place (not “the barrier she faces”). Find one number on these pages that goes with it. Then write one thing the number cannot tell you about the person."
+  },
+  {
+   "q": "The gift. Something you were given. What might it have cost the giver? How did you receive it? How would you receive it now?"
+  },
+  {
+   "q": "The home mirror, done honestly. If you came home thinking Denver is cold and Quito was warm, find one structure behind it: a page on the Denver side, the Surgeon General's loneliness numbers, or who we walk past (6,411 people were counted as homeless in Denver on one night in January 2026, down from 7,327 in 2025, Metro Denver Homeless Initiative). What is one place in your week where you could greet the same person twice?",
+   "link": {
+    "t": "Lonely in a crowd (Denver)",
+    "href": "#denver-mirror/D-ISOLATION"
+   }
+  },
+  {
+   "q": "Six words: describe the immersion in exactly six words."
+  },
+  {
+   "q": "Don't decide their future. Write one sentence about a person you met that is true today and leaves their future open."
+  }
+ ]
 };
